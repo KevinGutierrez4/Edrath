@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f598ab7a4a596514d953e0d85a20e925, type: 3}
+  m_Name: WeaponCatalogueP0
+  m_EditorClassIdentifier: Edrath.Runtime::Edrath.Weapons.WeaponCatalogue
+  Weapons:
+  - {fileID: 11400000, guid: 08837b16832cc2f4b896e7708114eaae, type: 2}
+  - {fileID: 11400000, guid: 0d69a87756ecf6a458054748fce79d86, type: 2}
+  - {fileID: 11400000, guid: 596e8bf229135a64193857d6da9778b8, type: 2}
+  - {fileID: 11400000, guid: 7cf3b02973d6da34f9d847944f1c2241, type: 2}
+  StartingArrows: 30
+  MaximumArrows: 99
+  PerfectBlockWindow: 0.18
+  CounterWindow: 0.9
+  DodgeCriticalWindow: 0.9
+  DodgeCriticalMultiplier: 1.6
+  BlockBaseCost: 5
+  BlockCostPerDamage: 0.5
+  BlockDamageMultiplier: 0.2
+  BlockMoveMultiplier: 0.4
+  RainArrows: 5
+  ProjectileCapacity: 64
+  EffectCapacity: 48
+  VoiceCapacity: 12
+  RainDistance: 8
+  RainRadius: 1.2
+  RainHeight: 6
+  TrapArmTime: 0.25
+  TrapLifetime: 8
+  MuzzleHeightFraction: 0.6
+  ComboResetTime: 1.2
+  ComboBufferTime: 0.2
+  ComboQueueStart: 0.6
+  Upgrades:
+    Tiers:
+    - Coins: 50
+      Basic: 3
+      Biome: 0
+      Tool: 0
+      Elite: 0
+      Boss: 0
+      Core: 0
+    - Coins: 100
+      Basic: 0
+      Biome: 2
+      Tool: 1
+      Elite: 0
+      Boss: 0
+      Core: 0
+    - Coins: 200
+      Basic: 0
+      Biome: 0
+      Tool: 0
+      Elite: 1
+      Boss: 1
+      Core: 0
+    - Coins: 300
+      Basic: 0
+      Biome: 0
+      Tool: 0
+      Elite: 0
+      Boss: 0
+      Core: 1
+    OffensiveDamage: 0.1
+    TechnicalCostReduction: 0.08
+    StaffAreaControl: 0.1
+    AxeDefenseDamage: 0.2
+    AxeStagger: 0.1
+    RapierMobility: 0.05
+    RapierCritical: 0.12
+    RapierCounterWindow: 0.1
+    RapierDodgeCostReduction: 0.05
+    BowTrapControl: 0.15
+    SpecialDamage: 0.12
+    SpecialCooldownReduction: 0.08
+    BowPiercingTechnicalLevel: 2

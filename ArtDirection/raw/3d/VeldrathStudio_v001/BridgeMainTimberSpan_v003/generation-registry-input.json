@@ -1,0 +1,90 @@
+{
+  "id": "phase9/tripo-studio/v001/bridgemaintimberspan_v003/generation",
+  "kind": "mesh",
+  "class": "hero-prop",
+  "status": "candidate",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeMainTimberSpan_v003/source.glb",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeMainTimberSpan_v003/prompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeMainTimberSpan_v003/generation-result.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeMainTimberSpan_v003/source-metrics.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeMainTimberSpan_v003/studio-preview.png",
+      "role": "preview"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeMainTimberSpan_v003/reference-intent.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeMainTimberSpan_v003/reference-provenance.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeMainTimberSpan_v003/reference.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeMainTimberSpan_v003/texture-0.jpg",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeMainTimberSpan_v003/texture-1.jpg",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeMainTimberSpan_v003/texture-2.png",
+      "role": "source"
+    }
+  ],
+  "tool": {
+    "script": "Tools/TripoStudio/Production.py",
+    "version": "1"
+  },
+  "params": {
+    "model": "v3.1-20260211",
+    "prompt_file": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeMainTimberSpan_v003/reference-intent.txt",
+    "prompt_sha256": "48c5dd7cb504c226187fad0cc233d643257a0a6c204384b8b4f641fd3aa2d8bf",
+    "server_label": "tripo-studio",
+    "target_triangles": 25000,
+    "generation_input": "image-guided budget revision"
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "spec:veldrath-studio-production-01",
+      "rev": 3
+    }
+  ],
+  "note": "Raw Studio candidate. No human artistic approval; no campaign replacement.",
+  "parent": [
+    "phase9/tripo-studio/v001/bridgemaintimberspan_v002/generation"
+  ],
+  "inputs": [
+    {
+      "path": "Docs/Phase9/TripoStudioProduction_20261125_01/Unity/studio-candidate-20261125T223823828216Z/Result/BridgeMainTimberSpan_v002-view0.png",
+      "sha256": "d91fc7a24ea0520064821696be2000da5060c9c017cbfe83c9c16145d80485dd"
+    }
+  ],
+  "gates": [
+    {
+      "name": "glb-header",
+      "value": true,
+      "limit": true,
+      "pass": true
+    }
+  ]
+}

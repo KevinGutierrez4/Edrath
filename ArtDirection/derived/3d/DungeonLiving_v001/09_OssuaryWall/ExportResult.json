@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:24:03.152Z",
+  "id": "09_OssuaryWall",
+  "model_id": "01a24343-7a40-709b-b896-1a579c1403a0",
+  "task_id": "01a2435f-03f0-7cc5-9162-503d00cd4c8d",
+  "export_id": "01a2435f-1ae0-73a5-ac00-9a1b83527e0b",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/09_OssuaryWall/09_OssuaryWall.fbx",
+  "bytes": 2904684,
+  "sha256": "e2d9888c46ad11f3979a99921c4ac2b6d24fbe6a47c95801c84b5a99bb2c992d",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

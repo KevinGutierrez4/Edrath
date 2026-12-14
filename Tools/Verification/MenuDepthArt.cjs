@@ -1,0 +1,8 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),{spawnSync}=require('node:child_process');
+const root=path.resolve(__dirname,'../..'),doc='Docs/UI/MenuDepth_20261202_01',full=p=>path.join(root,p),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(full(p))).digest('hex');
+for(const [label,prompt] of [['Canopy','CanopyPrompt.txt'],['Ferns','FernsPrompt.txt']]){
+ const file='Assets/Game/Resources/UIIdentity/Veldrath'+label+'_v001.png';
+ const record={id:'ui/menu-depth-20261202/'+label.toLowerCase(),kind:'texture',source:'generated',status:'candidate',parent:['ui/identity-20261202/veldrath-gate'],files:[{path:file,role:'shipped'}],inputs:[{path:'Assets/Game/Resources/UIIdentity/VeldrathGate.png',sha256:hash('Assets/Game/Resources/UIIdentity/VeldrathGate.png')}],tool:{skill:'imagegen',version:'built-in'},params:{prompt_file:doc+'/'+prompt,prompt_sha256:hash(doc+'/'+prompt)},note:'Independent transparent menu depth plane; original background and hero art preserved. Technical image review only, no human artistic approval.'};
+ const p=doc+'/Registry-'+label+'.json';fs.writeFileSync(full(p),JSON.stringify(record,null,2),{flag:'wx'});
+ const r=spawnSync(full('.phase-tools/blender-4.5.15-windows-x64/4.5/python/bin/python.exe'),['C:/Users/Kevin/.agents/skills/art-asset-registry/scripts/registry.py','record','--root',root,'--json',full(p)],{cwd:root,encoding:'utf8',windowsHide:true});fs.writeFileSync(full(doc+'/Registry-'+label+'-result.json'),JSON.stringify({exit:r.status,stdout:r.stdout,stderr:r.stderr},null,2),{flag:'wx'});if(r.status!==0)throw Error(r.stderr||r.stdout);console.log(label+' recorded');
+}

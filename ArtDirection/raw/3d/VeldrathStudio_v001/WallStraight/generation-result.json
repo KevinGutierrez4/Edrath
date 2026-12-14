@@ -1,0 +1,14 @@
+{
+  "model": {
+    "create_time": "2026-11-25T22:46:43.52Z",
+    "image_expires_at": "2026-11-26T22:46:43Z",
+    "model_expires_at": "2026-11-26T22:46:43Z",
+    "model_id": "01a214e3-ce42-745a-a757-f8d0d82ea626",
+    "model_version": "v3.1-20260211",
+    "risk_level": "normal",
+    "source_task_id": "01a214e1-f27e-743d-ab85-0df90814d24f",
+    "source_task_type": "text_to_model"
+  },
+  "part_names": [],
+  "parts_known": false
+}

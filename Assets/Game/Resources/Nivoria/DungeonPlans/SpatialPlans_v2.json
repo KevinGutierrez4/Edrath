@@ -1,0 +1,811 @@
+{
+  "schema": 2,
+  "status": "authored-rebuild-definition-not-yet-in-campaign",
+  "plans": [
+    {
+      "id": 0,
+      "name": "Galería de los Náufragos",
+      "style": "Barcos desplazados dentro del glaciar: avance entre cascos, sentinas y cubiertas.",
+      "rooms": [
+        {
+          "key": "entry",
+          "label": "Embarcadero",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": -4
+          },
+          "radiusX": 14,
+          "radiusZ": 12,
+          "shape": "boat",
+          "role": "room"
+        },
+        {
+          "key": "hold0",
+          "label": "Bodega del primer casco",
+          "position": {
+            "x": -22,
+            "y": 0,
+            "z": 28
+          },
+          "radiusX": 15,
+          "radiusZ": 18,
+          "shape": "boat",
+          "role": "room"
+        },
+        {
+          "key": "hold1",
+          "label": "Sentina y bombas",
+          "position": {
+            "x": 26,
+            "y": 0,
+            "z": 64
+          },
+          "radiusX": 15,
+          "radiusZ": 18,
+          "shape": "boat",
+          "role": "room"
+        },
+        {
+          "key": "hold2",
+          "label": "Casco atravesado",
+          "position": {
+            "x": -18,
+            "y": 0,
+            "z": 100
+          },
+          "radiusX": 16,
+          "radiusZ": 17,
+          "shape": "boat",
+          "role": "room"
+        },
+        {
+          "key": "boss",
+          "label": "Cubierta del Capitán",
+          "position": {
+            "x": 22,
+            "y": 0,
+            "z": 142
+          },
+          "radiusX": 18,
+          "radiusZ": 20,
+          "shape": "boat",
+          "role": "room"
+        }
+      ],
+      "links": [
+        {
+          "a": "entry",
+          "b": "hold0",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "hold0",
+          "b": "hold1",
+          "gate": 0,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "hold1",
+          "b": "hold2",
+          "gate": 1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "hold2",
+          "b": "boss",
+          "gate": 2,
+          "kind": "passage",
+          "width": 8
+        }
+      ],
+      "entry": "entry",
+      "mechanisms": [
+        "hold0",
+        "hold1",
+        "hold2"
+      ],
+      "boss": "boss",
+      "cache": "hold1",
+      "wing": [
+        {
+          "key": "wing0",
+          "label": "Cabrestante",
+          "position": {
+            "x": -72,
+            "y": 0,
+            "z": -10
+          },
+          "radiusX": 13,
+          "radiusZ": 13,
+          "shape": "boat",
+          "role": "room"
+        },
+        {
+          "key": "wing1",
+          "label": "Archivo de carga",
+          "position": {
+            "x": -102,
+            "y": 0,
+            "z": 30
+          },
+          "radiusX": 15,
+          "radiusZ": 13,
+          "shape": "boat",
+          "role": "room"
+        },
+        {
+          "key": "wing2",
+          "label": "Registro de expedición",
+          "position": {
+            "x": -72,
+            "y": 3,
+            "z": 74
+          },
+          "radiusX": 13,
+          "radiusZ": 13,
+          "shape": "boat",
+          "role": "room"
+        }
+      ],
+      "shortcuts": []
+    },
+    {
+      "id": 1,
+      "name": "Observatorio del Cielo Quieto",
+      "style": "Centro radial, tres ramales de espejos y circuito periférico.",
+      "rooms": [
+        {
+          "key": "entry",
+          "label": "Vestíbulo de la torre",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": -16
+          },
+          "radiusX": 12,
+          "radiusZ": 12,
+          "shape": "round",
+          "role": "room"
+        },
+        {
+          "key": "hub",
+          "label": "Planetario central",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 28
+          },
+          "radiusX": 20,
+          "radiusZ": 20,
+          "shape": "round",
+          "role": "room"
+        },
+        {
+          "key": "west",
+          "label": "Espejo occidental",
+          "position": {
+            "x": -44,
+            "y": 0,
+            "z": 28
+          },
+          "radiusX": 14,
+          "radiusZ": 14,
+          "shape": "round",
+          "role": "room"
+        },
+        {
+          "key": "east",
+          "label": "Espejo oriental",
+          "position": {
+            "x": 44,
+            "y": 0,
+            "z": 28
+          },
+          "radiusX": 14,
+          "radiusZ": 14,
+          "shape": "round",
+          "role": "room"
+        },
+        {
+          "key": "north",
+          "label": "Lente septentrional",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 76
+          },
+          "radiusX": 15,
+          "radiusZ": 15,
+          "shape": "round",
+          "role": "room"
+        },
+        {
+          "key": "westUpper",
+          "label": "Galería occidental",
+          "position": {
+            "x": -44,
+            "y": 0,
+            "z": 76
+          },
+          "radiusX": 7,
+          "radiusZ": 7,
+          "shape": "round",
+          "role": "room"
+        },
+        {
+          "key": "eastUpper",
+          "label": "Galería oriental",
+          "position": {
+            "x": 44,
+            "y": 0,
+            "z": 76
+          },
+          "radiusX": 7,
+          "radiusZ": 7,
+          "shape": "round",
+          "role": "room"
+        },
+        {
+          "key": "boss",
+          "label": "Cámara de la Astrónoma",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 124
+          },
+          "radiusX": 18,
+          "radiusZ": 18,
+          "shape": "round",
+          "role": "room"
+        }
+      ],
+      "links": [
+        {
+          "a": "entry",
+          "b": "hub",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "hub",
+          "b": "west",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "hub",
+          "b": "east",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "hub",
+          "b": "north",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "west",
+          "b": "westUpper",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "westUpper",
+          "b": "north",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "north",
+          "b": "eastUpper",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "eastUpper",
+          "b": "east",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "north",
+          "b": "boss",
+          "gate": 0,
+          "kind": "passage",
+          "width": 8
+        }
+      ],
+      "entry": "entry",
+      "mechanisms": [
+        "west",
+        "east",
+        "north"
+      ],
+      "boss": "boss",
+      "cache": "west",
+      "wing": [
+        {
+          "key": "wing0",
+          "label": "Archivo astral",
+          "position": {
+            "x": -92,
+            "y": 0,
+            "z": -20
+          },
+          "radiusX": 13,
+          "radiusZ": 13,
+          "shape": "round",
+          "role": "room"
+        },
+        {
+          "key": "wing1",
+          "label": "Calibración glacial",
+          "position": {
+            "x": -132,
+            "y": 0,
+            "z": 20
+          },
+          "radiusX": 14,
+          "radiusZ": 14,
+          "shape": "round",
+          "role": "room"
+        },
+        {
+          "key": "wing2",
+          "label": "Carta del cielo",
+          "position": {
+            "x": -92,
+            "y": 3,
+            "z": 64
+          },
+          "radiusX": 13,
+          "radiusZ": 13,
+          "shape": "round",
+          "role": "room"
+        }
+      ],
+      "shortcuts": [
+        {
+          "a": "entry",
+          "b": "west",
+          "gate": -1,
+          "kind": "shortcut",
+          "width": 8
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Fosa del Permafrost",
+      "style": "Grieta descendente, plataformas enfrentadas, pasos de hielo y refugio lateral.",
+      "rooms": [
+        {
+          "key": "entry",
+          "label": "Repisa superior",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": -8
+          },
+          "radiusX": 15,
+          "radiusZ": 14,
+          "shape": "ice",
+          "role": "room"
+        },
+        {
+          "key": "anchor0",
+          "label": "Primer anclaje",
+          "position": {
+            "x": -26,
+            "y": -3,
+            "z": 26
+          },
+          "radiusX": 14,
+          "radiusZ": 13,
+          "shape": "ice",
+          "role": "room"
+        },
+        {
+          "key": "anchor1",
+          "label": "Segundo anclaje",
+          "position": {
+            "x": 24,
+            "y": -6,
+            "z": 60
+          },
+          "radiusX": 15,
+          "radiusZ": 13,
+          "shape": "ice",
+          "role": "room"
+        },
+        {
+          "key": "anchor2",
+          "label": "Anclaje del fondo",
+          "position": {
+            "x": -20,
+            "y": -9,
+            "z": 96
+          },
+          "radiusX": 15,
+          "radiusZ": 13,
+          "shape": "ice",
+          "role": "room"
+        },
+        {
+          "key": "survey",
+          "label": "Refugio de prospección",
+          "position": {
+            "x": 56,
+            "y": -6,
+            "z": 94
+          },
+          "radiusX": 12,
+          "radiusZ": 11,
+          "shape": "ice",
+          "role": "room"
+        },
+        {
+          "key": "boss",
+          "label": "Caverna del Gusano",
+          "position": {
+            "x": 16,
+            "y": -9,
+            "z": 142
+          },
+          "radiusX": 22,
+          "radiusZ": 20,
+          "shape": "ice",
+          "role": "room"
+        }
+      ],
+      "links": [
+        {
+          "a": "entry",
+          "b": "anchor0",
+          "gate": 0,
+          "kind": "fragile",
+          "width": 8
+        },
+        {
+          "a": "anchor0",
+          "b": "anchor1",
+          "gate": 1,
+          "kind": "fragile",
+          "width": 8
+        },
+        {
+          "a": "anchor1",
+          "b": "anchor2",
+          "gate": 2,
+          "kind": "fragile",
+          "width": 8
+        },
+        {
+          "a": "anchor2",
+          "b": "boss",
+          "gate": 0,
+          "kind": "seal",
+          "width": 8
+        },
+        {
+          "a": "anchor1",
+          "b": "survey",
+          "gate": -1,
+          "kind": "optional",
+          "width": 8
+        }
+      ],
+      "entry": "entry",
+      "mechanisms": [
+        "anchor0",
+        "anchor1",
+        "anchor2"
+      ],
+      "boss": "boss",
+      "cache": "survey",
+      "wing": [
+        {
+          "key": "wing0",
+          "label": "Cadena de descenso",
+          "position": {
+            "x": -74,
+            "y": 0,
+            "z": -18
+          },
+          "radiusX": 13,
+          "radiusZ": 13,
+          "shape": "ice",
+          "role": "room"
+        },
+        {
+          "key": "wing1",
+          "label": "Santuario de corrientes",
+          "position": {
+            "x": -114,
+            "y": 0,
+            "z": 24
+          },
+          "radiusX": 14,
+          "radiusZ": 13,
+          "shape": "ice",
+          "role": "room"
+        },
+        {
+          "key": "wing2",
+          "label": "Archivo del abismo",
+          "position": {
+            "x": -84,
+            "y": 3,
+            "z": 68
+          },
+          "radiusX": 13,
+          "radiusZ": 13,
+          "shape": "ice",
+          "role": "room"
+        }
+      ],
+      "shortcuts": []
+    },
+    {
+      "id": 3,
+      "name": "Cripta del Hielo Inmóvil",
+      "style": "Cámaras funerarias ortogonales, circuito de sellos, sepulcro lateral y sala real.",
+      "rooms": [
+        {
+          "key": "entry",
+          "label": "Escalera funeraria",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": -18
+          },
+          "radiusX": 12,
+          "radiusZ": 12,
+          "shape": "crypt",
+          "role": "room"
+        },
+        {
+          "key": "ante",
+          "label": "Antecámara",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 18
+          },
+          "radiusX": 13,
+          "radiusZ": 12,
+          "shape": "crypt",
+          "role": "room"
+        },
+        {
+          "key": "west",
+          "label": "Tumbas occidentales",
+          "position": {
+            "x": -40,
+            "y": 0,
+            "z": 18
+          },
+          "radiusX": 14,
+          "radiusZ": 13,
+          "shape": "crypt",
+          "role": "room"
+        },
+        {
+          "key": "northWest",
+          "label": "Cámara de nombres borrados",
+          "position": {
+            "x": -40,
+            "y": 0,
+            "z": 62
+          },
+          "radiusX": 14,
+          "radiusZ": 14,
+          "shape": "crypt",
+          "role": "room"
+        },
+        {
+          "key": "cross",
+          "label": "Transepto de portadores",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 62
+          },
+          "radiusX": 13,
+          "radiusZ": 13,
+          "shape": "crypt",
+          "role": "room"
+        },
+        {
+          "key": "east",
+          "label": "Tumbas orientales",
+          "position": {
+            "x": 40,
+            "y": 0,
+            "z": 62
+          },
+          "radiusX": 14,
+          "radiusZ": 14,
+          "shape": "crypt",
+          "role": "room"
+        },
+        {
+          "key": "southEast",
+          "label": "Galería del duelo",
+          "position": {
+            "x": 40,
+            "y": 0,
+            "z": 18
+          },
+          "radiusX": 11,
+          "radiusZ": 11,
+          "shape": "crypt",
+          "role": "room"
+        },
+        {
+          "key": "secret",
+          "label": "Sepulcro apartado",
+          "position": {
+            "x": -78,
+            "y": 0,
+            "z": 62
+          },
+          "radiusX": 10,
+          "radiusZ": 10,
+          "shape": "crypt",
+          "role": "room"
+        },
+        {
+          "key": "boss",
+          "label": "Sala de la Reina",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "z": 118
+          },
+          "radiusX": 20,
+          "radiusZ": 20,
+          "shape": "crypt",
+          "role": "room"
+        }
+      ],
+      "links": [
+        {
+          "a": "entry",
+          "b": "ante",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "ante",
+          "b": "west",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "ante",
+          "b": "southEast",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "west",
+          "b": "northWest",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "northWest",
+          "b": "cross",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "southEast",
+          "b": "east",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "east",
+          "b": "cross",
+          "gate": -1,
+          "kind": "passage",
+          "width": 8
+        },
+        {
+          "a": "northWest",
+          "b": "secret",
+          "gate": -1,
+          "kind": "optional",
+          "width": 8
+        },
+        {
+          "a": "cross",
+          "b": "boss",
+          "gate": 0,
+          "kind": "passage",
+          "width": 8
+        }
+      ],
+      "entry": "entry",
+      "mechanisms": [
+        "west",
+        "northWest",
+        "east"
+      ],
+      "boss": "boss",
+      "cache": "secret",
+      "wing": [
+        {
+          "key": "wing0",
+          "label": "Memoria del primer portador",
+          "position": {
+            "x": -102,
+            "y": 0,
+            "z": -22
+          },
+          "radiusX": 13,
+          "radiusZ": 13,
+          "shape": "crypt",
+          "role": "room"
+        },
+        {
+          "key": "wing1",
+          "label": "Nombre restituido",
+          "position": {
+            "x": -144,
+            "y": 0,
+            "z": 18
+          },
+          "radiusX": 14,
+          "radiusZ": 13,
+          "shape": "crypt",
+          "role": "room"
+        },
+        {
+          "key": "wing2",
+          "label": "Memoria del sepulcro",
+          "position": {
+            "x": -144,
+            "y": 3,
+            "z": 64
+          },
+          "radiusX": 14,
+          "radiusZ": 13,
+          "shape": "crypt",
+          "role": "room"
+        }
+      ],
+      "shortcuts": [
+        {
+          "a": "entry",
+          "b": "west",
+          "gate": -1,
+          "kind": "shortcut",
+          "width": 8
+        }
+      ]
+    }
+  ]
+}

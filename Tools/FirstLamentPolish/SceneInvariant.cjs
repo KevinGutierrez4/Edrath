@@ -1,0 +1,14 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');const root=path.resolve(__dirname,'../..'),doc='Docs/Phase9/FirstLamentPolish_20261129_01';
+const read=p=>fs.readFileSync(path.join(root,p),'utf8'),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex');
+const blocks=p=>new Map(read(p).split(/(?=^--- !u!)/m).filter(t=>t.startsWith('---')).map(t=>[t.split('\n')[0].trim(),t]));
+const before=blocks('.phase-backups/FirstLamentPolishBefore_20261129_01/Assets/Scenes/VeldrathFirstLament.unity'),after=blocks('Assets/Scenes/VeldrathFirstLament.unity');
+const id=k=>k.match(/&(-?\d+)/)[1],go=v=>v.match(/m_GameObject: \{fileID: (-?\d+)\}/)?.[1];
+const cameraIds=[...before].filter(([k,v])=>k.startsWith('--- !u!1 ')&&/m_Name: .*Camera/.test(v)).map(([k])=>id(k));
+const cameras=[...before].filter(([k,v])=>/^--- !u!(4|20|114) /.test(k)&&cameraIds.includes(go(v)));
+const colliders=[...before].filter(([k])=>/^--- !u!(64|65|135|136|143|146|154) /.test(k));const physicsGos=new Set(colliders.map(([,v])=>go(v)));
+const physicsTransforms=[...before].filter(([k,v])=>k.startsWith('--- !u!4 ')&&physicsGos.has(go(v)));
+const sources=JSON.parse(read(doc+'/BeforeSources.json')),nav=sources.find(p=>p.path==='Assets/Game/Art/Phase9FirstLamentArchitecture_v001/Navigation.asset');
+const result={utc:new Date().toISOString(),cameraBlocks:cameras.length,cameraChanges:cameras.filter(([k,v])=>after.get(k)!==v).map(([k])=>k),originalColliderCount:colliders.length,colliderChanges:colliders.filter(([k,v])=>after.get(k)!==v).map(([k])=>k),physicsTransforms:physicsTransforms.length,physicsTransformChanges:physicsTransforms.filter(([k,v])=>after.get(k)!==v).map(([k])=>k),newColliders:[...after].filter(([k])=>/^--- !u!(64|65|135|136|143|146|154) /.test(k)&&!before.has(k)).map(([k])=>k),navigationUnchanged:hash(nav.path)===nav.sha256};
+result.cameraBlockScope='Transforms, Camera and MonoBehaviour blocks on GameObjects with Camera in their name; includes arch camera proxy transforms, not a count of cameras';
+result.passed=result.cameraBlocks>0&&!result.cameraChanges.length&&!result.colliderChanges.length&&!result.physicsTransformChanges.length&&!result.newColliders.length&&result.navigationUnchanged;
+fs.writeFileSync(path.join(root,doc,'SceneInvariant.json'),JSON.stringify(result,null,2));console.log(JSON.stringify(result));if(!result.passed)process.exitCode=2;

@@ -1,0 +1,39 @@
+{
+  "id": "phase9/tripo-studio/v001/bridgebankabutment/export",
+  "kind": "mesh",
+  "class": "hero-prop",
+  "status": "candidate",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeBankAbutment/BridgeBankAbutment.fbx",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeBankAbutment/export-result.json",
+      "role": "derived"
+    }
+  ],
+  "tool": {
+    "script": "Tools/TripoStudio/Production.py",
+    "version": "1"
+  },
+  "params": {
+    "model": "v3.1-20260211",
+    "prompt_file": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeBankAbutment/prompt-v002.txt",
+    "prompt_sha256": "69bda52a41192355b2bbc81801bf3abf5eeb86a6ab76d6f5a1726022e7273462",
+    "server_label": "tripo-studio",
+    "target_triangles": 8000
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "spec:veldrath-studio-production-01",
+      "rev": 3
+    }
+  ],
+  "note": "Raw Studio candidate. No human artistic approval; no campaign replacement.",
+  "parent": [
+    "phase9/tripo-studio/v001/bridgebankabutment/generation"
+  ]
+}

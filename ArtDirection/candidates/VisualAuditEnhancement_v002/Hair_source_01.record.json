@@ -1,0 +1,11 @@
+{
+  "id":"artdirection/candidates/visualauditenhancement-v002/hair-source-01",
+  "kind":"sheet","source":"generated","status":"candidate",
+  "files":[{"path":"ArtDirection/candidates/VisualAuditEnhancement_v002/Hair_source_01.png","role":"source"}],
+  "tool":{"skill":"imagegen","engine":"image_gen.imagegen built-in"},
+  "params":{"prompt_file":"ArtDirection/candidates/VisualAuditEnhancement_v002/Hair_prompt.txt"},
+  "inputs":[{"path":"ArtDirection/anchors/Protagonist_v001_pixel_anchor.png","role":"identity reference"},{"path":"ArtDirection/candidates/ModularAppearance_v001/Hair_source.png","role":"edit target"}],
+  "links":[{"rel":"made-under","to":"art:direction","rev":2}],
+  "gates":[],"verdict":"pending",
+  "note":"Raw transparent output retained. Initial inspection: layout and identity held, improvement is too close to original to claim a considerable quality gain. Not promoted; no human approval."
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "qa-sheet",
+  "source": "authored",
+  "files": [
+    {
+      "path": "Docs/Verification/ModularAppearance/creator-review-02/creator-actual-eight-views.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/creator-review-02/index.json",
+      "role": "evidence"
+    }
+  ],
+  "parent": [
+    "assets/game/art/modularappearance-v001/hair/1-front"
+  ],
+  "tool": {
+    "skill": "unity-debug",
+    "script": "Tools/Verification/ReviewModularCreator.cjs"
+  },
+  "verdict": "green",
+  "note": "Sixteen actual native creator previews inspected: eight views, Idle/Run, saved modular look; exact unscaled crops, no retouching or human artistic approval."
+}

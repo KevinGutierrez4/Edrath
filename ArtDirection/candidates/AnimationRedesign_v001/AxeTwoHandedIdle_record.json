@@ -1,0 +1,15 @@
+{
+  "id": "animation-redesign/axe-twohand-idle-v001",
+  "kind": "sheet",
+  "source": "generated",
+  "status": "candidate",
+  "tool": { "skill": "imagegen", "mode": "built-in", "generation": "01a1a464-1675-7880-8056-1895a373af78" },
+  "params": { "prompt_file": "ArtDirection/candidates/AnimationRedesign_v001/AxeTwoHandedIdle_prompt_actual.txt", "transparent_background": true },
+  "parent": ["assets/game/art/phase3weapons-v001/poses"],
+  "files": [
+    { "path": "ArtDirection/candidates/AnimationRedesign_v001/AxeTwoHandedIdle_source.png", "role": "source" },
+    { "path": "ArtDirection/candidates/AnimationRedesign_v001/AxeTwoHandedIdle_prompt_actual.txt", "role": "metadata" },
+    { "path": "ArtDirection/candidates/AnimationRedesign_v001/AxeTwoHandedIdle_prompt.txt", "role": "metadata" }
+  ],
+  "note": "New design candidate only, outside Assets. Both hands read on the shaft; front-left view is too frontal and requires correction before promotion. Faces/proportions still require exact comparison and approved-pixel registration. Not a completed animation or human art approval. Original generation retained in Codex generated_images."
+}

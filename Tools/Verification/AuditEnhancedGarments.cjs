@@ -1,0 +1,15 @@
+const fs=require('fs'),cp=require('child_process'),{decode}=require('../Art/BuildPixelMotionAssets.cjs');
+const folder=process.argv[2];if(!folder||fs.existsSync(folder+'/audit.json'))throw Error('Fresh candidate audit required.');
+const data=JSON.parse(fs.readFileSync(folder+'/registration.json')),palette=new Set(['11151d','1e242b','303940','4b555b','66716f','8a958a','b1bba4','d9dfc4','172a25','284235','3f5b42','64805a','2a2324','45352d','674b38','916c49','273743','3c5362','607a85','93aaac']);
+const rows=data.entries.map(e=>{
+ const im=decode(e.candidate),seen=new Uint8Array(im.w*im.h),components=[];let alphaErrors=0,paletteErrors=0,outsideBounds=0;
+ for(let i=0;i<seen.length;i++){
+  const a=im.rgba[i*4+3],x=i%im.w,y=im.h-1-Math.floor(i/im.w),b=e.bounds;if(!a)continue;if(a!==255)alphaErrors++;if(!palette.has(im.rgba.subarray(i*4,i*4+3).toString('hex')))paletteErrors++;if(x<b.x||x>=b.x+b.w||y<b.y||y>=b.y+b.h)outsideBounds++;
+  if(seen[i])continue;const queue=[i];seen[i]=1;for(let n=0;n<queue.length;n++){const px=queue[n]%im.w,py=Math.floor(queue[n]/im.w);for(let yy=Math.max(0,py-1);yy<=Math.min(im.h-1,py+1);yy++)for(let xx=Math.max(0,px-1);xx<=Math.min(im.w-1,px+1);xx++){const k=yy*im.w+xx;if(!seen[k]&&im.rgba[k*4+3]){seen[k]=1;queue.push(k);}}}components.push(queue.length);
+ }
+ components.sort((a,b)=>b-a);const paired=data.kind==='Boots'||data.kind==='Shoulders';
+ const connected=components.length===1||paired&&components.length===2&&components[1]>=components[0]*.15;
+ return{path:e.candidate,components,alphaErrors,paletteErrors,outsideBounds,pass:connected&&!alphaErrors&&!paletteErrors&&!outsideBounds&&im.w===64&&im.h===96};
+});
+const expected=8*Math.max(...data.entries.map(e=>e.variant)),pass=rows.length===expected&&rows.every(r=>r.pass),audit={utc:new Date().toISOString(),pass,kind:data.kind,rows,note:'Candidate technical gates only; game assembly and visual judgement remain required.'};fs.writeFileSync(folder+'/audit.json',JSON.stringify(audit,null,2)+'\n',{flag:'wx'});
+const record={id:'artdirection/candidates/visualauditenhancement-v002/normalized-'+data.kind.toLowerCase()+'-01',kind:'frames',source:'authored',files:data.entries.map(e=>({path:e.candidate,role:'derived'})).concat(...['registration.json','audit.json','before-after.png'].map(p=>({path:folder+'/'+p,role:p==='registration.json'?'source':'evidence'}))),parent:['artdirection/candidates/visualauditenhancement-v002/'+data.kind.toLowerCase()+'-source-01'],tool:{skill:'codex-visual',script:'Tools/Art/NormalizeEnhancedGarments.cjs'},links:[{rel:'made-under',to:'art:direction',rev:2}],gates:[{name:'connected-binary-registered-palette',pass,value:rows.filter(r=>r.pass).length,limit:expected}],verdict:pass?'green':'red',note:'Original raw generation preserved; no shipped garment changed and no human artistic approval inferred.'};fs.writeFileSync(folder+'/record.json',JSON.stringify(record,null,2)+'\n',{flag:'wx'});cp.execFileSync(process.execPath,['Tools/Art/RegisterModularArtwork.cjs',folder+'/record.json'],{stdio:'inherit'});console.log(JSON.stringify({pass,pieces:rows.length,failures:rows.filter(r=>!r.pass)}));if(!pass)process.exitCode=2;

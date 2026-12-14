@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-25T23:05:13.509322+00:00",
+  "creation_tool": "tripo_text_to_model",
+  "idempotency_key": "veldrath-studio-v001-WallGate-generation-01",
+  "arguments": {
+    "family": "hd",
+    "model_version": "v3.1-20260211",
+    "texture": true,
+    "texture_quality": "standard",
+    "pbr": true,
+    "quad": false,
+    "face_limit": 25000,
+    "idempotency_key": "veldrath-studio-v001-WallGate-generation-01",
+    "prompt_text": "A broad ruined medieval stone gateway, open central arch six meters clear across, two squat side piers and a simple top lintel, matching warm grey masonry, subtle moss and roots, no door, no tower, no heraldry and no text. Coherent professional fantasy game environment art for Veldrath, an old green withered forest with ancient ruins. High geometric detail and complete three-dimensional volume, carefully bevelled edges, nuanced weathering, restrained sculpted detail and clean topology. Natural dark weathered oak, warm desaturated grey stone and subtle dark olive moss only in sheltered crevices. Stylized realism suitable beside detailed pixel-art characters, not a chunky toy, not blocky low-poly, not flat-shaded large facets, not bright lime-green moss. Physically plausible construction, readable silhouette, high-quality PBR surfaces. Isolated asset only, no background geometry, no floor plane, no people, no lettering or logos."
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:05:16.655Z",
+    "finish_time": "2026-11-25T23:06:29.943Z",
+    "model_family": "hd",
+    "model_ids": [
+      "01a214f5-e8b7-7622-a1ad-4afbe6cded39"
+    ],
+    "model_version": "v3.1-20260211",
+    "status": "success",
+    "task_id": "01a214f4-ca5c-799a-97d7-d3000ce7a5c7",
+    "task_type": "text_to_model",
+    "update_time": "2026-11-25T23:06:29.943Z"
+  },
+  "lastReadUtc": "2026-11-25T23:06:32.940638+00:00"
+}

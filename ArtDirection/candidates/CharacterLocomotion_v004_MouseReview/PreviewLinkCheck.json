@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-03T23:26:04.144Z",
+  "target": "ArtDirection/candidates/CharacterLocomotion_v004_MouseReview/Preview.html",
+  "passed": true,
+  "combinations": 256,
+  "urlsChecked": 1024,
+  "missing": 0,
+  "examples": [],
+  "scope": "Executes page JavaScript against DOM stubs; verifies every image path and PNG signature. Not a browser rendering test or Unity regression."
+}

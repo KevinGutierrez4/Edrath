@@ -1,0 +1,36 @@
+{
+    "id": "BridgeTimberDeckModule_v004",
+    "parent": "BridgeMainTimberSpan_v003",
+    "source": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/BridgeTimberDeckModule_v004/BridgeTimberDeckModule_v004.obj",
+    "prefab": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/BridgeTimberDeckModule_v004/Candidate_BridgeTimberDeckModule_v004.prefab",
+    "recipe": "Central complete 4m bridge span; integral textured rails and piers retained, cuts X +/-2.65 outside inner posts; only mating X faces capped; six-meter width.",
+    "collisionStatus": "Visual candidate; no high-density mesh collider. Existing campaign supports/colliders not replaced.",
+    "triangles": 10687,
+    "vertices": 8411,
+    "cutLoops": 6,
+    "cutGraphWarnings": 0,
+    "capTriangles": 486,
+    "uvComplete": true,
+    "normalsComplete": true,
+    "finiteVertices": true,
+    "urpMaterial": true,
+    "readableRestoredOff": true,
+    "exactMetric": true,
+    "size": {
+        "x": 4.0,
+        "y": 5.067260265350342,
+        "z": 6.0
+    },
+    "targetSize": {
+        "x": 4.0,
+        "y": 5.0672607421875,
+        "z": 6.0
+    },
+    "captures": [
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T233122941884Z\\Result\\BridgeTimberDeckModule_v004-view0.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T233122941884Z\\Result\\BridgeTimberDeckModule_v004-view1.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T233122941884Z\\Result\\BridgeTimberDeckModule_v004-view2.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T233122941884Z\\Result\\BridgeTimberDeckModule_v004-view3.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T233122941884Z\\Result\\BridgeTimberDeckModule_v004-view4.png"
+    ]
+}

@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 122cc1e5909744b58b5d9aff2dfda0ba, type: 3}
+  m_Name: F9RouteContinuity
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Veldrath.RouteContinuityAssets
+  Layers:
+  - Name: VergeGrass
+    Mesh: {fileID: 4300000, guid: d09fc901b1d800543954059c11e1712b, type: 2}
+    Material: {fileID: 2100000, guid: d2737e899e78e1a4aa5c8629455f2e0c, type: 2}
+    Ground: 0
+  - Name: ForestLeaves
+    Mesh: {fileID: 4300000, guid: 6ed5e32b2a185ff4b87bcd48b48ab438, type: 2}
+    Material: {fileID: 2100000, guid: 4e1322869dfae194d87e5bf76b416cc4, type: 2}
+    Ground: 0
+  - Name: OldRoots
+    Mesh: {fileID: 4300000, guid: 4421c257f992810439af37582352d933, type: 2}
+    Material: {fileID: 2100000, guid: a3c53da99e28ed14a80205cf98f08f74, type: 2}
+    Ground: 1
+  - Name: AncientStone
+    Mesh: {fileID: 4300000, guid: a4293641e754b174291ef5340f0ba2cf, type: 2}
+    Material: {fileID: 2100000, guid: 170d1ffeedc279b40ae00b208d8bb63a, type: 2}
+    Ground: 0

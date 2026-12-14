@@ -1,0 +1,1 @@
+{"name":"Edrath.Atlas.EditTests","references":["Edrath.Runtime","Edrath.Atlas","UnityEngine.UI"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false}

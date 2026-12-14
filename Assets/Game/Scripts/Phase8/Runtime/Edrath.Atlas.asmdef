@@ -1,0 +1,1 @@
+{"name":"Edrath.Atlas","references":["Edrath.Runtime","Edrath.Veldrath","Edrath.InventoryDemo","Edrath.Enemies","UnityEngine.UI","Unity.InputSystem","Unity.RenderPipelines.Universal.Runtime"],"autoReferenced":true}

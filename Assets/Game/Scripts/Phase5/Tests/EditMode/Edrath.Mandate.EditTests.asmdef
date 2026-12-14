@@ -1,0 +1,1 @@
+{"name":"Edrath.Mandate.EditTests","references":["Edrath.Runtime","Edrath.MandateDemo","Edrath.Enemies"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false}

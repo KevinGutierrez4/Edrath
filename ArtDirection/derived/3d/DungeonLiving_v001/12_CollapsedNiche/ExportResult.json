@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:24:40.475Z",
+  "id": "12_CollapsedNiche",
+  "model_id": "01a24346-9c08-7e96-9c4c-cf88aa48e086",
+  "task_id": "01a2435f-942e-7359-bb78-e1a166e1c9f6",
+  "export_id": "01a2435f-ab49-7c98-876b-000987d5b1f0",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/12_CollapsedNiche/12_CollapsedNiche.fbx",
+  "bytes": 2258204,
+  "sha256": "6caffc0b26cbedbc8b7b6c71e83742f82ef4b623a9f514b41e6d555abaa7b750",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

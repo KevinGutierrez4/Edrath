@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-04T23:22:46.815Z",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "edrath-living-fbx-20261204-04_hollowlog",
+  "arguments": {
+    "source_model_id": "01a2433e-e8f0-78e3-a495-eb55f167606a",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "pack_uv": false,
+    "name": "04_HollowLog",
+    "idempotency_key": "edrath-living-fbx-20261204-04_hollowlog"
+  },
+  "task": {
+    "create_time": "2026-12-04T23:22:45.872Z",
+    "export_id": "01a2435e-2354-7cd7-bead-adf00e0e8624",
+    "finish_time": "2026-12-04T23:22:52.63Z",
+    "model_family": "smart_mesh",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a2435e-08e0-71c2-80c7-29f482bed028",
+    "task_type": "export_model",
+    "update_time": "2026-12-04T23:22:52.63Z"
+  }
+}

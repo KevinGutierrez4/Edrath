@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T22:45:58.645Z",
+  "id": "01_RootBankStraight",
+  "name": "Borde recto de raíces",
+  "task_id": "01a2433a-2001-71bf-b57a-9d4ea4be9ab6",
+  "model_id": "01a2433a-bac3-7462-98df-cde3700c38d5",
+  "model_version": "Nexus-v1.0-20260214",
+  "file": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/01_RootBankStraight/01_RootBankStraight.glb",
+  "bytes": 3434480,
+  "sha256": "8ede6dbdaf07dc4ac7d755c7e45cfad0e8803ef2315cef27b8929fe43a63567c",
+  "stats": {
+    "triangles": 9845,
+    "primitives": 1,
+    "uv": true,
+    "materials": 1,
+    "images": 3,
+    "textures": 3,
+    "extensionsRequired": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "extensionsUsed": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ]
+  },
+  "requestedFaces": 10000,
+  "withinRequestedBudget": true,
+  "within30000": true,
+  "unityIntegrated": false,
+  "humanModelApproved": false
+}

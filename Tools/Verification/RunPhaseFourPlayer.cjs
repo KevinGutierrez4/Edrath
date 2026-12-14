@@ -1,0 +1,14 @@
+'use strict';
+const fs=require('fs'),path=require('path'),cp=require('child_process');
+const root=path.resolve(__dirname,'../..');
+const buildId=process.argv[2]||'phase4-demo-20261109-03',evidenceId=process.argv[3]||'Native-20261109-04';
+if(!/^phase4[a-z0-9-]+$/.test(buildId)||!/^Native-[a-zA-Z0-9-]+$/.test(evidenceId))throw Error('Workspace build/evidence identifiers required.');
+const exe=path.join(root,'Builds/Windows',buildId,'Edrath.exe'),output=path.join(root,'Docs/Phase4/Evidence',evidenceId);
+if(!fs.existsSync(exe)||fs.existsSync(output))throw Error('Existing new build and fresh evidence directory required.');
+fs.mkdirSync(output,{recursive:false});
+const started=new Date().toISOString(),args=['-screen-fullscreen','0','-screen-width','1280','-screen-height','720','-logFile',path.join(output,'Player.log'),'-edrath-phase4-verify',output];
+fs.writeFileSync(path.join(output,'launch.json'),JSON.stringify({started,exe,args},null,2)+'\n',{flag:'wx'});
+const child=cp.spawn(exe,args,{cwd:path.dirname(exe),windowsHide:false,stdio:'ignore'});
+const timeout=setTimeout(()=>{fs.writeFileSync(path.join(output,'timeout.json'),JSON.stringify({utc:new Date().toISOString(),pid:child.pid,seconds:180}));child.kill();},180000);
+child.on('error',error=>{clearTimeout(timeout);fs.writeFileSync(path.join(output,'launch-error.json'),JSON.stringify({error:String(error)}));process.exitCode=2;});
+child.on('exit',(code,signal)=>{clearTimeout(timeout);const result={started,ended:new Date().toISOString(),pid:child.pid,code,signal};fs.writeFileSync(path.join(output,'exit.json'),JSON.stringify(result,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify(result));process.exitCode=code===0?0:1;});

@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-25T22:44:39.338399+00:00",
+  "creation_tool": "tripo_text_to_model",
+  "idempotency_key": "veldrath-studio-v001-WallStraight-generation-01",
+  "arguments": {
+    "prompt_text": "One freestanding straight modular defensive wall section, four meters long, three and a half meters tall, eighty centimeters thick, large warm grey stone blocks, restrained simple worn crenellations, straight vertical mating ends and flat base, no towers. Coherent professional fantasy game environment art for Veldrath, an old green withered forest with ancient ruins. High geometric detail and complete three-dimensional volume, carefully bevelled edges, nuanced weathering, restrained sculpted detail and clean topology. Natural dark weathered oak, warm desaturated grey stone and subtle dark olive moss only in sheltered crevices. Stylized realism suitable beside detailed pixel-art characters, not a chunky toy, not blocky low-poly, not flat-shaded large facets, not bright lime-green moss. Physically plausible construction, readable silhouette, high-quality PBR surfaces. Isolated asset only, no background geometry, no floor plane, no people, no lettering or logos.",
+    "family": "hd",
+    "model_version": "v3.1-20260211",
+    "texture": true,
+    "texture_quality": "standard",
+    "pbr": true,
+    "quad": false,
+    "face_limit": 22000,
+    "idempotency_key": "veldrath-studio-v001-WallStraight-generation-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T22:44:41.743Z",
+    "finish_time": "2026-11-25T22:46:43.521Z",
+    "model_family": "hd",
+    "model_ids": [
+      "01a214e3-ce42-745a-a757-f8d0d82ea626"
+    ],
+    "model_version": "v3.1-20260211",
+    "status": "success",
+    "task_id": "01a214e1-f27e-743d-ab85-0df90814d24f",
+    "task_type": "text_to_model",
+    "update_time": "2026-11-25T22:46:43.521Z"
+  },
+  "lastReadUtc": "2026-11-25T22:46:43.647610+00:00"
+}

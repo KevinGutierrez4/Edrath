@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-04T23:25:17.226Z",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "edrath-living-fbx-20261204-16_rootcolumn",
+  "arguments": {
+    "source_model_id": "01a2434a-4ae6-789e-8c0b-e72940bae308",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "pack_uv": false,
+    "name": "16_RootColumn",
+    "idempotency_key": "edrath-living-fbx-20261204-16_rootcolumn"
+  },
+  "task": {
+    "create_time": "2026-12-04T23:25:16.278Z",
+    "export_id": "01a24360-7564-72e9-b2f1-a6b1e9bd87be",
+    "finish_time": "2026-12-04T23:25:24.71Z",
+    "model_family": "smart_mesh",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a24360-5467-7181-b41e-fc15c12de909",
+    "task_type": "export_model",
+    "update_time": "2026-12-04T23:25:24.71Z"
+  }
+}

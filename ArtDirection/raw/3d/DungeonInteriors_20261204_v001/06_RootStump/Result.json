@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T22:51:01.472Z",
+  "id": "06_RootStump",
+  "name": "Tocón con raíces",
+  "task_id": "01a24340-1450-7b32-8104-f7addbf28f8e",
+  "model_id": "01a24340-ca83-7e2c-9f2f-c168cec1cd4f",
+  "model_version": "Nexus-v1.0-20260214",
+  "file": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/06_RootStump/06_RootStump.glb",
+  "bytes": 3921516,
+  "sha256": "8781f9cc256c684750bd42f5ed13582bc42140c3e877e1f85d7181f47721da8e",
+  "stats": {
+    "triangles": 11927,
+    "primitives": 1,
+    "uv": true,
+    "materials": 1,
+    "images": 3,
+    "textures": 3,
+    "extensionsRequired": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "extensionsUsed": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ]
+  },
+  "requestedFaces": 12000,
+  "withinRequestedBudget": true,
+  "within30000": true,
+  "unityIntegrated": false,
+  "humanModelApproved": false
+}

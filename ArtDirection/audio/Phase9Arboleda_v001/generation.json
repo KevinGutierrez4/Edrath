@@ -1,0 +1,83 @@
+{
+    "volume":  85,
+    "authority":  "F9 D1-C",
+    "bits":  16,
+    "finalHumanVoiceApproval":  false,
+    "culture":  "es-ES",
+    "utc":  "2026-11-19T21:55:50.0984429Z",
+    "channels":  1,
+    "source":  "ArtDirection/audio/Phase9ArboledaClues.json",
+    "voice":  "Microsoft Helena Desktop",
+    "files":  [
+                  {
+                      "visualAudioAlternative":  "La frase llega con ecos dobles; el tronco tiene una sola marca.",
+                      "id":  "crossing-0-left",
+                      "text":  "Ven por la izquierda. Olvida las marcas de las raíces.",
+                      "sha256":  "7684f6b8ff78363aafcb1edc80186974552eb915b00990b80be8f12499ea8604",
+                      "bytes":  214316,
+                      "trueHint":  false,
+                      "route":  0,
+                      "crossing":  0,
+                      "file":  "ArtDirection/audio/Phase9Arboleda_v001/crossing-0-left.wav"
+                  },
+                  {
+                      "visualAudioAlternative":  "La voz es nítida y coincide con las tres marcas del tronco.",
+                      "id":  "crossing-0-right",
+                      "text":  "Sigue las tres marcas. El sendero continúa por la derecha.",
+                      "sha256":  "02c7e543e10ffe872e645bb17235c8fd1ae3983b9f40f943a93ffef50389f03a",
+                      "bytes":  229138,
+                      "trueHint":  true,
+                      "route":  1,
+                      "crossing":  0,
+                      "file":  "ArtDirection/audio/Phase9Arboleda_v001/crossing-0-right.wav"
+                  },
+                  {
+                      "visualAudioAlternative":  "La voz es nítida y coincide con las tres marcas del tronco.",
+                      "id":  "crossing-1-left",
+                      "text":  "Las raíces marcadas siguen por la izquierda.",
+                      "sha256":  "f628f9e93d8d35d367d3168138983b26921f9096e7d9567eeca5802c398127f3",
+                      "bytes":  145814,
+                      "trueHint":  true,
+                      "route":  0,
+                      "crossing":  1,
+                      "file":  "ArtDirection/audio/Phase9Arboleda_v001/crossing-1-left.wav"
+                  },
+                  {
+                      "visualAudioAlternative":  "La frase llega con ecos dobles; el tronco tiene una sola marca.",
+                      "id":  "crossing-1-right",
+                      "text":  "Por aquí, a la derecha. No hay que seguir las marcas.",
+                      "sha256":  "ba4e08a73862e784bb07c24d10b505b12a25eea2de26ca6507b1331adfeac89d",
+                      "bytes":  234402,
+                      "trueHint":  false,
+                      "route":  1,
+                      "crossing":  1,
+                      "file":  "ArtDirection/audio/Phase9Arboleda_v001/crossing-1-right.wav"
+                  },
+                  {
+                      "visualAudioAlternative":  "La frase llega con ecos dobles; el tronco tiene una sola marca.",
+                      "id":  "crossing-2-left",
+                      "text":  "La salida está a la izquierda. No mires las raíces.",
+                      "sha256":  "9964054086a1bd88563d03b3aacfd42bc9ccf413a8421b8e5fb4e188340d273b",
+                      "bytes":  205604,
+                      "trueHint":  false,
+                      "route":  0,
+                      "crossing":  2,
+                      "file":  "ArtDirection/audio/Phase9Arboleda_v001/crossing-2-left.wav"
+                  },
+                  {
+                      "visualAudioAlternative":  "La voz es nítida y coincide con las tres marcas del tronco.",
+                      "id":  "crossing-2-right",
+                      "text":  "Busca las tres marcas. A la derecha se abre el claro.",
+                      "sha256":  "fd35d199de1e72b9238516b30fd1afc25bbf8bd5e54c7104664dfa81086f16a7",
+                      "bytes":  214546,
+                      "trueHint":  true,
+                      "route":  1,
+                      "crossing":  2,
+                      "file":  "ArtDirection/audio/Phase9Arboleda_v001/crossing-2-right.wav"
+                  }
+              ],
+    "engine":  "Installed local Windows System.Speech SAPI",
+    "execution":  "Interactive local commands; no execution policy changes",
+    "sampleRate":  22050,
+    "rate":  -1
+}

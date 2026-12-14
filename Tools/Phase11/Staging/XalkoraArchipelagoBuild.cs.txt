@@ -1,0 +1,20 @@
+using System;
+using System.IO;
+using System.Linq;
+using UnityEditor;
+using UnityEditor.Build.Reporting;
+using UnityEngine;
+namespace Edrath.Xalkora.Editor
+{
+    public static class XalkoraArchipelagoBuild
+    {
+        public static void Run()
+        {
+            const string folder="Builds/Windows/edrath-f11-archipelago-cumulative-20261207-01";if(Directory.Exists(folder))throw new IOException("Never overwrite a previous playable build");Directory.CreateDirectory(folder);
+            var scenes=EditorBuildSettings.scenes.Where(s=>s.enabled).Select(s=>s.path).ToArray();if(!scenes.Contains("Assets/Scenes/VeldrathReference.unity"))throw new InvalidOperationException("Cumulative campaign required");
+            var report=BuildPipeline.BuildPlayer(new BuildPlayerOptions{scenes=scenes,locationPathName=folder+"/Edrath.exe",target=BuildTarget.StandaloneWindows64,options=BuildOptions.None});
+            var receipt=new Receipt{success=report.summary.result==BuildResult.Succeeded,path=folder+"/Edrath.exe",errors=(int)report.summary.totalErrors,warnings=(int)report.summary.totalWarnings,bytes=(long)report.summary.totalSize,scope="Existing cumulative campaign, Xal'Kora geography/environment milestone; full Phase11 remains open"};File.WriteAllText("Docs/Phase11/Verification/BuildResult.json",JsonUtility.ToJson(receipt,true));EditorApplication.Exit(receipt.success?0:2);
+        }
+        [Serializable]sealed class Receipt{public bool success;public string path,scope;public int errors,warnings;public long bytes;}
+    }
+}

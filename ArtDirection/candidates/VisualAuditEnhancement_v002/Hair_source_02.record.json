@@ -1,0 +1,11 @@
+{
+  "id":"artdirection/candidates/visualauditenhancement-v002/hair-source-02",
+  "kind":"sheet","source":"generated","status":"candidate",
+  "files":[{"path":"ArtDirection/candidates/VisualAuditEnhancement_v002/Hair_source_02.png","role":"source"}],
+  "tool":{"skill":"imagegen","engine":"image_gen.imagegen built-in"},
+  "params":{"prompt_file":"ArtDirection/candidates/VisualAuditEnhancement_v002/Hair_prompt_02.txt"},
+  "inputs":[{"path":"ArtDirection/anchors/Protagonist_v001_pixel_anchor.png","role":"identity reference"}],
+  "links":[{"rel":"made-under","to":"art:direction","rev":2}],
+  "gates":[],"verdict":"pending",
+  "note":"Raw transparent output retained. Eight views and six choices present. Needs palette normalization, registration and actual-size game inspection before promotion; no human art approval."
+}

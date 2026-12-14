@@ -1,0 +1,1032 @@
+{
+  "utc": "2026-11-06T02:50:53.089Z",
+  "status": "candidate not promoted",
+  "kind": "Upper",
+  "raw": "ArtDirection/candidates/VisualAuditEnhancement_v002/Upper_source_01.png",
+  "rawSha256": "d0fc881afba0432ee09c90a06f559d8fcb2cdb946880ed5f301a65d4b41207da",
+  "rawSize": [
+    1585,
+    992
+  ],
+  "method": "Largest connected garment silhouette; registered bounds/canvas preserved; coverage-aware binary alpha and existing 20 cloth/leather/ink palette colors. No skin colors. Left/right review cells show current/candidate.",
+  "entries": [
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/1_Front.png",
+      "kind": "Upper",
+      "variant": 1,
+      "direction": 0,
+      "bounds": {
+        "x": 10,
+        "y": 50,
+        "w": 44,
+        "h": 39
+      },
+      "sourceBounds": [
+        68,
+        811,
+        130,
+        144
+      ],
+      "rawComponents": [
+        13067
+      ],
+      "before": "efc2ccd4de1c35c54d0f0157a62289b816e197090b3e4a8bc4382ceb1a6e5200",
+      "after": "a8f76aa87e70c9a4a4f71e3c56af6ca3638706e3010b028f3dd1346720696e5f",
+      "changedPixels": 1266
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/1_FrontLeft.png",
+      "kind": "Upper",
+      "variant": 1,
+      "direction": 1,
+      "bounds": {
+        "x": 10,
+        "y": 50,
+        "w": 44,
+        "h": 39
+      },
+      "sourceBounds": [
+        273,
+        810,
+        123,
+        145
+      ],
+      "rawComponents": [
+        12744,
+        643
+      ],
+      "before": "c55ea8c62ca2c720d712e069390d57d3227e4dbbb0bfbba304a08e7e9d07a392",
+      "after": "34236491594a2bd70334647a76ac6e859b28eedaa0edb16184800a9642314981",
+      "changedPixels": 1335
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/1_Left.png",
+      "kind": "Upper",
+      "variant": 1,
+      "direction": 2,
+      "bounds": {
+        "x": 19,
+        "y": 50,
+        "w": 27,
+        "h": 39
+      },
+      "sourceBounds": [
+        481,
+        812,
+        77,
+        143
+      ],
+      "rawComponents": [
+        8932,
+        393
+      ],
+      "before": "44ee25d4800d8bf76b0a48469a0a873f7f0df534d8ce9f34166bfcbc46812fa3",
+      "after": "3d98b5bcfa31199ef40058a019871c52bbf4dd80dd84e6024b5356f572bca9c0",
+      "changedPixels": 932
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/1_BackLeft.png",
+      "kind": "Upper",
+      "variant": 1,
+      "direction": 3,
+      "bounds": {
+        "x": 10,
+        "y": 50,
+        "w": 44,
+        "h": 39
+      },
+      "sourceBounds": [
+        634,
+        812,
+        128,
+        143
+      ],
+      "rawComponents": [
+        12758
+      ],
+      "before": "e61b9a20565dc671e6ae15cef033b9e0d5ddaa010d425b9b11ef1675d5a4f488",
+      "after": "54d5877f3feb1821535f58acec63b0abf039e20dd82f9a31c0b239b32c297e9d",
+      "changedPixels": 1197
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/1_Back.png",
+      "kind": "Upper",
+      "variant": 1,
+      "direction": 4,
+      "bounds": {
+        "x": 10,
+        "y": 50,
+        "w": 44,
+        "h": 39
+      },
+      "sourceBounds": [
+        816,
+        811,
+        146,
+        144
+      ],
+      "rawComponents": [
+        14619
+      ],
+      "before": "f61ce482315fdb33045bbb8e50eb5a79ad642aa64d632c2516457c7e2db6a47f",
+      "after": "af69dc6f1b9b41b2bedeccf24e72036a4ca81d80aef66701d0e9747aac6945a4",
+      "changedPixels": 1232
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/1_BackRight.png",
+      "kind": "Upper",
+      "variant": 1,
+      "direction": 5,
+      "bounds": {
+        "x": 10,
+        "y": 50,
+        "w": 44,
+        "h": 39
+      },
+      "sourceBounds": [
+        1015,
+        812,
+        128,
+        143
+      ],
+      "rawComponents": [
+        12752
+      ],
+      "before": "809d085d8a4a30ebdfb0a1e782de4203d568debb02d67ea1e7abace2e8dcea48",
+      "after": "2a7bfb672bd50fc801e300b78046a75c743fd248d6c0bd05e5ca3bbc0e8e13ea",
+      "changedPixels": 1217
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/1_Right.png",
+      "kind": "Upper",
+      "variant": 1,
+      "direction": 6,
+      "bounds": {
+        "x": 19,
+        "y": 50,
+        "w": 27,
+        "h": 39
+      },
+      "sourceBounds": [
+        1221,
+        812,
+        76,
+        143
+      ],
+      "rawComponents": [
+        8786,
+        702
+      ],
+      "before": "3629c79a257ef58b5b8b5534ed79d6c201f9fa57a22715fb0854f20c6f04c46f",
+      "after": "9ba782f4d5715eea4d933730cf5a068bf4b23de3660b920f261d6925229b4538",
+      "changedPixels": 933
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/1_FrontRight.png",
+      "kind": "Upper",
+      "variant": 1,
+      "direction": 7,
+      "bounds": {
+        "x": 10,
+        "y": 50,
+        "w": 44,
+        "h": 39
+      },
+      "sourceBounds": [
+        1387,
+        811,
+        125,
+        144
+      ],
+      "rawComponents": [
+        13049
+      ],
+      "before": "f1b65bd953a9308b6644f996d6d84f64c0506f5fb193689c8a1f7cf3d9532a14",
+      "after": "32a988e6a6c3ef0e779a3dc3fab5c3624e58c0092988eddea70b0344825ee198",
+      "changedPixels": 1292
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/2_Front.png",
+      "kind": "Upper",
+      "variant": 2,
+      "direction": 0,
+      "bounds": {
+        "x": 10,
+        "y": 41,
+        "w": 44,
+        "h": 48
+      },
+      "sourceBounds": [
+        67,
+        598,
+        131,
+        183
+      ],
+      "rawComponents": [
+        16782
+      ],
+      "before": "67114fbc74cdc09997fd747a3eab9a956dbd95f09187adba92bcf1947fe0e557",
+      "after": "207f18426efac53ab251d42179fa5513c09c8d0baf7129eac2067592cd145ab7",
+      "changedPixels": 1231
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/2_FrontLeft.png",
+      "kind": "Upper",
+      "variant": 2,
+      "direction": 1,
+      "bounds": {
+        "x": 10,
+        "y": 41,
+        "w": 44,
+        "h": 48
+      },
+      "sourceBounds": [
+        269,
+        598,
+        127,
+        183
+      ],
+      "rawComponents": [
+        16634,
+        649,
+        8
+      ],
+      "before": "0e17658cc13efad7b993de2cf93702d866c87d2eba76f447f2c609626471deaf",
+      "after": "cac548fe4cd5522f474e6a8c05972983619d358ecbcff23cce513de749944e73",
+      "changedPixels": 1581
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/2_Left.png",
+      "kind": "Upper",
+      "variant": 2,
+      "direction": 2,
+      "bounds": {
+        "x": 19,
+        "y": 41,
+        "w": 27,
+        "h": 48
+      },
+      "sourceBounds": [
+        476,
+        598,
+        88,
+        185
+      ],
+      "rawComponents": [
+        12301,
+        382
+      ],
+      "before": "d2ffb6236933df34e35f999606226e16922ba571658ca4676e62065f88e9cbbf",
+      "after": "b96526374caac4f49c8fa5b273531e305637fb86b17f6f9248f8d7d6639cc20b",
+      "changedPixels": 1042
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/2_BackLeft.png",
+      "kind": "Upper",
+      "variant": 2,
+      "direction": 3,
+      "bounds": {
+        "x": 10,
+        "y": 41,
+        "w": 44,
+        "h": 48
+      },
+      "sourceBounds": [
+        631,
+        599,
+        127,
+        184
+      ],
+      "rawComponents": [
+        16343
+      ],
+      "before": "0dc984c08614e2585ba8cda88e0fe1457fae28d4160341229dc0df4b3c70e71b",
+      "after": "00c2f033a2cfec3b10d410004a00dafc3aab66b4d67ae7de31c89bc87a0aa27e",
+      "changedPixels": 1197
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/2_Back.png",
+      "kind": "Upper",
+      "variant": 2,
+      "direction": 4,
+      "bounds": {
+        "x": 10,
+        "y": 41,
+        "w": 44,
+        "h": 48
+      },
+      "sourceBounds": [
+        816,
+        598,
+        145,
+        185
+      ],
+      "rawComponents": [
+        18625
+      ],
+      "before": "30412747f1fa4f2bcf0f4f62e510d4369e69f0bc0004315215dc558c388351d1",
+      "after": "24d91069b59ec4ac973fab4d0d7ad48a8430a00c746f0ea7eb4ee7e6f1254313",
+      "changedPixels": 1154
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/2_BackRight.png",
+      "kind": "Upper",
+      "variant": 2,
+      "direction": 5,
+      "bounds": {
+        "x": 10,
+        "y": 41,
+        "w": 44,
+        "h": 48
+      },
+      "sourceBounds": [
+        1019,
+        599,
+        126,
+        184
+      ],
+      "rawComponents": [
+        16334
+      ],
+      "before": "4a0823ef31f918bacd635fe20c3840e4efa9c790a2eed3b4ec381b14e7fb88ee",
+      "after": "db4ac3948218f91180a666a213f5d3981b49b81de64d7cf98b411c4c33a4a8e7",
+      "changedPixels": 1178
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/2_Right.png",
+      "kind": "Upper",
+      "variant": 2,
+      "direction": 6,
+      "bounds": {
+        "x": 19,
+        "y": 41,
+        "w": 27,
+        "h": 48
+      },
+      "sourceBounds": [
+        1215,
+        599,
+        87,
+        184
+      ],
+      "rawComponents": [
+        12220,
+        488
+      ],
+      "before": "0c52d0031bd2409c0581376b5e1d7a767dd0dc697b9c58e9d6aa8279b9555ea0",
+      "after": "44c416bac6613554e9ed332c174d62bf996be0d396449d32d3647e69638eed82",
+      "changedPixels": 1058
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/2_FrontRight.png",
+      "kind": "Upper",
+      "variant": 2,
+      "direction": 7,
+      "bounds": {
+        "x": 10,
+        "y": 41,
+        "w": 44,
+        "h": 48
+      },
+      "sourceBounds": [
+        1387,
+        598,
+        128,
+        183
+      ],
+      "rawComponents": [
+        16682
+      ],
+      "before": "f096882ecade492605713ca616632c0f905feb4d6f01074801c6c2881be00bcf",
+      "after": "da86d6a14f7814d5ada0df124fa4a53f102e834ad54fe81280b1ee66efafe60e",
+      "changedPixels": 1248
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/3_Front.png",
+      "kind": "Upper",
+      "variant": 3,
+      "direction": 0,
+      "bounds": {
+        "x": 10,
+        "y": 47,
+        "w": 44,
+        "h": 42
+      },
+      "sourceBounds": [
+        68,
+        427,
+        130,
+        140
+      ],
+      "rawComponents": [
+        12781
+      ],
+      "before": "17bdf03a2430c3b9f1cd7ea301b20e5ae1accc91ed48c8ff54ce27cfc7f15129",
+      "after": "6ce6b375a67bb0bebf20417a8b0c8e6c9426a0b591fd8b6111f4ed8706ae570e",
+      "changedPixels": 1188
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/3_FrontLeft.png",
+      "kind": "Upper",
+      "variant": 3,
+      "direction": 1,
+      "bounds": {
+        "x": 10,
+        "y": 47,
+        "w": 44,
+        "h": 42
+      },
+      "sourceBounds": [
+        271,
+        427,
+        125,
+        140
+      ],
+      "rawComponents": [
+        12137,
+        517
+      ],
+      "before": "bc0f099290e88c46db310a46b2907bf4ebcf8e36a744c123d7574950e495da78",
+      "after": "50876beace4df71f03f84c23fbf374b2ed1b41913c7e41144671c38414a8d7b3",
+      "changedPixels": 1343
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/3_Left.png",
+      "kind": "Upper",
+      "variant": 3,
+      "direction": 2,
+      "bounds": {
+        "x": 19,
+        "y": 47,
+        "w": 27,
+        "h": 42
+      },
+      "sourceBounds": [
+        477,
+        427,
+        82,
+        141
+      ],
+      "rawComponents": [
+        9180,
+        87
+      ],
+      "before": "6e5ad5cd361d86753e1536dd7075b5d81e46620045bee7f660656af084762f2c",
+      "after": "3841f596bfcd12bbc265d7d8776924e186ed02fed5733b8337fc103914b06ac7",
+      "changedPixels": 826
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/3_BackLeft.png",
+      "kind": "Upper",
+      "variant": 3,
+      "direction": 3,
+      "bounds": {
+        "x": 10,
+        "y": 47,
+        "w": 44,
+        "h": 42
+      },
+      "sourceBounds": [
+        632,
+        427,
+        120,
+        140
+      ],
+      "rawComponents": [
+        11889
+      ],
+      "before": "9e2a9a05d340aec5293709aceee94d0119c85da57f7dfddd065e0c3d630ccfa7",
+      "after": "9cc5f0c0315eb3b2760132dc56e8723d3302e5d91558029b8f0b635c8d40cf97",
+      "changedPixels": 1168
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/3_Back.png",
+      "kind": "Upper",
+      "variant": 3,
+      "direction": 4,
+      "bounds": {
+        "x": 10,
+        "y": 47,
+        "w": 44,
+        "h": 42
+      },
+      "sourceBounds": [
+        819,
+        427,
+        142,
+        140
+      ],
+      "rawComponents": [
+        13514
+      ],
+      "before": "08eebb533ffb2dfc2d32a728cc4a01606024c541dd687334ac904605fbfcb488",
+      "after": "acf71f9d7f84ff9d03311d0bcf49b167e38cc44313aa6904e9aaa348ad52d121",
+      "changedPixels": 1087
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/3_BackRight.png",
+      "kind": "Upper",
+      "variant": 3,
+      "direction": 5,
+      "bounds": {
+        "x": 10,
+        "y": 47,
+        "w": 44,
+        "h": 42
+      },
+      "sourceBounds": [
+        1024,
+        427,
+        124,
+        140
+      ],
+      "rawComponents": [
+        12248
+      ],
+      "before": "383f609e0d8133237ecf37238ff07f50d968507893d86bdd399cb9b0ba61d122",
+      "after": "b32d9a0c32ecfd3edec111cfb4232750bf116fc770ee461d2fadd7c8f44477fd",
+      "changedPixels": 1143
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/3_Right.png",
+      "kind": "Upper",
+      "variant": 3,
+      "direction": 6,
+      "bounds": {
+        "x": 19,
+        "y": 47,
+        "w": 27,
+        "h": 42
+      },
+      "sourceBounds": [
+        1218,
+        427,
+        83,
+        141
+      ],
+      "rawComponents": [
+        9313,
+        305,
+        31
+      ],
+      "before": "0c0b431577e8eb7f5bc6ef59f7e4fa4c15dce07686353e4a2dbb346a8f92fb17",
+      "after": "088d5e293dc88ffa15f8c524e02a347900d75ebc5987a50628d5e04bb94e6235",
+      "changedPixels": 964
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/3_FrontRight.png",
+      "kind": "Upper",
+      "variant": 3,
+      "direction": 7,
+      "bounds": {
+        "x": 10,
+        "y": 47,
+        "w": 44,
+        "h": 42
+      },
+      "sourceBounds": [
+        1387,
+        427,
+        127,
+        140
+      ],
+      "rawComponents": [
+        12532
+      ],
+      "before": "0200e3994723694b50f131ea5f7a299b2ac5bb8682b7c8ecef13263ad5ef0437",
+      "after": "71b1978805a8e2a00914b7e1106ce987146259e7b7305e3fb3c7c54cac35a047",
+      "changedPixels": 1232
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/4_Front.png",
+      "kind": "Upper",
+      "variant": 4,
+      "direction": 0,
+      "bounds": {
+        "x": 10,
+        "y": 35,
+        "w": 44,
+        "h": 54
+      },
+      "sourceBounds": [
+        57,
+        224,
+        141,
+        169
+      ],
+      "rawComponents": [
+        16871
+      ],
+      "before": "565a63313829f1f1b971963c7765630bb0986e181b4a1d3ecfa53fa3680554bf",
+      "after": "9ae12f40d130c05e4874ed5ddae3f18d6c1c50a61fc9830c56d83fef4d450ba1",
+      "changedPixels": 1384
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/4_FrontLeft.png",
+      "kind": "Upper",
+      "variant": 4,
+      "direction": 1,
+      "bounds": {
+        "x": 10,
+        "y": 35,
+        "w": 44,
+        "h": 54
+      },
+      "sourceBounds": [
+        261,
+        224,
+        135,
+        168
+      ],
+      "rawComponents": [
+        16359,
+        1374
+      ],
+      "before": "31b935d947b230ee1f67b76ff0885f5b44755ddfba84645b5b34577933816f39",
+      "after": "ebf50c58a89cc3b21b3ac7db8eaea200d6acf42f1fe777db31ebdabc1d829c20",
+      "changedPixels": 1695
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/4_Left.png",
+      "kind": "Upper",
+      "variant": 4,
+      "direction": 2,
+      "bounds": {
+        "x": 19,
+        "y": 35,
+        "w": 27,
+        "h": 54
+      },
+      "sourceBounds": [
+        472,
+        225,
+        90,
+        170
+      ],
+      "rawComponents": [
+        11475,
+        603
+      ],
+      "before": "1409ec1a71dc2c54d4cb76c8238753c67cc8e797ba544df0081c2a2d78f45717",
+      "after": "27954b0018684c8f122b5464e07defcf0bcd1ec91092aab8372f5af8463522d4",
+      "changedPixels": 1134
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/4_BackLeft.png",
+      "kind": "Upper",
+      "variant": 4,
+      "direction": 3,
+      "bounds": {
+        "x": 10,
+        "y": 35,
+        "w": 44,
+        "h": 54
+      },
+      "sourceBounds": [
+        619,
+        224,
+        145,
+        169
+      ],
+      "rawComponents": [
+        16163
+      ],
+      "before": "efdea432292b910a28600fb7fb4c81a5b1e011881c08826deec6ec26eae0c204",
+      "after": "46332d984ef13146dd846c348202c5438660833bdbe358c7b07fa333f296241a",
+      "changedPixels": 1137
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/4_Back.png",
+      "kind": "Upper",
+      "variant": 4,
+      "direction": 4,
+      "bounds": {
+        "x": 10,
+        "y": 35,
+        "w": 44,
+        "h": 54
+      },
+      "sourceBounds": [
+        806,
+        224,
+        168,
+        170
+      ],
+      "rawComponents": [
+        19337
+      ],
+      "before": "004299dda7f09c145172bc60b2dd8e4ff232408581138404f29afd5e9dae4b98",
+      "after": "b2a6d3e083a7a6621f58b5f096621961b83466b73fb5a2aa2d584458cdcebb2c",
+      "changedPixels": 1136
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/4_BackRight.png",
+      "kind": "Upper",
+      "variant": 4,
+      "direction": 5,
+      "bounds": {
+        "x": 10,
+        "y": 35,
+        "w": 44,
+        "h": 54
+      },
+      "sourceBounds": [
+        1013,
+        224,
+        145,
+        169
+      ],
+      "rawComponents": [
+        16328
+      ],
+      "before": "599cc14020454927200817a2ea34d7054fa093cc22125cea8a81565f5093a3dc",
+      "after": "8b672a731d3de2deb4e6bf337f940f6b3d888d2a088f7efeb0027dbf8db551a8",
+      "changedPixels": 1131
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/4_Right.png",
+      "kind": "Upper",
+      "variant": 4,
+      "direction": 6,
+      "bounds": {
+        "x": 19,
+        "y": 35,
+        "w": 27,
+        "h": 54
+      },
+      "sourceBounds": [
+        1216,
+        227,
+        91,
+        168
+      ],
+      "rawComponents": [
+        11281,
+        873,
+        11
+      ],
+      "before": "921bc426813120bb50d6f091082f4bf2713d816174fd4aa1c5db53ffcede9e28",
+      "after": "8d20b0a25cb9032b04de464ec1b7f0aaa56469e564970540cd32384ff7782144",
+      "changedPixels": 1158
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/4_FrontRight.png",
+      "kind": "Upper",
+      "variant": 4,
+      "direction": 7,
+      "bounds": {
+        "x": 10,
+        "y": 35,
+        "w": 44,
+        "h": 54
+      },
+      "sourceBounds": [
+        1387,
+        224,
+        138,
+        169
+      ],
+      "rawComponents": [
+        16684
+      ],
+      "before": "fbbfea14577293ea8b4bbba39fdb8f658bd49980e486849297655171a59b8b1e",
+      "after": "162aa72dbbb0dbe0e83541e17ddeff3cb158b0b4d9fb7197444becc43d041df8",
+      "changedPixels": 1247
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/5_Front.png",
+      "kind": "Upper",
+      "variant": 5,
+      "direction": 0,
+      "bounds": {
+        "x": 10,
+        "y": 42,
+        "w": 44,
+        "h": 47
+      },
+      "sourceBounds": [
+        63,
+        33,
+        135,
+        162
+      ],
+      "rawComponents": [
+        15784
+      ],
+      "before": "2c7ebfed8bac013789fd0810b9388fc19bde8ed8a16626bd3cb4f90c6fe3926c",
+      "after": "42ffe938748248a78ca6239567dc41045cee76922e60493828529a3a4131136a",
+      "changedPixels": 1358
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/5_FrontLeft.png",
+      "kind": "Upper",
+      "variant": 5,
+      "direction": 1,
+      "bounds": {
+        "x": 10,
+        "y": 42,
+        "w": 44,
+        "h": 47
+      },
+      "sourceBounds": [
+        263,
+        33,
+        133,
+        162
+      ],
+      "rawComponents": [
+        15545,
+        986
+      ],
+      "before": "f85f78ece0ecb75180edffb25ddf9a36109444e0e1afcc9616411ace29645cfb",
+      "after": "fa1e04a65fed803ac4d12c12dbb6223f1e1236cf2f8c0f44de0cd9f8e418c9ef",
+      "changedPixels": 1558
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/5_Left.png",
+      "kind": "Upper",
+      "variant": 5,
+      "direction": 2,
+      "bounds": {
+        "x": 19,
+        "y": 42,
+        "w": 27,
+        "h": 47
+      },
+      "sourceBounds": [
+        477,
+        33,
+        82,
+        162
+      ],
+      "rawComponents": [
+        10292,
+        385
+      ],
+      "before": "a5d35e5a4486bc1e41b3c9171fe2a9ae078eede19840adb37f8cce9fb4eb5124",
+      "after": "41023389a801ac577e55733423c7ffa61a47974f30748049d820fa145117e58a",
+      "changedPixels": 1062
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/5_BackLeft.png",
+      "kind": "Upper",
+      "variant": 5,
+      "direction": 3,
+      "bounds": {
+        "x": 10,
+        "y": 42,
+        "w": 44,
+        "h": 47
+      },
+      "sourceBounds": [
+        631,
+        33,
+        126,
+        162
+      ],
+      "rawComponents": [
+        15047
+      ],
+      "before": "569770c47a3b925d98c3e9fef72d26c3dfd03a4409e1d1d3512e6d684ded6c55",
+      "after": "86190a6690f8c677444b601ec7529e3bc6f9655c543795fdb67a32191a22fa4d",
+      "changedPixels": 1487
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/5_Back.png",
+      "kind": "Upper",
+      "variant": 5,
+      "direction": 4,
+      "bounds": {
+        "x": 10,
+        "y": 42,
+        "w": 44,
+        "h": 47
+      },
+      "sourceBounds": [
+        812,
+        33,
+        153,
+        162
+      ],
+      "rawComponents": [
+        17272
+      ],
+      "before": "13eaf976e3566edf66003928f7fa10027a2c168d1d1214c7d2e74594b885aac3",
+      "after": "e5be7d8518d6a81b2622a7bcd53d6da87fc887587e5de2bad91c5f067ae4e13c",
+      "changedPixels": 1431
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/5_BackRight.png",
+      "kind": "Upper",
+      "variant": 5,
+      "direction": 5,
+      "bounds": {
+        "x": 10,
+        "y": 42,
+        "w": 44,
+        "h": 47
+      },
+      "sourceBounds": [
+        1021,
+        33,
+        123,
+        162
+      ],
+      "rawComponents": [
+        14762
+      ],
+      "before": "5037ac805c07fc1108a6e0bb64fce7f562edd5578f8e2a2980ef82745207e3ff",
+      "after": "4ccbf8bf8e7c5947592f7e704a9ba2d9ab8d707a7f57bffc2ace7c9a0dcfa2a1",
+      "changedPixels": 1491
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/5_Right.png",
+      "kind": "Upper",
+      "variant": 5,
+      "direction": 6,
+      "bounds": {
+        "x": 19,
+        "y": 42,
+        "w": 27,
+        "h": 47
+      },
+      "sourceBounds": [
+        1217,
+        33,
+        85,
+        162
+      ],
+      "rawComponents": [
+        10529,
+        922
+      ],
+      "before": "aa149abe2fe8da84de8039ec2f2388779dcaa0e043c6073c5f25ebf611b9b5a9",
+      "after": "a441f952d8010498f9928fe68f76d3545f18712645fe7740311275f8444db994",
+      "changedPixels": 1060
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/5_FrontRight.png",
+      "kind": "Upper",
+      "variant": 5,
+      "direction": 7,
+      "bounds": {
+        "x": 10,
+        "y": 42,
+        "w": 44,
+        "h": 47
+      },
+      "sourceBounds": [
+        1387,
+        33,
+        132,
+        162
+      ],
+      "rawComponents": [
+        15554
+      ],
+      "before": "8e0f693235640e8b5147f9b8e0130ec34ee0a7bca044a2007036bc96a8c1ae60",
+      "after": "2cc25d7d343ba0eb04e7020d196678df55d2cf2455863bed76d7e0d7c75087c4",
+      "changedPixels": 1393
+    }
+  ]
+}

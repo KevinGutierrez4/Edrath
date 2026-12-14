@@ -1,0 +1,25 @@
+{
+  "utc": "2026-12-03T14:26:56.328Z",
+  "scope": "Candidate pixel and metadata checks only; Unity import/runtime validation pending",
+  "passed": true,
+  "changedHeadTextures": [
+    {
+      "name": "Walk_BackRight_2",
+      "pixels": 33,
+      "minY": 112,
+      "beforeOverlays": 20,
+      "afterOverlays": 0
+    },
+    {
+      "name": "Walk_FrontRight_5",
+      "pixels": 93,
+      "minY": 103,
+      "beforeOverlays": 88,
+      "afterOverlays": 0
+    }
+  ],
+  "unchangedBodyTextures": 126,
+  "measuredWaists": 128,
+  "preservedHandAndHeadLandmarks": true,
+  "poseChanges": false
+}

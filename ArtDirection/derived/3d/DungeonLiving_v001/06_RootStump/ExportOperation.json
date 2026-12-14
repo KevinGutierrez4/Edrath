@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-04T23:23:13.574Z",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "edrath-living-fbx-20261204-06_rootstump",
+  "arguments": {
+    "source_model_id": "01a24340-ca83-7e2c-9f2f-c168cec1cd4f",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "pack_uv": false,
+    "name": "06_RootStump",
+    "idempotency_key": "edrath-living-fbx-20261204-06_rootstump"
+  },
+  "task": {
+    "create_time": "2026-12-04T23:23:12.625Z",
+    "export_id": "01a2435e-936f-7b3e-8aac-556a50c777f8",
+    "finish_time": "2026-12-04T23:23:21.329Z",
+    "model_family": "smart_mesh",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a2435e-7161-7527-8948-e7e08aea517f",
+    "task_type": "export_model",
+    "update_time": "2026-12-04T23:23:21.329Z"
+  }
+}

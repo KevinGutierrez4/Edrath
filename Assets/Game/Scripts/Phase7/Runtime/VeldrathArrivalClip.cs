@@ -1,0 +1,1 @@
+using UnityEngine;using UnityEngine.Playables;namespace Edrath.Veldrath { public sealed class VeldrathArrivalClip:PlayableAsset {public override Playable CreatePlayable(PlayableGraph graph,GameObject go)=>Playable.Create(graph);} }

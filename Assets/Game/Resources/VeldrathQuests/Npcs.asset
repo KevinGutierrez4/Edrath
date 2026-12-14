@@ -1,0 +1,267 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1e81c02aaac5744898a0132001f0377, type: 3}
+  m_Name: Npcs
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Veldrath.RegionalUrbanNpcCatalogue
+  Entries:
+  - ServiceId: alda
+    Label: "Alda, la cart\xF3grafa"
+    Appearance:
+      Name: Alda
+      Skin: 1
+      Face: 1
+      HairStyle: 5
+      HairColor: 2
+      Eyes: 0
+      Outfit: 0
+      Accessory: 1
+      Mark: 0
+      Voice: 0
+      Upper: 2
+      Lower: 1
+      Footwear: 1
+      Cape: 1
+      Scarf: 2
+      Belt: 2
+      Gloves: 0
+      Shoulders: 0
+      HeadShape: 0
+      HiddenParts: 0
+      Wardrobe: []
+    Art: {fileID: 11400000, guid: d0f6f17cb750f8048a9bca29d82ec8a4, type: 2}
+    Scale: 0.93793106
+    TargetHeight: 1.7
+    PresentationOffset: {x: 0, y: 0, z: 0.85}
+  - ServiceId: teren
+    Label: Teren, explorador
+    Appearance:
+      Name: Teren
+      Skin: 0
+      Face: 2
+      HairStyle: 4
+      HairColor: 3
+      Eyes: 0
+      Outfit: 0
+      Accessory: 0
+      Mark: 0
+      Voice: 0
+      Upper: 1
+      Lower: 3
+      Footwear: 2
+      Cape: 2
+      Scarf: 0
+      Belt: 1
+      Gloves: 1
+      Shoulders: 0
+      HeadShape: 0
+      HiddenParts: 0
+      Wardrobe: []
+    Art: {fileID: 11400000, guid: bcb6933e5e27af14d96b50ca7c612747, type: 2}
+    Scale: 1.0206897
+    TargetHeight: 1.85
+    PresentationOffset: {x: 0, y: 0, z: 0.85}
+  - ServiceId: iria
+    Label: Iria, conservadora
+    Appearance:
+      Name: Iria
+      Skin: 2
+      Face: 0
+      HairStyle: 8
+      HairColor: 5
+      Eyes: 0
+      Outfit: 0
+      Accessory: 2
+      Mark: 0
+      Voice: 0
+      Upper: 5
+      Lower: 4
+      Footwear: 1
+      Cape: 3
+      Scarf: 1
+      Belt: 0
+      Gloves: 0
+      Shoulders: 0
+      HeadShape: 0
+      HiddenParts: 0
+      Wardrobe: []
+    Art: {fileID: 11400000, guid: b1524b1a01ef4cf43ad2c439cb77b2b2, type: 2}
+    Scale: 0.93793106
+    TargetHeight: 1.7
+    PresentationOffset: {x: 0, y: 0, z: 0.85}
+  - ServiceId: mara
+    Label: Mara, rastreadora
+    Appearance:
+      Name: Mara
+      Skin: 1
+      Face: 2
+      HairStyle: 6
+      HairColor: 4
+      Eyes: 0
+      Outfit: 0
+      Accessory: 0
+      Mark: 0
+      Voice: 0
+      Upper: 3
+      Lower: 2
+      Footwear: 3
+      Cape: 1
+      Scarf: 0
+      Belt: 3
+      Gloves: 1
+      Shoulders: 0
+      HeadShape: 0
+      HiddenParts: 0
+      Wardrobe: []
+    Art: {fileID: 11400000, guid: f43d0eb89463f2a478f805bbc9739480, type: 2}
+    Scale: 0.9655172
+    TargetHeight: 1.75
+    PresentationOffset: {x: 0, y: 0, z: 0.85}
+  - ServiceId: elian
+    Label: Elian, cazador
+    Appearance:
+      Name: Elian
+      Skin: 2
+      Face: 1
+      HairStyle: 3
+      HairColor: 1
+      Eyes: 0
+      Outfit: 0
+      Accessory: 0
+      Mark: 0
+      Voice: 0
+      Upper: 2
+      Lower: 3
+      Footwear: 2
+      Cape: 2
+      Scarf: 0
+      Belt: 1
+      Gloves: 0
+      Shoulders: 1
+      HeadShape: 0
+      HiddenParts: 0
+      Wardrobe: []
+    Art: {fileID: 11400000, guid: 65dee999638762245bec1f8236df10f7, type: 2}
+    Scale: 1.0206897
+    TargetHeight: 1.85
+    PresentationOffset: {x: 0, y: 0, z: 0.85}
+  - ServiceId: maela
+    Label: Maela, auxiliar del vivero
+    Appearance:
+      Name: Maela
+      Skin: 0
+      Face: 0
+      HairStyle: 7
+      HairColor: 2
+      Eyes: 0
+      Outfit: 0
+      Accessory: 0
+      Mark: 0
+      Voice: 0
+      Upper: 4
+      Lower: 1
+      Footwear: 1
+      Cape: 0
+      Scarf: 3
+      Belt: 2
+      Gloves: 2
+      Shoulders: 0
+      HeadShape: 0
+      HiddenParts: 0
+      Wardrobe: []
+    Art: {fileID: 11400000, guid: 5be72dfff5d2a8849867f07fc25820a0, type: 2}
+    Scale: 0.93793106
+    TargetHeight: 1.7
+    PresentationOffset: {x: 0, y: 0, z: 0.85}
+  - ServiceId: oren
+    Label: Oren, guardanombres
+    Appearance:
+      Name: Oren
+      Skin: 1
+      Face: 2
+      HairStyle: 4
+      HairColor: 2
+      Eyes: 0
+      Outfit: 0
+      Accessory: 0
+      Mark: 0
+      Voice: 0
+      Upper: 5
+      Lower: 4
+      Footwear: 3
+      Cape: 3
+      Scarf: 0
+      Belt: 1
+      Gloves: 0
+      Shoulders: 2
+      HeadShape: 0
+      HiddenParts: 0
+      Wardrobe: []
+    Art: {fileID: 11400000, guid: 8da29f1711a48f54e964f71a17698cee, type: 2}
+    Scale: 0.93793106
+    TargetHeight: 1.7
+    PresentationOffset: {x: 0, y: 0, z: 0.85}
+  - ServiceId: sira
+    Label: Sira, tejedora
+    Appearance:
+      Name: Sira
+      Skin: 2
+      Face: 1
+      HairStyle: 8
+      HairColor: 4
+      Eyes: 0
+      Outfit: 0
+      Accessory: 1
+      Mark: 0
+      Voice: 0
+      Upper: 1
+      Lower: 2
+      Footwear: 1
+      Cape: 1
+      Scarf: 2
+      Belt: 0
+      Gloves: 0
+      Shoulders: 0
+      HeadShape: 0
+      HiddenParts: 0
+      Wardrobe: []
+    Art: {fileID: 11400000, guid: 68eda4c78dba8874ba76ac34e9aaeb38, type: 2}
+    Scale: 0.93793106
+    TargetHeight: 1.7
+    PresentationOffset: {x: 0, y: 0, z: 0.85}
+  - ServiceId: selan
+    Label: Selan, superviviente
+    Appearance:
+      Name: Selan
+      Skin: 0
+      Face: 2
+      HairStyle: 3
+      HairColor: 5
+      Eyes: 0
+      Outfit: 0
+      Accessory: 0
+      Mark: 0
+      Voice: 0
+      Upper: 4
+      Lower: 3
+      Footwear: 2
+      Cape: 0
+      Scarf: 1
+      Belt: 1
+      Gloves: 0
+      Shoulders: 0
+      HeadShape: 0
+      HiddenParts: 0
+      Wardrobe: []
+    Art: {fileID: 11400000, guid: 3583ac45bb2935745adb80d66c4a6b68, type: 2}
+    Scale: 0.93793106
+    TargetHeight: 1.7
+    PresentationOffset: {x: 0, y: 0, z: 0.85}

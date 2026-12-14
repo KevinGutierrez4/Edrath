@@ -1,0 +1,68 @@
+{
+  "id": "phase9/tripo-studio/v001/monumentterracedruin/generation",
+  "kind": "mesh",
+  "class": "hero-prop",
+  "status": "candidate",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/MonumentTerracedRuin/source.glb",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/MonumentTerracedRuin/prompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/MonumentTerracedRuin/generation-result.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/MonumentTerracedRuin/source-metrics.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/MonumentTerracedRuin/studio-preview.png",
+      "role": "preview"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/MonumentTerracedRuin/texture-0.jpg",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/MonumentTerracedRuin/texture-1.jpg",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/MonumentTerracedRuin/texture-2.png",
+      "role": "source"
+    }
+  ],
+  "tool": {
+    "script": "Tools/TripoStudio/Production.py",
+    "version": "1"
+  },
+  "params": {
+    "model": "v3.1-20260211",
+    "prompt_file": "ArtDirection/raw/3d/VeldrathStudio_v001/MonumentTerracedRuin/prompt-v002.txt",
+    "prompt_sha256": "f4e525ace2480e928aaa093ba2f0e0606ce947610c39145fd7a9b7d04e3c1324",
+    "server_label": "tripo-studio",
+    "target_triangles": 28000
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "spec:veldrath-studio-production-01",
+      "rev": 3
+    }
+  ],
+  "note": "Raw Studio candidate. No human artistic approval; no campaign replacement.",
+  "gates": [
+    {
+      "name": "glb-header",
+      "value": true,
+      "limit": true,
+      "pass": true
+    }
+  ]
+}

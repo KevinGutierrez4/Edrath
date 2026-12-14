@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8217b38d750d28245827b8e588b90bf0, type: 3}
+  m_Name: F9Apothecary
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Veldrath.VeldrathApothecaryDefinition
+  Art: {fileID: 11400000, guid: f64025c7317e39640bc57c79b0366eb2, type: 2}
+  VisualScale: 1.1428572
+  IngredientItems:
+  - quest.veldrath_roots_ingredient
+  - quest.veldrath_grove_ingredient
+  - quest.veldrath_pollen_ingredient
+  Reward:
+  - id: potion.health
+    count: 2
+  - id: potion.mana
+    count: 1
+  - id: potion.antidote
+    count: 1
+  Experience: 200
+  Scope: 'D1-B: unnamed apothecary, three regional ingredients, potions/XP; configurable
+    provisional P0. No new narrative outcome or final art approval.'

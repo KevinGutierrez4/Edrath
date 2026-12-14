@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 82814b555ea1d2a4cb6b92f2da4e8ece, type: 3}
+  m_Name: Library
+  m_EditorClassIdentifier: Edrath.Enemies::Edrath.Enemies.AttackIdentityLibrary
+  Models:
+  - {fileID: 4300000, guid: b34be2af3489bcb4b9623e00290297a2, type: 2}
+  - {fileID: 4300000, guid: 8f0489ae8910df74ca4c598cadb024fe, type: 2}
+  - {fileID: 4300000, guid: a3fd6117951caef48a57a41049dfe9dd, type: 2}
+  - {fileID: 4300000, guid: 71f725020c07bb647a4f3520f1ec4217, type: 2}
+  - {fileID: 4300000, guid: ae189dea67a74c449819e4acdd657c51, type: 2}
+  - {fileID: 4300000, guid: 82f729fc2b7ff9d4cb51fe6c15c95eaa, type: 2}
+  - {fileID: 4300000, guid: e990c58043ae1554d983d442c90cdfa0, type: 2}
+  - {fileID: 4300000, guid: 0bfb0c9c3441f4a45a15afb7dba3ede6, type: 2}
+  - {fileID: 4300000, guid: ddb3c3899cd8b034099b6152d9d18e95, type: 2}
+  - {fileID: 4300000, guid: cb73852cf5adbac4584c7d9e000801e1, type: 2}
+  - {fileID: 4300000, guid: 23c5b274a7895454c9d100d6e4319e10, type: 2}
+  - {fileID: 4300000, guid: f9caba878321e394eb6c83aa3066006d, type: 2}
+  - {fileID: 4300000, guid: 6255073b9181fbb46b8ea2422a921b0d, type: 2}
+  - {fileID: 4300000, guid: ddab6457923551a45b41bf054c7d1ed9, type: 2}
+  - {fileID: 4300000, guid: df4234ef46e02664f88490766e0ccfd2, type: 2}
+  - {fileID: 4300000, guid: d7a0fb13ad1399848a4462db3e6e7038, type: 2}
+  - {fileID: 4300000, guid: a6505ea8f0ac56b4a9855be80c1ff86e, type: 2}
+  - {fileID: 4300000, guid: f2622de7fcbe38f4685e2536ff0e07d8, type: 2}
+  - {fileID: 4300000, guid: 7bad863c394b3724d9ae17302433a27b, type: 2}
+  - {fileID: 4300000, guid: b5e97294601192444a307f5aab27e9a9, type: 2}

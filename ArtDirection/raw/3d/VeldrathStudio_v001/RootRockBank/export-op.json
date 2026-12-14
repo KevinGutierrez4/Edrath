@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:15:42.077214+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-RootRockBank-fbx-01",
+  "arguments": {
+    "source_model_id": "01a214fe-084b-769d-a8ce-4004508b0909",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "RootRockBank",
+    "idempotency_key": "veldrath-studio-v001-RootRockBank-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:15:45.557Z",
+    "export_id": "01a214fe-7cbc-7a12-90c2-477e057f0d07",
+    "finish_time": "2026-11-25T23:15:52.125Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a214fe-6307-7b33-a42e-f2e29887cd12",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:15:52.125Z"
+  },
+  "lastReadUtc": "2026-11-25T23:16:01.175701+00:00"
+}

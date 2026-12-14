@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:24:52.805Z",
+  "id": "13_RootStonePortal",
+  "model_id": "01a24347-a90f-76a0-b4eb-a7a25a740e3b",
+  "task_id": "01a2435f-c5a0-7e1b-b3c0-d38b2897d134",
+  "export_id": "01a2435f-da79-7627-b19c-8b726ee28221",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/13_RootStonePortal/13_RootStonePortal.fbx",
+  "bytes": 2963676,
+  "sha256": "19de9d1ffe608a870bc9889e818bdae80bb05268dde1c2b2e8d9ad0091b031b9",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

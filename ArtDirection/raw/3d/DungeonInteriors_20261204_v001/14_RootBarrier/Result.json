@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T22:59:23.500Z",
+  "id": "14_RootBarrier",
+  "name": "Barrera de raíces",
+  "task_id": "01a24347-c0e8-73eb-b4c0-0f9199c541d6",
+  "model_id": "01a24348-7297-7e0e-982e-7ee94a8d8ec1",
+  "model_version": "Nexus-v1.0-20260214",
+  "file": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/14_RootBarrier/14_RootBarrier.glb",
+  "bytes": 3282720,
+  "sha256": "b094cfb5fe156260837bb41e24f2096be07225ef885d752b0dd723013c0fc0ce",
+  "stats": {
+    "triangles": 17452,
+    "primitives": 1,
+    "uv": true,
+    "materials": 1,
+    "images": 3,
+    "textures": 3,
+    "extensionsRequired": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "extensionsUsed": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ]
+  },
+  "requestedFaces": 18000,
+  "withinRequestedBudget": true,
+  "within30000": true,
+  "unityIntegrated": false,
+  "humanModelApproved": false
+}

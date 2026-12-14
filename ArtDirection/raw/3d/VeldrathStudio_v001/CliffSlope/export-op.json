@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:09:17.638719+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-CliffSlope-fbx-01",
+  "arguments": {
+    "source_model_id": "01a214f8-2bd2-725a-8e75-1325759ce71e",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "CliffSlope",
+    "idempotency_key": "veldrath-studio-v001-CliffSlope-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:09:21.414Z",
+    "export_id": "01a214f8-9fb8-7397-aa43-0945a07703c4",
+    "finish_time": "2026-11-25T23:09:27.863Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a214f8-8676-7cf2-b865-83c99360c9a4",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:09:27.863Z"
+  },
+  "lastReadUtc": "2026-11-25T23:09:36.861060+00:00"
+}

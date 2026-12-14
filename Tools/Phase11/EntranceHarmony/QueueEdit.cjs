@@ -1,0 +1,4 @@
+const {execFileSync,spawn}=require('child_process');
+const timer=setInterval(()=>{if(execFileSync('powershell.exe',['-NoProfile','-Command',"Get-Process -Name Unity -ErrorAction SilentlyContinue | ForEach-Object {$_.Id};exit 0"],{encoding:'utf8',windowsHide:true}).trim())return;clearInterval(timer);execFileSync(process.execPath,['Tools/Phase11/EntranceHarmony/Refine.cjs'],{stdio:'inherit'});
+ const child=spawn(process.execPath,['Tools/Phase11/Run.cjs','edit','f11-harmony-edit-02','Edrath.Veldrath.Tests.XalkoraExteriorFinishTests;Edrath.Veldrath.Tests.XalkoraMonumentalTempleTests;Edrath.Veldrath.Tests.XalkoraTempleHarmonyTests'],{env:{...process.env,EDRATH_F11_ARCHIPELAGO:'1',EDRATH_F11_RUN_ROOT:'.phase-work/Phase11/ExteriorIdentity/EntranceHarmony/Runs'},stdio:'inherit',windowsHide:true});child.on('exit',n=>process.exitCode=n);
+},2500);

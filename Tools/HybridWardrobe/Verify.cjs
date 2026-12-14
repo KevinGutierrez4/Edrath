@@ -1,0 +1,15 @@
+const fs=require('fs'),crypto=require('crypto'),assert=require('assert/strict');
+const root='ArtDirection/candidates/HybridWardrobe_v001',read=p=>JSON.parse(fs.readFileSync(p,'utf8'));
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const [build,id]=process.argv.slice(2);assert(/^edrath-f9-cumulative-\d{8}-\d{2}$/.test(build||''));assert(/^[\w-]+$/.test(id||''));
+const gate=read(root+'/BuildGate.json');assert(gate.passed);for(const file of gate.sources)assert.equal(sha(file.path),file.sha256,'Tested source changed: '+file.path);
+const protectedFiles=read(root+'/PreservedSourcesBefore.json');for(const file of protectedFiles)assert.equal(sha(file.path),file.sha256,'Protected original changed: '+file.path);
+const previous=read(root+'/PreviousBuild.json');assert.equal(sha(previous.path),previous.sha256);
+const backup='.phase-backups/HybridWardrobeBefore_20261204_01',backups=read(backup+'/Manifest.json');for(const file of backups)assert.equal(sha(backup+'/'+file.path),file.sha256,'Backup changed: '+file.path);
+const built=read(root+'/Processes/'+build+'/NativeResult.json');assert(built.success&&built.fresh&&built.nativeExitCode===0&&built.result.errors===0);
+const native=read(root+'/Processes/player-'+id+'/NativeResult.json');assert(native.build===build&&native.success&&native.fresh&&native.nativeExitCode===0&&native.result.failed===0&&native.result.runtimeErrors===0&&native.result.completed);
+const wardrobe=native.result.checks.filter(c=>c.name.startsWith('Wardrobe '));assert.equal(wardrobe.length,16);assert(wardrobe.every(c=>c.passed));assert.equal(native.result.passed,native.result.checks.length);assert(native.result.passed>=1000);
+const registry=read(root+'/RegistryCheck.json');assert(registry.passed&&!registry.humanArtApproved);
+const review=read(root+'/ReviewCheck.json'),browser=read(root+'/ReviewBrowserCheck.json');assert(review.passed&&browser.ready&&browser.exitCode===0&&browser.pngExists);assert.equal(sha(root+'/Review.html'),review.htmlSha256);
+const result={passed:true,utc:new Date().toISOString(),build,exeSha256:sha('Builds/Windows/'+build+'/Edrath.exe'),editTests:gate.executions[0].passed,playTests:gate.executions[1].passed,nativeChecks:native.result.passed,wardrobeNativeChecks:wardrobe.length,buildErrors:built.result.errors,buildWarnings:built.result.warnings,sourceHashes:gate.sources.length,protectedOriginals:protectedFiles.length,verifiedBackups:backups.length,previousBuildPreserved:true,humanArtApproved:false,scope:'Automated technical verification only; F2 human acceptance and F9 remain open'};
+fs.writeFileSync(root+'/FinalVerification.json',JSON.stringify(result,null,2),{flag:'wx'});console.log(result);

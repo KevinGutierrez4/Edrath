@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:22:46.613Z",
+  "id": "03_RootCanopyArch",
+  "model_id": "01a2433d-feb2-7601-8d47-e56934d47071",
+  "task_id": "01a2435d-d7a6-7249-9415-b0662916da6f",
+  "export_id": "01a2435d-f0bc-7299-897b-698975247aff",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/03_RootCanopyArch/03_RootCanopyArch.fbx",
+  "bytes": 3368508,
+  "sha256": "1504ef4d9bd2ebcbf235fc9e143d9bddebbbd0d74e87fdd3caba8c111caaf757",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

@@ -1,0 +1,1 @@
+const fs=require('fs');const p='Tools/Phase11/MonumentalEntrances/Deliver.cjs';let s=fs.readFileSync(p,'utf8').replaceAll('recibo fresco de compilación01','recibo fresco de compilación02').replaceAll('native01:','native02:');fs.writeFileSync(p,s);

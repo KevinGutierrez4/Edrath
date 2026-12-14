@@ -1,0 +1,7 @@
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),{decode}=require('./BuildPixelMotionAssets.cjs');
+const out=process.argv[2];if(!out||fs.existsSync(out))throw Error('Fresh output path required');
+const poses=JSON.parse(fs.readFileSync('Assets/Game/Art/Phase3Weapons_v001/poses.json')),equipment=JSON.parse(fs.readFileSync('Assets/Game/Art/Phase3Weapons_v001/equipment.json'));
+const palette=new Set(fs.readFileSync('ART_DIRECTION.md','utf8').match(/#[0-9a-f]{6}/gi).map(x=>x.slice(1).toLowerCase()));
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex'),failures=[];let opaque=0,transparent=0;
+for(const frame of [...poses.frames,...equipment.frames]){if(sha(frame.path)!==frame.sha256)failures.push(frame.path+': hash');const image=decode(frame.path);if(image.w!==(frame.pose===undefined?64:256)||image.h!==(frame.pose===undefined?128:192))failures.push(frame.path+': canvas');for(let i=0;i<image.rgba.length;i+=4){const a=image.rgba[i+3];if(a===0){transparent++;continue}opaque++;if(a!==255||!palette.has(image.rgba.subarray(i,i+3).toString('hex')))failures.push(frame.path+': alpha/palette at '+i);}}
+const result={utc:new Date().toISOString(),poses:poses.frames.length,equipment:equipment.frames.length,clips:poses.clips.length,paletteColours:palette.size,opaque,transparent,failures,success:!failures.length};fs.mkdirSync(path.dirname(out),{recursive:true});fs.writeFileSync(out,JSON.stringify(result,null,2)+'\n');console.log(JSON.stringify(result));process.exitCode=result.success?0:1;

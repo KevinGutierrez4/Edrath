@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:04:50.162701+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-BridgeBankAbutment-fbx-01",
+  "arguments": {
+    "source_model_id": "01a214f4-46b1-739a-830c-6df3c3c34744",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "BridgeBankAbutment",
+    "idempotency_key": "veldrath-studio-v001-BridgeBankAbutment-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:04:53.197Z",
+    "export_id": "01a214f4-8421-7561-a5cc-a80b48c00a69",
+    "finish_time": "2026-11-25T23:04:58.657Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a214f4-6ebe-767f-a130-ffd593c88510",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:04:58.657Z"
+  },
+  "lastReadUtc": "2026-11-25T23:05:08.724417+00:00"
+}

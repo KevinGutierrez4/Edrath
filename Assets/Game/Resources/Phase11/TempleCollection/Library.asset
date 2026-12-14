@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e15f70a21d6817b4da368984bf6dc882, type: 3}
+  m_Name: Library
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Xalkora.XalkoraVisualLibrary
+  entries:
+  - id: Temple
+    prefab: {fileID: 8120361004202252900, guid: 75a4e757c693d9642a3f77d06cd42309, type: 3}
+  - id: Gallery
+    prefab: {fileID: 2097706201568034769, guid: 5a5291f3a1cc81f43821f7b59b3a3a32, type: 3}
+  - id: Stair
+    prefab: {fileID: 5158746642392359616, guid: 2c003802b0452d346b727a3ebffb58db, type: 3}
+  - id: Column
+    prefab: {fileID: 7706624298129462869, guid: 0e138e7f94ba94246b66684db8a944a1, type: 3}
+  - id: Wall
+    prefab: {fileID: 83441789582487123, guid: c21fb4ab38c786548a2b2757c742dcdb, type: 3}
+  - id: Buttress
+    prefab: {fileID: 4645964996592361959, guid: 440eddfb0f10b5d4caf29301f9de7925, type: 3}

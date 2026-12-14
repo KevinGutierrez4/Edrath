@@ -1,0 +1,36 @@
+{
+    "id": "BridgeTimberDeckModule_v003",
+    "parent": "BridgeMainTimberSpan_v003",
+    "source": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/BridgeTimberDeckModule_v003/BridgeTimberDeckModule_v003.obj",
+    "prefab": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/BridgeTimberDeckModule_v003/Candidate_BridgeTimberDeckModule_v003.prefab",
+    "recipe": "Central complete 4m bridge span; integral textured rails and piers retained, only mating X faces cut/capped; six-meter width.",
+    "collisionStatus": "Visual candidate; no high-density mesh collider. Existing campaign supports/colliders not replaced.",
+    "triangles": 8820,
+    "vertices": 6879,
+    "cutLoops": 5,
+    "cutGraphWarnings": 0,
+    "capTriangles": 422,
+    "uvComplete": true,
+    "normalsComplete": true,
+    "finiteVertices": true,
+    "urpMaterial": true,
+    "readableRestoredOff": true,
+    "exactMetric": true,
+    "size": {
+        "x": 4.0,
+        "y": 5.067260265350342,
+        "z": 6.0
+    },
+    "targetSize": {
+        "x": 4.0,
+        "y": 5.0672607421875,
+        "z": 6.0
+    },
+    "captures": [
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231942877946Z\\Result\\BridgeTimberDeckModule_v003-view0.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231942877946Z\\Result\\BridgeTimberDeckModule_v003-view1.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231942877946Z\\Result\\BridgeTimberDeckModule_v003-view2.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231942877946Z\\Result\\BridgeTimberDeckModule_v003-view3.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231942877946Z\\Result\\BridgeTimberDeckModule_v003-view4.png"
+    ]
+}

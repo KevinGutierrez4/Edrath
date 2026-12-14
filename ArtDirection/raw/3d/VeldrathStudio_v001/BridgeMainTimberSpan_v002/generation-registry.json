@@ -1,0 +1,5 @@
+{
+  "exitCode": 0,
+  "stdout": "WARN ArtDirection/raw/3d/VeldrathStudio_v001/BridgeMainTimberSpan_v002/prompt.txt: missing: not on disk; recorded with missing: true\nOK ArtDirection/raw/3d/VeldrathStudio_v001/BridgeMainTimberSpan_v002/source.glb: recorded phase9/tripo-studio/v001/bridgemaintimberspan_v002/generation rev 1 (candidate)\n",
+  "stderr": ""
+}

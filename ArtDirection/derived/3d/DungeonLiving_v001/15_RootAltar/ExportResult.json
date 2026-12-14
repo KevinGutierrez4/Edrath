@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:25:17.022Z",
+  "id": "15_RootAltar",
+  "model_id": "01a24349-635f-7780-99c7-461c36fffff5",
+  "task_id": "01a24360-2499-76c0-80ac-9d05479e1b22",
+  "export_id": "01a24360-42b7-7d86-8658-d8347e574713",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/15_RootAltar/15_RootAltar.fbx",
+  "bytes": 2692524,
+  "sha256": "487d51587bbcf73f1024578546ec659f6b2ba5ea0e13fb8bb877ea1d72f58cb3",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

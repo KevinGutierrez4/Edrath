@@ -1,0 +1,14 @@
+{
+  "id": "edrath-f9-cumulative-20261203-01",
+  "startedUtc": "2026-12-03T09:57:10.158Z",
+  "finishedUtc": "2026-12-03T10:00:14.831Z",
+  "nativeExitCode": 4294967295,
+  "signal": null,
+  "fresh": false,
+  "success": false,
+  "restored": [
+    "ProjectSettings.asset",
+    "UnityConnectSettings.asset"
+  ],
+  "result": null
+}

@@ -1,0 +1,26 @@
+{
+  "build": "edrath-f9-cumulative-20261203-04",
+  "id": "motion-polish-native-01",
+  "pid": 26604,
+  "args": [
+    "-batchmode",
+    "-screen-width",
+    "1280",
+    "-screen-height",
+    "720",
+    "-screen-fullscreen",
+    "0",
+    "-force-d3d11",
+    "-logFile",
+    "C:\\Users\\Kevin\\EDRARH\\ArtDirection\\candidates\\CharacterMotionPolish_v005\\Processes\\player-motion-polish-native-01\\Player.log",
+    "-edrath-studio-map-verify",
+    "C:\\Users\\Kevin\\EDRARH\\ArtDirection\\candidates\\CharacterMotionPolish_v005\\Players\\motion-polish-native-01",
+    "-edrath-first-lament-verify",
+    "-edrath-scale-verify",
+    "-edrath-npc-neck-verify",
+    "-edrath-audio-animation-verify"
+  ],
+  "startedUtc": "2026-12-04T02:01:47.256Z",
+  "background": true,
+  "scope": "Standalone Windows x64 with offscreen camera rendering; not a visible window or human acceptance"
+}

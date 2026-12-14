@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-03T23:42:05.695Z",
+  "baseline": "baseline-03",
+  "files": [
+    "Assets/Game/Scripts/Runtime/Character/ModularCosmeticSpriteCache.cs",
+    "Assets/Game/Scripts/Runtime/Character/AccessorySpritePresentation.cs",
+    "Assets/Game/Scripts/Runtime/ArtTests/PixelMotionAvatar.cs",
+    "Assets/Game/Scripts/Runtime/ArtTests/PixelLocomotionClock.cs",
+    "Assets/Game/Scripts/Runtime/Weapons/WeaponHandSockets.cs",
+    "Assets/Game/Scripts/Runtime/ArtTests/PixelPoseContinuity.cs"
+  ],
+  "backup": ".phase-backups/CharacterMotionPolishBefore_20261203_01"
+}

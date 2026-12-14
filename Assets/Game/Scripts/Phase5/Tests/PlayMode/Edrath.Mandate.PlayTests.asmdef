@@ -1,0 +1,1 @@
+{"name":"Edrath.Mandate.PlayTests","references":["Edrath.Runtime","Edrath.Enemies","Edrath.MandateDemo","UnityEngine.UI"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false}

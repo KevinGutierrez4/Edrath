@@ -1,0 +1,148 @@
+{
+  "authority": "F9 D1-C",
+  "source": "ArtDirection/audio/Phase9Arboleda_v001/generation.json",
+  "format": "mono PCM16 22050 Hz",
+  "files": [
+    {
+      "visualAudioAlternative": "La frase llega con ecos dobles; el tronco tiene una sola marca.",
+      "id": "crossing-0-left",
+      "text": "Ven por la izquierda. Olvida las marcas de las raíces.",
+      "sha256": "3a493a2b79c6d27faf737919206c8a0b11294fc19ddad0a11caa219400da3bf2",
+      "bytes": 227102,
+      "trueHint": false,
+      "route": 0,
+      "crossing": 0,
+      "file": "ArtDirection/audio/Phase9ArboledaPlayback_v001/crossing-0-left.wav",
+      "rawFile": "ArtDirection/audio/Phase9Arboleda_v001/crossing-0-left.wav",
+      "rawSha256": "7684f6b8ff78363aafcb1edc80186974552eb915b00990b80be8f12499ea8604",
+      "seconds": 5.148707482993197,
+      "peak": 10940,
+      "rms": 1342.9172031716064,
+      "clippedSamples": 0,
+      "echo": {
+        "delaySeconds": [
+          0.145,
+          0.29
+        ],
+        "gain": [
+          0.24,
+          0.12
+        ],
+        "normalization": 1.36
+      }
+    },
+    {
+      "visualAudioAlternative": "La voz es nítida y coincide con las tres marcas del tronco.",
+      "id": "crossing-0-right",
+      "text": "Sigue las tres marcas. El sendero continúa por la derecha.",
+      "sha256": "5a516d54ed20cccf486614c2a6de880196d9595252293bd1dd417f3dc6743947",
+      "bytes": 229136,
+      "trueHint": true,
+      "route": 1,
+      "crossing": 0,
+      "file": "ArtDirection/audio/Phase9ArboledaPlayback_v001/crossing-0-right.wav",
+      "rawFile": "ArtDirection/audio/Phase9Arboleda_v001/crossing-0-right.wav",
+      "rawSha256": "02c7e543e10ffe872e645bb17235c8fd1ae3983b9f40f943a93ffef50389f03a",
+      "seconds": 5.194829931972789,
+      "peak": 12496,
+      "rms": 1831.9297749402235,
+      "clippedSamples": 0,
+      "echo": null
+    },
+    {
+      "visualAudioAlternative": "La voz es nítida y coincide con las tres marcas del tronco.",
+      "id": "crossing-1-left",
+      "text": "Las raíces marcadas siguen por la izquierda.",
+      "sha256": "9f82c0e06fede75d35c65f61be0850401fb75ac625fa7bb61c63b9f767808a61",
+      "bytes": 145812,
+      "trueHint": true,
+      "route": 0,
+      "crossing": 1,
+      "file": "ArtDirection/audio/Phase9ArboledaPlayback_v001/crossing-1-left.wav",
+      "rawFile": "ArtDirection/audio/Phase9Arboleda_v001/crossing-1-left.wav",
+      "rawSha256": "f628f9e93d8d35d367d3168138983b26921f9096e7d9567eeca5802c398127f3",
+      "seconds": 3.3053968253968256,
+      "peak": 14309,
+      "rms": 1877.2559843528666,
+      "clippedSamples": 0,
+      "echo": null
+    },
+    {
+      "visualAudioAlternative": "La frase llega con ecos dobles; el tronco tiene una sola marca.",
+      "id": "crossing-1-right",
+      "text": "Por aquí, a la derecha. No hay que seguir las marcas.",
+      "sha256": "d9bad1b4a83386a8bf8caad23af3c9911040039841e9d37d6cc7afc4ed8cd1ef",
+      "bytes": 247188,
+      "trueHint": false,
+      "route": 1,
+      "crossing": 1,
+      "file": "ArtDirection/audio/Phase9ArboledaPlayback_v001/crossing-1-right.wav",
+      "rawFile": "ArtDirection/audio/Phase9Arboleda_v001/crossing-1-right.wav",
+      "rawSha256": "ba4e08a73862e784bb07c24d10b505b12a25eea2de26ca6507b1331adfeac89d",
+      "seconds": 5.604172335600907,
+      "peak": 10729,
+      "rms": 1124.1132902167376,
+      "clippedSamples": 0,
+      "echo": {
+        "delaySeconds": [
+          0.145,
+          0.29
+        ],
+        "gain": [
+          0.24,
+          0.12
+        ],
+        "normalization": 1.36
+      }
+    },
+    {
+      "visualAudioAlternative": "La frase llega con ecos dobles; el tronco tiene una sola marca.",
+      "id": "crossing-2-left",
+      "text": "La salida está a la izquierda. No mires las raíces.",
+      "sha256": "cc6993a5d6678c3ff6dbc41568379b35c2ee2e3aea3b5ac3dca93fe9f69498e0",
+      "bytes": 218390,
+      "trueHint": false,
+      "route": 0,
+      "crossing": 2,
+      "file": "ArtDirection/audio/Phase9ArboledaPlayback_v001/crossing-2-left.wav",
+      "rawFile": "ArtDirection/audio/Phase9Arboleda_v001/crossing-2-left.wav",
+      "rawSha256": "9964054086a1bd88563d03b3aacfd42bc9ccf413a8421b8e5fb4e188340d273b",
+      "seconds": 4.951156462585034,
+      "peak": 11102,
+      "rms": 1433.9842724541525,
+      "clippedSamples": 0,
+      "echo": {
+        "delaySeconds": [
+          0.145,
+          0.29
+        ],
+        "gain": [
+          0.24,
+          0.12
+        ],
+        "normalization": 1.36
+      }
+    },
+    {
+      "visualAudioAlternative": "La voz es nítida y coincide con las tres marcas del tronco.",
+      "id": "crossing-2-right",
+      "text": "Busca las tres marcas. A la derecha se abre el claro.",
+      "sha256": "4fa0244ce9047ecc1399a8344b5c2c7b4838bd1c077a30c374b5a641cbe70c98",
+      "bytes": 214544,
+      "trueHint": true,
+      "route": 1,
+      "crossing": 2,
+      "file": "ArtDirection/audio/Phase9ArboledaPlayback_v001/crossing-2-right.wav",
+      "rawFile": "ArtDirection/audio/Phase9Arboleda_v001/crossing-2-right.wav",
+      "rawSha256": "fd35d199de1e72b9238516b30fd1afc25bbf8bd5e54c7104664dfa81086f16a7",
+      "seconds": 4.863945578231292,
+      "peak": 15017,
+      "rms": 1711.6763386321318,
+      "clippedSamples": 0,
+      "echo": null
+    }
+  ],
+  "automatedPcmChecksPassed": true,
+  "humanListeningApproval": false,
+  "runtimePlaybackTested": false
+}

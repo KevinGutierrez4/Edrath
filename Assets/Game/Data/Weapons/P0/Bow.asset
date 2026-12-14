@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6f1898a2b5879f4e92b8c9563cd2d4e, type: 3}
+  m_Name: Bow
+  m_EditorClassIdentifier: Edrath.Runtime::Edrath.Weapons.WeaponDefinition
+  Kind: 3
+  DisplayName: Arco
+  Basic:
+    Damage: 18
+    DefenseDamage: 4
+    Duration: 0.6
+    Stamina: 0
+    Mana: 0
+    Arrows: 1
+    Range: 20
+    ArcDegrees: 0
+    ProjectileSpeed: 28
+    Radius: 0.08
+    BurstRadius: 0
+    StaggerSeconds: 0
+    Cooldown: 0
+    Windup: 0.25
+    ActiveEnd: 0.55
+    MoveMultiplier: 0
+    ChargeMinimum: 0.15
+    ChargeMaximum: 1.2
+    MinimumChargeDamage: 0.5
+    ExtraPiercingTargets: 0
+  Strong:
+    Damage: 48
+    DefenseDamage: 10
+    Duration: 0.8
+    Stamina: 12
+    Mana: 0
+    Arrows: 1
+    Range: 24
+    ArcDegrees: 0
+    ProjectileSpeed: 32
+    Radius: 0.08
+    BurstRadius: 0
+    StaggerSeconds: 0
+    Cooldown: 0
+    Windup: 0.25
+    ActiveEnd: 0.55
+    MoveMultiplier: 0
+    ChargeMinimum: 0.15
+    ChargeMaximum: 1.2
+    MinimumChargeDamage: 0.5
+    ExtraPiercingTargets: 0
+  Special:
+    Damage: 12
+    DefenseDamage: 4
+    Duration: 1
+    Stamina: 35
+    Mana: 0
+    Arrows: 5
+    Range: 20
+    ArcDegrees: 0
+    ProjectileSpeed: 20
+    Radius: 0.08
+    BurstRadius: 0
+    StaggerSeconds: 0
+    Cooldown: 7
+    Windup: 0.25
+    ActiveEnd: 0.55
+    MoveMultiplier: 0
+    ChargeMinimum: 0.15
+    ChargeMaximum: 1.2
+    MinimumChargeDamage: 0.5
+    ExtraPiercingTargets: 0
+  Trap:
+    Damage: 8
+    DefenseDamage: 0
+    Duration: 0.65
+    Stamina: 15
+    Mana: 0
+    Arrows: 2
+    Range: 1.2
+    ArcDegrees: 0
+    ProjectileSpeed: 20
+    Radius: 0.65
+    BurstRadius: 0
+    StaggerSeconds: 2
+    Cooldown: 4
+    Windup: 0.25
+    ActiveEnd: 0.55
+    MoveMultiplier: 0
+    ChargeMinimum: 0.15
+    ChargeMaximum: 1.2
+    MinimumChargeDamage: 0.5
+    ExtraPiercingTargets: 0
+  OffensiveBranch: Disparos precisos
+  TechnicalBranch: Trampas y movilidad
+  SpecialBranch: Flechas arcanas
+  BasicComboMultipliers:
+  - 1

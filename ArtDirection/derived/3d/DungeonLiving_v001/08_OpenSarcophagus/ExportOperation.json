@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-04T23:23:38.774Z",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "edrath-living-fbx-20261204-08_opensarcophagus",
+  "arguments": {
+    "source_model_id": "01a24342-956d-7dad-aaaa-8f44c45140e0",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "pack_uv": false,
+    "name": "08_OpenSarcophagus",
+    "idempotency_key": "edrath-living-fbx-20261204-08_opensarcophagus"
+  },
+  "task": {
+    "create_time": "2026-12-04T23:23:37.826Z",
+    "export_id": "01a2435e-ed70-7250-81de-5a4b38b3026b",
+    "finish_time": "2026-12-04T23:23:44.37Z",
+    "model_family": "smart_mesh",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a2435e-d3d2-7d0b-96d8-9fdb4b186c41",
+    "task_type": "export_model",
+    "update_time": "2026-12-04T23:23:44.37Z"
+  }
+}

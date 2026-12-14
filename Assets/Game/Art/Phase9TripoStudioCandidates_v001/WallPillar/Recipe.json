@@ -1,0 +1,36 @@
+{
+    "id": "WallPillar",
+    "parent": "WallStraight",
+    "source": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/WallPillar/WallPillar.obj",
+    "prefab": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/WallPillar/Candidate_WallPillar.prefab",
+    "recipe": "Central 1.2m wall strip; widened thickness, base-centre pillar.",
+    "collisionStatus": "Visual candidate; no high-density mesh collider. Existing campaign supports/colliders not replaced.",
+    "triangles": 7905,
+    "vertices": 5826,
+    "cutLoops": 5,
+    "cutGraphWarnings": 0,
+    "capTriangles": 811,
+    "uvComplete": true,
+    "normalsComplete": true,
+    "finiteVertices": true,
+    "urpMaterial": true,
+    "readableRestoredOff": true,
+    "exactMetric": true,
+    "size": {
+        "x": 1.1999999284744263,
+        "y": 4.199999809265137,
+        "z": 1.2000000476837159
+    },
+    "targetSize": {
+        "x": 1.2000000476837159,
+        "y": 4.199999809265137,
+        "z": 1.2000000476837159
+    },
+    "captures": [
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\WallPillar-view0.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\WallPillar-view1.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\WallPillar-view2.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\WallPillar-view3.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\WallPillar-view4.png"
+    ]
+}

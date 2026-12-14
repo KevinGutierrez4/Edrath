@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:23:25.620Z",
+  "id": "06_RootStump",
+  "model_id": "01a24340-ca83-7e2c-9f2f-c168cec1cd4f",
+  "task_id": "01a2435e-7161-7527-8948-e7e08aea517f",
+  "export_id": "01a2435e-936f-7b3e-8aac-556a50c777f8",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/06_RootStump/06_RootStump.fbx",
+  "bytes": 2850924,
+  "sha256": "fd89b01496dcde6c1571e06e17599b3dd66c4a83914ae5f72ea215f5bec868de",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

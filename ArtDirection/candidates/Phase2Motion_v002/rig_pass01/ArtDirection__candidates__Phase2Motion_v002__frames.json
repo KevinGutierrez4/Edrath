@@ -1,0 +1,1987 @@
+{
+  "version": 2,
+  "source": "approved-v001-pixels",
+  "method": "authored cutout animation, nearest sampling; no regenerated identity pixels",
+  "width": 96,
+  "height": 128,
+  "pivot": [
+    48,
+    4
+  ],
+  "framesPerClip": 8,
+  "directions": [
+    "Front",
+    "FrontLeft",
+    "Left",
+    "BackLeft",
+    "Back",
+    "BackRight",
+    "Right",
+    "FrontRight"
+  ],
+  "headIdentityRule": "Source pixels y>=92 are copied with an integer translation, never repainted or recoloured.",
+  "sources": [
+    {
+      "name": "Front",
+      "path": "Assets/Game/Art/Phase2PixelProbe/Sprites/Probe_Front.png",
+      "sha256": "8090e3a0cabb794bf2f27e1dac5a2a8d093309fe95ec42f93c87aac40195c559"
+    },
+    {
+      "name": "FrontLeft",
+      "path": "Assets/Game/Art/Phase2PixelProbe/Sprites/Probe_FrontLeft.png",
+      "sha256": "d8c496a670f17a6d4ca49252494aa25ffe7b68f60a132e3e9a1df9e625eacc8c"
+    },
+    {
+      "name": "Left",
+      "path": "Assets/Game/Art/Phase2PixelProbe/Sprites/Probe_Left.png",
+      "sha256": "47d5f17d4c75033e641fec67eb1d5a84c514386237c095b1ed67076bcc6636aa"
+    },
+    {
+      "name": "BackLeft",
+      "path": "Assets/Game/Art/Phase2PixelProbe/Sprites/Probe_BackLeft.png",
+      "sha256": "3e587ce0254a29a680a5bd556a8266a952ea1d5f1abe27436e137f20da7e7d70"
+    },
+    {
+      "name": "Back",
+      "path": "Assets/Game/Art/Phase2PixelProbe/Sprites/Probe_Back.png",
+      "sha256": "91723b72826af00bdc46e12c9fda9027072bf3f14b4c3529656fc33e13b071d4"
+    },
+    {
+      "name": "BackRight",
+      "path": "Assets/Game/Art/Phase2PixelProbe/Sprites/Probe_BackRight.png",
+      "sha256": "6ce93841004d1035f6d3ce7821e4ba11885324ebb8bdb7982039668f3f05281e"
+    },
+    {
+      "name": "Right",
+      "path": "Assets/Game/Art/Phase2PixelProbe/Sprites/Probe_Right.png",
+      "sha256": "e2c6b8621c1e06482612cd3a364bf6e885260438fe906684e5427bf513863f27"
+    },
+    {
+      "name": "FrontRight",
+      "path": "Assets/Game/Art/Phase2PixelProbe/Sprites/Probe_FrontRight.png",
+      "sha256": "e1345b445b8b30fc18f4de6d78403f7049ee85a4039f883d7ed71ddf1d439553"
+    }
+  ],
+  "frames": [
+    {
+      "gait": "Idle",
+      "direction": 0,
+      "name": "Front",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Front_0.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "051942ba2b133c9af409f59c436a4210ee8c938d9794f46a27643b4b1fb369a3"
+    },
+    {
+      "gait": "Idle",
+      "direction": 0,
+      "name": "Front",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Front_1.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "051942ba2b133c9af409f59c436a4210ee8c938d9794f46a27643b4b1fb369a3"
+    },
+    {
+      "gait": "Idle",
+      "direction": 0,
+      "name": "Front",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Front_2.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "2e5ca95efc4eb503ed2ee1f6680a97273c339db75d2145bcef5b2203d4dd7797"
+    },
+    {
+      "gait": "Idle",
+      "direction": 0,
+      "name": "Front",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Front_3.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "2e5ca95efc4eb503ed2ee1f6680a97273c339db75d2145bcef5b2203d4dd7797"
+    },
+    {
+      "gait": "Idle",
+      "direction": 0,
+      "name": "Front",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Front_4.png",
+      "bodyOffset": 2,
+      "flight": 0,
+      "sha256": "6ab55547fed5f4932b99ee8694b84cd0a9fe9dd1f0b7ff5baabc9d80e410123b"
+    },
+    {
+      "gait": "Idle",
+      "direction": 0,
+      "name": "Front",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Front_5.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "2e5ca95efc4eb503ed2ee1f6680a97273c339db75d2145bcef5b2203d4dd7797"
+    },
+    {
+      "gait": "Idle",
+      "direction": 0,
+      "name": "Front",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Front_6.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "2e5ca95efc4eb503ed2ee1f6680a97273c339db75d2145bcef5b2203d4dd7797"
+    },
+    {
+      "gait": "Idle",
+      "direction": 0,
+      "name": "Front",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Front_7.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "051942ba2b133c9af409f59c436a4210ee8c938d9794f46a27643b4b1fb369a3"
+    },
+    {
+      "gait": "Walk",
+      "direction": 0,
+      "name": "Front",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Front_0.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "7c9eb1c14180d378752d21bd8f3f3f936bdee3d790e30cd5ea3b704f6266c061"
+    },
+    {
+      "gait": "Walk",
+      "direction": 0,
+      "name": "Front",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Front_1.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "efa6f4377c1555908f6cac76005d5bee4ec363bbd9a0ceda9895633c6e9efeb1"
+    },
+    {
+      "gait": "Walk",
+      "direction": 0,
+      "name": "Front",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Front_2.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "bc74cf1d54561505fe59c92159f6a43cf9c3ba25afc4871d821e0018af90a153"
+    },
+    {
+      "gait": "Walk",
+      "direction": 0,
+      "name": "Front",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Front_3.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "827dd6d46f0495a8a5e557cea50e981905f5054a468f3da1cd074fb0705229b5"
+    },
+    {
+      "gait": "Walk",
+      "direction": 0,
+      "name": "Front",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Front_4.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "faf8bddc4b14ff984843110cbf4fe17ae3a9f57b4ff41497f2f3067ea86f1003"
+    },
+    {
+      "gait": "Walk",
+      "direction": 0,
+      "name": "Front",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Front_5.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "b88d0011ec676d9329a2d9e18f7861db5e21549e2f5a72d69bcb39010fc313b3"
+    },
+    {
+      "gait": "Walk",
+      "direction": 0,
+      "name": "Front",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Front_6.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "69b233e727a7ecd6b6270b6c57cb5f56f36e65e0b42e46518d71a64a4708d357"
+    },
+    {
+      "gait": "Walk",
+      "direction": 0,
+      "name": "Front",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Front_7.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "6b73d2dcb32ca142b47f06bb16e78f77e574ad04f05ad76c50ec790d707a6c50"
+    },
+    {
+      "gait": "Run",
+      "direction": 0,
+      "name": "Front",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Front_0.png",
+      "bodyOffset": -1,
+      "flight": 0,
+      "sha256": "a52f0580eca8733246b8acdb50361022a03c259cf6e1b1f1daa3941ab2288f23"
+    },
+    {
+      "gait": "Run",
+      "direction": 0,
+      "name": "Front",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Front_1.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "79e95f9e8c9c512182fea05b0647b012220677ef434feb91a97f0d437a5ce366"
+    },
+    {
+      "gait": "Run",
+      "direction": 0,
+      "name": "Front",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Front_2.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "1ca894b2bce88a5b829fbdcd169cea1d8e3fe4c73827d6614c01f7e9e801b543"
+    },
+    {
+      "gait": "Run",
+      "direction": 0,
+      "name": "Front",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Front_3.png",
+      "bodyOffset": 2,
+      "flight": 1,
+      "sha256": "ccba1efbdda7571378f8d128a264a78074a4d31d9dcb52af32f70d7c6ddd7e31"
+    },
+    {
+      "gait": "Run",
+      "direction": 0,
+      "name": "Front",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Front_4.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "6b6b0891b8a6a2a93bb044db8004dced3ee22576a98cc67e4fe46bfbe923f1b0"
+    },
+    {
+      "gait": "Run",
+      "direction": 0,
+      "name": "Front",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Front_5.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "8996e7c0b112f55904d59d8e477b82b4015a4ca65f23f3ce2d7e56789983f766"
+    },
+    {
+      "gait": "Run",
+      "direction": 0,
+      "name": "Front",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Front_6.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "e321abb5659eb6ed9b73930f0d0d5cf9ef9b83454f88afb9aa8aa9e0b7d13184"
+    },
+    {
+      "gait": "Run",
+      "direction": 0,
+      "name": "Front",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Front_7.png",
+      "bodyOffset": 1,
+      "flight": 1,
+      "sha256": "c9a9cd5ab897615471bc4edca3633bf2fdf4f8ae1379654fa868d8c981048a1e"
+    },
+    {
+      "gait": "Idle",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontLeft_0.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "60531be71013bf1923826bf1ad22ba5de4478d4ee93ab7f93d87ce6118739b30"
+    },
+    {
+      "gait": "Idle",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontLeft_1.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "60531be71013bf1923826bf1ad22ba5de4478d4ee93ab7f93d87ce6118739b30"
+    },
+    {
+      "gait": "Idle",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontLeft_2.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "8ed8833ddc0ad880cee82b170415c742ee0a169d0caaa53a84ac73ec86bec1d0"
+    },
+    {
+      "gait": "Idle",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontLeft_3.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "8ed8833ddc0ad880cee82b170415c742ee0a169d0caaa53a84ac73ec86bec1d0"
+    },
+    {
+      "gait": "Idle",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontLeft_4.png",
+      "bodyOffset": 2,
+      "flight": 0,
+      "sha256": "6b9be6888f81b1051495c3bf0952dafa5958a978cc8da407183b9b9ed6cf4043"
+    },
+    {
+      "gait": "Idle",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontLeft_5.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "8ed8833ddc0ad880cee82b170415c742ee0a169d0caaa53a84ac73ec86bec1d0"
+    },
+    {
+      "gait": "Idle",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontLeft_6.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "8ed8833ddc0ad880cee82b170415c742ee0a169d0caaa53a84ac73ec86bec1d0"
+    },
+    {
+      "gait": "Idle",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontLeft_7.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "60531be71013bf1923826bf1ad22ba5de4478d4ee93ab7f93d87ce6118739b30"
+    },
+    {
+      "gait": "Walk",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontLeft_0.png",
+      "bodyOffset": -3,
+      "flight": 0,
+      "sha256": "88da1295ec82a288d5c8b0c476a4e059f112c8c543d0f1895c9bb0ef1297bc52"
+    },
+    {
+      "gait": "Walk",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontLeft_1.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "e66cbe93e0bf8885113d7792af5e4d505dc0c7444f0bdc26ff493c6c6f4e15b1"
+    },
+    {
+      "gait": "Walk",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontLeft_2.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "186a79bd1b37ee73e1e5fb2b617fb5c53575c28c6b6f1b902d533e43ac122457"
+    },
+    {
+      "gait": "Walk",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontLeft_3.png",
+      "bodyOffset": -1,
+      "flight": 0,
+      "sha256": "3e033862e61ad5b1bc0d5a8bbd34268c6f7006201ce35e9c54e3f4e208e5f03d"
+    },
+    {
+      "gait": "Walk",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontLeft_4.png",
+      "bodyOffset": -1,
+      "flight": 0,
+      "sha256": "d911341a12553594abce118e9ea104314739f12bce111f58a0056c640363ef86"
+    },
+    {
+      "gait": "Walk",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontLeft_5.png",
+      "bodyOffset": -7,
+      "flight": 0,
+      "sha256": "bd27ef7ea241304c978d1c6477583fa530d2c868353f4da27a77a84a72759dc5"
+    },
+    {
+      "gait": "Walk",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontLeft_6.png",
+      "bodyOffset": -5,
+      "flight": 0,
+      "sha256": "fd11298c4500c551d5dd55482b00f595e19cf70178cef4b2300e8ac9076c9510"
+    },
+    {
+      "gait": "Walk",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontLeft_7.png",
+      "bodyOffset": -4,
+      "flight": 0,
+      "sha256": "1a9385d063df846a64507a082d1f970a22217105e7d9e929438a029b7e7f721f"
+    },
+    {
+      "gait": "Run",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontLeft_0.png",
+      "bodyOffset": -3,
+      "flight": 0,
+      "sha256": "688da6fff148f829b84b3a7c03abb98532fc27df829d7221cea11eaa8e6ec59d"
+    },
+    {
+      "gait": "Run",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontLeft_1.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "fde8a5ef711362ec12f364c75e2346c2d3dacbf50e4e2b2e501c99d3d7fdb02f"
+    },
+    {
+      "gait": "Run",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontLeft_2.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "0d301ab9d8f0bafade618f2ffd639b7bd052ec123b250e09afce6544da9fe812"
+    },
+    {
+      "gait": "Run",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontLeft_3.png",
+      "bodyOffset": 0,
+      "flight": 1,
+      "sha256": "7f2c518dfa2d5048d94295cd7a370082572ad3ce47696b3230bae5f96a32c02f"
+    },
+    {
+      "gait": "Run",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontLeft_4.png",
+      "bodyOffset": -3,
+      "flight": 0,
+      "sha256": "451da8f239bdc33e37a763189022f94d8764581d68b1444c8067a8be74818530"
+    },
+    {
+      "gait": "Run",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontLeft_5.png",
+      "bodyOffset": -8,
+      "flight": 0,
+      "sha256": "bbe1d361071360dadf8b832ad645624d31ea12af429ffce81bfa6cdee340ccf4"
+    },
+    {
+      "gait": "Run",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontLeft_6.png",
+      "bodyOffset": -5,
+      "flight": 0,
+      "sha256": "a96cae04af7692d25207af73f56297549babe259faa692fa3960dade9cca5f0e"
+    },
+    {
+      "gait": "Run",
+      "direction": 1,
+      "name": "FrontLeft",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontLeft_7.png",
+      "bodyOffset": -2,
+      "flight": 1,
+      "sha256": "acba7f57f296d6113a8294a18640aaa27bc052b8a490654b60a73ea0b0c8aaa1"
+    },
+    {
+      "gait": "Idle",
+      "direction": 2,
+      "name": "Left",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Left_0.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "ad16176c0cda6e6d30368804828f09a9d1f3fc9ed64c76dc520c8d27350e442c"
+    },
+    {
+      "gait": "Idle",
+      "direction": 2,
+      "name": "Left",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Left_1.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "ad16176c0cda6e6d30368804828f09a9d1f3fc9ed64c76dc520c8d27350e442c"
+    },
+    {
+      "gait": "Idle",
+      "direction": 2,
+      "name": "Left",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Left_2.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "b1786e9facc5c093c907c605abca070376a7a7348ecec767ed32cfadb1c8878d"
+    },
+    {
+      "gait": "Idle",
+      "direction": 2,
+      "name": "Left",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Left_3.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "b1786e9facc5c093c907c605abca070376a7a7348ecec767ed32cfadb1c8878d"
+    },
+    {
+      "gait": "Idle",
+      "direction": 2,
+      "name": "Left",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Left_4.png",
+      "bodyOffset": 2,
+      "flight": 0,
+      "sha256": "45792cfc8ac95b2950d6182823841106c3e6c528bcc88f803b243ff813efeeaf"
+    },
+    {
+      "gait": "Idle",
+      "direction": 2,
+      "name": "Left",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Left_5.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "b1786e9facc5c093c907c605abca070376a7a7348ecec767ed32cfadb1c8878d"
+    },
+    {
+      "gait": "Idle",
+      "direction": 2,
+      "name": "Left",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Left_6.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "b1786e9facc5c093c907c605abca070376a7a7348ecec767ed32cfadb1c8878d"
+    },
+    {
+      "gait": "Idle",
+      "direction": 2,
+      "name": "Left",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Left_7.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "ad16176c0cda6e6d30368804828f09a9d1f3fc9ed64c76dc520c8d27350e442c"
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "name": "Left",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Left_0.png",
+      "bodyOffset": -2,
+      "flight": 0,
+      "sha256": "d99dea3babcaf64aa87983221f95da380d07017c653d663c68530eedafd38c8c"
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "name": "Left",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Left_1.png",
+      "bodyOffset": -1,
+      "flight": 0,
+      "sha256": "9cf4bb8e0f37736053cd893fdac0a91621e99c4acc938384859e9c836dc924c8"
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "name": "Left",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Left_2.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "69eb8745a2941fce903cdd33eaa30a671c26ccb9755b4148177c988f0ee4a3a0"
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "name": "Left",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Left_3.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "b7c4c2d2ddb44b86cff16832bddb5a126fd40d440c194734d45c57e3f55b76f6"
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "name": "Left",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Left_4.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "e4fd2b13fd5ddcd673fb5071a22246a8fb8fb45fa4f8ed388b5878646a4431b1"
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "name": "Left",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Left_5.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "b4803ec6d244c45ad2f307072731eb7f1c3f168bcc06efc2a9a81f1e5e751ec0"
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "name": "Left",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Left_6.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "884df4d42200171ce14dae9ffd68a564b29ad7cd1850ffd77cf17f252a19c047"
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "name": "Left",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Left_7.png",
+      "bodyOffset": -1,
+      "flight": 0,
+      "sha256": "30bdc7070f1a5091dd7d142d151ac66bf1794b5a7afa27a76a2354f140a67482"
+    },
+    {
+      "gait": "Run",
+      "direction": 2,
+      "name": "Left",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Left_0.png",
+      "bodyOffset": -5,
+      "flight": 0,
+      "sha256": "ae01eb3dc1b86a27d9f4969d4afe1f35b61dbe5d2293b5d1214eea33d48207fa"
+    },
+    {
+      "gait": "Run",
+      "direction": 2,
+      "name": "Left",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Left_1.png",
+      "bodyOffset": -2,
+      "flight": 0,
+      "sha256": "d3740b15a0f933c647928884d005ee96f6d8a870f2af29fab6637e9ca79bdd20"
+    },
+    {
+      "gait": "Run",
+      "direction": 2,
+      "name": "Left",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Left_2.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "b3a3da877860918c1977692579e3f77976308d57f359450dc68e1890d836e345"
+    },
+    {
+      "gait": "Run",
+      "direction": 2,
+      "name": "Left",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Left_3.png",
+      "bodyOffset": 1,
+      "flight": 1,
+      "sha256": "4f99d8bf74690d9d181ff97454ba0d4e12f50e34e6f09784e3fc5f0e39b83d72"
+    },
+    {
+      "gait": "Run",
+      "direction": 2,
+      "name": "Left",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Left_4.png",
+      "bodyOffset": -2,
+      "flight": 0,
+      "sha256": "58d86b124cba729b9ce354af2825870fb093bba5f48850a0ed068877f3e44a67"
+    },
+    {
+      "gait": "Run",
+      "direction": 2,
+      "name": "Left",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Left_5.png",
+      "bodyOffset": -1,
+      "flight": 0,
+      "sha256": "7e91313d4d64d1f88a39f3c17f2ae1e17bc4bcd75f9eae9761e9a6f28ed5d2a0"
+    },
+    {
+      "gait": "Run",
+      "direction": 2,
+      "name": "Left",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Left_6.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "76e47f77b2726d8e43b1ca0e03d65d21466c3bb51e0e335028cd57fd9ad0fc16"
+    },
+    {
+      "gait": "Run",
+      "direction": 2,
+      "name": "Left",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Left_7.png",
+      "bodyOffset": -2,
+      "flight": 1,
+      "sha256": "7a1ba0ba5f5f011f1cbaebae3ec8595e4e4d0e1f4af96e485496c41851d51f2c"
+    },
+    {
+      "gait": "Idle",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackLeft_0.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "bc3383a474e190721e864e3ab094f8f1acf79f335a66b22d1f541d87cac05e71"
+    },
+    {
+      "gait": "Idle",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackLeft_1.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "bc3383a474e190721e864e3ab094f8f1acf79f335a66b22d1f541d87cac05e71"
+    },
+    {
+      "gait": "Idle",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackLeft_2.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "0417411b121d49ad36e60cfd398b37595a5a7c58646f4552a1f16d126557a1cc"
+    },
+    {
+      "gait": "Idle",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackLeft_3.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "0417411b121d49ad36e60cfd398b37595a5a7c58646f4552a1f16d126557a1cc"
+    },
+    {
+      "gait": "Idle",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackLeft_4.png",
+      "bodyOffset": 2,
+      "flight": 0,
+      "sha256": "af1257e4bd24a8823227135ae4ef36695510b021374b7acf1e628dff31068e91"
+    },
+    {
+      "gait": "Idle",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackLeft_5.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "0417411b121d49ad36e60cfd398b37595a5a7c58646f4552a1f16d126557a1cc"
+    },
+    {
+      "gait": "Idle",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackLeft_6.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "0417411b121d49ad36e60cfd398b37595a5a7c58646f4552a1f16d126557a1cc"
+    },
+    {
+      "gait": "Idle",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackLeft_7.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "bc3383a474e190721e864e3ab094f8f1acf79f335a66b22d1f541d87cac05e71"
+    },
+    {
+      "gait": "Walk",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackLeft_0.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "f807cf8ed3885407fc2fcdafdfb875eda8cfd7651852e2490856a9cb0b31354e"
+    },
+    {
+      "gait": "Walk",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackLeft_1.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "0663ba9cfd7983f15877dbb986cc201b4d2d082a764a73d4eeee62bbc5584d45"
+    },
+    {
+      "gait": "Walk",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackLeft_2.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "938dd54be0010aae09505c52e1e3b2a1fb399163d993553fa84821bcf9f8917d"
+    },
+    {
+      "gait": "Walk",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackLeft_3.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "946fdfd18e869ec2f112f46be3d525a9a9a80ba9eed753daa5641d08ebca2049"
+    },
+    {
+      "gait": "Walk",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackLeft_4.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "7568400c1bd4150408c28f7cc5f4ef16912cbc2f21c85f3b2c5022ef0888e446"
+    },
+    {
+      "gait": "Walk",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackLeft_5.png",
+      "bodyOffset": -3,
+      "flight": 0,
+      "sha256": "353bc6d3d36a56da77afe6c415872f37575010239e858cd414b1e7a24bdd95f4"
+    },
+    {
+      "gait": "Walk",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackLeft_6.png",
+      "bodyOffset": -4,
+      "flight": 0,
+      "sha256": "8dac56802d32e448f1a0c4ed47c310c3a7399df61a75912613906b104eb61b35"
+    },
+    {
+      "gait": "Walk",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackLeft_7.png",
+      "bodyOffset": -5,
+      "flight": 0,
+      "sha256": "89f072d62b07ef695c1d0a8814fe0af0eb9e02eabf8f0f8e73e0e30212236b06"
+    },
+    {
+      "gait": "Run",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackLeft_0.png",
+      "bodyOffset": -1,
+      "flight": 0,
+      "sha256": "23536e01c432e034a0005a6eb4f5a1fcd478f1d29f49efcd1874da2b03efa2c0"
+    },
+    {
+      "gait": "Run",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackLeft_1.png",
+      "bodyOffset": -1,
+      "flight": 0,
+      "sha256": "19aab04f0833d844880530b756956afb0168aa8081f4e603fea6072c39d0b637"
+    },
+    {
+      "gait": "Run",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackLeft_2.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "39163b43d512f8f28b3514788e9e23968784387ace5e6d978a96ecbc8251348d"
+    },
+    {
+      "gait": "Run",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackLeft_3.png",
+      "bodyOffset": 1,
+      "flight": 1,
+      "sha256": "22699558e954afea6c2ec7353a2d98e56871265544f1045d59c6486adc2bcfe9"
+    },
+    {
+      "gait": "Run",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackLeft_4.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "e3d8ec556a2d364e7c4164b25e35ee517ac32f6102025a0e5ea2692c2e59e417"
+    },
+    {
+      "gait": "Run",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackLeft_5.png",
+      "bodyOffset": -3,
+      "flight": 0,
+      "sha256": "6f1ef4b02c8033569622c48d5aebbf8dbe25a151bdfadcfd451bae654d543672"
+    },
+    {
+      "gait": "Run",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackLeft_6.png",
+      "bodyOffset": -4,
+      "flight": 0,
+      "sha256": "43d5fd6f38d32a2be16cbe51abc3613846d03959cfe46e13e0ebf7168b375388"
+    },
+    {
+      "gait": "Run",
+      "direction": 3,
+      "name": "BackLeft",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackLeft_7.png",
+      "bodyOffset": -5,
+      "flight": 1,
+      "sha256": "52da37d12a3e7d57101f7d69af7346ff1b01545216dd1bdcfaaa2dc8d17739d3"
+    },
+    {
+      "gait": "Idle",
+      "direction": 4,
+      "name": "Back",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Back_0.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "a88511b5aa1bbe80539d3f6db45be7fb364e4d25e482729949ab9f744db92171"
+    },
+    {
+      "gait": "Idle",
+      "direction": 4,
+      "name": "Back",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Back_1.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "a88511b5aa1bbe80539d3f6db45be7fb364e4d25e482729949ab9f744db92171"
+    },
+    {
+      "gait": "Idle",
+      "direction": 4,
+      "name": "Back",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Back_2.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "c6e074e5bf9afcf0d6a7f915ce122a1524add562801dd32291ab603eba8b3234"
+    },
+    {
+      "gait": "Idle",
+      "direction": 4,
+      "name": "Back",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Back_3.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "c6e074e5bf9afcf0d6a7f915ce122a1524add562801dd32291ab603eba8b3234"
+    },
+    {
+      "gait": "Idle",
+      "direction": 4,
+      "name": "Back",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Back_4.png",
+      "bodyOffset": 2,
+      "flight": 0,
+      "sha256": "dc60fd8259664daa438b5ce94433bf4d6c30cced0a27384887cb26a183a3e12c"
+    },
+    {
+      "gait": "Idle",
+      "direction": 4,
+      "name": "Back",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Back_5.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "c6e074e5bf9afcf0d6a7f915ce122a1524add562801dd32291ab603eba8b3234"
+    },
+    {
+      "gait": "Idle",
+      "direction": 4,
+      "name": "Back",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Back_6.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "c6e074e5bf9afcf0d6a7f915ce122a1524add562801dd32291ab603eba8b3234"
+    },
+    {
+      "gait": "Idle",
+      "direction": 4,
+      "name": "Back",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Back_7.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "a88511b5aa1bbe80539d3f6db45be7fb364e4d25e482729949ab9f744db92171"
+    },
+    {
+      "gait": "Walk",
+      "direction": 4,
+      "name": "Back",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Back_0.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "bc7bb530abceae81afb7fb27337e8685dff3183e286b469dc0707fa132bc6b96"
+    },
+    {
+      "gait": "Walk",
+      "direction": 4,
+      "name": "Back",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Back_1.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "651b84c0ddca88e2ef54eb6d05cee14eb2078df97d92189fc48d093c2226fdc7"
+    },
+    {
+      "gait": "Walk",
+      "direction": 4,
+      "name": "Back",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Back_2.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "e735b420d612b3a59311d8658345fcc401aecd2cf7142de92cdae0ef45319b97"
+    },
+    {
+      "gait": "Walk",
+      "direction": 4,
+      "name": "Back",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Back_3.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "b061d89cda4d701a3fadc6aeaeed6df77dc8bde40842022207d3749f375cbced"
+    },
+    {
+      "gait": "Walk",
+      "direction": 4,
+      "name": "Back",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Back_4.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "0b8803b78f0f3b5e0919e1653d657f2b8e3c18de58182e4f251721d04d33e5f1"
+    },
+    {
+      "gait": "Walk",
+      "direction": 4,
+      "name": "Back",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Back_5.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "c8445cb01893a987ceae000311edb553af0a278fca9c82874605891896cfb633"
+    },
+    {
+      "gait": "Walk",
+      "direction": 4,
+      "name": "Back",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Back_6.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "c25a9876db585056654039503314633ab408bac6bb16f057d01d2b7a6ee119db"
+    },
+    {
+      "gait": "Walk",
+      "direction": 4,
+      "name": "Back",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Back_7.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "cbf2bdf060de1b2668549a7d6bf2bb5a559ac1abb014278dda3b470830f517b0"
+    },
+    {
+      "gait": "Run",
+      "direction": 4,
+      "name": "Back",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Back_0.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "c85a16ac2b950f2b5483bc356d1afbb3b7c17cf0776c6d9ea0c649f30952d651"
+    },
+    {
+      "gait": "Run",
+      "direction": 4,
+      "name": "Back",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Back_1.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "8d099851db3f8ca19e33bff3cd4177fd336fd7f354c60dfadedeb2afb80c3c81"
+    },
+    {
+      "gait": "Run",
+      "direction": 4,
+      "name": "Back",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Back_2.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "211f758a309f5fb12f92aefd1424f863a2de2998a4da209ec3931f5619ebd977"
+    },
+    {
+      "gait": "Run",
+      "direction": 4,
+      "name": "Back",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Back_3.png",
+      "bodyOffset": 1,
+      "flight": 1,
+      "sha256": "6879e4588033859119ba57d9eed4775b8d001541d0a28039d87dde833357bb37"
+    },
+    {
+      "gait": "Run",
+      "direction": 4,
+      "name": "Back",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Back_4.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "2b2463e934022d057d42cb801a60cccb56e0e0696bbdff5c5d278ea7ff1ec79b"
+    },
+    {
+      "gait": "Run",
+      "direction": 4,
+      "name": "Back",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Back_5.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "c2644edcbd965bac5a0fbbe2e5041a05df9b96794c7093f60206331e4b44fc33"
+    },
+    {
+      "gait": "Run",
+      "direction": 4,
+      "name": "Back",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Back_6.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "ff7e7da7840b690b9f9512a4ba043c2a53346dfa64c7db428391d92a9bd2869c"
+    },
+    {
+      "gait": "Run",
+      "direction": 4,
+      "name": "Back",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Back_7.png",
+      "bodyOffset": 1,
+      "flight": 1,
+      "sha256": "87c6f8dd9fb10b27a9bf4f215588d4fead084220c45f1a97b355dc5af781d9da"
+    },
+    {
+      "gait": "Idle",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackRight_0.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "d3eea36ea413c6bd483f0856ff7a6cdc4f66ed917c4cda22f4f5ce0deae2de4d"
+    },
+    {
+      "gait": "Idle",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackRight_1.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "d3eea36ea413c6bd483f0856ff7a6cdc4f66ed917c4cda22f4f5ce0deae2de4d"
+    },
+    {
+      "gait": "Idle",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackRight_2.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "3ee8f2d5723442bb954b0a2d811217080cf26d32f9b667eead8e49b7de5bf99e"
+    },
+    {
+      "gait": "Idle",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackRight_3.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "3ee8f2d5723442bb954b0a2d811217080cf26d32f9b667eead8e49b7de5bf99e"
+    },
+    {
+      "gait": "Idle",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackRight_4.png",
+      "bodyOffset": 2,
+      "flight": 0,
+      "sha256": "4d3a8b90e8bf20274e24d71c506f8faf599ad787a2397b7ff7d16b6860d9563b"
+    },
+    {
+      "gait": "Idle",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackRight_5.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "3ee8f2d5723442bb954b0a2d811217080cf26d32f9b667eead8e49b7de5bf99e"
+    },
+    {
+      "gait": "Idle",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackRight_6.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "3ee8f2d5723442bb954b0a2d811217080cf26d32f9b667eead8e49b7de5bf99e"
+    },
+    {
+      "gait": "Idle",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_BackRight_7.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "d3eea36ea413c6bd483f0856ff7a6cdc4f66ed917c4cda22f4f5ce0deae2de4d"
+    },
+    {
+      "gait": "Walk",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackRight_0.png",
+      "bodyOffset": -2,
+      "flight": 0,
+      "sha256": "7a868010a82d4fc83325dede21f785283e3a81eaf316eb79938ae573a5a313b0"
+    },
+    {
+      "gait": "Walk",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackRight_1.png",
+      "bodyOffset": -3,
+      "flight": 0,
+      "sha256": "12b10e0f91009818784746c1a8789ce00d1f6ddb29ecac76669941a70db69d82"
+    },
+    {
+      "gait": "Walk",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackRight_2.png",
+      "bodyOffset": -4,
+      "flight": 0,
+      "sha256": "eff77b6d04851e0e0bf137889a63b6a5ed9780af18ab13b2c118be542a8534e7"
+    },
+    {
+      "gait": "Walk",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackRight_3.png",
+      "bodyOffset": -6,
+      "flight": 0,
+      "sha256": "eec1b9530293d968488a976df18e1322e4149517ee88e5419465e3c103f8c048"
+    },
+    {
+      "gait": "Walk",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackRight_4.png",
+      "bodyOffset": -6,
+      "flight": 0,
+      "sha256": "d1189d3d7c749f291c57f3c15717ad784abea9004420c27ba996158bffe41091"
+    },
+    {
+      "gait": "Walk",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackRight_5.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "bf7e7d37d590948a67758b5738b1a16cc50eca84bbab20e4af75597576c80354"
+    },
+    {
+      "gait": "Walk",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackRight_6.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "24a7b3e16e7355b4a8bc339049b79473e4ff027d1cea9312b86d5b19e1b36d13"
+    },
+    {
+      "gait": "Walk",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_BackRight_7.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "903744262cc4e2d968e2dafadd93fdf925dcfff48a488eb98e5302bc3147a20d"
+    },
+    {
+      "gait": "Run",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackRight_0.png",
+      "bodyOffset": -2,
+      "flight": 0,
+      "sha256": "e48f70f930221065ee5cb1c4432a4dca139f13d0881163fa19fd48a23dcdabd2"
+    },
+    {
+      "gait": "Run",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackRight_1.png",
+      "bodyOffset": -2,
+      "flight": 0,
+      "sha256": "ca75dd192f763d6e8777f2861ed9ff63b814022b9f26c9f82fa61837e4d8c25b"
+    },
+    {
+      "gait": "Run",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackRight_2.png",
+      "bodyOffset": -4,
+      "flight": 0,
+      "sha256": "98253e9e5feb2380eb72d15cb0b0324aa4125550b5687546138bd9c9c4872129"
+    },
+    {
+      "gait": "Run",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackRight_3.png",
+      "bodyOffset": -6,
+      "flight": 1,
+      "sha256": "64a9969e35a3bf6a2c77107ae2eb0ce11ced60f3dc76c0a64d1430f5088ed844"
+    },
+    {
+      "gait": "Run",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackRight_4.png",
+      "bodyOffset": -8,
+      "flight": 0,
+      "sha256": "55da472ab20f886354477cb7e06c93f89a870700f91430a6ee35297be0c9e9c0"
+    },
+    {
+      "gait": "Run",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackRight_5.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "eafe4b7b6548d1a95c4ea9ebe6233f83be42ace87717e80e5f61f04236869ea3"
+    },
+    {
+      "gait": "Run",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackRight_6.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "0ee4a096ef2159dabfebfd7cc71525b1aa0d71976031d9897625969baaa04fbd"
+    },
+    {
+      "gait": "Run",
+      "direction": 5,
+      "name": "BackRight",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_BackRight_7.png",
+      "bodyOffset": 1,
+      "flight": 1,
+      "sha256": "40ea3086708803595487ae5a5fc3c546e3a1e789aa19639299fb05c50425a9d9"
+    },
+    {
+      "gait": "Idle",
+      "direction": 6,
+      "name": "Right",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Right_0.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "45c4fa98a878b8f4519cef873759dfce6d650e00572bfb6d253d591a1f3cf14a"
+    },
+    {
+      "gait": "Idle",
+      "direction": 6,
+      "name": "Right",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Right_1.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "45c4fa98a878b8f4519cef873759dfce6d650e00572bfb6d253d591a1f3cf14a"
+    },
+    {
+      "gait": "Idle",
+      "direction": 6,
+      "name": "Right",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Right_2.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "13ceb25c43691acd97aea7b17cb91c0f040d013667ba49b312ba4a17fef7308f"
+    },
+    {
+      "gait": "Idle",
+      "direction": 6,
+      "name": "Right",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Right_3.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "13ceb25c43691acd97aea7b17cb91c0f040d013667ba49b312ba4a17fef7308f"
+    },
+    {
+      "gait": "Idle",
+      "direction": 6,
+      "name": "Right",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Right_4.png",
+      "bodyOffset": 2,
+      "flight": 0,
+      "sha256": "c73b02d19ad7a0a8112934c5bfe0bfae84fc1ebf0b63c389ac63a20e71a27f2a"
+    },
+    {
+      "gait": "Idle",
+      "direction": 6,
+      "name": "Right",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Right_5.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "13ceb25c43691acd97aea7b17cb91c0f040d013667ba49b312ba4a17fef7308f"
+    },
+    {
+      "gait": "Idle",
+      "direction": 6,
+      "name": "Right",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Right_6.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "13ceb25c43691acd97aea7b17cb91c0f040d013667ba49b312ba4a17fef7308f"
+    },
+    {
+      "gait": "Idle",
+      "direction": 6,
+      "name": "Right",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_Right_7.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "45c4fa98a878b8f4519cef873759dfce6d650e00572bfb6d253d591a1f3cf14a"
+    },
+    {
+      "gait": "Walk",
+      "direction": 6,
+      "name": "Right",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Right_0.png",
+      "bodyOffset": -2,
+      "flight": 0,
+      "sha256": "92afe2c8a85d365ffde861eed10b50a5185b34f5223b713936024ab2dc901d01"
+    },
+    {
+      "gait": "Walk",
+      "direction": 6,
+      "name": "Right",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Right_1.png",
+      "bodyOffset": -1,
+      "flight": 0,
+      "sha256": "1f8bdbefe0a89d3ca3ab429d8ca6835a8b36a044a715492a1806e4b06b9ef14c"
+    },
+    {
+      "gait": "Walk",
+      "direction": 6,
+      "name": "Right",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Right_2.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "17458f9bfb08b87cd51b3edcf2f9b2a071992a31a6cec01e3e36e6aa3894d70f"
+    },
+    {
+      "gait": "Walk",
+      "direction": 6,
+      "name": "Right",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Right_3.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "50c7fea561a4705bfd91d3d39ebc1c36552ee6cc025d352326aff5440a41e779"
+    },
+    {
+      "gait": "Walk",
+      "direction": 6,
+      "name": "Right",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Right_4.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "d2b12dafcc9f229a61878ca4cf709c3b1587e4f1477ba154bf28e94536a3e288"
+    },
+    {
+      "gait": "Walk",
+      "direction": 6,
+      "name": "Right",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Right_5.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "c1129ec6508de17564db5626927eb1a7926c76edb4be65cbed09825e88929e99"
+    },
+    {
+      "gait": "Walk",
+      "direction": 6,
+      "name": "Right",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Right_6.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "35747cf0459e4ec75c0a4c05834b4d51ff7a4500fcab158bacb4eecadec0acf8"
+    },
+    {
+      "gait": "Walk",
+      "direction": 6,
+      "name": "Right",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_Right_7.png",
+      "bodyOffset": -1,
+      "flight": 0,
+      "sha256": "481e114368bc18523b636935917f7ea9ee2c9148840fa1e4f2d2f9f8bc835166"
+    },
+    {
+      "gait": "Run",
+      "direction": 6,
+      "name": "Right",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Right_0.png",
+      "bodyOffset": -3,
+      "flight": 0,
+      "sha256": "921ffb8b36c344ad970318ecb79bded7c65caf0202116f8c1675ca5b88a63fb5"
+    },
+    {
+      "gait": "Run",
+      "direction": 6,
+      "name": "Right",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Right_1.png",
+      "bodyOffset": -2,
+      "flight": 0,
+      "sha256": "3e835247237fd0792a1fa6659ae0aefc78285f55d90a8eff47b09c3dee22087d"
+    },
+    {
+      "gait": "Run",
+      "direction": 6,
+      "name": "Right",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Right_2.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "4272245fabf368fcabf07c0e2cf08de09e4862cb10f217c1c21127e15bb7aaa7"
+    },
+    {
+      "gait": "Run",
+      "direction": 6,
+      "name": "Right",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Right_3.png",
+      "bodyOffset": 0,
+      "flight": 1,
+      "sha256": "4dd3def06589415509fa4c1f525cee23d65ed821aec7c042810bc3dc89fd5156"
+    },
+    {
+      "gait": "Run",
+      "direction": 6,
+      "name": "Right",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Right_4.png",
+      "bodyOffset": -2,
+      "flight": 0,
+      "sha256": "1b798f64e1803d7f0a1c930ed5936c53fa57c9ed610b60c03df8d656e8f68b54"
+    },
+    {
+      "gait": "Run",
+      "direction": 6,
+      "name": "Right",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Right_5.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "c58ce0cecb7bcdb575888e301a2ba2bc3f2186ea9c8a6b41cabd8f89cab64fd6"
+    },
+    {
+      "gait": "Run",
+      "direction": 6,
+      "name": "Right",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Right_6.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "c5ae873ea41233c576a933aff82460e2e4a6ae8bd9521b4fad03c52085702380"
+    },
+    {
+      "gait": "Run",
+      "direction": 6,
+      "name": "Right",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_Right_7.png",
+      "bodyOffset": -2,
+      "flight": 1,
+      "sha256": "0ee61a368abce3b1e24b2aa66612b7d0f6c96eab117661d27677760286f7a0c3"
+    },
+    {
+      "gait": "Idle",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontRight_0.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "9c41e1be638fd2fad0f9b91d6b14ab57a7d9511b51b3183255fd9f34e398b233"
+    },
+    {
+      "gait": "Idle",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontRight_1.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "9c41e1be638fd2fad0f9b91d6b14ab57a7d9511b51b3183255fd9f34e398b233"
+    },
+    {
+      "gait": "Idle",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontRight_2.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "800a6e13026d5c002b509640c849bc0728648d31700d122577908d1f9a867405"
+    },
+    {
+      "gait": "Idle",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontRight_3.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "800a6e13026d5c002b509640c849bc0728648d31700d122577908d1f9a867405"
+    },
+    {
+      "gait": "Idle",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontRight_4.png",
+      "bodyOffset": 2,
+      "flight": 0,
+      "sha256": "2b8d24c8e9f1b9e64b50a835d4b20377abb47cf441a905f8212785db88cc727f"
+    },
+    {
+      "gait": "Idle",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontRight_5.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "800a6e13026d5c002b509640c849bc0728648d31700d122577908d1f9a867405"
+    },
+    {
+      "gait": "Idle",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontRight_6.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "800a6e13026d5c002b509640c849bc0728648d31700d122577908d1f9a867405"
+    },
+    {
+      "gait": "Idle",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Idle_FrontRight_7.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "9c41e1be638fd2fad0f9b91d6b14ab57a7d9511b51b3183255fd9f34e398b233"
+    },
+    {
+      "gait": "Walk",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontRight_0.png",
+      "bodyOffset": -2,
+      "flight": 0,
+      "sha256": "0597c1b0bbbfba8fe91680269cf5fba6c1c24fee3d9fdcd049330172696c1ba7"
+    },
+    {
+      "gait": "Walk",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontRight_1.png",
+      "bodyOffset": -7,
+      "flight": 0,
+      "sha256": "ee8c5d8959670eb63b291af8e6e638a5025dc2c2486b896257c47f2badde8e47"
+    },
+    {
+      "gait": "Walk",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontRight_2.png",
+      "bodyOffset": -6,
+      "flight": 0,
+      "sha256": "5bbeb95801dc0cf8db5a59654d9324c970885eaf35a76f5aa41ecc4652898c2f"
+    },
+    {
+      "gait": "Walk",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontRight_3.png",
+      "bodyOffset": -4,
+      "flight": 0,
+      "sha256": "e61319b141481b43eb546be279acc02fc1bcf2dac55c6d57ced87b56cc50915e"
+    },
+    {
+      "gait": "Walk",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontRight_4.png",
+      "bodyOffset": -4,
+      "flight": 0,
+      "sha256": "c07be577b0cf635d97aa2a570544087f0e496497b4de6c4f53d978cfec276d24"
+    },
+    {
+      "gait": "Walk",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontRight_5.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "0c22f23bb460a6ce83838f378aabba7d62ee1f6febc72d36c9b8dc2f08a7a2c2"
+    },
+    {
+      "gait": "Walk",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontRight_6.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "cb478cc319d12c3a0d2297c249ce50125201239c4ea45256aafa1748ad055d2e"
+    },
+    {
+      "gait": "Walk",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Walk_FrontRight_7.png",
+      "bodyOffset": -1,
+      "flight": 0,
+      "sha256": "5f481ce4ce525b992aa5effe767783b33dc60fc45962a92142fd8003d124898b"
+    },
+    {
+      "gait": "Run",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 0,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontRight_0.png",
+      "bodyOffset": -3,
+      "flight": 0,
+      "sha256": "19243604c56016bc3f2e8888453e9249d2f2e1853206c3c127cad56e18913c05"
+    },
+    {
+      "gait": "Run",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 1,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontRight_1.png",
+      "bodyOffset": -8,
+      "flight": 0,
+      "sha256": "bce646be8661576cdc92ef03b6269e8b4dc4030d868edab830cf1ff891c64bba"
+    },
+    {
+      "gait": "Run",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 2,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontRight_2.png",
+      "bodyOffset": -6,
+      "flight": 0,
+      "sha256": "a7e6817dcc84f0fbdc9db25e0334936e997b7f150d7333654ee15afc8574e69f"
+    },
+    {
+      "gait": "Run",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 3,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontRight_3.png",
+      "bodyOffset": -3,
+      "flight": 1,
+      "sha256": "8b29f2a2389b6cf7e4848204ba948d43de3ac60a58e64fe3d3a98d333d46c01c"
+    },
+    {
+      "gait": "Run",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 4,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontRight_4.png",
+      "bodyOffset": -4,
+      "flight": 0,
+      "sha256": "4708f23747b87935621055eebcbf0dbb5e09879bcdb3fa09552206aa9af75590"
+    },
+    {
+      "gait": "Run",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 5,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontRight_5.png",
+      "bodyOffset": 1,
+      "flight": 0,
+      "sha256": "4148ef0d348e0f709fb9d331e48cbcf22a6efe5fcf2075b48e12ca1b92d0527a"
+    },
+    {
+      "gait": "Run",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 6,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontRight_6.png",
+      "bodyOffset": 0,
+      "flight": 0,
+      "sha256": "d19cd67d75179477de2883e98ddaf04d0f4cb1638b21f142809e2ed376e2bb69"
+    },
+    {
+      "gait": "Run",
+      "direction": 7,
+      "name": "FrontRight",
+      "frame": 7,
+      "path": "Assets/Game/Art/Phase2PixelMotion/Frames/Run_FrontRight_7.png",
+      "bodyOffset": -1,
+      "flight": 1,
+      "sha256": "b9323812da9560044a3cd3ee7e6d3cfdeec7550fb3390b12d2678e7287b503c1"
+    }
+  ]
+}

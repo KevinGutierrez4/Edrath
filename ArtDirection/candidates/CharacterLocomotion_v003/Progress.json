@@ -1,0 +1,27 @@
+{
+  "dateLocal": "2026-12-03",
+  "updatedUtc": "2026-12-03T13:16:58.954Z",
+  "authority": "User: lo que tenias que hacer eran las animaciones del personaje; segui",
+  "phase": 9,
+  "phaseClosed": false,
+  "phase2StatusUnchanged": true,
+  "humanArtApproved": false,
+  "status": "New walk/run poses integrated and technically verified; human naturalness review pending",
+  "scene": "Assets/Scenes/VeldrathReference.unity",
+  "evidence": "ArtDirection/candidates/CharacterLocomotion_v003",
+  "gallery": "ArtDirection/candidates/CharacterLocomotion_v003/Gallery.html",
+  "build": "Builds/Windows/edrath-f9-cumulative-20261203-02/Edrath.exe",
+  "tests": {
+    "edit": 7,
+    "play": 14,
+    "native": 984
+  },
+  "backup": ".phase-backups/CharacterLocomotionBefore_20261202_01/Manifest.json",
+  "pending": [
+    "Human review of naturalness and weapon carry poses",
+    "Phase 2 visual acceptance remains open"
+  ],
+  "finalizationTool": "Tools/CharacterPolish/RecordMotionV3.cjs",
+  "report": "Docs/CharacterPolish/CharacterLocomotion_v003_20261203/Report.md",
+  "nativeResult": "ArtDirection/candidates/CharacterLocomotion_v003/Processes/player-motion-v3-native-02/NativeResult.json"
+}

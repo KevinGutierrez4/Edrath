@@ -1,0 +1,1 @@
+{"name":"Edrath.Atlas.Editor","references":["Edrath.Atlas","Edrath.Runtime"],"includePlatforms":["Editor"],"autoReferenced":true}

@@ -1,0 +1,14 @@
+EDRATH - approved R02 sound designs
+User approved the sixteen audition recordings on 2026-12-02.
+Source recordings: CC0-1.0, from the primary OpenGameArt pages below.
+RPG Sound Pack: artisticdude, https://opengameart.org/content/rpg-sound-pack
+50 RPG Sound Effects: Kenney, https://opengameart.org/content/50-rpg-sound-effects
+80 CC0 RPG SFX: rubberduck, https://opengameart.org/content/80-cc0-rpg-sfx
+Little Grunts: crueltyinc, https://opengameart.org/content/little-grunts
+Male Grunt/Yelling Sounds: HaelDB, https://opengameart.org/content/male-gruntyelling-sounds
+Bow string travelling-wave synthesis: original project implementation.
+Provenance, exact ingredients, hashes and authoring tool:
+Docs/CharacterPolish/AudioRevision_r02/Manifest.json
+Tools/CharacterPolish/BuildAudioPilotR02.py
+Unmodified source downloads and license evidence:
+ArtDirection/audio/CharacterPolish_r02/Sources

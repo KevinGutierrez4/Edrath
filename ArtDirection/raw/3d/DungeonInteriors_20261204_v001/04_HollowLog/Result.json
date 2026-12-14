@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T22:48:59.371Z",
+  "id": "04_HollowLog",
+  "name": "Tronco hueco",
+  "task_id": "01a2433e-3abc-76af-ac90-0b74bd67b84c",
+  "model_id": "01a2433e-e8f0-78e3-a495-eb55f167606a",
+  "model_version": "Nexus-v1.0-20260214",
+  "file": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/04_HollowLog/04_HollowLog.glb",
+  "bytes": 3172588,
+  "sha256": "abffcb6ca6a4de5469026347670f9270a5fbc3d5669188e0827fa9fd4a0978fc",
+  "stats": {
+    "triangles": 11793,
+    "primitives": 1,
+    "uv": true,
+    "materials": 1,
+    "images": 3,
+    "textures": 3,
+    "extensionsRequired": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "extensionsUsed": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ]
+  },
+  "requestedFaces": 12000,
+  "withinRequestedBudget": true,
+  "within30000": true,
+  "unityIntegrated": false,
+  "humanModelApproved": false
+}

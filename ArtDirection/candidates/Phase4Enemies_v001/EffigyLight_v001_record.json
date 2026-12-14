@@ -1,0 +1,27 @@
+{
+  "id": "phase4/effigylight-v001",
+  "kind": "sheet",
+  "source": "generated",
+  "status": "candidate",
+  "tool": {
+    "skill": "imagegen",
+    "mode": "built-in"
+  },
+  "params": {
+    "prompt_file": "ArtDirection/candidates/Phase4Enemies_v001/EffigyLight_v001_prompt.txt",
+    "art_direction_file": "ART_DIRECTION.md",
+    "art_direction_sha256": "7e37d2f7297fc97e7163837834dc13bfc538a851a47af5ad85774f3adaf4638c",
+    "transparent_background": true
+  },
+  "files": [
+    {
+      "path": "ArtDirection/candidates/Phase4Enemies_v001/EffigyLight_v001_source.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/Phase4Enemies_v001/EffigyLight_v001_prompt.txt",
+      "role": "metadata"
+    }
+  ],
+  "note": "Non-canonical combat-demo prototype, not a named GDD creature. Actual alpha, grid, directional order, limbs/palette/registration still require validation; no human approval."
+}

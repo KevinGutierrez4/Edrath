@@ -1,0 +1,6 @@
+{
+  "name": "Edrath.Prologue.Editor",
+  "references": ["Edrath.Runtime", "Unity.Cinemachine", "Unity.Timeline", "Unity.InputSystem"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

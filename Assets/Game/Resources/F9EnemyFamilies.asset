@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7caf1e73b5ea9af408458ddfaaff7231, type: 3}
+  m_Name: F9EnemyFamilies
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Veldrath.VeldrathEnemyCatalogue
+  Profiles:
+  - {fileID: 11400000, guid: 5459ece016c67fa48856d56f04aba57f, type: 2}
+  - {fileID: 11400000, guid: 682321cd13eb1944293345b0058f25a0, type: 2}
+  - {fileID: 11400000, guid: 479f8678bc7d7f348a98f94a488f3707, type: 2}
+  - {fileID: 11400000, guid: ee45d50da59e0644b85e92ebbdf81e66, type: 2}
+  - {fileID: 11400000, guid: 09f799aff00f00743a267a87aac6ec49, type: 2}
+  - {fileID: 11400000, guid: 4220530a03260af4cba861254d2fe52c, type: 2}

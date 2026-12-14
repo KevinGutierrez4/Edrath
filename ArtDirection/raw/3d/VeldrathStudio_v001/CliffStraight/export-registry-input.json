@@ -1,0 +1,39 @@
+{
+  "id": "phase9/tripo-studio/v001/cliffstraight/export",
+  "kind": "mesh",
+  "class": "env-prop",
+  "status": "candidate",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight/CliffStraight.fbx",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight/export-result.json",
+      "role": "derived"
+    }
+  ],
+  "tool": {
+    "script": "Tools/TripoStudio/Production.py",
+    "version": "1"
+  },
+  "params": {
+    "model": "v3.1-20260211",
+    "prompt_file": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight/prompt-v002.txt",
+    "prompt_sha256": "a2469846e060a82054ed5f81f69bec09f29ffed522d448267090858d96661338",
+    "server_label": "tripo-studio",
+    "target_triangles": 60000
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "spec:veldrath-studio-production-01",
+      "rev": 2
+    }
+  ],
+  "note": "Raw Studio candidate. No human artistic approval; no campaign replacement.",
+  "parent": [
+    "phase9/tripo-studio/v001/cliffstraight/generation"
+  ]
+}

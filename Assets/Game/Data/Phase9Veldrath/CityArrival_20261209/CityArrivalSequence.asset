@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb657c9d6b46f8e429c77088abf1eec9, type: 3}
+  m_Name: CityArrivalSequence
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Veldrath.VeldrathArrivalSequence
+  CartPrefab: {fileID: 137543226850288244, guid: 56cc4d373d516bd48987c8bdea673abb, type: 3}
+  PorterIdle: {fileID: 11400000, guid: 21709832e5fb15b4fa754d3fdf04d165, type: 2}
+  PorterWalk: {fileID: 11400000, guid: 2ed4f277b8d58f74cae96b93bf02f3e7, type: 2}
+  PorterScale: 1.1672276
+  Rolling: {fileID: 8300000, guid: 29d23c8c713921944990913a9210a711, type: 3}
+  Brake: {fileID: 8300000, guid: 7133a33becfbcea42b517b12263f6734, type: 3}
+  Score: {fileID: 8300000, guid: 03fd4d29502255d43825d0822cf7e88e, type: 3}
+  Step: {fileID: 8300000, guid: f6c82add1ba60af4e99aa2fe05def898, type: 3}
+  AuthoredTimeline: {fileID: 11400000, guid: 6ea1105e2133749409fe6192a85873fd, type: 2}
+  Narration:
+  - {fileID: 8300000, guid: 15e6135fc2b0ca34fa794d205fc397e9, type: 3}
+  - {fileID: 8300000, guid: 1a8e3bb5033427c4fbdff162c22b31eb, type: 3}
+  - {fileID: 8300000, guid: 764ddc9a5fd304745ac43c1ed9f3eca8, type: 3}
+  - {fileID: 8300000, guid: a9d6d52cdbb5fb542bd0790dc890b3a9, type: 3}
+  - {fileID: 8300000, guid: c5bef94ed25c27647856daa2ba99b8a4, type: 3}
+  Subtitles:
+  - "M\xE1s all\xE1 de los senderos conocidos, la niebla envuelve una tierra de ra\xEDces
+    y ruinas."
+  - "Veldrath. El Bosque Marchito. Entre sus \xE1rboles, el pasado sigue dejando
+    huellas."
+  - "Junto a los viejos caminos, sus habitantes mantienen abiertos los hogares. La
+    vida contin\xFAa."
+  - Para unos, este lugar es un hogar. Para quien llega, un comienzo.
+  - "El viaje contin\xFAa. Y aqu\xED, incluso la voluntad tiene un precio."
+  VoiceTimes:
+  - 0.5
+  - 8
+  - 16
+  - 25
+  - 34
+  TitleFont: {fileID: 12800000, guid: 4d3e9ef883a5d1341a0613ba0e37ba4c, type: 3}
+  Start: {x: 157.60425, y: 4.490683, z: -2.1019592}
+  Stop: {x: 195.37093, y: 4.4051, z: 7.628313}
+  Landing: {x: 206.17278, y: 4.600205, z: 9.791723}
+  Duration: 42
+  TravelSeconds: 22
+  WalkAt: 24

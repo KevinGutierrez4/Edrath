@@ -1,0 +1,39 @@
+{
+  "id": "phase9/tripo-studio/v001/wallgate/export",
+  "kind": "mesh",
+  "class": "env-prop",
+  "status": "candidate",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/WallGate/WallGate.fbx",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/WallGate/export-result.json",
+      "role": "derived"
+    }
+  ],
+  "tool": {
+    "script": "Tools/TripoStudio/Production.py",
+    "version": "1"
+  },
+  "params": {
+    "model": "v3.1-20260211",
+    "prompt_file": "ArtDirection/raw/3d/VeldrathStudio_v001/WallGate/prompt-v002.txt",
+    "prompt_sha256": "8078c5f96d8815fe22430b143a79fd938146379d8b74e4664e51d405d5c7e613",
+    "server_label": "tripo-studio",
+    "target_triangles": 25000
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "spec:veldrath-studio-production-01",
+      "rev": 3
+    }
+  ],
+  "note": "Raw Studio candidate. No human artistic approval; no campaign replacement.",
+  "parent": [
+    "phase9/tripo-studio/v001/wallgate/generation"
+  ]
+}

@@ -1,0 +1,14 @@
+const fs=require('fs'),crypto=require('crypto'),b='.phase-evidence/XalkoraInteriorPlacement_20261208',p='Assets/Game/Scripts/Phase11/Runtime/XalkoraArchipelagoArt.cs';
+const s=fs.readFileSync(p,'utf8');fs.writeFileSync(b+'/Before/XalkoraArchipelagoArt.Visual01.cs',s);fs.copyFileSync(b+'/SourceSnapshot.json',b+'/SourceSnapshot01.json');fs.copyFileSync(b+'/BuildResult.json',b+'/BuildResult.BeforeVisualOpening.json');
+let next=s.replace('var indices=new List<int>();','var indices=new List<int>();var collisionIndices=new List<int>();');
+const old='indices.AddRange(new[]{n,m,n+1,n+1,m,m+1});';
+const face='var face=new[]{n,m,n+1,n+1,m,m+1};collisionIndices.AddRange(face);var rear=mid-chamber;if(id>0&&rear.z>0&&Mathf.Abs(rear.x)<rear.z*1.1106f)continue;indices.AddRange(face);';
+if(!next.includes(old))throw Error('Vault face source differs');next=next.replace(old,face);
+const oldMesh='MeshObject("ContinuousOrganicCaveVault_"+id,v.ToArray(),indices.ToArray(),uv.ToArray(),null,InteriorMaterial(id,false),true);';
+const newMesh='var go=MeshObject("ContinuousOrganicCaveVault_"+id,v.ToArray(),collisionIndices.ToArray(),uv.ToArray(),null,InteriorMaterial(id,false),true);var visible=new Mesh{name="RecessedContinuousVault_"+id};visible.vertices=v.ToArray();visible.triangles=indices.ToArray();visible.uv=uv.ToArray();visible.RecalculateNormals();visible.RecalculateBounds();meshes.Add(visible);go.GetComponent<MeshFilter>().sharedMesh=visible;';
+if(!next.includes(oldMesh))throw Error('Vault mesh source differs');next=next.replace(oldMesh,newMesh);fs.writeFileSync(p,next);
+const sources=JSON.parse(fs.readFileSync(b+'/SourceSnapshot.json'));for(const file of sources)file.sha256=crypto.createHash('sha256').update(fs.readFileSync(file.path)).digest('hex');fs.writeFileSync(b+'/SourceSnapshot.json',JSON.stringify(sources,null,2));
+fs.appendFileSync(b+'/Plan.md','\nVisual01: measured heights/clearances pass but the existing continuous corridor shell still obscures the distant scaled landmarks. Open a rear48-degree visual sector through that shell too; keep its original collision mesh. Technical passage alone is not artistic acceptance. Preserve the first native run.\n');
+let controller=fs.readFileSync('Tools/Phase11/InteriorOverhaul/RunPlacementRetry.cjs','utf8').replace('f11-placement-build-02','f11-placement-build-03').replace('archipelago-native-placement-01','archipelago-native-placement-02');
+controller=controller.replace("@(Get-CimInstance Win32_Process -Filter \\\"name='Unity.exe'\\\").Count", "$busy=@(Get-CimInstance Win32_Process -Filter \\\"name='Unity.exe'\\\").Count;$busy+=@(Get-CimInstance Win32_Process -Filter \\\"name='Edrath.exe'\\\" | Where-Object { $_.ExecutablePath -like '*20261208-02*' }).Count;$busy");
+fs.writeFileSync('Tools/Phase11/InteriorOverhaul/RunPlacementVisual.cjs',controller);

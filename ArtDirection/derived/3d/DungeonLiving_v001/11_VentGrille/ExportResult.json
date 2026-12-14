@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:24:27.810Z",
+  "id": "11_VentGrille",
+  "model_id": "01a24345-9679-7ce3-9465-f87f2404b92e",
+  "task_id": "01a2435f-62ff-7b38-981d-e851027dd5e0",
+  "export_id": "01a2435f-761e-7dff-b830-1a89f7c1bda8",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/11_VentGrille/11_VentGrille.fbx",
+  "bytes": 3678364,
+  "sha256": "6ab0febd699a4c3c52ce98a2ffbddca429893fe13c13c2c627f1b402450ae713",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

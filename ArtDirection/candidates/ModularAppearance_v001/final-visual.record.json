@@ -1,0 +1,115 @@
+{
+  "kind": "qa-sheet",
+  "source": "authored",
+  "files": [
+    {
+      "path": "Docs/Verification/ModularAppearance/game-review-20261105-02/index.json",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/game-review-20261105-02/look0-actual.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/game-review-20261105-02/look1-actual.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/game-review-20261105-02/look2-actual.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/game-review-20261105-02/look3-actual.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/game-review-20261105-02/look4-actual.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/game-review-20261105-02/look5-actual.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/combat-review-20261105-02/Axe-actual-combat.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/combat-review-20261105-02/Bow-actual-combat.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/combat-review-20261105-02/index.json",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/combat-review-20261105-02/Rapier-actual-combat.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/combat-review-20261105-02/Staff-actual-combat.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/native-review-02/index.json",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/native-review-02/look0-native.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/native-review-02/look1-native.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/native-review-02/look2-native.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/native-review-02/look3-native.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/native-review-02/look4-native.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/native-review-02/look5-native.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/WindowsBuilds/modular-appearance-win64-20261105-02-player/01-character-creator.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/WindowsBuilds/modular-appearance-win64-20261105-02-player/62-creator-Run-direction6.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/WindowsBuilds/modular-appearance-win64-20261105-02-player/wardrobe-22-Bow-charge.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/WindowsBuilds/modular-appearance-win64-20261105-02-player/wardrobe-23-Rapier-strong.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/WindowsBuilds/modular-appearance-win64-20261105-02-player/67-modular-continue-profile.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/WindowsBuilds/modular-appearance-win64-20261105-02-reopened/71-reopened-modular-world.png",
+      "role": "evidence"
+    }
+  ],
+  "parent": [
+    "assets/game/art/modularappearance-v001/hair/1-front"
+  ],
+  "tool": {
+    "skill": "unity-debug",
+    "script": "Tools/Verification/ReviewModularCaptures.cjs; ReviewModularCombat.cjs; ReviewModularNative.cjs"
+  },
+  "verdict": "green",
+  "note": "Final technical visual review: actual game 144 locomotion/144 combat screenshots, final Windows 96 locomotion captures, real creator/charge/continue and second-process persistence. Exact crops, no retouching; prototype candidates, no human artistic approval."
+}

@@ -1,0 +1,90 @@
+{
+  "id": "phase9/tripo-studio/v001/bridgesecondarystonespan_v002/generation",
+  "kind": "mesh",
+  "class": "hero-prop",
+  "status": "candidate",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan_v002/source.glb",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan_v002/prompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan_v002/generation-result.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan_v002/source-metrics.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan_v002/studio-preview.png",
+      "role": "preview"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan_v002/reference-intent.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan_v002/reference-provenance.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan_v002/reference.webp",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan_v002/texture-0.jpg",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan_v002/texture-1.jpg",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan_v002/texture-2.png",
+      "role": "source"
+    }
+  ],
+  "tool": {
+    "script": "Tools/TripoStudio/Production.py",
+    "version": "1"
+  },
+  "params": {
+    "model": "v3.1-20260211",
+    "prompt_file": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan_v002/reference-intent.txt",
+    "prompt_sha256": "5c1db080057bb05905bc074cc4c65fd13c7d81a89a2851c9328ff28268c63968",
+    "server_label": "tripo-studio",
+    "target_triangles": 25000,
+    "generation_input": "image-guided budget revision"
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "spec:veldrath-studio-production-01",
+      "rev": 3
+    }
+  ],
+  "note": "Raw Studio candidate. No human artistic approval; no campaign replacement.",
+  "parent": [
+    "phase9/tripo-studio/v001/bridgesecondarystonespan/generation"
+  ],
+  "inputs": [
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan/studio-preview.png",
+      "sha256": "87dff8224270f3f317f00635375bc82f95acdf3d50d8045863c78cb8cc6a89e3"
+    }
+  ],
+  "gates": [
+    {
+      "name": "glb-header",
+      "value": true,
+      "limit": true,
+      "pass": true
+    }
+  ]
+}

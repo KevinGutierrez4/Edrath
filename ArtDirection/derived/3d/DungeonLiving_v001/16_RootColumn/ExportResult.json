@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:25:28.965Z",
+  "id": "16_RootColumn",
+  "model_id": "01a2434a-4ae6-789e-8c0b-e72940bae308",
+  "task_id": "01a24360-5467-7181-b41e-fc15c12de909",
+  "export_id": "01a24360-7564-72e9-b2f1-a6b1e9bd87be",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/16_RootColumn/16_RootColumn.fbx",
+  "bytes": 3097500,
+  "sha256": "08585ccd631cb243767b37548e3e4ec1858584946877ad2f9795c26d8e8cf8c5",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

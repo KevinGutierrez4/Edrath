@@ -1,0 +1,62 @@
+{
+  "validGlb": true,
+  "bytes": 3402660,
+  "meshes": 1,
+  "materials": 1,
+  "images": 3,
+  "triangles": 7389,
+  "primitives": 1,
+  "uvPresent": true,
+  "normalPresent": true,
+  "extensionsRequired": [
+    "KHR_mesh_quantization",
+    "EXT_meshopt_compression"
+  ],
+  "positionBounds": [
+    {
+      "min": [
+        -0.5,
+        -0.466400146,
+        -0.316177368
+      ],
+      "max": [
+        0.5,
+        0.466400146,
+        0.316177368
+      ],
+      "vertices": 5165
+    }
+  ],
+  "materialSlots": [
+    {
+      "baseColor": true,
+      "metallicRoughness": true,
+      "normal": true,
+      "occlusion": false
+    }
+  ],
+  "textures": [
+    {
+      "file": "texture-0.jpg",
+      "bytes": 967849,
+      "dimensions": null,
+      "mime": "image/jpeg"
+    },
+    {
+      "file": "texture-1.jpg",
+      "bytes": 430578,
+      "dimensions": null,
+      "mime": "image/jpeg"
+    },
+    {
+      "file": "texture-2.png",
+      "bytes": 1931621,
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "mime": "image/png"
+    }
+  ],
+  "geometryDecoded": false
+}

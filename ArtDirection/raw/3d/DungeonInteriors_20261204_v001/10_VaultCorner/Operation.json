@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T22:54:04.005Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-10_VaultCorner-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/SplitReferences/Split-06.png",
+  "referenceSha256": "3c31e61837f7f349fa263fb20e450dc75945fed2e3d041fbe3ddc6be696ed170",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 18000
+  },
+  "task": {
+    "create_time": "2026-12-04T22:54:03.349Z",
+    "finish_time": "2026-12-04T22:54:54.275Z",
+    "model_family": "smart_mesh",
+    "model_ids": [
+      "01a24344-8742-788e-b65c-4851ffea11ae"
+    ],
+    "model_version": "Nexus-v1.0-20260214",
+    "status": "success",
+    "task_id": "01a24343-c045-7406-8f1a-788b083ab0d4",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T22:54:54.275Z"
+  },
+  "updatedUtc": "2026-12-04T22:54:59.475Z"
+}

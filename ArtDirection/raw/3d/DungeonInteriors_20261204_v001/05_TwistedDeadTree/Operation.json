@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T22:49:01.692Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-05_TwistedDeadTree-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-02-02.png",
+  "referenceSha256": "07a85dcdb4c94212977bafa45e6f11263fe36ff161b9c386d0f2d396f010e3d1",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 20000
+  },
+  "task": {
+    "create_time": "2026-12-04T22:49:01.224Z",
+    "finish_time": "2026-12-04T22:49:52.604Z",
+    "model_family": "smart_mesh",
+    "model_ids": [
+      "01a2433f-ecdc-7285-8a27-22743397197b"
+    ],
+    "model_version": "Nexus-v1.0-20260214",
+    "status": "success",
+    "task_id": "01a2433f-2419-711f-a692-305b8c06d023",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T22:49:52.604Z"
+  },
+  "updatedUtc": "2026-12-04T22:49:57.287Z"
+}

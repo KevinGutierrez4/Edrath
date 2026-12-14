@@ -1,0 +1,3208 @@
+{
+    "schemaVersion": 2,
+    "totalPieces": 160,
+    "namingConvention": "<View>_<AnatomicalPart>[_L|_R][_<Variant>]",
+    "sideConvention": "L/R are character anatomical sides, not screen sides. Rig bone names remain stable when the camera changes.",
+    "pieces": [
+        {
+            "direction": 0,
+            "index": 0,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Head",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "head",
+            "spriteName": "Front_Head",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Head.png",
+            "guid": "607fea1418699f6448b501bb088e4bb5",
+            "width": 25,
+            "height": 29,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 12.5,
+                "y": 14.5
+            }
+        },
+        {
+            "direction": 0,
+            "index": 1,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "hair",
+            "spriteName": "Front_Hair",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Hair.png",
+            "guid": "206fb3bf6753fad41ad1f7416df6430a",
+            "width": 30,
+            "height": 19,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 9.5
+            }
+        },
+        {
+            "direction": 0,
+            "index": 2,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Torso",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "spine",
+            "spriteName": "Front_Torso",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Torso.png",
+            "guid": "7806ea6f892d04b429a5abd9d0ae9b50",
+            "width": 30,
+            "height": 39,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 19.5
+            }
+        },
+        {
+            "direction": 0,
+            "index": 3,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Pelvis",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "pelvis",
+            "spriteName": "Front_Pelvis",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Pelvis.png",
+            "guid": "35d8a055997ca5343853ef34f2ad0338",
+            "width": 27,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 13.5,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 0,
+            "index": 4,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "UpperArm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_upper_l",
+            "spriteName": "Front_UpperArm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_UpperArm_L.png",
+            "guid": "3e4be5931fa8b8f4cbe702ff8b077bd9",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 0,
+            "index": 5,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Forearm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_lower_l",
+            "spriteName": "Front_Forearm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Forearm_L.png",
+            "guid": "763f46834860bb14e8c05dd199c1dc71",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 0,
+            "index": 6,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "hand_l",
+            "spriteName": "Front_Hand_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Hand_L.png",
+            "guid": "4b195b15b1ba07949a74d6e5ca16de31",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 0,
+            "index": 7,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "UpperArm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_upper_r",
+            "spriteName": "Front_UpperArm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_UpperArm_R.png",
+            "guid": "1171fbd5baf22d6439da05d92277c838",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 0,
+            "index": 8,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Forearm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_lower_r",
+            "spriteName": "Front_Forearm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Forearm_R.png",
+            "guid": "125206fa7b0cb92478a1ea9323c054b1",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 0,
+            "index": 9,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "hand_r",
+            "spriteName": "Front_Hand_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Hand_R.png",
+            "guid": "06c137492fc294f4aad5e494fd722482",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 0,
+            "index": 10,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Thigh_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_upper_l",
+            "spriteName": "Front_Thigh_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Thigh_L.png",
+            "guid": "3f9e4264365fa5c41a8905063f47ae67",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 0,
+            "index": 11,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Shin_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_lower_l",
+            "spriteName": "Front_Shin_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Shin_L.png",
+            "guid": "045efe981a8b172469f74b50b1a0f4d2",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 0,
+            "index": 12,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Foot_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "foot_l",
+            "spriteName": "Front_Foot_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Foot_L.png",
+            "guid": "aab914c37bafe484f827e679c4b7af9c",
+            "width": 14,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 7.0,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 0,
+            "index": 13,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Thigh_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_upper_r",
+            "spriteName": "Front_Thigh_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Thigh_R.png",
+            "guid": "3409eda86d9bc214e8b0765512fd511e",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 0,
+            "index": 14,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Shin_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_lower_r",
+            "spriteName": "Front_Shin_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Shin_R.png",
+            "guid": "d7d66d2710bef124d9175a48ed2e604d",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 0,
+            "index": 15,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Foot_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "foot_r",
+            "spriteName": "Front_Foot_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Foot_R.png",
+            "guid": "22efadd6aea841644bd61dd487e04d91",
+            "width": 14,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 7.0,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 0,
+            "index": 6,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Grip",
+            "bone": "hand_l",
+            "spriteName": "Front_Hand_L_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Hand_L_Grip.png",
+            "guid": "0cb1d48513c9b3e44b93cbe9a2834acc",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 0,
+            "index": 9,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Grip",
+            "bone": "hand_r",
+            "spriteName": "Front_Hand_R_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Hand_R_Grip.png",
+            "guid": "651dbff377dd5fb4080e90519374daeb",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 0,
+            "index": 1,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicUpdo",
+            "bone": "hair",
+            "spriteName": "Front_Hair_ClassicUpdo",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Hair_ClassicUpdo.png",
+            "guid": "37ec146f3947f5745945dd1ca8d0cc02",
+            "width": 30,
+            "height": 19,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 9.5
+            }
+        },
+        {
+            "direction": 0,
+            "index": 1,
+            "view": "Front",
+            "viewEs": "Frente",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicShort",
+            "bone": "hair",
+            "spriteName": "Front_Hair_ClassicShort",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Front/Front_Hair_ClassicShort.png",
+            "guid": "b65c247156951bf46baeb9ec767a60ef",
+            "width": 30,
+            "height": 19,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 9.5
+            }
+        },
+        {
+            "direction": 1,
+            "index": 0,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Head",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "head",
+            "spriteName": "FrontLeft_Head",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Head.png",
+            "guid": "168063c8b3eaae0429fce93b878ca89a",
+            "width": 25,
+            "height": 29,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 12.5,
+                "y": 14.5
+            }
+        },
+        {
+            "direction": 1,
+            "index": 1,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "hair",
+            "spriteName": "FrontLeft_Hair",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Hair.png",
+            "guid": "5003c3b78eb3d06409ad667ad95fe714",
+            "width": 30,
+            "height": 19,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 9.5
+            }
+        },
+        {
+            "direction": 1,
+            "index": 2,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Torso",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "spine",
+            "spriteName": "FrontLeft_Torso",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Torso.png",
+            "guid": "249ecf3ca63b24945913c094732c635f",
+            "width": 30,
+            "height": 39,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 19.5
+            }
+        },
+        {
+            "direction": 1,
+            "index": 3,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Pelvis",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "pelvis",
+            "spriteName": "FrontLeft_Pelvis",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Pelvis.png",
+            "guid": "bc8373c7ec5f4fb43b22891d3c463cb3",
+            "width": 27,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 13.5,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 1,
+            "index": 4,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "UpperArm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_upper_l",
+            "spriteName": "FrontLeft_UpperArm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_UpperArm_L.png",
+            "guid": "5b582ac3ae360994bab6ec91ecdc2ee8",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 1,
+            "index": 5,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Forearm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_lower_l",
+            "spriteName": "FrontLeft_Forearm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Forearm_L.png",
+            "guid": "575342dde4b17174b8e5d9391d2e58af",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 1,
+            "index": 6,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "hand_l",
+            "spriteName": "FrontLeft_Hand_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Hand_L.png",
+            "guid": "5b798068309bb6a48b6830058a28ef75",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 1,
+            "index": 7,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "UpperArm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_upper_r",
+            "spriteName": "FrontLeft_UpperArm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_UpperArm_R.png",
+            "guid": "41cd041aa567b0c4a95254ea19f2bdc7",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 1,
+            "index": 8,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Forearm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_lower_r",
+            "spriteName": "FrontLeft_Forearm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Forearm_R.png",
+            "guid": "f59d16229640ca94eb2d86d67a8b9d83",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 1,
+            "index": 9,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "hand_r",
+            "spriteName": "FrontLeft_Hand_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Hand_R.png",
+            "guid": "73fd429216f59c24aa29686bb3125b13",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 1,
+            "index": 10,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Thigh_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_upper_l",
+            "spriteName": "FrontLeft_Thigh_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Thigh_L.png",
+            "guid": "79bdfa1a5ed3a574aafa85f6273caaef",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 1,
+            "index": 11,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Shin_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_lower_l",
+            "spriteName": "FrontLeft_Shin_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Shin_L.png",
+            "guid": "b728b2583220dfd4abcfac9a9691f2c8",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 1,
+            "index": 12,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Foot_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "foot_l",
+            "spriteName": "FrontLeft_Foot_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Foot_L.png",
+            "guid": "95c0d4063d08e9f4b9b533a128721a6f",
+            "width": 14,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 7.0,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 1,
+            "index": 13,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Thigh_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_upper_r",
+            "spriteName": "FrontLeft_Thigh_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Thigh_R.png",
+            "guid": "81216341b3480a946bbf0b131476b446",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 1,
+            "index": 14,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Shin_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_lower_r",
+            "spriteName": "FrontLeft_Shin_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Shin_R.png",
+            "guid": "a10be4245dab4ef43b58977b31a31b52",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 1,
+            "index": 15,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Foot_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "foot_r",
+            "spriteName": "FrontLeft_Foot_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Foot_R.png",
+            "guid": "9e68858f16b816344bf0920c914db45b",
+            "width": 14,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 7.0,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 1,
+            "index": 6,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Grip",
+            "bone": "hand_l",
+            "spriteName": "FrontLeft_Hand_L_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Hand_L_Grip.png",
+            "guid": "543cd3b2b41ad36469d36ec23762d2e5",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 1,
+            "index": 9,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Grip",
+            "bone": "hand_r",
+            "spriteName": "FrontLeft_Hand_R_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Hand_R_Grip.png",
+            "guid": "95f3445b8d0e39e46a6e5c5ed4f3eeb2",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 1,
+            "index": 1,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicUpdo",
+            "bone": "hair",
+            "spriteName": "FrontLeft_Hair_ClassicUpdo",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Hair_ClassicUpdo.png",
+            "guid": "34d8dab119f31a746a5154abe98d2f39",
+            "width": 30,
+            "height": 19,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 9.5
+            }
+        },
+        {
+            "direction": 1,
+            "index": 1,
+            "view": "FrontLeft",
+            "viewEs": "Frente izquierdo",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicShort",
+            "bone": "hair",
+            "spriteName": "FrontLeft_Hair_ClassicShort",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontLeft/FrontLeft_Hair_ClassicShort.png",
+            "guid": "e64c374f713e9f040b1cc58cc1dad84d",
+            "width": 30,
+            "height": 19,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 9.5
+            }
+        },
+        {
+            "direction": 2,
+            "index": 0,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Head",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "head",
+            "spriteName": "Left_Head",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Head.png",
+            "guid": "9d8176597475bbf4ea5c70086eefe51a",
+            "width": 22,
+            "height": 29,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 11.0,
+                "y": 14.5
+            }
+        },
+        {
+            "direction": 2,
+            "index": 1,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "hair",
+            "spriteName": "Left_Hair",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Hair.png",
+            "guid": "bb0e282cac6c79d40ba7627092810d82",
+            "width": 27,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 13.5,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 2,
+            "index": 2,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Torso",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "spine",
+            "spriteName": "Left_Torso",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Torso.png",
+            "guid": "199a8528f83cac34392a05ddd13c6ac9",
+            "width": 21,
+            "height": 39,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 10.5,
+                "y": 19.5
+            }
+        },
+        {
+            "direction": 2,
+            "index": 3,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Pelvis",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "pelvis",
+            "spriteName": "Left_Pelvis",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Pelvis.png",
+            "guid": "b09a60728827f80429fd4821bc69f0e8",
+            "width": 20,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 10.0,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 2,
+            "index": 4,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "UpperArm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_upper_l",
+            "spriteName": "Left_UpperArm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_UpperArm_L.png",
+            "guid": "7dd16cd6e8b29ee4a96a063153a569d8",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 2,
+            "index": 5,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Forearm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_lower_l",
+            "spriteName": "Left_Forearm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Forearm_L.png",
+            "guid": "eca758866af9e52418aea8dad25595d6",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 2,
+            "index": 6,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "hand_l",
+            "spriteName": "Left_Hand_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Hand_L.png",
+            "guid": "607c9b34032777f449ad16d5033d4f0b",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 2,
+            "index": 7,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "UpperArm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_upper_r",
+            "spriteName": "Left_UpperArm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_UpperArm_R.png",
+            "guid": "efb53a480217655468e4a2ae8ab190ef",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 2,
+            "index": 8,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Forearm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_lower_r",
+            "spriteName": "Left_Forearm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Forearm_R.png",
+            "guid": "fc265be8920dcb54198efba33b0a2e3d",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 2,
+            "index": 9,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "hand_r",
+            "spriteName": "Left_Hand_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Hand_R.png",
+            "guid": "3d72cffe0e859dc46a1be471070f494f",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 2,
+            "index": 10,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Thigh_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_upper_l",
+            "spriteName": "Left_Thigh_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Thigh_L.png",
+            "guid": "c8b634e38885cdb4fb9b233e30796001",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 2,
+            "index": 11,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Shin_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_lower_l",
+            "spriteName": "Left_Shin_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Shin_L.png",
+            "guid": "318202939065d454dac2eeec18463019",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 2,
+            "index": 12,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Foot_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "foot_l",
+            "spriteName": "Left_Foot_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Foot_L.png",
+            "guid": "9f3192ce166b61144a7f73911b989421",
+            "width": 17,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 8.5,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 2,
+            "index": 13,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Thigh_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_upper_r",
+            "spriteName": "Left_Thigh_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Thigh_R.png",
+            "guid": "7d0954e4dc5c52d4a8fed98cfde7ae42",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 2,
+            "index": 14,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Shin_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_lower_r",
+            "spriteName": "Left_Shin_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Shin_R.png",
+            "guid": "e4bac085beeb29e4189f09b0ef8c15be",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 2,
+            "index": 15,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Foot_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "foot_r",
+            "spriteName": "Left_Foot_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Foot_R.png",
+            "guid": "cbd477782f5a850488e9c7d373778f7c",
+            "width": 17,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 8.5,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 2,
+            "index": 6,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Grip",
+            "bone": "hand_l",
+            "spriteName": "Left_Hand_L_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Hand_L_Grip.png",
+            "guid": "5173650b8003e5e4db40af5621130b48",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 2,
+            "index": 9,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Grip",
+            "bone": "hand_r",
+            "spriteName": "Left_Hand_R_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Hand_R_Grip.png",
+            "guid": "3f9dd0c70f0336e4a98bb1b5cc9c7dfd",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 2,
+            "index": 1,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicUpdo",
+            "bone": "hair",
+            "spriteName": "Left_Hair_ClassicUpdo",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Hair_ClassicUpdo.png",
+            "guid": "d4172439c5d7aaf4f99a873faad19bf0",
+            "width": 27,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 13.5,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 2,
+            "index": 1,
+            "view": "Left",
+            "viewEs": "Izquierda",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicShort",
+            "bone": "hair",
+            "spriteName": "Left_Hair_ClassicShort",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Left/Left_Hair_ClassicShort.png",
+            "guid": "c83e61a07688fc944a51933728c7f351",
+            "width": 27,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 13.5,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 3,
+            "index": 0,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Head",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "head",
+            "spriteName": "BackLeft_Head",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Head.png",
+            "guid": "52a9bef4e3e14bc4c86d8713667af2ec",
+            "width": 25,
+            "height": 29,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 12.5,
+                "y": 14.5
+            }
+        },
+        {
+            "direction": 3,
+            "index": 1,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "hair",
+            "spriteName": "BackLeft_Hair",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Hair.png",
+            "guid": "e91eb020c167d0b4c9b3c882b57c2a42",
+            "width": 30,
+            "height": 28,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 14.0
+            }
+        },
+        {
+            "direction": 3,
+            "index": 2,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Torso",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "spine",
+            "spriteName": "BackLeft_Torso",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Torso.png",
+            "guid": "975fe600307813e4fbd0d03d07e85121",
+            "width": 30,
+            "height": 39,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 19.5
+            }
+        },
+        {
+            "direction": 3,
+            "index": 3,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Pelvis",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "pelvis",
+            "spriteName": "BackLeft_Pelvis",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Pelvis.png",
+            "guid": "78719858605b3874db3f0894e15835ed",
+            "width": 27,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 13.5,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 3,
+            "index": 4,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "UpperArm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_upper_l",
+            "spriteName": "BackLeft_UpperArm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_UpperArm_L.png",
+            "guid": "6312fa746562faf46b95b5a9df7bff2c",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 3,
+            "index": 5,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Forearm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_lower_l",
+            "spriteName": "BackLeft_Forearm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Forearm_L.png",
+            "guid": "a989613883bbc1b47b133a87f1b4ee8c",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 3,
+            "index": 6,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "hand_l",
+            "spriteName": "BackLeft_Hand_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Hand_L.png",
+            "guid": "1ca021554a08d0845b099390ca25cc80",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 3,
+            "index": 7,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "UpperArm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_upper_r",
+            "spriteName": "BackLeft_UpperArm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_UpperArm_R.png",
+            "guid": "17b4b4a6234dc0e44914dc6aaf3c2ac0",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 3,
+            "index": 8,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Forearm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_lower_r",
+            "spriteName": "BackLeft_Forearm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Forearm_R.png",
+            "guid": "fe191d9581c1bfb47a506cf1f63461b0",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 3,
+            "index": 9,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "hand_r",
+            "spriteName": "BackLeft_Hand_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Hand_R.png",
+            "guid": "7d2d8d3e56de4d7449c8e23d6ec4e78b",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 3,
+            "index": 10,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Thigh_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_upper_l",
+            "spriteName": "BackLeft_Thigh_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Thigh_L.png",
+            "guid": "3731757039c0d524dbc8b600be9b55f2",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 3,
+            "index": 11,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Shin_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_lower_l",
+            "spriteName": "BackLeft_Shin_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Shin_L.png",
+            "guid": "40b64c3694ccf4c41b5cb1f0c379fe20",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 3,
+            "index": 12,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Foot_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "foot_l",
+            "spriteName": "BackLeft_Foot_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Foot_L.png",
+            "guid": "b48ed0836317367469144fee8072ce26",
+            "width": 14,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 7.0,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 3,
+            "index": 13,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Thigh_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_upper_r",
+            "spriteName": "BackLeft_Thigh_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Thigh_R.png",
+            "guid": "ffed732a1deb8874ea036d8e235fabdf",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 3,
+            "index": 14,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Shin_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_lower_r",
+            "spriteName": "BackLeft_Shin_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Shin_R.png",
+            "guid": "10da272ec8373a7499c965b8af7591c7",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 3,
+            "index": 15,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Foot_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "foot_r",
+            "spriteName": "BackLeft_Foot_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Foot_R.png",
+            "guid": "6e6452a346acfc747997b6459504db40",
+            "width": 14,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 7.0,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 3,
+            "index": 6,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Grip",
+            "bone": "hand_l",
+            "spriteName": "BackLeft_Hand_L_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Hand_L_Grip.png",
+            "guid": "69ada354f8530474390f5b232a4a7dae",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 3,
+            "index": 9,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Grip",
+            "bone": "hand_r",
+            "spriteName": "BackLeft_Hand_R_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Hand_R_Grip.png",
+            "guid": "6423dbcf2d273a24db970b2f6201d4c0",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 3,
+            "index": 1,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicUpdo",
+            "bone": "hair",
+            "spriteName": "BackLeft_Hair_ClassicUpdo",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Hair_ClassicUpdo.png",
+            "guid": "f1b9063751a751a449805e577c08377b",
+            "width": 30,
+            "height": 28,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 14.0
+            }
+        },
+        {
+            "direction": 3,
+            "index": 1,
+            "view": "BackLeft",
+            "viewEs": "Espalda izquierda",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicShort",
+            "bone": "hair",
+            "spriteName": "BackLeft_Hair_ClassicShort",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackLeft/BackLeft_Hair_ClassicShort.png",
+            "guid": "7bc30580a0fe60f478d192713e057fd5",
+            "width": 30,
+            "height": 28,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 14.0
+            }
+        },
+        {
+            "direction": 4,
+            "index": 0,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Head",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "head",
+            "spriteName": "Back_Head",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Head.png",
+            "guid": "d72d1c6a79a8d1e4e908b2ae1cccdde5",
+            "width": 25,
+            "height": 29,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 12.5,
+                "y": 14.5
+            }
+        },
+        {
+            "direction": 4,
+            "index": 1,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "hair",
+            "spriteName": "Back_Hair",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Hair.png",
+            "guid": "cd206b30e30e21a4e86a10144fe1b9ec",
+            "width": 30,
+            "height": 28,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 14.0
+            }
+        },
+        {
+            "direction": 4,
+            "index": 2,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Torso",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "spine",
+            "spriteName": "Back_Torso",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Torso.png",
+            "guid": "0b8ea92a88a927146a07f19ee7a781cc",
+            "width": 30,
+            "height": 39,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 19.5
+            }
+        },
+        {
+            "direction": 4,
+            "index": 3,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Pelvis",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "pelvis",
+            "spriteName": "Back_Pelvis",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Pelvis.png",
+            "guid": "4eda9ae8e058a2048a3c4bccf16f6985",
+            "width": 27,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 13.5,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 4,
+            "index": 4,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "UpperArm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_upper_l",
+            "spriteName": "Back_UpperArm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_UpperArm_L.png",
+            "guid": "e9658e401b29f264b8676d78af8bfcef",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 4,
+            "index": 5,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Forearm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_lower_l",
+            "spriteName": "Back_Forearm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Forearm_L.png",
+            "guid": "7999162ed04d4454492cb47a1fa62760",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 4,
+            "index": 6,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "hand_l",
+            "spriteName": "Back_Hand_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Hand_L.png",
+            "guid": "93d5a0f3ecc28c346a2c0107e53254b7",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 4,
+            "index": 7,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "UpperArm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_upper_r",
+            "spriteName": "Back_UpperArm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_UpperArm_R.png",
+            "guid": "e09b318d6d1da3945b9d436bc17f326e",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 4,
+            "index": 8,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Forearm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_lower_r",
+            "spriteName": "Back_Forearm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Forearm_R.png",
+            "guid": "ce1c90c89691a744b9dad6e40f488e0f",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 4,
+            "index": 9,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "hand_r",
+            "spriteName": "Back_Hand_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Hand_R.png",
+            "guid": "cd02970b604df1e488d38c5a3e1c733c",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 4,
+            "index": 10,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Thigh_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_upper_l",
+            "spriteName": "Back_Thigh_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Thigh_L.png",
+            "guid": "0893e14369ad0c248ab008cd47ba20b5",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 4,
+            "index": 11,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Shin_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_lower_l",
+            "spriteName": "Back_Shin_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Shin_L.png",
+            "guid": "47c070ee208cc7746bbd83b370530644",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 4,
+            "index": 12,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Foot_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "foot_l",
+            "spriteName": "Back_Foot_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Foot_L.png",
+            "guid": "0b8f0a55302b98947b6ead8fb8f62256",
+            "width": 14,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 7.0,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 4,
+            "index": 13,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Thigh_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_upper_r",
+            "spriteName": "Back_Thigh_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Thigh_R.png",
+            "guid": "25d7e915f62e6504287807738550a6d1",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 4,
+            "index": 14,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Shin_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_lower_r",
+            "spriteName": "Back_Shin_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Shin_R.png",
+            "guid": "10c34eae6eb7bf347b8fb580eb77a98a",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 4,
+            "index": 15,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Foot_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "foot_r",
+            "spriteName": "Back_Foot_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Foot_R.png",
+            "guid": "4439388d697690d46a3c1a8fedfce2a3",
+            "width": 14,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 7.0,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 4,
+            "index": 6,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Grip",
+            "bone": "hand_l",
+            "spriteName": "Back_Hand_L_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Hand_L_Grip.png",
+            "guid": "e61538bcaa4699645a10b7bfbf5f0e0a",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 4,
+            "index": 9,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Grip",
+            "bone": "hand_r",
+            "spriteName": "Back_Hand_R_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Hand_R_Grip.png",
+            "guid": "5718c35f3fb828944a828a201af6b8e3",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 4,
+            "index": 1,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicUpdo",
+            "bone": "hair",
+            "spriteName": "Back_Hair_ClassicUpdo",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Hair_ClassicUpdo.png",
+            "guid": "8a95adf0f1507a548b43b48b25631add",
+            "width": 30,
+            "height": 28,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 14.0
+            }
+        },
+        {
+            "direction": 4,
+            "index": 1,
+            "view": "Back",
+            "viewEs": "Espalda",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicShort",
+            "bone": "hair",
+            "spriteName": "Back_Hair_ClassicShort",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Back/Back_Hair_ClassicShort.png",
+            "guid": "73944e6215dffab469b3fab32b5f4f65",
+            "width": 30,
+            "height": 28,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 14.0
+            }
+        },
+        {
+            "direction": 5,
+            "index": 0,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Head",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "head",
+            "spriteName": "BackRight_Head",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Head.png",
+            "guid": "3e75616bb913cb849b254ac5c9714452",
+            "width": 25,
+            "height": 29,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 12.5,
+                "y": 14.5
+            }
+        },
+        {
+            "direction": 5,
+            "index": 1,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "hair",
+            "spriteName": "BackRight_Hair",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Hair.png",
+            "guid": "034e1fda3e4acc34396e5734357a8110",
+            "width": 30,
+            "height": 28,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 14.0
+            }
+        },
+        {
+            "direction": 5,
+            "index": 2,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Torso",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "spine",
+            "spriteName": "BackRight_Torso",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Torso.png",
+            "guid": "0d9e3a6cc53dca8479ee10d88f04a256",
+            "width": 30,
+            "height": 39,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 19.5
+            }
+        },
+        {
+            "direction": 5,
+            "index": 3,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Pelvis",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "pelvis",
+            "spriteName": "BackRight_Pelvis",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Pelvis.png",
+            "guid": "dbfbd0caaa1418f4a9f8bc8eda8c2a88",
+            "width": 27,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 13.5,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 5,
+            "index": 4,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "UpperArm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_upper_l",
+            "spriteName": "BackRight_UpperArm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_UpperArm_L.png",
+            "guid": "4afef0cd6678af34985e407bd0721a66",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 5,
+            "index": 5,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Forearm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_lower_l",
+            "spriteName": "BackRight_Forearm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Forearm_L.png",
+            "guid": "cb7aff337b64baf43b1096be34bcba1c",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 5,
+            "index": 6,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "hand_l",
+            "spriteName": "BackRight_Hand_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Hand_L.png",
+            "guid": "4c895801035a13547a153e0f3513f40e",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 5,
+            "index": 7,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "UpperArm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_upper_r",
+            "spriteName": "BackRight_UpperArm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_UpperArm_R.png",
+            "guid": "912f757af23da6842982d09bc8bafe9a",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 5,
+            "index": 8,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Forearm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_lower_r",
+            "spriteName": "BackRight_Forearm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Forearm_R.png",
+            "guid": "db13d58fbd5a0f84f9b7261da595d62b",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 5,
+            "index": 9,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "hand_r",
+            "spriteName": "BackRight_Hand_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Hand_R.png",
+            "guid": "5ee9646a1e4f8564598448a37256599e",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 5,
+            "index": 10,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Thigh_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_upper_l",
+            "spriteName": "BackRight_Thigh_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Thigh_L.png",
+            "guid": "ccddc474ccd57f44ea134e1e9f667c29",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 5,
+            "index": 11,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Shin_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_lower_l",
+            "spriteName": "BackRight_Shin_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Shin_L.png",
+            "guid": "3a0111bb8f2fdc04d96c935d8a22d497",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 5,
+            "index": 12,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Foot_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "foot_l",
+            "spriteName": "BackRight_Foot_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Foot_L.png",
+            "guid": "0f585781784d27847803d7d795020970",
+            "width": 14,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 7.0,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 5,
+            "index": 13,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Thigh_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_upper_r",
+            "spriteName": "BackRight_Thigh_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Thigh_R.png",
+            "guid": "bf372920b2b5d764298fd6e3e0d461e3",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 5,
+            "index": 14,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Shin_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_lower_r",
+            "spriteName": "BackRight_Shin_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Shin_R.png",
+            "guid": "47aef6cd5bc4adf4d94c83d1169575eb",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 5,
+            "index": 15,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Foot_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "foot_r",
+            "spriteName": "BackRight_Foot_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Foot_R.png",
+            "guid": "4d869db9992ad1a4fbbe86f39de30f19",
+            "width": 14,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 7.0,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 5,
+            "index": 6,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Grip",
+            "bone": "hand_l",
+            "spriteName": "BackRight_Hand_L_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Hand_L_Grip.png",
+            "guid": "b717529aacabc2d4e8c94356cc5a0221",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 5,
+            "index": 9,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Grip",
+            "bone": "hand_r",
+            "spriteName": "BackRight_Hand_R_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Hand_R_Grip.png",
+            "guid": "e37dc5b91f5312e43af07a08299e3e57",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 5,
+            "index": 1,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicUpdo",
+            "bone": "hair",
+            "spriteName": "BackRight_Hair_ClassicUpdo",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Hair_ClassicUpdo.png",
+            "guid": "f9e317b1be872784ab288bb9f69a55e4",
+            "width": 30,
+            "height": 28,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 14.0
+            }
+        },
+        {
+            "direction": 5,
+            "index": 1,
+            "view": "BackRight",
+            "viewEs": "Espalda derecha",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicShort",
+            "bone": "hair",
+            "spriteName": "BackRight_Hair_ClassicShort",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/BackRight/BackRight_Hair_ClassicShort.png",
+            "guid": "27a29816cf31caf419b5beee8b148c4f",
+            "width": 30,
+            "height": 28,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 14.0
+            }
+        },
+        {
+            "direction": 6,
+            "index": 0,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Head",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "head",
+            "spriteName": "Right_Head",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Head.png",
+            "guid": "89bef186130d49f46a8b0f2a249e7049",
+            "width": 22,
+            "height": 29,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 11.0,
+                "y": 14.5
+            }
+        },
+        {
+            "direction": 6,
+            "index": 1,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "hair",
+            "spriteName": "Right_Hair",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Hair.png",
+            "guid": "06b1f6f93f7d6904db5d7cc0fa2d7700",
+            "width": 27,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 13.5,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 6,
+            "index": 2,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Torso",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "spine",
+            "spriteName": "Right_Torso",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Torso.png",
+            "guid": "26cd621e3349f2f4faa357ac3565a8c6",
+            "width": 21,
+            "height": 39,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 10.5,
+                "y": 19.5
+            }
+        },
+        {
+            "direction": 6,
+            "index": 3,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Pelvis",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "pelvis",
+            "spriteName": "Right_Pelvis",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Pelvis.png",
+            "guid": "5df52f7a0327a274ea2b89bb2e411825",
+            "width": 20,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 10.0,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 6,
+            "index": 4,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "UpperArm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_upper_l",
+            "spriteName": "Right_UpperArm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_UpperArm_L.png",
+            "guid": "40e7b5cb2729fd345869284ed5686bb3",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 6,
+            "index": 5,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Forearm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_lower_l",
+            "spriteName": "Right_Forearm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Forearm_L.png",
+            "guid": "f5949cf61c1eadb45b7d26b2fe11fe78",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 6,
+            "index": 6,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "hand_l",
+            "spriteName": "Right_Hand_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Hand_L.png",
+            "guid": "435dc93e91b429142b21348782cc59c7",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 6,
+            "index": 7,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "UpperArm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_upper_r",
+            "spriteName": "Right_UpperArm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_UpperArm_R.png",
+            "guid": "f2748a7da7bfbcb4e91aa4cfbe467a0a",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 6,
+            "index": 8,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Forearm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_lower_r",
+            "spriteName": "Right_Forearm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Forearm_R.png",
+            "guid": "6aacff6771633434dad880c3192a15c1",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 6,
+            "index": 9,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "hand_r",
+            "spriteName": "Right_Hand_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Hand_R.png",
+            "guid": "54be02ff732a81c4aa4e8dff42958b14",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 6,
+            "index": 10,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Thigh_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_upper_l",
+            "spriteName": "Right_Thigh_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Thigh_L.png",
+            "guid": "c9dcd9a21bf4f8b4b879124aebdac8d4",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 6,
+            "index": 11,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Shin_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_lower_l",
+            "spriteName": "Right_Shin_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Shin_L.png",
+            "guid": "907605fd713d0984ca3aab6dce02647b",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 6,
+            "index": 12,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Foot_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "foot_l",
+            "spriteName": "Right_Foot_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Foot_L.png",
+            "guid": "de6e795589f4e77429b7bf38ce000c23",
+            "width": 17,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 8.5,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 6,
+            "index": 13,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Thigh_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_upper_r",
+            "spriteName": "Right_Thigh_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Thigh_R.png",
+            "guid": "5688d075a7dbc8840a195a37b468eb9c",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 6,
+            "index": 14,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Shin_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_lower_r",
+            "spriteName": "Right_Shin_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Shin_R.png",
+            "guid": "67f161cfe5a8bfe4a9fd3e67f02a5de6",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 6,
+            "index": 15,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Foot_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "foot_r",
+            "spriteName": "Right_Foot_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Foot_R.png",
+            "guid": "82ac7908b74645e4d958b1b7c6396b30",
+            "width": 17,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 8.5,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 6,
+            "index": 6,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Grip",
+            "bone": "hand_l",
+            "spriteName": "Right_Hand_L_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Hand_L_Grip.png",
+            "guid": "862d176d5f7809343939b81637c7d94e",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 6,
+            "index": 9,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Grip",
+            "bone": "hand_r",
+            "spriteName": "Right_Hand_R_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Hand_R_Grip.png",
+            "guid": "4fe0ee47c55abaf42a80e06442548ba1",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 6,
+            "index": 1,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicUpdo",
+            "bone": "hair",
+            "spriteName": "Right_Hair_ClassicUpdo",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Hair_ClassicUpdo.png",
+            "guid": "9f678ecfb6d70974193b8f7ee5f417dd",
+            "width": 27,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 13.5,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 6,
+            "index": 1,
+            "view": "Right",
+            "viewEs": "Derecha",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicShort",
+            "bone": "hair",
+            "spriteName": "Right_Hair_ClassicShort",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/Right/Right_Hair_ClassicShort.png",
+            "guid": "55c2e9e64f4f6da4bb5335a6fd9e9542",
+            "width": 27,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 13.5,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 7,
+            "index": 0,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Head",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "head",
+            "spriteName": "FrontRight_Head",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Head.png",
+            "guid": "316b686fd6df70940a2504dad575971f",
+            "width": 25,
+            "height": 29,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 12.5,
+                "y": 14.5
+            }
+        },
+        {
+            "direction": 7,
+            "index": 1,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "hair",
+            "spriteName": "FrontRight_Hair",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Hair.png",
+            "guid": "975ca06756db702499d3e514e3668506",
+            "width": 30,
+            "height": 19,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 9.5
+            }
+        },
+        {
+            "direction": 7,
+            "index": 2,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Torso",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "spine",
+            "spriteName": "FrontRight_Torso",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Torso.png",
+            "guid": "ab89f2b9ed177e240b667ae69dc4fc4d",
+            "width": 30,
+            "height": 39,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 19.5
+            }
+        },
+        {
+            "direction": 7,
+            "index": 3,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Pelvis",
+            "side": "centre",
+            "variant": "Default",
+            "bone": "pelvis",
+            "spriteName": "FrontRight_Pelvis",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Pelvis.png",
+            "guid": "5f697ebfba0d2af4795f5fb1fcd2c980",
+            "width": 27,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 13.5,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 7,
+            "index": 4,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "UpperArm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_upper_l",
+            "spriteName": "FrontRight_UpperArm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_UpperArm_L.png",
+            "guid": "3bfbbc697e6e8fb418e3dd412f196fe5",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 7,
+            "index": 5,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Forearm_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "arm_lower_l",
+            "spriteName": "FrontRight_Forearm_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Forearm_L.png",
+            "guid": "d311488cacae70e4f8381ecfb525f4aa",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 7,
+            "index": 6,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "hand_l",
+            "spriteName": "FrontRight_Hand_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Hand_L.png",
+            "guid": "a389ad5c1c569b148a02ba26d53803ed",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 7,
+            "index": 7,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "UpperArm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_upper_r",
+            "spriteName": "FrontRight_UpperArm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_UpperArm_R.png",
+            "guid": "3a435817be3def24390dd40abfd840a8",
+            "width": 11,
+            "height": 23,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.5,
+                "y": 11.5
+            }
+        },
+        {
+            "direction": 7,
+            "index": 8,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Forearm_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "arm_lower_r",
+            "spriteName": "FrontRight_Forearm_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Forearm_R.png",
+            "guid": "4662e232dc26c5545ab81e6ba8aebba3",
+            "width": 8,
+            "height": 22,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 11.0
+            }
+        },
+        {
+            "direction": 7,
+            "index": 9,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "hand_r",
+            "spriteName": "FrontRight_Hand_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Hand_R.png",
+            "guid": "eece24dbe78822e4e91e7c794b36b43b",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 7,
+            "index": 10,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Thigh_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_upper_l",
+            "spriteName": "FrontRight_Thigh_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Thigh_L.png",
+            "guid": "8a38b50d21a9a284a9c77607543dfe20",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 7,
+            "index": 11,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Shin_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "leg_lower_l",
+            "spriteName": "FrontRight_Shin_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Shin_L.png",
+            "guid": "b6883c8759b12d34592bf3ed6563b373",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 7,
+            "index": 12,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Foot_L",
+            "side": "character-left",
+            "variant": "Default",
+            "bone": "foot_l",
+            "spriteName": "FrontRight_Foot_L",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Foot_L.png",
+            "guid": "e6500bfb8b23e8942a98acace9897251",
+            "width": 14,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 7.0,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 7,
+            "index": 13,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Thigh_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_upper_r",
+            "spriteName": "FrontRight_Thigh_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Thigh_R.png",
+            "guid": "9521e6a7b1373654b85a2bb034c854e3",
+            "width": 12,
+            "height": 25,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 6.0,
+                "y": 12.5
+            }
+        },
+        {
+            "direction": 7,
+            "index": 14,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Shin_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "leg_lower_r",
+            "spriteName": "FrontRight_Shin_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Shin_R.png",
+            "guid": "b67c3d56090d883499e865aac3499369",
+            "width": 10,
+            "height": 24,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 5.0,
+                "y": 12.0
+            }
+        },
+        {
+            "direction": 7,
+            "index": 15,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Foot_R",
+            "side": "character-right",
+            "variant": "Default",
+            "bone": "foot_r",
+            "spriteName": "FrontRight_Foot_R",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Foot_R.png",
+            "guid": "f21c7bd3f6febeb4986de5878671d34c",
+            "width": 14,
+            "height": 16,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 7.0,
+                "y": 8.0
+            }
+        },
+        {
+            "direction": 7,
+            "index": 6,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Hand_L",
+            "side": "character-left",
+            "variant": "Grip",
+            "bone": "hand_l",
+            "spriteName": "FrontRight_Hand_L_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Hand_L_Grip.png",
+            "guid": "df2284237ec2cae41bed8406239badc7",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 7,
+            "index": 9,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Hand_R",
+            "side": "character-right",
+            "variant": "Grip",
+            "bone": "hand_r",
+            "spriteName": "FrontRight_Hand_R_Grip",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Hand_R_Grip.png",
+            "guid": "b86a1bce16bd2c540afd818d014a5023",
+            "width": 8,
+            "height": 11,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 4.0,
+                "y": 5.5
+            }
+        },
+        {
+            "direction": 7,
+            "index": 1,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicUpdo",
+            "bone": "hair",
+            "spriteName": "FrontRight_Hair_ClassicUpdo",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Hair_ClassicUpdo.png",
+            "guid": "1d00328b57e7ef943b1b9d18f575ca95",
+            "width": 30,
+            "height": 19,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 9.5
+            }
+        },
+        {
+            "direction": 7,
+            "index": 1,
+            "view": "FrontRight",
+            "viewEs": "Frente derecho",
+            "part": "Hair",
+            "side": "centre",
+            "variant": "ClassicShort",
+            "bone": "hair",
+            "spriteName": "FrontRight_Hair_ClassicShort",
+            "path": "Assets/Game/Art/ProtagonistPuppet_v001/FrontRight/FrontRight_Hair_ClassicShort.png",
+            "guid": "16fdb5d3e5939fe4086949e57d82bbcd",
+            "width": 30,
+            "height": 19,
+            "ppu": 64.0,
+            "pivot": {
+                "x": 15.0,
+                "y": 9.5
+            }
+        }
+    ]
+}

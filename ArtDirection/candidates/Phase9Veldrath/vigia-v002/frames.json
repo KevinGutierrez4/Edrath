@@ -1,0 +1,1054 @@
+{
+  "status": "candidate",
+  "source": "Locally authored parametric pixel geometry, no external services or prior character editing",
+  "reference": "GDDv3 §8.1 Vigía de Corteza; root-wall guardian",
+  "poses": [
+    "idleA",
+    "idleB",
+    "walkA",
+    "walkB",
+    "windup",
+    "strike",
+    "hurt",
+    "death"
+  ],
+  "directions": [
+    "Front",
+    "FrontLeft",
+    "Left",
+    "BackLeft",
+    "Back",
+    "BackRight",
+    "Right",
+    "FrontRight"
+  ],
+  "width": 128,
+  "height": 144,
+  "pixelsPerUnit": 33,
+  "entries": [
+    {
+      "pose": 0,
+      "direction": 0,
+      "pixels": 4794,
+      "bounds": [
+        31,
+        22,
+        97,
+        133
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 0,
+      "direction": 1,
+      "pixels": 4014,
+      "bounds": [
+        37,
+        21,
+        91,
+        134
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 0,
+      "direction": 2,
+      "pixels": 2116,
+      "bounds": [
+        50,
+        21,
+        77,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 0,
+      "direction": 3,
+      "pixels": 3905,
+      "bounds": [
+        37,
+        22,
+        91,
+        134
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 0,
+      "direction": 4,
+      "pixels": 4709,
+      "bounds": [
+        31,
+        23,
+        97,
+        132
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 0,
+      "direction": 5,
+      "pixels": 3990,
+      "bounds": [
+        37,
+        22,
+        91,
+        133
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 0,
+      "direction": 6,
+      "pixels": 2118,
+      "bounds": [
+        51,
+        21,
+        78,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 0,
+      "direction": 7,
+      "pixels": 3940,
+      "bounds": [
+        37,
+        21,
+        91,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 1,
+      "direction": 0,
+      "pixels": 4809,
+      "bounds": [
+        31,
+        22,
+        97,
+        133
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 1,
+      "direction": 1,
+      "pixels": 4028,
+      "bounds": [
+        37,
+        21,
+        91,
+        134
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 1,
+      "direction": 2,
+      "pixels": 2123,
+      "bounds": [
+        50,
+        21,
+        77,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 1,
+      "direction": 3,
+      "pixels": 3914,
+      "bounds": [
+        37,
+        22,
+        91,
+        134
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 1,
+      "direction": 4,
+      "pixels": 4710,
+      "bounds": [
+        31,
+        23,
+        97,
+        132
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 1,
+      "direction": 5,
+      "pixels": 3999,
+      "bounds": [
+        37,
+        22,
+        91,
+        133
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 1,
+      "direction": 6,
+      "pixels": 2120,
+      "bounds": [
+        51,
+        21,
+        78,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 1,
+      "direction": 7,
+      "pixels": 3954,
+      "bounds": [
+        37,
+        21,
+        91,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 2,
+      "direction": 0,
+      "pixels": 4796,
+      "bounds": [
+        31,
+        22,
+        97,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 2,
+      "direction": 1,
+      "pixels": 4137,
+      "bounds": [
+        32,
+        21,
+        95,
+        133
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 2,
+      "direction": 2,
+      "pixels": 2510,
+      "bounds": [
+        43,
+        21,
+        80,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 2,
+      "direction": 3,
+      "pixels": 3776,
+      "bounds": [
+        39,
+        22,
+        91,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 2,
+      "direction": 4,
+      "pixels": 4705,
+      "bounds": [
+        31,
+        23,
+        97,
+        133
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 2,
+      "direction": 5,
+      "pixels": 4119,
+      "bounds": [
+        33,
+        22,
+        96,
+        132
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 2,
+      "direction": 6,
+      "pixels": 2512,
+      "bounds": [
+        48,
+        21,
+        85,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 2,
+      "direction": 7,
+      "pixels": 3812,
+      "bounds": [
+        37,
+        21,
+        89,
+        136
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 3,
+      "direction": 0,
+      "pixels": 4787,
+      "bounds": [
+        31,
+        22,
+        97,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 3,
+      "direction": 1,
+      "pixels": 3857,
+      "bounds": [
+        39,
+        21,
+        91,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 3,
+      "direction": 2,
+      "pixels": 2500,
+      "bounds": [
+        43,
+        21,
+        79,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 3,
+      "direction": 3,
+      "pixels": 4041,
+      "bounds": [
+        32,
+        22,
+        94,
+        133
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 3,
+      "direction": 4,
+      "pixels": 4692,
+      "bounds": [
+        31,
+        23,
+        97,
+        133
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 3,
+      "direction": 5,
+      "pixels": 3818,
+      "bounds": [
+        37,
+        22,
+        89,
+        134
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 3,
+      "direction": 6,
+      "pixels": 2504,
+      "bounds": [
+        49,
+        21,
+        85,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 3,
+      "direction": 7,
+      "pixels": 4056,
+      "bounds": [
+        34,
+        21,
+        96,
+        134
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 4,
+      "direction": 0,
+      "pixels": 4428,
+      "bounds": [
+        28,
+        22,
+        100,
+        133
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 4,
+      "direction": 1,
+      "pixels": 3822,
+      "bounds": [
+        42,
+        21,
+        100,
+        134
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 4,
+      "direction": 2,
+      "pixels": 2337,
+      "bounds": [
+        50,
+        21,
+        83,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 4,
+      "direction": 3,
+      "pixels": 3668,
+      "bounds": [
+        42,
+        22,
+        100,
+        134
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 4,
+      "direction": 4,
+      "pixels": 4315,
+      "bounds": [
+        28,
+        23,
+        100,
+        132
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 4,
+      "direction": 5,
+      "pixels": 3751,
+      "bounds": [
+        28,
+        22,
+        86,
+        133
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 4,
+      "direction": 6,
+      "pixels": 2338,
+      "bounds": [
+        45,
+        21,
+        78,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 4,
+      "direction": 7,
+      "pixels": 3756,
+      "bounds": [
+        28,
+        21,
+        86,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 5,
+      "direction": 0,
+      "pixels": 3864,
+      "bounds": [
+        36,
+        23,
+        92,
+        133
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 5,
+      "direction": 1,
+      "pixels": 3914,
+      "bounds": [
+        18,
+        22,
+        85,
+        134
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 5,
+      "direction": 2,
+      "pixels": 2650,
+      "bounds": [
+        15,
+        21,
+        71,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 5,
+      "direction": 3,
+      "pixels": 3726,
+      "bounds": [
+        18,
+        21,
+        84,
+        134
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 5,
+      "direction": 4,
+      "pixels": 3812,
+      "bounds": [
+        36,
+        21,
+        92,
+        132
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 5,
+      "direction": 5,
+      "pixels": 3828,
+      "bounds": [
+        43,
+        21,
+        110,
+        133
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 5,
+      "direction": 6,
+      "pixels": 2668,
+      "bounds": [
+        57,
+        21,
+        113,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 5,
+      "direction": 7,
+      "pixels": 3837,
+      "bounds": [
+        44,
+        22,
+        110,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 6,
+      "direction": 0,
+      "pixels": 4822,
+      "bounds": [
+        31,
+        21,
+        97,
+        133
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 6,
+      "direction": 1,
+      "pixels": 4035,
+      "bounds": [
+        42,
+        21,
+        97,
+        134
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 6,
+      "direction": 2,
+      "pixels": 2274,
+      "bounds": [
+        53,
+        21,
+        84,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 6,
+      "direction": 3,
+      "pixels": 3848,
+      "bounds": [
+        43,
+        22,
+        97,
+        134
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 6,
+      "direction": 4,
+      "pixels": 4685,
+      "bounds": [
+        31,
+        23,
+        97,
+        132
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 6,
+      "direction": 5,
+      "pixels": 3918,
+      "bounds": [
+        31,
+        22,
+        86,
+        133
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 6,
+      "direction": 6,
+      "pixels": 2274,
+      "bounds": [
+        44,
+        21,
+        75,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 6,
+      "direction": 7,
+      "pixels": 3953,
+      "bounds": [
+        31,
+        21,
+        85,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 7,
+      "direction": 0,
+      "pixels": 4143,
+      "bounds": [
+        31,
+        42,
+        97,
+        138
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 7,
+      "direction": 1,
+      "pixels": 3557,
+      "bounds": [
+        22,
+        41,
+        81,
+        139
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 7,
+      "direction": 2,
+      "pixels": 2306,
+      "bounds": [
+        29,
+        39,
+        71,
+        138
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 7,
+      "direction": 3,
+      "pixels": 3546,
+      "bounds": [
+        22,
+        38,
+        81,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 7,
+      "direction": 4,
+      "pixels": 4181,
+      "bounds": [
+        31,
+        38,
+        97,
+        132
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 7,
+      "direction": 5,
+      "pixels": 3607,
+      "bounds": [
+        47,
+        38,
+        106,
+        135
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 7,
+      "direction": 6,
+      "pixels": 2289,
+      "bounds": [
+        57,
+        39,
+        99,
+        138
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    },
+    {
+      "pose": 7,
+      "direction": 7,
+      "pixels": 3505,
+      "bounds": [
+        47,
+        41,
+        106,
+        139
+      ],
+      "pivot": [
+        64,
+        12
+      ],
+      "pixelsPerUnit": 33
+    }
+  ]
+}

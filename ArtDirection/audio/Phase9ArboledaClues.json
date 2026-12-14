@@ -1,0 +1,12 @@
+{
+  "status":"provisional; D1-C method approved, final performance not approved",
+  "language":"es-ES",
+  "clues":[
+    {"id":"crossing-0-left","crossing":0,"route":0,"trueHint":false,"text":"Ven por la izquierda. Olvida las marcas de las raíces.","visualAudioAlternative":"La frase llega con ecos dobles; el tronco tiene una sola marca."},
+    {"id":"crossing-0-right","crossing":0,"route":1,"trueHint":true,"text":"Sigue las tres marcas. El sendero continúa por la derecha.","visualAudioAlternative":"La voz es nítida y coincide con las tres marcas del tronco."},
+    {"id":"crossing-1-left","crossing":1,"route":0,"trueHint":true,"text":"Las raíces marcadas siguen por la izquierda.","visualAudioAlternative":"La voz es nítida y coincide con las tres marcas del tronco."},
+    {"id":"crossing-1-right","crossing":1,"route":1,"trueHint":false,"text":"Por aquí, a la derecha. No hay que seguir las marcas.","visualAudioAlternative":"La frase llega con ecos dobles; el tronco tiene una sola marca."},
+    {"id":"crossing-2-left","crossing":2,"route":0,"trueHint":false,"text":"La salida está a la izquierda. No mires las raíces.","visualAudioAlternative":"La frase llega con ecos dobles; el tronco tiene una sola marca."},
+    {"id":"crossing-2-right","crossing":2,"route":1,"trueHint":true,"text":"Busca las tres marcas. A la derecha se abre el claro.","visualAudioAlternative":"La voz es nítida y coincide con las tres marcas del tronco."}
+  ]
+}

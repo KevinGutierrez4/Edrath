@@ -1,0 +1,1 @@
+{"name":"Edrath.CartoonFXGallery.Editor","rootNamespace":"Edrath.CartoonFXGallery.Editor","references":["Edrath.CartoonFXGallery","UnityEngine.UI","Unity.InputSystem","UnityEditor.TestRunner","UnityEngine.TestRunner"],"includePlatforms":["Editor"],"autoReferenced":true}

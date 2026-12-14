@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f90c594e23bfedc43bf747cf05785db4, type: 3}
+  m_Name: F9GroveWhispers
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Veldrath.GroveWhisperLibrary
+  Provenance: "D1-C \xB7 installed local Microsoft Helena Desktop es-ES \xB7 provisional;
+    visual equivalent on each clue"
+  Hints:
+  - Id: crossing-0-left
+    Text: "Ven por la izquierda. Olvida las marcas de las ra\xEDces."
+    VisualAlternative: La frase llega con ecos dobles; el tronco tiene una sola marca.
+    Crossing: 0
+    Route: 0
+    TrueHint: 0
+    Clip: {fileID: 8300000, guid: a06a597d035213b45a5bab7182d5bc34, type: 3}
+  - Id: crossing-0-right
+    Text: "Sigue las tres marcas. El sendero contin\xFAa por la derecha."
+    VisualAlternative: "La voz es n\xEDtida y coincide con las tres marcas del tronco."
+    Crossing: 0
+    Route: 1
+    TrueHint: 1
+    Clip: {fileID: 8300000, guid: 204ae97c7b49a34489e9fd04099e1fa5, type: 3}
+  - Id: crossing-1-left
+    Text: "Las ra\xEDces marcadas siguen por la izquierda."
+    VisualAlternative: "La voz es n\xEDtida y coincide con las tres marcas del tronco."
+    Crossing: 1
+    Route: 0
+    TrueHint: 1
+    Clip: {fileID: 8300000, guid: 94f15ea06f321cb4193e9a31687d55c8, type: 3}
+  - Id: crossing-1-right
+    Text: "Por aqu\xED, a la derecha. No hay que seguir las marcas."
+    VisualAlternative: La frase llega con ecos dobles; el tronco tiene una sola marca.
+    Crossing: 1
+    Route: 1
+    TrueHint: 0
+    Clip: {fileID: 8300000, guid: 6fbcd35f9da901342ab368555c92d9fa, type: 3}
+  - Id: crossing-2-left
+    Text: "La salida est\xE1 a la izquierda. No mires las ra\xEDces."
+    VisualAlternative: La frase llega con ecos dobles; el tronco tiene una sola marca.
+    Crossing: 2
+    Route: 0
+    TrueHint: 0
+    Clip: {fileID: 8300000, guid: 7d5b72ca8fd25264986e484102fe2725, type: 3}
+  - Id: crossing-2-right
+    Text: Busca las tres marcas. A la derecha se abre el claro.
+    VisualAlternative: "La voz es n\xEDtida y coincide con las tres marcas del tronco."
+    Crossing: 2
+    Route: 1
+    TrueHint: 1
+    Clip: {fileID: 8300000, guid: b2bcd334f2eeebc4e843db8439cc0142, type: 3}

@@ -1,0 +1,13 @@
+        [UnityTest,Timeout(600000)]public IEnumerator FourWeaponsDamageEveryRegionalFamilyWithoutDuplicateHits()
+        {
+            frontier.enabled=false;foreach(var e in frontier.RegionalEnemies){e.Attack.Cancel();e.Brain.enabled=false;e.Mover.Stop();e.gameObject.SetActive(false);}
+            var bag=world.Host.Actor.Session;Assert.True(bag.Claim("fixture:finish:level11",InventorySaveState.RequiredExperience(11),Array.Empty<ItemStack>()));for(int i=0;i<10;i++)Assert.True(bag.Allocate(i%4));
+            var combat=world.Host.Arena.PlayerCombat;var player=world.Host.Arena.Player;
+            foreach(Edrath.Weapons.WeaponKind weapon in Enum.GetValues(typeof(Edrath.Weapons.WeaponKind)))for(int kind=0;kind<6;kind++){
+                var profile=NivoriaFamilies.Profile(kind);var home=NivoriaFrontier.Origin+new Vector3(0,.05f,57);var enemy=NivoriaRegionalActors.Spawn(profile,frontier.transform.parent,home,world.Host.Arena,(ulong)(333000+kind));yield return null;
+                enemy.Brain.enabled=false;enemy.Attack.Cancel();enemy.Mover.Stop();player.Teleport(home+Vector3.back*1.3f,Quaternion.identity);player.Step(Vector2.zero,.02f);Physics.SyncTransforms();world.Host.Arena.PlayerVitals.RestoreAtRest();combat.UnlockForTraining(weapon);Assert.True(combat.TryEquip(weapon));
+                float hp=enemy.Vitals.Health.Value;Assert.True(combat.TryUse(Edrath.Weapons.WeaponMove.Basic,(enemy.Muzzle-combat.Muzzle).normalized,Time.time),combat.LastMessage);yield return Wait(()=>!combat.ActiveAttack,"Real weapon recovery");yield return Wait(()=>enemy.Vitals.DamageEvents>0,weapon+" hits "+kind);
+                Assert.Less(enemy.Vitals.Health.Value,hp);Assert.AreEqual(1,enemy.Vitals.DamageEvents,"One attack, one receiver event");File.AppendAllText(folder+"/WeaponFamilyDamage.csv",weapon+","+kind+","+(hp-enemy.Vitals.Health.Value)+"\n");
+                enemy.gameObject.SetActive(false);Object.Destroy(enemy.gameObject);Object.Destroy(profile.DirectionalArt);Object.Destroy(profile.Vitals);Object.Destroy(profile);combat.World.ClearTransients();yield return new WaitForSeconds(.4f);
+            }
+        }

@@ -1,0 +1,40 @@
+{
+    "source":  "generated",
+    "gates":  [
+                  {
+                      "pass":  true,
+                      "name":  "generation.complete",
+                      "limit":  1,
+                      "value":  1
+                  }
+              ],
+    "id":  "phase7/canonical/nucleo-v001",
+    "kind":  "sprite",
+    "params":  {
+                   "prompt_file":  "ArtDirection/candidates/Phase7Canonical_v001/nucleo.prompt.txt"
+               },
+    "tool":  {
+                 "skill":  "imagegen",
+                 "script":  "builtin + CanonicalContentAuthor"
+             },
+    "verdict":  "green",
+    "files":  [
+                  {
+                      "path":  "ArtDirection/candidates/Phase7Canonical_v001/nucleo-source.png",
+                      "role":  "source"
+                  },
+                  {
+                      "path":  "Assets/Game/Resources/InventoryIconsR2/quest.nucleus_sap.png",
+                      "role":  "shipped"
+                  }
+              ],
+    "links":  [
+                  {
+                      "to":  "art:direction",
+                      "rev":  2,
+                      "rel":  "made-under"
+                  }
+              ],
+    "status":  "candidate",
+    "note":  "Single Sprite imported with point filtering, no mipmaps/compression. Artistic review pending."
+}

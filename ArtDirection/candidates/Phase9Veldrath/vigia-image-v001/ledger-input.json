@@ -1,0 +1,29 @@
+{
+    "source":  "generated",
+    "id":  "phase9/canonical/vigia-image-v001",
+    "kind":  "sheet",
+    "inputs":  [
+                   {
+                       "path":  "ArtDirection/candidates/Phase9Veldrath/VigiaImagePrompt.txt"
+                   }
+               ],
+    "tool":  {
+                 "skill":  "imagegen",
+                 "script":  "builtin image_gen; no CLI/API key"
+             },
+    "files":  [
+                  {
+                      "path":  "ArtDirection/candidates/Phase9Veldrath/vigia-image-v001/source.png",
+                      "role":  "source"
+                  }
+              ],
+    "links":  [
+                  {
+                      "to":  "art:direction",
+                      "rev":  2,
+                      "rel":  "made-under"
+                  }
+              ],
+    "status":  "candidate",
+    "note":  "64-cell source candidate. Technical review found crown/frame edge crowding; not imported or approved. Further margin pass required."
+}

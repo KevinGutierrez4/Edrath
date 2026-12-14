@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2d9ee64c731b60547936b9831bc0263a, type: 3}
+  m_Name: Phase234Effects
+  m_EditorClassIdentifier: Edrath.Enemies::Edrath.Enemies.Phase234FxLibrary
+  Entries:
+  - Id: edrath.phase2.dodge
+    Title: P2_DodgeMotes
+    PrefabSha256: fd32c9f98d1510d97e719af15e0fa26a8da56fc5127643f929f2297eb3bd2105
+    Prefab: {fileID: 8177613751501920162, guid: a7543acf12bf88d4bb9ff122dbfd1f5a, type: 3}
+    EmissionSeconds: 0.05
+  - Id: edrath.phase2.landing
+    Title: P2_LandingDust
+    PrefabSha256: 04c26b161c324435578244c2737497edd638e0f53a365523704e1b11aa59c712
+    Prefab: {fileID: 2084460138024502711, guid: 016ca1e3f6e3a904eada9e21676ab7be, type: 3}
+    EmissionSeconds: 0.05
+  - Id: edrath.phase3.charge
+    Title: P3_ChargeMotes
+    PrefabSha256: db8a982d8718331683b0db14866b8fc9e8ec1eb94a0c96c2a8b5f1348ce7ce51
+    Prefab: {fileID: 9168351954037021410, guid: 70c604b731ef4c64ea2769a27079fba2, type: 3}
+    EmissionSeconds: 0.05
+  - Id: edrath.phase3.magic-trail
+    Title: P3_MagicTrail
+    PrefabSha256: 9d3dcbbd24519a5d338d1b9ab804a1268f71d073d9f3ec55c80f8729432d9a0f
+    Prefab: {fileID: 3568059607133819265, guid: 1c2b866444d76bf409f4f53a1dedaa27, type: 3}
+    EmissionSeconds: 2.5
+  - Id: edrath.phase4.heal-confirmed
+    Title: P4_ConfirmedHealing
+    PrefabSha256: 94979c4a9dc67cf0de2bb77eb80791060c9e19fbd82fc1c5e3b41578d9cb5d30
+    Prefab: {fileID: 8869953514662855, guid: 1bbdd3f65a8371241a688d55a88d9b90, type: 3}
+    EmissionSeconds: 0.05
+  - Id: edrath.phase6.item-use
+    Title: P6_ItemUse
+    PrefabSha256: cc268c0be4fc1d91339e8b9e25ec70f310090c1d25189922bcf163081c2c0a7d
+    Prefab: {fileID: 7948841236873661701, guid: 216b8cd597a36f94a9063bc3cf59dc52, type: 3}
+    EmissionSeconds: 0.05
+  - Id: edrath.phase6.scroll-use
+    Title: P6_ScrollUse
+    PrefabSha256: 06df433be603ecc3b4a643b29fc3dc0c4afc12ba9b04ad1dea3c18f4a680a8f5
+    Prefab: {fileID: 8145497149806897567, guid: 9cd18aef737e4a342af9e4e8e32dc1a6, type: 3}
+    EmissionSeconds: 0.05
+  - Id: edrath.phase6.heal-area
+    Title: P6_HealingArea
+    PrefabSha256: 172b95cd09ddf5492bfc95fdb1b053600933e55e2e08369b9c4f2a6be66d1a26
+    Prefab: {fileID: 6153002830788936379, guid: fdc3ec44edb30cb489ac1755b0750751, type: 3}
+    EmissionSeconds: 4

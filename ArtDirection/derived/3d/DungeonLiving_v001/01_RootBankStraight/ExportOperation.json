@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-04T23:22:07.069Z",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "edrath-living-fbx-20261204-01_rootbankstraight",
+  "arguments": {
+    "source_model_id": "01a2433a-bac3-7462-98df-cde3700c38d5",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "pack_uv": false,
+    "name": "01_RootBankStraight",
+    "idempotency_key": "edrath-living-fbx-20261204-01_rootbankstraight"
+  },
+  "task": {
+    "create_time": "2026-12-04T23:22:06.122Z",
+    "export_id": "01a2435d-8fe0-78c2-8914-18ab9a0f7039",
+    "finish_time": "2026-12-04T23:22:14.882Z",
+    "model_family": "smart_mesh",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a2435d-6d9a-7027-9be7-6b1b7c253388",
+    "task_type": "export_model",
+    "update_time": "2026-12-04T23:22:14.882Z"
+  }
+}

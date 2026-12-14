@@ -1,0 +1,8 @@
+// Exact comparison of original camera renders. Does not alter or replace screenshots.
+const fs=require('fs'),path=require('path'),{decode}=require('../Art/BuildPixelMotionAssets.cjs');
+const [before,after,output]=process.argv.slice(2);
+if(!before||!after||!output||fs.existsSync(output))throw Error('Two existing capture folders and a fresh output JSON are required.');
+const files=fs.readdirSync(before).filter(p=>p.startsWith('unarmed-')&&p.endsWith('.png'));
+if(files.length!==13)throw Error('Expected the 13 exact source witnesses.');
+const rows=files.map(file=>{const a=decode(path.join(before,file)),b=decode(path.join(after,file));if(a.w!==b.w||a.h!==b.h)throw Error('Different render dimensions: '+file);let changed=0,maximum=0,total=0,l=a.w,r=-1,t=a.h,bottom=-1;const perRow=[];for(let y=0;y<a.h;y++){let count=0;for(let x=0;x<a.w;x++){const i=(y*a.w+x)*4;let d=0;for(let c=0;c<4;c++){const delta=Math.abs(a.rgba[i+c]-b.rgba[i+c]);d=Math.max(d,delta);maximum=Math.max(maximum,delta);total+=delta;}if(d){changed++;count++;l=Math.min(l,x);r=Math.max(r,x);t=Math.min(t,y);bottom=Math.max(bottom,y);}}if(count)perRow.push({y,count});}return{file,width:a.w,height:a.h,changedPixels:changed,maximumChannelDifference:maximum,meanAbsoluteChannelDifference:total/a.rgba.length,changedBounds:changed?[l,t,r-l+1,bottom-t+1]:null,perRow};});
+const report={utc:new Date().toISOString(),before,after,instrument:'editor-windowed camera renders, exact same fixture and poses',rows,allIdentical:rows.every(r=>r.changedPixels===0)};fs.mkdirSync(path.dirname(output),{recursive:true});fs.writeFileSync(output,JSON.stringify(report,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify({output,allIdentical:report.allIdentical,changedPixels:rows.map(r=>r.changedPixels)}));

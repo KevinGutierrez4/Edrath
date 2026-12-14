@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fa6b63076c89d2d418fce98c93ac1e7e, type: 3}
+  m_Name: VeldrathSoundscape
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Veldrath.VeldrathSoundscapeBank
+  Score: {fileID: 8300000, guid: d19f8678f4e6e9e40bb48afdf0281686, type: 3}
+  Combat: {fileID: 8300000, guid: c494523005a383141a5f1125d9359033, type: 3}
+  ForestBed: {fileID: 8300000, guid: 91e0822ccefbc2c418d630f08c07cb95, type: 3}
+  DungeonBed: {fileID: 8300000, guid: 36929f09a684047408eb287e64bef003, type: 3}
+  EarthStep: {fileID: 8300000, guid: dd744f39bf5695b469af515dfc2d2b6a, type: 3}
+  StoneStep: {fileID: 8300000, guid: f6c82add1ba60af4e99aa2fe05def898, type: 3}
+  Detail: {fileID: 8300000, guid: 5f2239880e96c31409845f083410615a, type: 3}
+  RootCreak: {fileID: 8300000, guid: 2d7dcaa5d6cead542a557604adbc336a, type: 3}
+  StoneDrips: {fileID: 8300000, guid: 897dcf41d6adb674186c621bab3181f1, type: 3}
+  BrazierCrackle: {fileID: 8300000, guid: 180d1c98fbb1e3a4d8a7f8a3c4a80e8f, type: 3}
+  AirBed: {fileID: 8300000, guid: 055da721d2bf0464d9fc3cd950a3321f, type: 3}

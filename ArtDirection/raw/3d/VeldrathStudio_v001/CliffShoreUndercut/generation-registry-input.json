@@ -1,0 +1,68 @@
+{
+  "id": "phase9/tripo-studio/v001/cliffshoreundercut/generation",
+  "kind": "mesh",
+  "class": "env-prop",
+  "status": "candidate",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffShoreUndercut/source.glb",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffShoreUndercut/prompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffShoreUndercut/generation-result.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffShoreUndercut/source-metrics.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffShoreUndercut/studio-preview.png",
+      "role": "preview"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffShoreUndercut/texture-0.jpg",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffShoreUndercut/texture-1.jpg",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffShoreUndercut/texture-2.png",
+      "role": "source"
+    }
+  ],
+  "tool": {
+    "script": "Tools/TripoStudio/Production.py",
+    "version": "1"
+  },
+  "params": {
+    "model": "v3.1-20260211",
+    "prompt_file": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffShoreUndercut/prompt-v002.txt",
+    "prompt_sha256": "8cf401e4d2f626caa4e06fbd0e00ccd61ac56444084a5db64321537f42688733",
+    "server_label": "tripo-studio",
+    "target_triangles": 25000
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "spec:veldrath-studio-production-01",
+      "rev": 3
+    }
+  ],
+  "note": "Raw Studio candidate. No human artistic approval; no campaign replacement.",
+  "gates": [
+    {
+      "name": "glb-header",
+      "value": true,
+      "limit": true,
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "path": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/07_BurialNiches/07_BurialNiches.glb",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/07_BurialNiches/preview.png",
+      "role": "preview"
+    }
+  ],
+  "inputs": [
+    "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-05-01.png"
+  ],
+  "parent": [
+    "phase9/dungeon-assets-20261204/reference18"
+  ],
+  "tool": {
+    "skill": "tripo-studio-mcp",
+    "script": "Tools/DungeonInteriorPolish/StudioBatch.cjs"
+  },
+  "links": [
+    {
+      "rel": "made-by",
+      "to": "job:01a24341-0051-7ac3-811c-e6ec45d6112b"
+    }
+  ],
+  "gates": [
+    {
+      "name": "triangles<=30000",
+      "value": 10806,
+      "limit": 30000,
+      "pass": true
+    },
+    {
+      "name": "UV-present",
+      "value": true,
+      "limit": true,
+      "pass": true
+    }
+  ],
+  "verdict": "green",
+  "note": "Studio generated original downloaded. Local GLB structure/material counts verified; visual/model/Unity acceptance pending. No automatic rerolls."
+}

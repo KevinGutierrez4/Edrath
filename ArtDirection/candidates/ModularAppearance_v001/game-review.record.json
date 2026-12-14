@@ -1,0 +1,39 @@
+{
+  "kind": "qa-sheet",
+  "source": "authored",
+  "files": [
+    {
+      "path": "Docs/Verification/ModularAppearance/game-review-20261105-01/look0-actual.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/game-review-20261105-01/look1-actual.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/game-review-20261105-01/look2-actual.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/game-review-20261105-01/look3-actual.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/game-review-20261105-01/look4-actual.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/game-review-20261105-01/look5-actual.png",
+      "role": "evidence"
+    }
+  ],
+  "parent": [
+    "assets/game/art/modularappearance-v001/hair/1-front"
+  ],
+  "tool": {
+    "skill": "unity-debug",
+    "script": "Tools/Verification/ReviewModularCaptures.cjs"
+  },
+  "verdict": "green",
+  "note": "144 real game locomotion screenshots inspected through six unscaled contact sheets, eight headings and Idle/Walk/Run. Preserved original screenshots and crop index; no image retouching."
+}

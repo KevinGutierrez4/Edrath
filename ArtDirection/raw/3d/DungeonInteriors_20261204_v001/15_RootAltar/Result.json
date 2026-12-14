@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T23:00:25.450Z",
+  "id": "15_RootAltar",
+  "name": "Altar con raíces",
+  "task_id": "01a24348-a93b-7a61-aca3-45cf1751f057",
+  "model_id": "01a24349-635f-7780-99c7-461c36fffff5",
+  "model_version": "Nexus-v1.0-20260214",
+  "file": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/15_RootAltar/15_RootAltar.glb",
+  "bytes": 3752176,
+  "sha256": "b1f9922f6e10df550f9a1f6724814a523d8cd4082d2a8b89f8345338dc941d0c",
+  "stats": {
+    "triangles": 17625,
+    "primitives": 1,
+    "uv": true,
+    "materials": 1,
+    "images": 3,
+    "textures": 3,
+    "extensionsRequired": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "extensionsUsed": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ]
+  },
+  "requestedFaces": 18000,
+  "withinRequestedBudget": true,
+  "within30000": true,
+  "unityIntegrated": false,
+  "humanModelApproved": false
+}

@@ -1,0 +1,11 @@
+Use case: provisional character directional sprite study for Edrath: El Ultimo Mandato. This is a disposable visual test, NOT the final protagonist, no narrative claims.
+
+STYLE: detailed 2D pixel art, dark fantasy action RPG, muted forest greens, slate greys, earthy leather browns, selective dark outlines, clear material clusters and crisp square pixels. No photorealism, no 3D render, no painterly blur. Natural stylized adolescent proportions, approximately four-and-a-half heads tall, expressive simple face. Plain provisional green-grey travelling clothes, brown boots and belt, simple short dark hair. No weapon, no magical item, no insignia, no curse mark, no hood, no cape hiding the body. Outfit and skin are study choices only, not approved canon.
+
+Create ONE SQUARE 3 by 3 grid sheet, with EIGHT full-body static standing views of EXACTLY THE SAME provisional character and one empty cell. Transparent background; no ground shadow, no floor, no scene, no text, no cell borders.
+
+LOCK 1: exactly three equal columns and three equal rows. Read left to right, top to bottom: row 1 FRONT (faces viewer), FRONT-LEFT three-quarter, LEFT profile; row 2 BACK-LEFT three-quarter, BACK (away from viewer), BACK-RIGHT three-quarter; row 3 RIGHT profile, FRONT-RIGHT three-quarter, EMPTY transparent cell. Left and right describe the direction the face points on the sheet. Never duplicate a front view where a back view belongs.
+LOCK 2: identical apparent body height, identical proportions and design, identical low three-quarter viewing elevation (about 15 degrees above eye level), centered horizontally in each cell; feet rest on the same relative baseline. Comfortable neutral standing pose with hands down, slight separation of both feet.
+LOCK 3: each full figure must stay well inside its cell, at least 10 percent padding on all sides. Hair, hands and feet are never clipped. Nothing crosses between cells.
+
+Shading is restrained and consistent, not dramatic painted lighting. Keep the full silhouette legible from behind, including boots and arms. The sheet is a static directional study, NOT a walk cycle and NOT nine separate character designs. Aim for a detailed 96 by 128 logical-pixel character per cell, enlarged with crisp pixel clusters for this source sheet. Do not draw tiny grid lines or simulate a display screen. Preserve alpha transparency.

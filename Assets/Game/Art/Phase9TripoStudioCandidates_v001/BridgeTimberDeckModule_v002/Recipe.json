@@ -1,0 +1,36 @@
+{
+    "id": "BridgeTimberDeckModule_v002",
+    "parent": "BridgeMainTimberSpan_v003",
+    "source": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/BridgeTimberDeckModule_v002/BridgeTimberDeckModule_v002.obj",
+    "prefab": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/BridgeTimberDeckModule_v002/Candidate_BridgeTimberDeckModule_v002.prefab",
+    "recipe": "Source deck crop X[-2,2], Z[-3,3], Y[deck-.45,deck+.12]; deck detected at 2.8 m; exact 4x6 footprint, top-corner pivot.",
+    "collisionStatus": "Visual candidate; no high-density mesh collider. Existing campaign supports/colliders not replaced.",
+    "triangles": 3273,
+    "vertices": 3458,
+    "cutLoops": 23,
+    "cutGraphWarnings": 0,
+    "capTriangles": 792,
+    "uvComplete": true,
+    "normalsComplete": true,
+    "finiteVertices": true,
+    "urpMaterial": true,
+    "readableRestoredOff": true,
+    "exactMetric": true,
+    "size": {
+        "x": 4.0,
+        "y": 0.6000003814697266,
+        "z": 6.0
+    },
+    "targetSize": {
+        "x": 4.0,
+        "y": 0.6000000238418579,
+        "z": 6.0
+    },
+    "captures": [
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\BridgeTimberDeckModule_v002-view0.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\BridgeTimberDeckModule_v002-view1.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\BridgeTimberDeckModule_v002-view2.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\BridgeTimberDeckModule_v002-view3.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\BridgeTimberDeckModule_v002-view4.png"
+    ]
+}

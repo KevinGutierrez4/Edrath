@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T22:56:24.982Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-12_CollapsedNiche-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-07-01.png",
+  "referenceSha256": "33463abcbcf0c4e1b30220b71b048af64d74730a9c924474cb3bf48d4734b1cf",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 10000
+  },
+  "task": {
+    "create_time": "2026-12-04T22:56:25.069Z",
+    "finish_time": "2026-12-04T22:57:10.666Z",
+    "model_family": "smart_mesh",
+    "model_ids": [
+      "01a24346-9c08-7e96-9c4c-cf88aa48e086"
+    ],
+    "model_version": "Nexus-v1.0-20260214",
+    "status": "success",
+    "task_id": "01a24345-e9dc-7a55-ad0c-43251915c3e2",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T22:57:10.666Z"
+  },
+  "updatedUtc": "2026-12-04T22:57:21.105Z"
+}

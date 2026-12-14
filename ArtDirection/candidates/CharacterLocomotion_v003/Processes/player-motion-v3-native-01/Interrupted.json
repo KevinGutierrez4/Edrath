@@ -1,0 +1,6 @@
+{
+  "utc": "2026-12-03T13:04:36.823Z",
+  "status": "interrupted-no-verdict",
+  "nativeExitCode": null,
+  "reason": "Turn interrupted; supervisor session unavailable, native process absent, no final result. This run is not counted as passed."
+}

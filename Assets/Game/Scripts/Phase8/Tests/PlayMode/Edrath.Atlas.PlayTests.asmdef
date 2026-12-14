@@ -1,0 +1,1 @@
+{"name":"Edrath.Atlas.PlayTests","references":["Edrath.Runtime","Edrath.Atlas","Edrath.Veldrath","Edrath.InventoryDemo","Edrath.Enemies","UnityEngine.UI","Unity.InputSystem"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false}

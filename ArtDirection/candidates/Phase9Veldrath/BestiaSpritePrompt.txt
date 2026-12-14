@@ -1,0 +1,9 @@
+One new prototype game sprite sheet for Edrath: El Último Mandato, user-approved D2 silhouette. The reference board is ONLY a character/style reference. Include ONLY the requested creature, never other cards, characters, frames, labels or board background.
+
+Genuinely transparent PNG, exactly8 columns x8 rows,64 full-body sprites. Equal square cells, with the complete silhouette occupying no more than65 percent of cell width/height. Generous wholly empty transparent margins on all edges and distinct empty horizontal/vertical bands between figures; no overlapping poses. No text, grid lines, floor shadow, particles, backgrounds or fake checkerboard. Entire paws, caps, hands, staff or tail in its own cell. Crisp clustered dark fantasy pixel art with dark contour and muted forest/bark/moss/material shades, matching the reference. No smooth3D/photo/cute treatment. One consistent creature, connected natural anatomy, stable lateral center and foot baseline; keep rear face-free.
+
+Columns in every row, exact successive45-degree views: front, front-left, pure left profile, back-left, pure back, back-right, pure right profile, front-right. Third-person RPG view slightly looking down; not overhead. Readable side views, no front face on back views.
+
+Reference: upper-row fourth card Bestia de Savia. Heavy low quadruped with layered bark plates, jagged woody back ridges, moss patches, small amber sap streaks and a large connected predatory muzzle. Four powerful clawed legs, no rider, human torso or detached head. All roots and ridges fully within the cell.
+
+Rows: idle stance; breathing; quadruped walkA; walkB; front-paw and muzzle raised in a clear heavy-strike windup; heavy forward claw/bite strike, all joints connected; hit recoil; collapsed bark quadruped. No background or VFX.

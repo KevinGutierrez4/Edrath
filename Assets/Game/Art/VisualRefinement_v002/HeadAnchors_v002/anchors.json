@@ -1,0 +1,142 @@
+{
+  "utc": "2026-11-05T11:49:32.809Z",
+  "method": "Existing approved head/skin/hair pixels only, row contour and anatomical skin neck. The shirt stays with the source torso. Shared by all posed actions.",
+  "entries": [
+    {
+      "direction": 0,
+      "name": "HeadAnchor_Front_0",
+      "path": "Assets/Game/Art/VisualRefinement_v002/HeadAnchors_v002/HeadAnchor_Front_0.png",
+      "head": [
+        79.5,
+        135
+      ],
+      "cut": 110,
+      "neck": [
+        79,
+        110
+      ],
+      "source": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Front_0.png",
+      "sourceSha256": "1b65bc401b303fc6b0fd441aa16dd5aa1e70b51f9d7f35700e1b957be9535ac3",
+      "sha256": "e18c5f6eee333a840b353655d72ff449c3d24e2c41ed8d909ba1e4750e9c2cf7"
+    },
+    {
+      "direction": 1,
+      "name": "HeadAnchor_FrontLeft_0",
+      "path": "Assets/Game/Art/VisualRefinement_v002/HeadAnchors_v002/HeadAnchor_FrontLeft_0.png",
+      "head": [
+        80.5,
+        135
+      ],
+      "cut": 110,
+      "neck": [
+        81,
+        110
+      ],
+      "source": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontLeft_0.png",
+      "sourceSha256": "32caf5211331002e2e72dbe7e208d13102fa86d7a07550794b4333f9ab1eb3a9",
+      "sha256": "9571abae66eb1ddb70201e4dc957aa6c73087365bd8e91a47b00273626462907"
+    },
+    {
+      "direction": 2,
+      "name": "HeadAnchor_Left_0",
+      "path": "Assets/Game/Art/VisualRefinement_v002/HeadAnchors_v002/HeadAnchor_Left_0.png",
+      "head": [
+        79.5,
+        135
+      ],
+      "cut": 110,
+      "neck": [
+        80,
+        110
+      ],
+      "source": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Left_0.png",
+      "sourceSha256": "d54083f5d642df1e2939eb9eed638cea99a9e94fc11dbf6f5ce154994c6933ca",
+      "sha256": "3737cbc8ba9c8a43ffd84c371d42957e1425f1311b8aa3d83036408a1d1b4b08"
+    },
+    {
+      "direction": 3,
+      "name": "HeadAnchor_BackLeft_0",
+      "path": "Assets/Game/Art/VisualRefinement_v002/HeadAnchors_v002/HeadAnchor_BackLeft_0.png",
+      "head": [
+        79.5,
+        135
+      ],
+      "cut": 110,
+      "neck": [
+        79,
+        110
+      ],
+      "source": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackLeft_0.png",
+      "sourceSha256": "270632a86742069428b093050c9a9b8960665b7c63190a3dd1fea9a982c5fb0d",
+      "sha256": "c71664e36f5d58963eccb485a734d3383ceb4381ed1f991ec34e19070d26227c"
+    },
+    {
+      "direction": 4,
+      "name": "HeadAnchor_Back_0",
+      "path": "Assets/Game/Art/VisualRefinement_v002/HeadAnchors_v002/HeadAnchor_Back_0.png",
+      "head": [
+        79.5,
+        135
+      ],
+      "cut": 109,
+      "neck": [
+        79,
+        109
+      ],
+      "source": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Back_0.png",
+      "sourceSha256": "4fab3fce997091cd92b52504a1229025802f0b06802890a37c9ca943a71ea9a4",
+      "sha256": "e8636d7a6b24a3b389579bd27efb4a60056b41aa004177073c759ec97afc0a74"
+    },
+    {
+      "direction": 5,
+      "name": "HeadAnchor_BackRight_0",
+      "path": "Assets/Game/Art/VisualRefinement_v002/HeadAnchors_v002/HeadAnchor_BackRight_0.png",
+      "head": [
+        78.5,
+        135
+      ],
+      "cut": 110,
+      "neck": [
+        78,
+        110
+      ],
+      "source": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackRight_0.png",
+      "sourceSha256": "1303b4ce69b2058549db8ae3360db8569fcb333e9eff2624049e4771adeee1e3",
+      "sha256": "1a1903ffea67286917a33d152c4cd548151255909d086da20680ed39439d92aa"
+    },
+    {
+      "direction": 6,
+      "name": "HeadAnchor_Right_0",
+      "path": "Assets/Game/Art/VisualRefinement_v002/HeadAnchors_v002/HeadAnchor_Right_0.png",
+      "head": [
+        79.5,
+        134
+      ],
+      "cut": 110,
+      "neck": [
+        79,
+        110
+      ],
+      "source": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Right_0.png",
+      "sourceSha256": "831a06fe3e710a7f72b873bcd293d0263d8a2b5174742bc49f094f17eedac56a",
+      "sha256": "9a9a5affaefc60bd07e02563cfe8647ae7ed4ea5807a3246a5bbb6dad88f7da2"
+    },
+    {
+      "direction": 7,
+      "name": "HeadAnchor_FrontRight_0",
+      "path": "Assets/Game/Art/VisualRefinement_v002/HeadAnchors_v002/HeadAnchor_FrontRight_0.png",
+      "head": [
+        78.5,
+        135
+      ],
+      "cut": 110,
+      "neck": [
+        78,
+        110
+      ],
+      "source": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontRight_0.png",
+      "sourceSha256": "e1b90ae1543a0d12132b67c30b9f0bc45c3e824f453d797037919fd8c823d1d8",
+      "sha256": "ddb7ff4e4fb9dc5ef0ded8987ee0b9060e4ceca3c12bbd3b8c15c8f1c2222274"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T22:43:32.914Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-01_RootBankStraight-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-03-01.png",
+  "referenceSha256": "2ff6e11ee20befe566e6ec775375a6e90090045e7819b6b4eaab6158a6c4cad0",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 10000
+  },
+  "task": {
+    "create_time": "2026-12-04T22:43:32.496Z",
+    "finish_time": "2026-12-04T22:44:12.099Z",
+    "model_family": "smart_mesh",
+    "model_ids": [
+      "01a2433a-bac3-7462-98df-cde3700c38d5"
+    ],
+    "model_version": "Nexus-v1.0-20260214",
+    "status": "success",
+    "task_id": "01a2433a-2001-71bf-b57a-9d4ea4be9ab6",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T22:44:12.099Z"
+  },
+  "updatedUtc": "2026-12-04T22:44:28.576Z"
+}

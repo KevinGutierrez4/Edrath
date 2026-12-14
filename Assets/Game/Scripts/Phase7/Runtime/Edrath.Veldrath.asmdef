@@ -1,0 +1,1 @@
+{"name":"Edrath.Veldrath","references":["Unity.InputSystem","Unity.TextMeshPro","Edrath.Runtime","Edrath.Enemies","Edrath.InventoryDemo","Edrath.MandateDemo","Unity.AI.Navigation","UnityEngine.UI","Unity.Cinemachine","Unity.Timeline"],"autoReferenced":true}

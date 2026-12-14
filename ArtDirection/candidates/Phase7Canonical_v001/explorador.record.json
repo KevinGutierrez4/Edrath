@@ -1,0 +1,37 @@
+{
+    "source":  "generated",
+    "gates":  [
+                  {
+                      "pass":  true,
+                      "name":  "generation.complete",
+                      "limit":  1,
+                      "value":  1
+                  }
+              ],
+    "id":  "phase7/canonical/explorador-v001",
+    "kind":  "sheet",
+    "params":  {
+                   "scope":  "F7 option A; 8 directions by 8 pose rows",
+                   "prompt_file":  "ArtDirection/candidates/Phase7Canonical_v001/explorador.prompt.txt"
+               },
+    "tool":  {
+                 "skill":  "imagegen",
+                 "script":  "builtin"
+             },
+    "verdict":  "harness",
+    "files":  [
+                  {
+                      "path":  "ArtDirection/candidates/Phase7Canonical_v001/explorador-source.png",
+                      "role":  "source"
+                  }
+              ],
+    "links":  [
+                  {
+                      "to":  "art:direction",
+                      "rev":  2,
+                      "rel":  "made-under"
+                  }
+              ],
+    "status":  "candidate",
+    "notes":  "Raw source retained; candidate, registration/runtime visual review and human acceptance pending. Approved resources unchanged."
+}

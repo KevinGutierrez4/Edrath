@@ -1,0 +1,49 @@
+{
+  "dateLocal": "2026-12-03",
+  "updatedUtc": "2026-12-03T14:59:27.514Z",
+  "phase": 9,
+  "phaseClosed": false,
+  "humanArtApproved": false,
+  "status": "User video deformation corrections integrated and technically verified; visual acceptance pending",
+  "changedTextures": 2,
+  "waistRegistrations": 128,
+  "edit": 9,
+  "play": 14,
+  "combinations": 1024,
+  "captures": 256,
+  "maximumGripErrorTexels": 0.007458533,
+  "build": "Builds/Windows/edrath-f9-cumulative-20261203-03/Edrath.exe",
+  "buildErrors": 0,
+  "buildWarnings": 0,
+  "nativePassed": 984,
+  "nativeFailed": 0,
+  "runtimeErrors": 0,
+  "previousBuildPreserved": true,
+  "registryScope": "V4 and current affected live assets only; historical global ledger not certified",
+  "preservation": {
+    "utc": "2026-12-03T14:50:50.972Z",
+    "passed": true,
+    "backupFilesVerified": 260,
+    "changed": [
+      "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackRight_2.png",
+      "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontRight_5.png",
+      "Assets/Game/Resources/ModularAppearanceLibrary.asset",
+      "Assets/Game/Art/ModularAppearance_v001/parts.json",
+      "Assets/Game/Scripts/Phase7/Tests/PlayMode/CharacterLocomotionV3Journey.cs"
+    ],
+    "unchangedTextures": 126,
+    "unchangedMetas": 128,
+    "unchangedAppearanceSources": 576,
+    "updatedWaists": 128,
+    "gripLibraryUnchanged": true,
+    "previousBuildPreserved": true,
+    "registryFilesChecked": 258,
+    "videoEvidenceFiles": 36,
+    "globalHistoricalLedgerNotCertified": true
+  },
+  "report": "Docs/CharacterPolish/CharacterMouseReview_20261203/Report.md",
+  "preview": "ArtDirection/candidates/CharacterLocomotion_v004_MouseReview/Preview.html",
+  "pending": [
+    "Human visual review"
+  ]
+}

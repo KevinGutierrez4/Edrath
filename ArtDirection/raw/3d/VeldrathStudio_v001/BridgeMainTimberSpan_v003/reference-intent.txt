@@ -1,0 +1,1 @@
+Use the recorded reference image of BridgeMainTimberSpan_v002 to prepare an efficient 20-30k triangle candidate. Preserve the structural silhouette and consistent material identity. Image-to-model is a new generation guided by the reference; it does not guarantee identical source topology or textures.

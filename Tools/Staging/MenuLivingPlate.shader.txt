@@ -1,0 +1,85 @@
+Shader "UI/Edrath/CinematicPlate"
+{
+    Properties
+    {
+        [PerRendererData] _MainTex("Normal",2D)="white"{}
+        _RuinTex("Registered ruined state",2D)="white"{}
+        _Vision("Vision",Range(0,1))=0
+        _Clock("Unscaled clock",Float)=0
+        _Motion("Motion",Float)=1
+        _Curtain("Regional transition",Float)=0
+        _Region("Region",Float)=0
+        _Water("Water rectangle",Vector)=(0,0,0,0)
+        _FogColor("Atmosphere",Color)=(.5,.5,.5,1)
+    }
+    SubShader
+    {
+        Tags {"Queue"="Transparent" "IgnoreProjector"="True" "RenderType"="Transparent" "CanUseSpriteAtlas"="False"}
+        Cull Off Lighting Off ZWrite Off ZTest [unity_GUIZTestMode]
+        Blend SrcAlpha OneMinusSrcAlpha
+        Pass
+        {
+            CGPROGRAM
+            #pragma vertex vert
+            #pragma fragment frag
+            #include "UnityCG.cginc"
+            struct a2v {float4 vertex:POSITION;float4 color:COLOR;float2 uv:TEXCOORD0;};
+            struct v2f {float4 vertex:SV_POSITION;float4 color:COLOR;float2 uv:TEXCOORD0;};
+            sampler2D _MainTex,_RuinTex;float _Vision,_Clock,_Motion,_Curtain,_Region;float4 _Water,_FogColor;
+            v2f vert(a2v v){v2f o;o.vertex=UnityObjectToClipPos(v.vertex);o.uv=v.uv;o.color=v.color;return o;}
+            float oval(float2 uv,float2 center,float2 radius){return 1-smoothstep(.65,1,length((uv-center)/radius));}
+            float stripe(float v,float center,float width){return 1-smoothstep(width*.6,width,abs(v-center));}
+            fixed4 frag(v2f i):SV_Target
+            {
+                float2 p=i.uv,uv=p;float t=_Clock*_Motion;
+                float3 source=tex2D(_MainTex,p).rgb;
+                float green=smoothstep(.005,.065,source.g-max(source.r*.91,source.b*1.04));
+                float forest=1-step(.5,_Region),jungle=step(1.5,_Region)*(1-step(2.5,_Region));
+                float ice=step(.5,_Region)*(1-step(1.5,_Region)),fire=step(2.5,_Region);
+                float blue=smoothstep(.015,.09,source.b-source.r)*smoothstep(.005,.09,source.g-source.r);
+                // Authored puddle areas exclude the carved path, arch and tree trunks.
+                float puddles=saturate(oval(p,float2(.74,.12),float2(.12,.045))+oval(p,float2(.72,.21),float2(.085,.025))+oval(p,float2(.84,.025),float2(.18,.045))+oval(p,float2(.55,.055),float2(.08,.022)));
+                float channelCenter=lerp(.77,.43,smoothstep(.12,.4,p.y));
+                float river=(1-smoothstep(.37,.43,p.y))*(1-smoothstep(lerp(.28,.065,saturate(p.y/.4)),lerp(.33,.10,saturate(p.y/.4)),abs(p.x-channelCenter)));
+                float falls=(stripe(p.x,.435,.024)*stripe(p.y,.335,.025)+stripe(p.x,.545,.026)*stripe(p.y,.305,.025)+stripe(p.x,.74,.025)*stripe(p.y,.26,.026)+stripe(p.x,.78,.025)*stripe(p.y,.35,.03))*jungle;
+                float water=saturate(forest*puddles*blue+jungle*river*max(blue,saturate(source.g-source.r)*3)+ice*blue*(1-smoothstep(.30,.42,p.y))*(1-smoothstep(.38,.50,p.x)));
+                float foliage=green*(forest+jungle)*(1-_Vision*.7);
+                float sway=sin(t*1.18+p.y*13+p.x*7)+.35*sin(t*1.93+p.x*27);
+                // Local silhouette motion, separate from the camera/depth mesh.
+                uv.x+=sway*.0019*foliage*_Motion;
+                uv.y+=sin(t*.95+p.x*19)*.0007*foliage*_Motion;
+                float ripples=sin(p.y*340-t*3.2+sin(p.x*53+t*.6))*sin(p.x*91+t*1.1);
+                uv.x+=ripples*.0023*water*_Motion;
+                uv.y+=sin(p.x*73+p.y*90-t*2.1)*.0010*water*_Motion;
+                uv.y+=sin(p.y*240-t*8+p.x*14)*.0027*falls*_Motion;
+                // Only incandescent pixels flow. Stone bridges, gates and mountains
+                // keep their geometry; heat shimmer is confined to the lava basin.
+                float hot=smoothstep(.10,.30,source.r-source.g)*smoothstep(.025,.12,source.g-source.b)*smoothstep(.3,.6,source.r)*fire;
+                hot*=1-smoothstep(.68,.78,p.y);
+                float current=sin(p.y*130+p.x*67-t*2.8+sin(p.x*22+t*.4));
+                uv.y+=current*.0028*hot*_Motion;uv.x+=sin(p.y*84-t*2.1)*.0017*hot*_Motion;
+                float basin=fire*smoothstep(.62,.72,p.x)*(1-smoothstep(.15,.24,p.y));
+                uv.x+=sin(t*2.3+p.y*170)*.00055*basin*_Motion;
+                // Registered normal/ruined textures always use one identical sample
+                // position. Reduced motion removes ALL time-dependent terms.
+                fixed4 col=lerp(tex2D(_MainTex,uv),tex2D(_RuinTex,uv),_Vision);
+                float foam=pow(saturate(.5+.5*sin(p.y*280+p.x*38-t*3.6)),12);
+                col.rgb+=float3(.38,.64,.64)*foam*water*.070*_Motion*(1-_Vision*.6);
+                col.rgb+=float3(.54,.66,.65)*pow(saturate(sin(p.x*760+t*2.4)),6)*falls*.055*_Motion;
+                float glow=sin(t*1.7+p.x*22+p.y*14)*.085+current*.065;
+                col.rgb*=1+glow*hot*_Motion;
+                col.rgb+=float3(1,.25,.025)*pow(saturate(.5+.5*current),8)*hot*.07*_Motion;
+                float crystal=ice*blue*smoothstep(.37,.55,p.y)*(1-smoothstep(.64,.72,p.x));
+                float glint=pow(saturate(.5+.5*sin(p.x*17+p.y*12-t*.7)),22);
+                float facets=pow(saturate(.5+.5*sin(p.x*190-p.y*143)),5);
+                col.rgb+=float3(.28,.60,.8)*glint*facets*crystal*.16*_Motion;
+                float fog=(.5+.5*sin(p.x*8+p.y*3+t*.11))*(.5+.5*sin(p.x*4-p.y*5-t*.075));
+                float depthHaze=smoothstep(.18,.58,p.y)*(1-smoothstep(.62,.95,p.y));
+                col.rgb=lerp(col.rgb,lerp(_FogColor.rgb,float3(.20,.14,.25),_Vision),fog*depthHaze*.065);
+                float vignette=saturate(1-dot(p-.5,p-.5)*.32);col.rgb*=vignette;
+                col.rgb*=1-_Curtain;col.a=1;return col*i.color;
+            }
+            ENDCG
+        }
+    }
+}

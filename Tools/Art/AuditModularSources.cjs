@@ -1,0 +1,2 @@
+const fs=require('fs');const {decode}=require('./BuildPixelMotionAssets.cjs');
+for(const f of fs.readdirSync('ArtDirection/candidates/ModularAppearance_v001').filter(p=>p.endsWith('_source.png'))){const im=decode('ArtDirection/candidates/ModularAppearance_v001/'+f);let clear=0,soft=0;for(let i=3;i<im.rgba.length;i+=4){if(!im.rgba[i])clear++;else if(im.rgba[i]<255)soft++;}console.log(JSON.stringify({file:f,w:im.w,h:im.h,clear,soft,corner:[...im.rgba.subarray(0,4)]}));}

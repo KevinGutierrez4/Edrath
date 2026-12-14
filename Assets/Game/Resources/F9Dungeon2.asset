@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0eccc8161a5afba4ead412f085ab5a37, type: 3}
+  m_Name: F9Dungeon2
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Veldrath.VeldrathDungeonDefinition
+  Index: 1
+  DisplayName: La Arboleda de los Susurros
+  MechanismClue: "Las voces verdaderas coinciden con tres marcas en las ra\xEDces.
+    Los ecos falsos acompa\xF1an una sola marca.\n\nPuedes escuchar y leer cada pista
+    antes de elegir seguirla. No es necesario esperar a que termine la voz. Una pista
+    falsa permite reintentar."
+  Profiles:
+  - {fileID: 11400000, guid: 5459ece016c67fa48856d56f04aba57f, type: 2}
+  - {fileID: 11400000, guid: 682321cd13eb1944293345b0058f25a0, type: 2}
+  - {fileID: 11400000, guid: 479f8678bc7d7f348a98f94a488f3707, type: 2}
+  - {fileID: 11400000, guid: ee45d50da59e0644b85e92ebbdf81e66, type: 2}
+  - {fileID: 11400000, guid: 09f799aff00f00743a267a87aac6ec49, type: 2}
+  - {fileID: 11400000, guid: 4220530a03260af4cba861254d2fe52c, type: 2}
+  - {fileID: 11400000, guid: a6f68394349c0dd4c8f4db040916a5f4, type: 2}
+  Encounters:
+  - Label: Claro de los susurros
+    Enemies:
+    - Role: 0
+      DefinitionId: veldrath:acechador-raices
+      Position: {x: -5, y: 0, z: 27}
+      Yaw: 180
+    - Role: 4
+      DefinitionId: veldrath:espora-saltarina
+      Position: {x: 5, y: 0, z: 30}
+      Yaw: 180
+  - Label: "Ra\xEDces que responden"
+    Enemies:
+    - Role: 5
+      DefinitionId: veldrath:druida-marchito
+      Position: {x: 27, y: 0, z: 61}
+      Yaw: 180
+    - Role: 0
+      DefinitionId: veldrath:lobo-corrupto
+      Position: {x: 24, y: 0, z: 59}
+      Yaw: 180
+  - Label: Viuda Musgosa
+    Enemies:
+    - Role: 7
+      DefinitionId: veldrath:viuda-musgosa
+      Position: {x: 16, y: 0, z: 130}
+      Yaw: 180
+  EncounterTriggers:
+  - {x: 0, y: 0, z: 19}
+  - {x: 24, y: 0, z: 54}
+  - {x: 16, y: 0, z: 117}
+  MechanismPositions:
+  - {x: -8, y: 0, z: 36}
+  - {x: 8, y: 0, z: 36}
+  - {x: 18, y: 0, z: 68}
+  - {x: 30, y: 0, z: 68}
+  - {x: -8, y: 0, z: 100}
+  - {x: 8, y: 0, z: 100}
+  MuralPosition: {x: -9, y: 0, z: 24}
+  SecretPosition: {x: -8, y: 0, z: 92}
+  GatePosition: {x: 16, y: 0, z: 44}
+  GateWidth: 20
+  SecretExperience: 120
+  RequiredMechanismForEncounter: 000000000100000003000000
+  Pollen: {fileID: 0}
+  SecretReward:
+  - id: material.coins
+    count: 65
+  - id: material.biome
+    count: 2

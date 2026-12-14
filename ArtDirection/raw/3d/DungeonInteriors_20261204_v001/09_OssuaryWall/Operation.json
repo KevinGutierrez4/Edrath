@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T22:53:03.162Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-09_OssuaryWall-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/SplitReferences/Split-04.png",
+  "referenceSha256": "b968860345b23a9d1e051964246186e8ecc4727057c0dfe32045cf648ec897d4",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 15000
+  },
+  "task": {
+    "create_time": "2026-12-04T22:53:02.922Z",
+    "finish_time": "2026-12-04T22:53:45.408Z",
+    "model_family": "smart_mesh",
+    "model_ids": [
+      "01a24343-7a40-709b-b896-1a579c1403a0"
+    ],
+    "model_version": "Nexus-v1.0-20260214",
+    "status": "success",
+    "task_id": "01a24342-d43a-75d1-a785-9dca6ff660c0",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T22:53:45.408Z"
+  },
+  "updatedUtc": "2026-12-04T22:53:58.963Z"
+}

@@ -1,0 +1,497 @@
+{
+  "source": "authored",
+  "gates": [
+    {
+      "name": "decorative-vs-interactive-seal-signal",
+      "pass": true,
+      "value": 6,
+      "limit": 6
+    }
+  ],
+  "id": "phase7/canonical/sanctuary-kit-v001",
+  "kind": "mesh",
+  "verdict": "green",
+  "tool": {
+    "skill": "art-asset-registry + unity-interaction",
+    "script": "CanonicalSanctuaryBuilder.ClarifySeals via existing Editor author bridge"
+  },
+  "files": [
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Arch24_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Arch24_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Arch48_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Arch48_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Arch77_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Arch77_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar0_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar0_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar0_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar0_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar1_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar1_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar1_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar1_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar2_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar2_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar2_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar2_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar3_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar3_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar3_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar3_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar4_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar4_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar4_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar4_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar5_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar5_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar5_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/Pillar5_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/SanctuaryDeepStone.mat",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/SanctuaryMossStone.mat",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/SanctuaryNavigation.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/SanctuaryRoot.mat",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/SanctuarySap.mat",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/SanctuaryStone.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/SanctuaryStone.mat",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_0_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_0_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_0_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_0_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_16_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_16_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_16_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_16_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_24_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_24_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_24_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_24_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_32_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_32_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_32_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_32_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_40_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_40_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_40_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_40_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_48_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_48_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_48_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_48_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_56_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_56_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_56_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_56_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_64_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_64_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_64_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_64_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_72_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_72_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_72_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_72_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_8_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_8_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_8_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots-1_8_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_0_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_0_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_0_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_0_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_16_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_16_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_16_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_16_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_24_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_24_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_24_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_24_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_32_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_32_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_32_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_32_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_40_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_40_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_40_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_40_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_48_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_48_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_48_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_48_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_56_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_56_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_56_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_56_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_64_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_64_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_64_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_64_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_72_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_72_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_72_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_72_3.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_8_0.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_8_1.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_8_2.asset",
+      "role": "shipped"
+    },
+    {
+      "path": "Assets/Game/Data/Phase7Canonical/WallRoots1_8_3.asset",
+      "role": "shipped"
+    }
+  ],
+  "links": [
+    {
+      "to": "art:direction",
+      "rev": 2,
+      "rel": "made-under"
+    }
+  ],
+  "status": "candidate",
+  "note": "Six preserved decorative pillars use neutral existing stone and no visible SapSeal glyphs. Only three runtime numbered seals advertise interaction. No mesh/collider/navigation/hero changes. Human review remains pending."
+}

@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T22:50:00.825Z",
+  "id": "05_TwistedDeadTree",
+  "name": "Árbol muerto retorcido",
+  "task_id": "01a2433f-2419-711f-a692-305b8c06d023",
+  "model_id": "01a2433f-ecdc-7285-8a27-22743397197b",
+  "model_version": "Nexus-v1.0-20260214",
+  "file": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/05_TwistedDeadTree/05_TwistedDeadTree.glb",
+  "bytes": 4194796,
+  "sha256": "fe782c4d7a86ef0f81b4625096949362ebb0c7356897bab3166a27c4f3ccb4f0",
+  "stats": {
+    "triangles": 19227,
+    "primitives": 1,
+    "uv": true,
+    "materials": 1,
+    "images": 3,
+    "textures": 3,
+    "extensionsRequired": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "extensionsUsed": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ]
+  },
+  "requestedFaces": 20000,
+  "withinRequestedBudget": true,
+  "within30000": true,
+  "unityIntegrated": false,
+  "humanModelApproved": false
+}

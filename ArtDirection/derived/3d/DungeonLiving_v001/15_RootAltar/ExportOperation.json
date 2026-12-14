@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-04T23:25:04.987Z",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "edrath-living-fbx-20261204-15_rootaltar",
+  "arguments": {
+    "source_model_id": "01a24349-635f-7780-99c7-461c36fffff5",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "pack_uv": false,
+    "name": "15_RootAltar",
+    "idempotency_key": "edrath-living-fbx-20261204-15_rootaltar"
+  },
+  "task": {
+    "create_time": "2026-12-04T23:25:04.04Z",
+    "export_id": "01a24360-42b7-7d86-8658-d8347e574713",
+    "finish_time": "2026-12-04T23:25:11.737Z",
+    "model_family": "smart_mesh",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a24360-2499-76c0-80ac-9d05479e1b22",
+    "task_type": "export_model",
+    "update_time": "2026-12-04T23:25:11.737Z"
+  }
+}

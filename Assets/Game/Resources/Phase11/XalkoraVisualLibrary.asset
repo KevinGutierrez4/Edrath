@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e15f70a21d6817b4da368984bf6dc882, type: 3}
+  m_Name: XalkoraVisualLibrary
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Xalkora.XalkoraVisualLibrary
+  entries:
+  - id: FLP_00_RootArch
+    prefab: {fileID: 7504830993375014627, guid: 12a97f1f3441f8a4994c15e7542b2e04, type: 3}
+  - id: FLP_01_RootLoop
+    prefab: {fileID: 2251921291204708827, guid: 2b4adb3fbf313a54a88675bbe4dcdbfa, type: 3}
+  - id: FLP_02_TreeDead
+    prefab: {fileID: 6614087444010884990, guid: 4fefba473ad631d4c838a9e34eef5c56, type: 3}
+  - id: FLP_03_StumpTall
+    prefab: {fileID: 5166010470613549630, guid: f0445a71faf75014fbe757a65e3f4381, type: 3}
+  - id: FLP_04_TreeSlender
+    prefab: {fileID: 1018790313785925815, guid: edba9dd4f5c346244afd02c617dd248c, type: 3}
+  - id: FLP_05_TreeBroad
+    prefab: {fileID: 3188044298395893410, guid: 81405f5d81a70bc48b26ae931faa82a7, type: 3}
+  - id: FLP_06_RootLow
+    prefab: {fileID: 4470136531323448036, guid: 69dc97753f1ccdd47ab086b3042d2d31, type: 3}
+  - id: FLP_07_RuinWindow
+    prefab: {fileID: 1059131606328245925, guid: 87e72746138f3554ba44f69ea6667cc2, type: 3}
+  - id: FLP_08_RuinedPillars
+    prefab: {fileID: 9065059548929787434, guid: e935700b0332fb74a94d9ec7faa655cf, type: 3}
+  - id: FLP_09_StoneArch
+    prefab: {fileID: 3178213020554253891, guid: 8237bdc0f37b6c845b5c676b5a0ffec8, type: 3}
+  - id: FLP_10_StoneArch
+    prefab: {fileID: 4735066369398284175, guid: a8dabbb99efde56408ae5f3f243cdfa6, type: 3}
+  - id: FLP_11_BrokenPillar
+    prefab: {fileID: 5484860850859731917, guid: c6c9f7790abd92145a6a7dfcbb93d2ad, type: 3}
+  - id: FLP_12_RuinStairs
+    prefab: {fileID: 3589422572328141956, guid: cdfd9da8ebf04b445b713013a40a7674, type: 3}
+  - id: FLP_13_Column
+    prefab: {fileID: 4028012430432976781, guid: 63750086a1badd84e9840755f679df80, type: 3}
+  - id: FLP_14_StoneArch
+    prefab: {fileID: 340433281074366203, guid: b2c77a379c258e14597735eb78ce013f, type: 3}
+  - id: FLP_15_Banner
+    prefab: {fileID: 8128030065125044351, guid: df0e00637f877b647ae59c502e2e8677, type: 3}
+  - id: FLP_16_Runestone
+    prefab: {fileID: 2943275656444060090, guid: 4c58cdc58f6b7a24f8875b00d2aa718a, type: 3}
+  - id: FLP_17_SealedRuinDoor
+    prefab: {fileID: 4347247511346399930, guid: 3ebaccc160a0dd543a2d6b166562dd0b, type: 3}
+  - id: FLP_18_CorruptTreeLantern
+    prefab: {fileID: 6704897860840219566, guid: 8743d3fe3f777d744b1ff41079f8bde2, type: 3}
+  - id: FLP_19_RitualRuins
+    prefab: {fileID: 7571307977589685550, guid: 23987ae9b5d47c7408f1de39502552fd, type: 3}
+  - id: FLP_20_AltarRuins
+    prefab: {fileID: 8495569991489144208, guid: c957352707414d142ad6773fdddcc2a3, type: 3}
+  - id: FLP_21_MossRock
+    prefab: {fileID: 2371755670370572692, guid: dfed5dff0d613174b9103a7e08a0cc86, type: 3}
+  - id: FLP_22_CorruptGrowth
+    prefab: {fileID: 2597927656889787481, guid: b2467716401beef4fad2e068d203182d, type: 3}
+  - id: FLP_23_RockCluster
+    prefab: {fileID: 416906911178578746, guid: d6fa56af8893d5742b4695a530af72c3, type: 3}
+  - id: FLP_24_StumpCluster
+    prefab: {fileID: 4444037419484314016, guid: bc462deed6653f941bfac028100a400d, type: 3}
+  - id: FLP_25_VioletGrowth
+    prefab: {fileID: 6552210842708426632, guid: ad7ed143f6fefc84a930875d122aea4a, type: 3}
+  - id: FLP_26_WoodCrate
+    prefab: {fileID: 4262005079873497221, guid: c48055185235ee4429328e9ffcd960a6, type: 3}
+  - id: FLP_27_StoneRubble
+    prefab: {fileID: 8573388483167896208, guid: 444d7adff11ca454c94cf8862d637842, type: 3}
+  - id: FLP_28_Brazier
+    prefab: {fileID: 1370346353001990863, guid: 31309e6f24c28fd4488f2a55cc8f041e, type: 3}
+  - id: FLP_29_Boulder
+    prefab: {fileID: 4906863257695268453, guid: 72f8e0e3a45572b4baf1573162b4b4ee, type: 3}
+  - id: FLP_30_Fence
+    prefab: {fileID: 1417542675286592795, guid: 8072f0d15296fbd4594cbeef0f7287ae, type: 3}
+  - id: FLP_31_Barrels
+    prefab: {fileID: 7186402733465437856, guid: f03ae6157b1e5ed4ea17c4c243b0929d, type: 3}
+  - id: FLP_32_BonePile
+    prefab: {fileID: 5621802926782711830, guid: c9922a5189796714fb9118f951d28d5d, type: 3}

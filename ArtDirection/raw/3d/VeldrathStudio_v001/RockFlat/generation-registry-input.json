@@ -1,0 +1,68 @@
+{
+  "id": "phase9/tripo-studio/v001/rockflat/generation",
+  "kind": "mesh",
+  "class": "env-prop",
+  "status": "candidate",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/RockFlat/source.glb",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/RockFlat/prompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/RockFlat/generation-result.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/RockFlat/source-metrics.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/RockFlat/studio-preview.png",
+      "role": "preview"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/RockFlat/texture-0.jpg",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/RockFlat/texture-1.jpg",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/RockFlat/texture-2.png",
+      "role": "source"
+    }
+  ],
+  "tool": {
+    "script": "Tools/TripoStudio/Production.py",
+    "version": "1"
+  },
+  "params": {
+    "model": "v3.1-20260211",
+    "prompt_file": "ArtDirection/raw/3d/VeldrathStudio_v001/RockFlat/prompt-v002.txt",
+    "prompt_sha256": "dd611aa9363eb5bb41c124bd5cb2a2c57c5a018760c7ae982182b9b2c2e7195b",
+    "server_label": "tripo-studio",
+    "target_triangles": 8000
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "spec:veldrath-studio-production-01",
+      "rev": 3
+    }
+  ],
+  "note": "Raw Studio candidate. No human artistic approval; no campaign replacement.",
+  "gates": [
+    {
+      "name": "glb-header",
+      "value": true,
+      "limit": true,
+      "pass": true
+    }
+  ]
+}

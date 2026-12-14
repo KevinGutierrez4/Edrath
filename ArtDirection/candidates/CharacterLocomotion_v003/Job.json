@@ -1,0 +1,26 @@
+{
+  "scope": "New visible character walk/run poses, not timing changes. User explicitly redirected task to character animation.",
+  "dateLocal": "2026-12-02",
+  "direction": "Left",
+  "framesPerCycle": 8,
+  "gaits": [
+    "Walk",
+    "Run"
+  ],
+  "canvas": [
+    160,
+    160
+  ],
+  "pivot": [
+    80,
+    20
+  ],
+  "pixelsPerUnit": 64,
+  "headIdentity": "Exact approved directional head retained during project registration.",
+  "references": [
+    "Assets/Game/Art/Phase2PixelProbe/Sprites/Probe_Left.png",
+    "Assets/Game/Art/Phase2PixelProbe/Sprites/Probe_FrontLeft.png"
+  ],
+  "status": "candidate; no automatic artistic approval",
+  "style": "Detailed, deliberately authored-looking 2D pixel art for a dark-fantasy action RPG, rendered as directional sprites in a three-dimensional world. Muted forest greens, cool slate greys and earthy browns; readable silhouettes and restrained contrast, with highlights reserved for expression and visual readability. Crisp square pixel clusters, selective dark outlines, compact material shading and no photorealism, no smooth painted gradients, no glossy 3D rendering. Characters remain expressive and distinct from the background. The current behind-the-character perspective camera is retained."
+}

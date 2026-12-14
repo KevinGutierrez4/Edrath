@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-25T22:35:01.105880+00:00",
+  "creation_tool": "tripo_text_to_model",
+  "idempotency_key": "veldrath-studio-v001-BridgeMainTimberSpan_v002-generation-01",
+  "arguments": {
+    "prompt_text": "A professionally modelled medieval timber bridge, a twelve meter straight span and SIX METERS CLEAR WALKWAY WIDTH, broad proportions. A flat continuous deck made of individually defined oak planks, four coherent longitudinal supporting beams with cross braces, continuous well-built timber guardrails at both sides with regularly spaced posts and real joinery. Two solid fitted-stone abutments underneath at the ends, not heaps of loose cube stones. Stone blocks fit tightly in convincing masonry bonds. Refined edge bevels, wood splits, iron fasteners, realistic age and restrained moss. Open unobstructed approaches at both ends. The upper walking surface must be flat and broad. No roof, no towers, no disconnected floating beams. Coherent professional fantasy game environment art for Veldrath, an old green withered forest with ancient ruins. High geometric detail and complete three-dimensional volume, carefully bevelled edges, nuanced weathering, restrained sculpted detail and clean topology. Natural dark weathered oak, warm desaturated grey stone and subtle dark olive moss only in sheltered crevices. Stylized realism suitable beside detailed pixel-art characters, not a chunky toy, not blocky low-poly, not flat-shaded large facets, not bright lime-green moss. Physically plausible construction, readable silhouette, high-quality PBR surfaces. Isolated asset only, no background geometry, no floor plane, no people, no lettering or logos.",
+    "family": "hd",
+    "model_version": "v3.1-20260211",
+    "texture": true,
+    "texture_quality": "detailed",
+    "pbr": true,
+    "quad": false,
+    "face_limit": 80000,
+    "idempotency_key": "veldrath-studio-v001-BridgeMainTimberSpan_v002-generation-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T22:35:04.568Z",
+    "finish_time": "2026-11-25T22:36:35.135Z",
+    "model_family": "hd",
+    "model_ids": [
+      "01a214da-85c0-7a54-8c0b-8351200f2a30"
+    ],
+    "model_version": "v3.1-20260211",
+    "status": "success",
+    "task_id": "01a214d9-23e4-7869-b70f-a6bdd43c2013",
+    "task_type": "text_to_model",
+    "update_time": "2026-11-25T22:36:35.135Z"
+  },
+  "lastReadUtc": "2026-11-25T22:36:36.253091+00:00"
+}

@@ -1,0 +1,34 @@
+{
+  "id": "phase9/families/druida-death-cells-v002",
+  "kind": "other",
+  "source": "authored",
+  "status": "candidate",
+  "parent": [
+    "phase9/families/druida-death-image-v002"
+  ],
+  "files": [
+    {
+      "path": "ArtDirection/candidates/Phase9Veldrath/druida-death-v002/cells.json",
+      "role": "source"
+    }
+  ],
+  "tool": {
+    "skill": "art-asset-registry",
+    "script": "Tools/Art/FindDirectionalCandidateCells.cjs"
+  },
+  "gates": [
+    {
+      "name": "separated-regions",
+      "value": 64,
+      "limit": 64,
+      "pass": true
+    },
+    {
+      "name": "opaque-margin",
+      "value": 7,
+      "limit": 3,
+      "pass": true
+    }
+  ],
+  "note": "Metadata-only alpha-gap segmentation; PNG bytes unchanged. Import only pose7."
+}

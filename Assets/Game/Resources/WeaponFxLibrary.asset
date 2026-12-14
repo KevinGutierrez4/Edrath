@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65d563ae01bb38b4eb4161c3655a39c4, type: 3}
+  m_Name: WeaponFxLibrary
+  m_EditorClassIdentifier: Edrath.Runtime::Edrath.Weapons.WeaponFxLibrary
+  Materials:
+  - {fileID: 2100000, guid: ad715daf5962eee43b696fb4d5110f33, type: 2}
+  - {fileID: 2100000, guid: 87478f0630a49054880f9476ee5d6730, type: 2}
+  - {fileID: 2100000, guid: c68118f3e85e07d429d45c1cb6ca7730, type: 2}
+  - {fileID: 2100000, guid: 4bbb4834eb8ad8c48a23ca4b3c165902, type: 2}
+  Sounds:
+  - {fileID: 8300000, guid: c5572ed4f38e58a4bbef5f6d3c070ec9, type: 3}
+  - {fileID: 8300000, guid: 2edf3db0dd021724ca3d20925423021a, type: 3}
+  - {fileID: 8300000, guid: 7da5f1e92e7cf8941806b6a34c12fbba, type: 3}
+  - {fileID: 8300000, guid: b7df22a7797ba554dbc07dc8ce1963c1, type: 3}
+  - {fileID: 8300000, guid: f4f6c51ffadc63e478ec2d71c1c78dc0, type: 3}
+  - {fileID: 8300000, guid: 0b799727223ffe04c87726c699b94b4b, type: 3}
+  - {fileID: 8300000, guid: c5af64f38c1c31446b125a687f32b2ef, type: 3}
+  - {fileID: 8300000, guid: 83bc8d0d84f80c644be35934952bd07e, type: 3}
+  - {fileID: 8300000, guid: 3c14e48a948c3f346bc145c62360fddc, type: 3}
+  - {fileID: 8300000, guid: 165552ad3e641594c9ccbaf0b37898f9, type: 3}
+  - {fileID: 8300000, guid: c965fd943e696384abf53b4d70ffd534, type: 3}
+  - {fileID: 8300000, guid: c0cd230429c9da040a68505c478f5eb6, type: 3}
+  - {fileID: 8300000, guid: bb43c0471390b6c418d0b1cd5de471df, type: 3}
+  Volume: 0.65

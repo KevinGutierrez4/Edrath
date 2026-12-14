@@ -1,0 +1,24 @@
+{
+  "id": "phase10/nivoria-family-attack-poses",
+  "kind": "sheet",
+  "source": "generated",
+  "status": "candidate",
+  "files": [
+    {
+      "path": "ArtDirection/candidates/NivoriaAttackMotion_v001/FamilyAttacks.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/NivoriaAttackMotion_v001/Prompt.txt",
+      "role": "source"
+    }
+  ],
+  "inputs": [
+    "Assets/Game/Resources/Nivoria/FinishFamilies.png"
+  ],
+  "tool": {
+    "skill": "imagegen",
+    "script": "built-in image_gen"
+  },
+  "note": "One joint 8x12 attack sheet, 96 intended whole-body figures. Pending connected-component verification, Unity import, animation review and human approval."
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Edrath.StudioMapIntegration.Editor",
+  "references": [
+    "Edrath.Veldrath",
+    "Edrath.Veldrath.Editor",
+    "Edrath.Runtime",
+    "Unity.AI.Navigation",
+    "Unity.Collections",
+    "Edrath.Enemies"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "autoReferenced": true
+}

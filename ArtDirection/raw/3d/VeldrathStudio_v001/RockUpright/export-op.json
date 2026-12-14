@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:12:59.848812+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-RockUpright-fbx-01",
+  "arguments": {
+    "source_model_id": "01a214fb-aa35-7a4d-b7bd-48cab0ad07de",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "RockUpright",
+    "idempotency_key": "veldrath-studio-v001-RockUpright-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:13:03.391Z",
+    "export_id": "01a214fb-fce3-7077-9cbc-5399cb6e80df",
+    "finish_time": "2026-11-25T23:13:08.323Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a214fb-e990-7ab7-9f25-485bd6d16f43",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:13:08.323Z"
+  },
+  "lastReadUtc": "2026-11-25T23:13:18.866489+00:00"
+}

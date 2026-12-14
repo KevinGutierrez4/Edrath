@@ -1,0 +1,10 @@
+{
+  "source": "C:\\Users\\Kevin\\Videos\\Captures\\Edrath \u00b7 animaciones del protagonista - Google Chrome 2026-12-03 09-25-20.mp4",
+  "sha256": "21f98a45847790493f752880d0a3113af30191a67acce7613569083ae80d86f3",
+  "width": 1920,
+  "height": 1140,
+  "fps": 29.970029830932617,
+  "frames": 1005,
+  "seconds": 33.53350015563618,
+  "method": "Existing Blender bundled video decoder, offscreen sequencer renders; no installed dependencies"
+}

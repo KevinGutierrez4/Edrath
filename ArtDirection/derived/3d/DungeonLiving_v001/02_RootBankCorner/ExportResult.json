@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:22:34.014Z",
+  "id": "02_RootBankCorner",
+  "model_id": "01a2433d-069b-724c-adc7-a095668b7502",
+  "task_id": "01a2435d-a7c8-73a6-8fca-1a2aabe7daa4",
+  "export_id": "01a2435d-b83a-7701-ab1f-7a1fab5f6f74",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/02_RootBankCorner/02_RootBankCorner.fbx",
+  "bytes": 3005500,
+  "sha256": "5d364af2a21613420e3d242e327e8df6e236f6cbae056990d7b914d02974c70c",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

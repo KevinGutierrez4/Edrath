@@ -1,0 +1,5 @@
+const fs=require('fs'),{execFileSync,spawn}=require('child_process');const base='.phase-work/Phase11/ExteriorIdentity/MonumentalScale';
+const timer=setInterval(()=>{const p=base+'/Runs/f11-monumental-play-02/Result.json';if(!fs.existsSync(p))return;const r=JSON.parse(fs.readFileSync(p));if(!r.success){clearInterval(timer);process.exitCode=2;return;}
+ if(execFileSync('powershell.exe',['-NoProfile','-Command',"Get-Process -Name Unity -ErrorAction SilentlyContinue | ForEach-Object {$_.Id};exit 0"],{encoding:'utf8',windowsHide:true}).trim())return;clearInterval(timer);execFileSync(process.execPath,['Tools/Phase11/MonumentalEntrances/FixTempleOrientation.cjs'],{stdio:'inherit'});
+ const child=spawn(process.execPath,['Tools/Phase11/Run.cjs','edit','f11-monumental-edit-05','Edrath.Veldrath.Tests.XalkoraExteriorFinishTests;Edrath.Veldrath.Tests.XalkoraMonumentalTempleTests'],{env:{...process.env,EDRATH_F11_ARCHIPELAGO:'1',EDRATH_F11_RUN_ROOT:base+'/Runs'},stdio:'inherit',windowsHide:true});child.on('exit',n=>process.exitCode=n);
+},2500);

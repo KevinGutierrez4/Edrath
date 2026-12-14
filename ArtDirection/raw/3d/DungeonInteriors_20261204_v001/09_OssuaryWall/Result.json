@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T22:54:01.905Z",
+  "id": "09_OssuaryWall",
+  "name": "Muro de osario",
+  "task_id": "01a24342-d43a-75d1-a785-9dca6ff660c0",
+  "model_id": "01a24343-7a40-709b-b896-1a579c1403a0",
+  "model_version": "Nexus-v1.0-20260214",
+  "file": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/09_OssuaryWall/09_OssuaryWall.glb",
+  "bytes": 3185344,
+  "sha256": "5b7231aa332054199b1a0810e3abe1a0d950d3fa685e734d7965168c950bcf12",
+  "stats": {
+    "triangles": 14149,
+    "primitives": 1,
+    "uv": true,
+    "materials": 1,
+    "images": 3,
+    "textures": 3,
+    "extensionsRequired": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "extensionsUsed": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ]
+  },
+  "requestedFaces": 15000,
+  "withinRequestedBudget": true,
+  "within30000": true,
+  "unityIntegrated": false,
+  "humanModelApproved": false
+}

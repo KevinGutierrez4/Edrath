@@ -1,0 +1,13 @@
+{
+  "id": "artdirection/candidates/visualauditenhancement-v002/capes-source-01",
+  "kind": "sheet",
+  "source": "generated",
+  "files": [{"path":"ArtDirection/candidates/VisualAuditEnhancement_v002/Capes_source_01.png","role":"source"}],
+  "parent": ["artdirection/anchors/protagonist-v001-pixel-anchor"],
+  "tool": {"skill":"imagegen","builtin":true},
+  "params": {"prompt_file":"ArtDirection/candidates/VisualAuditEnhancement_v002/Capes_tool_prompt_01.txt","promptNormalization":"trim before invocation","transparent_background":true},
+  "inputs": [{"path":"ArtDirection/anchors/Protagonist_v001_pixel_anchor.png"},{"path":"ArtDirection/candidates/ModularAppearance_v001/Capes_source.png"},{"path":"ArtDirection/candidates/VisualAuditEnhancement_v002/Capes_prompt_01.txt"}],
+  "links": [{"rel":"made-under","to":"art:direction","rev":2}],
+  "verdict": "amber",
+  "note": "New built-in Imagegen candidate, 3 existing cape categories x8 views. Raw output retained; no promotion or human artistic approval. Source generator output copied into workspace without removing the original."
+}

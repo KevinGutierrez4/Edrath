@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-04T23:23:00.154Z",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "edrath-living-fbx-20261204-05_twisteddeadtree",
+  "arguments": {
+    "source_model_id": "01a2433f-ecdc-7285-8a27-22743397197b",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "pack_uv": false,
+    "name": "05_TwistedDeadTree",
+    "idempotency_key": "edrath-living-fbx-20261204-05_twisteddeadtree"
+  },
+  "task": {
+    "create_time": "2026-12-04T23:22:59.205Z",
+    "export_id": "01a2435e-554d-713f-8db8-18cf491b1332",
+    "finish_time": "2026-12-04T23:23:05.422Z",
+    "model_family": "smart_mesh",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a2435e-3cf5-759f-a238-8c540b13279f",
+    "task_type": "export_model",
+    "update_time": "2026-12-04T23:23:05.422Z"
+  }
+}

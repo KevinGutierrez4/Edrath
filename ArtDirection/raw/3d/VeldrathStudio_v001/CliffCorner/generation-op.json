@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-25T23:05:44.479024+00:00",
+  "creation_tool": "tripo_text_to_model",
+  "idempotency_key": "veldrath-studio-v001-CliffCorner-generation-01",
+  "arguments": {
+    "family": "hd",
+    "model_version": "v3.1-20260211",
+    "texture": true,
+    "texture_quality": "standard",
+    "pbr": true,
+    "quad": false,
+    "face_limit": 25000,
+    "idempotency_key": "veldrath-studio-v001-CliffCorner-generation-01",
+    "prompt_text": "One massive convex rock cliff corner with two perpendicular craggy faces joined naturally, warm grey sedimentary strata, thick volumetric rock, uneven top, muted moss pockets, broad buried foundation, no ground plane. Coherent professional fantasy game environment art for Veldrath, an old green withered forest with ancient ruins. High geometric detail and complete three-dimensional volume, carefully bevelled edges, nuanced weathering, restrained sculpted detail and clean topology. Natural dark weathered oak, warm desaturated grey stone and subtle dark olive moss only in sheltered crevices. Stylized realism suitable beside detailed pixel-art characters, not a chunky toy, not blocky low-poly, not flat-shaded large facets, not bright lime-green moss. Physically plausible construction, readable silhouette, high-quality PBR surfaces. Isolated asset only, no background geometry, no floor plane, no people, no lettering or logos."
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:05:47.594Z",
+    "finish_time": "2026-11-25T23:07:28.018Z",
+    "model_family": "hd",
+    "model_ids": [
+      "01a214f6-cb92-7b6d-a482-1ea80ed8caec"
+    ],
+    "model_version": "v3.1-20260211",
+    "status": "success",
+    "task_id": "01a214f5-4337-7a0f-85a0-f43c87304aca",
+    "task_type": "text_to_model",
+    "update_time": "2026-11-25T23:07:28.018Z"
+  },
+  "lastReadUtc": "2026-11-25T23:07:35.165187+00:00"
+}

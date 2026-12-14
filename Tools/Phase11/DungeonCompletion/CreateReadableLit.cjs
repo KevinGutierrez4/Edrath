@@ -1,0 +1,8 @@
+const fs=require('fs'),path=require('path');
+const pkg='Library/PackageCache/com.unity.render-pipelines.universal@040461d037aa',dest='Assets/Game/Resources/Phase11';
+let shader=fs.readFileSync(pkg+'/Shaders/Lit.shader','utf8').replace('Shader "Universal Render Pipeline/Lit"','Shader "Edrath/Xalkora/ReadableDressingLit"').replace('Packages/com.unity.render-pipelines.universal/Shaders/LitForwardPass.hlsl','Assets/Game/Resources/Phase11/ReadableLitForwardPass.hlsl');
+let pass=fs.readFileSync(pkg+'/Shaders/LitForwardPass.hlsl','utf8').replace('#include "LitInput.hlsl"','#include "Packages/com.unity.render-pipelines.universal/Shaders/LitInput.hlsl"');
+pass=pass.replace('#define UNIVERSAL_FORWARD_LIT_PASS_INCLUDED','#define UNIVERSAL_FORWARD_LIT_PASS_INCLUDED\n#ifndef REQUIRES_WORLD_SPACE_POS_INTERPOLATOR\n#define REQUIRES_WORLD_SPACE_POS_INTERPOLATOR\n#endif\n#include "Assets/Game/Resources/Phase11/VisibilityClip.hlsl"');
+const anchor='InitializeStandardLitSurfaceData(input.uv, surfaceData);';if(!pass.includes(anchor))throw Error('Pinned URP fragment changed');pass=pass.replace(anchor,anchor+'\n    XalkoraVisibilityClip(input.positionWS);');
+fs.writeFileSync(dest+'/ReadableDressingLit.shader',shader);fs.writeFileSync(dest+'/ReadableLitForwardPass.hlsl',pass);
+fs.writeFileSync('.phase-evidence/XalkoraDungeonCompletion_20261208/ReadableLitDerivation.json',JSON.stringify({package:pkg,sourceShader:'Shaders/Lit.shader',sourcePass:'Shaders/LitForwardPass.hlsl',change:'Preserves the installed URP Lit passes and shading; adds regional sight-line dither to the forward fragment. No package modified.',licenseFile:pkg+'/LICENSE.md'},null,2));

@@ -1,0 +1,36 @@
+{
+    "id": "BridgeRailModule_v002",
+    "parent": "BridgeMainTimberSpan_v003",
+    "source": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/BridgeRailModule_v002/BridgeRailModule_v002.obj",
+    "prefab": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/BridgeRailModule_v002/Candidate_BridgeRailModule_v002.prefab",
+    "recipe": "Positive-Z side rail, central four-meter span above deck; exact module with base-corner pivot.",
+    "collisionStatus": "Visual candidate; no high-density mesh collider. Existing campaign supports/colliders not replaced.",
+    "triangles": 1925,
+    "vertices": 1906,
+    "cutLoops": 17,
+    "cutGraphWarnings": 0,
+    "capTriangles": 537,
+    "uvComplete": true,
+    "normalsComplete": true,
+    "finiteVertices": true,
+    "urpMaterial": true,
+    "readableRestoredOff": true,
+    "exactMetric": true,
+    "size": {
+        "x": 4.0,
+        "y": 1.1000001430511475,
+        "z": 0.34999990463256838
+    },
+    "targetSize": {
+        "x": 4.0,
+        "y": 1.100000023841858,
+        "z": 0.3499999940395355
+    },
+    "captures": [
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231942877946Z\\Result\\BridgeRailModule_v002-view0.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231942877946Z\\Result\\BridgeRailModule_v002-view1.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231942877946Z\\Result\\BridgeRailModule_v002-view2.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231942877946Z\\Result\\BridgeRailModule_v002-view3.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231942877946Z\\Result\\BridgeRailModule_v002-view4.png"
+    ]
+}

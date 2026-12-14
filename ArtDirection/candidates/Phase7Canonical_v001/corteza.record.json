@@ -1,0 +1,36 @@
+{
+    "source":  "generated",
+    "gates":  [
+                  {
+                      "pass":  true,
+                      "name":  "generation.complete",
+                      "limit":  1,
+                      "value":  1
+                  }
+              ],
+    "id":  "phase7/canonical/corteza-v001",
+    "kind":  "sheet",
+    "params":  {
+                   "prompt_file":  "ArtDirection/candidates/Phase7Canonical_v001/corteza.prompt.txt"
+               },
+    "tool":  {
+                 "skill":  "imagegen",
+                 "script":  "builtin"
+             },
+    "verdict":  "harness",
+    "files":  [
+                  {
+                      "path":  "ArtDirection/candidates/Phase7Canonical_v001/corteza-source.png",
+                      "role":  "source"
+                  }
+              ],
+    "links":  [
+                  {
+                      "to":  "art:direction",
+                      "rev":  2,
+                      "rel":  "made-under"
+                  }
+              ],
+    "status":  "candidate",
+    "notes":  "Raw generation retained; registration, runtime QA and human review pending."
+}

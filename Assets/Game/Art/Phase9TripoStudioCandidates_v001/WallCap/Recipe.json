@@ -1,0 +1,36 @@
+{
+    "id": "WallCap",
+    "parent": "WallStraight",
+    "source": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/WallCap/WallCap.obj",
+    "prefab": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/WallCap/Candidate_WallCap.prefab",
+    "recipe": "Upper stone course from wall, 4x.35x1m, corner pivot.",
+    "collisionStatus": "Visual candidate; no high-density mesh collider. Existing campaign supports/colliders not replaced.",
+    "triangles": 3984,
+    "vertices": 2753,
+    "cutLoops": 0,
+    "cutGraphWarnings": 1,
+    "capTriangles": 0,
+    "uvComplete": true,
+    "normalsComplete": true,
+    "finiteVertices": true,
+    "urpMaterial": true,
+    "readableRestoredOff": true,
+    "exactMetric": true,
+    "size": {
+        "x": 4.000000476837158,
+        "y": 0.35000014305114748,
+        "z": 1.0
+    },
+    "targetSize": {
+        "x": 4.0,
+        "y": 0.3499999940395355,
+        "z": 1.0
+    },
+    "captures": [
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\WallCap-view0.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\WallCap-view1.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\WallCap-view2.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\WallCap-view3.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\WallCap-view4.png"
+    ]
+}

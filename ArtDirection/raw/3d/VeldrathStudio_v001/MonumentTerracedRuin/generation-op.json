@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-25T23:20:18.502890+00:00",
+  "creation_tool": "tripo_text_to_model",
+  "idempotency_key": "veldrath-studio-v001-MonumentTerracedRuin-generation-01",
+  "arguments": {
+    "family": "hd",
+    "model_version": "v3.1-20260211",
+    "texture": true,
+    "texture_quality": "standard",
+    "pbr": true,
+    "quad": false,
+    "face_limit": 28000,
+    "idempotency_key": "veldrath-studio-v001-MonumentTerracedRuin-generation-01",
+    "prompt_text": "A monumental ruined terraced stone foundation with broad stairs, broken low walls and a few thick fallen pillars, warm grey masonry, old roots and muted moss, readable stepped silhouette, no intact temple, no religious symbols, no writing. Coherent professional fantasy game environment art for Veldrath, an old green withered forest with ancient ruins. High geometric detail and complete three-dimensional volume, carefully bevelled edges, nuanced weathering, restrained sculpted detail and clean topology. Natural dark weathered oak, warm desaturated grey stone and subtle dark olive moss only in sheltered crevices. Stylized realism suitable beside detailed pixel-art characters, not a chunky toy, not blocky low-poly, not flat-shaded large facets, not bright lime-green moss. Physically plausible construction, readable silhouette, high-quality PBR surfaces. Isolated asset only, no background geometry, no floor plane, no people, no lettering or logos."
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:20:22.997Z",
+    "finish_time": "2026-11-25T23:21:56.771Z",
+    "model_family": "hd",
+    "model_ids": [
+      "01a21504-0d23-74b6-b29a-e90941d4e88d"
+    ],
+    "model_version": "v3.1-20260211",
+    "status": "success",
+    "task_id": "01a21502-9ec1-7a9f-aa71-b126df87f636",
+    "task_type": "text_to_model",
+    "update_time": "2026-11-25T23:21:56.771Z"
+  },
+  "lastReadUtc": "2026-11-25T23:22:09.774157+00:00"
+}

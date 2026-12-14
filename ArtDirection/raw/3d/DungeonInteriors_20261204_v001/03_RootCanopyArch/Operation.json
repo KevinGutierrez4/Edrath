@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T22:47:01.416Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-03_RootCanopyArch-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-01-02.png",
+  "referenceSha256": "bb01abc2f8f5c722894b761cde59a602f842315094ec515b1b70d99bb564179f",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 20000
+  },
+  "task": {
+    "create_time": "2026-12-04T22:47:00.888Z",
+    "finish_time": "2026-12-04T22:47:46.098Z",
+    "model_family": "smart_mesh",
+    "model_ids": [
+      "01a2433d-feb2-7601-8d47-e56934d47071"
+    ],
+    "model_version": "Nexus-v1.0-20260214",
+    "status": "success",
+    "task_id": "01a2433d-4e09-7e52-bce9-96cf8209fe4f",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T22:47:46.098Z"
+  },
+  "updatedUtc": "2026-12-04T22:47:56.955Z"
+}

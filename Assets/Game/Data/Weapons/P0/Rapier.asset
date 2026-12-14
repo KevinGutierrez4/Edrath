@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6f1898a2b5879f4e92b8c9563cd2d4e, type: 3}
+  m_Name: Rapier
+  m_EditorClassIdentifier: Edrath.Runtime::Edrath.Weapons.WeaponDefinition
+  Kind: 2
+  DisplayName: Estoque
+  Basic:
+    Damage: 10
+    DefenseDamage: 3
+    Duration: 0.3
+    Stamina: 3
+    Mana: 0
+    Arrows: 0
+    Range: 2
+    ArcDegrees: 25
+    ProjectileSpeed: 20
+    Radius: 0.08
+    BurstRadius: 0
+    StaggerSeconds: 0
+    Cooldown: 0
+    Windup: 0.25
+    ActiveEnd: 0.55
+    MoveMultiplier: 0.65
+    ChargeMinimum: 0.15
+    ChargeMaximum: 1.2
+    MinimumChargeDamage: 0.5
+    ExtraPiercingTargets: 0
+  Strong:
+    Damage: 28
+    DefenseDamage: 6
+    Duration: 0.65
+    Stamina: 12
+    Mana: 0
+    Arrows: 0
+    Range: 2.2
+    ArcDegrees: 15
+    ProjectileSpeed: 20
+    Radius: 0.08
+    BurstRadius: 0
+    StaggerSeconds: 0
+    Cooldown: 0
+    Windup: 0.25
+    ActiveEnd: 0.55
+    MoveMultiplier: 0.4
+    ChargeMinimum: 0.15
+    ChargeMaximum: 1.2
+    MinimumChargeDamage: 0.5
+    ExtraPiercingTargets: 0
+  Special:
+    Damage: 55
+    DefenseDamage: 10
+    Duration: 0.5
+    Stamina: 25
+    Mana: 0
+    Arrows: 0
+    Range: 2.2
+    ArcDegrees: 25
+    ProjectileSpeed: 20
+    Radius: 0.08
+    BurstRadius: 0
+    StaggerSeconds: 0
+    Cooldown: 4
+    Windup: 0.25
+    ActiveEnd: 0.55
+    MoveMultiplier: 0.8
+    ChargeMinimum: 0.15
+    ChargeMaximum: 1.2
+    MinimumChargeDamage: 0.5
+    ExtraPiercingTargets: 0
+  Trap:
+    Damage: 1
+    DefenseDamage: 0
+    Duration: 0.5
+    Stamina: 0
+    Mana: 0
+    Arrows: 0
+    Range: 2
+    ArcDegrees: 60
+    ProjectileSpeed: 20
+    Radius: 0.08
+    BurstRadius: 0
+    StaggerSeconds: 0
+    Cooldown: 0
+    Windup: 0.25
+    ActiveEnd: 0.55
+    MoveMultiplier: 0
+    ChargeMinimum: 0.15
+    ChargeMaximum: 1.2
+    MinimumChargeDamage: 0.5
+    ExtraPiercingTargets: 0
+  OffensiveBranch: "Da\xF1o cr\xEDtico"
+  TechnicalBranch: Esquivas y contraataques
+  SpecialBranch: Danza de espadas
+  BasicComboMultipliers:
+  - 1

@@ -1,0 +1,9 @@
+One new prototype game sprite sheet for Edrath: El Último Mandato, user-approved D2 silhouette. The reference board is ONLY a character/style reference. Include ONLY the requested creature, never other cards, characters, frames, labels or board background.
+
+Genuinely transparent PNG, exactly8 columns x8 rows,64 full-body sprites. Equal square cells, with the complete silhouette occupying no more than65 percent of cell width/height. Generous wholly empty transparent margins on all edges and distinct empty horizontal/vertical bands between figures; no overlapping poses. No text, grid lines, floor shadow, particles, backgrounds or fake checkerboard. Entire paws, caps, hands, staff or tail in its own cell. Crisp clustered dark fantasy pixel art with dark contour and muted forest/bark/moss/material shades, matching the reference. No smooth3D/photo/cute treatment. One consistent creature, connected natural anatomy, stable lateral center and foot baseline; keep rear face-free.
+
+Columns in every row, exact successive45-degree views: front, front-left, pure left profile, back-left, pure back, back-right, pure right profile, front-right. Third-person RPG view slightly looking down; not overhead. Readable side views, no front face on back views.
+
+Reference: upper-left card Espora Saltarina. A squat fungal creature with a broad red-brown mushroom cap, pale gills and fibrous stalk torso, two springy jointed root legs, small rooted feet and pale spore clusters growing from the cap. No wings, no floating detached cap, no human face, hero or extra weapon. Same cap and stalk attachments in all views.
+
+Rows top to bottom: neutral; breathing variation; spring-leg compression in movement phaseA; spring-leg extension phaseB (feet still registered); cap/body anticipatory shake; forward cap/body shake attack; hit recoil; collapsed mushroom with bent rooted legs. No emitted spore VFX on sheet.

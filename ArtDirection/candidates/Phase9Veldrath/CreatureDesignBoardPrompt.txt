@@ -1,0 +1,15 @@
+Create a professional concept-review board for new canonical game creatures/NPC in Edrath: El Último Mandato, Veldrath forest. This is a candidate visual proposal, not final sprites or approved canon. Eight cards in a clean 4-column by 2-row grid on a dark neutral forest-charcoal background, generous clear spacing, consistent eye-level 3/4 game view, full figures, no scenery. Detailed hand-crafted dark fantasy pixel art, crisp clustered pixels, muted moss/olive/bark/sap/bone palette, no smooth glossy cartoon 3D, same visual language across all eight. Each figure clearly distinct in silhouette. No protagonist, no redesign of an existing character, no backstories, weapons only where described. Readable exact short labels under the figures.
+
+Top row left to right:
+1 label "Espora Saltarina": compact spring-legged fungus creature, thick short stalk/body and mushroom cap, bulbous spores, visibly two feet for leaping; grounded, no wings.
+2 label "Acechador de Raíces": low crouching predatory creature of interlaced roots, elongated clawed limbs and narrow woody body, quiet ambush silhouette.
+3 label "Druida Marchito": humanoid in ragged dark robes and dead leaves, branch staff and withered moss hood, recognizable hands/connected head/torso, no famous or existing hero identity.
+4 label "Bestia de Savia": heavy quadruped forest beast with bark plates and amber sap fissures, hunched powerful shoulders, massive head, no humanoid anatomy.
+
+Bottom row left to right:
+5 label "Viuda A — araña": a large moss-covered forest spider with eight articulated legs, dark chitin and dead leaves, distinctive abdomen and muted sap eyes, no human torso. This is one alternative interpretation, not a fixed design.
+6 label "Viuda B — humanoide": a shrouded feminine humanoid wrapped in moss and torn organic veils, connected head and torso, long spectral arms, no spider legs. Same game scale as A. This is the other alternative interpretation of the same guardian, not another enemy.
+7 label "Sepulturero Micelar": imposing hunched fungal gravekeeper with connected mycelium limbs, crusted mushroom hood/cap, earthy old-bone/mycelium texture, broad rooting hands, no new narrative symbols.
+8 label "Boticario — propuesta": unnamed modest adult human herbalist NPC, plain worn forest travel coat and ingredient satchel, no weapon, no specific ethnicity/biography, friendly readable silhouette appropriate to dark fantasy, distinct from a combat druid.
+
+Small overall header "VELDRATH — PROPUESTAS VISUALES". Small overall footer "Candidatos para revisión · Sin aprobación final". A and B are alternatives for Viuda Musgosa: do not combine them and do not add any other characters.

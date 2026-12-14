@@ -1,0 +1,258 @@
+{
+  "utc": "2026-12-04T01:46:45.470Z",
+  "sourceTexturesVerified": 128,
+  "oldHandSideCrossings": 30,
+  "events": [
+    {
+      "gait": "Walk",
+      "direction": 1,
+      "arm": "right",
+      "frame": 0
+    },
+    {
+      "gait": "Walk",
+      "direction": 1,
+      "arm": "right",
+      "frame": 1
+    },
+    {
+      "gait": "Walk",
+      "direction": 1,
+      "arm": "right",
+      "frame": 2
+    },
+    {
+      "gait": "Walk",
+      "direction": 1,
+      "arm": "right",
+      "frame": 4
+    },
+    {
+      "gait": "Walk",
+      "direction": 1,
+      "arm": "right",
+      "frame": 6
+    },
+    {
+      "gait": "Walk",
+      "direction": 1,
+      "arm": "right",
+      "frame": 7
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "arm": "left",
+      "frame": 0
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "arm": "left",
+      "frame": 3
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "arm": "left",
+      "frame": 5
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "arm": "left",
+      "frame": 7
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "arm": "right",
+      "frame": 0
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "arm": "right",
+      "frame": 1
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "arm": "right",
+      "frame": 6
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "arm": "right",
+      "frame": 7
+    },
+    {
+      "gait": "Walk",
+      "direction": 6,
+      "arm": "left",
+      "frame": 3
+    },
+    {
+      "gait": "Walk",
+      "direction": 6,
+      "arm": "left",
+      "frame": 4
+    },
+    {
+      "gait": "Walk",
+      "direction": 6,
+      "arm": "right",
+      "frame": 0
+    },
+    {
+      "gait": "Walk",
+      "direction": 6,
+      "arm": "right",
+      "frame": 2
+    },
+    {
+      "gait": "Run",
+      "direction": 2,
+      "arm": "right",
+      "frame": 0
+    },
+    {
+      "gait": "Run",
+      "direction": 2,
+      "arm": "right",
+      "frame": 3
+    },
+    {
+      "gait": "Run",
+      "direction": 2,
+      "arm": "right",
+      "frame": 5
+    },
+    {
+      "gait": "Run",
+      "direction": 2,
+      "arm": "right",
+      "frame": 7
+    },
+    {
+      "gait": "Run",
+      "direction": 6,
+      "arm": "left",
+      "frame": 0
+    },
+    {
+      "gait": "Run",
+      "direction": 6,
+      "arm": "left",
+      "frame": 4
+    },
+    {
+      "gait": "Run",
+      "direction": 6,
+      "arm": "left",
+      "frame": 5
+    },
+    {
+      "gait": "Run",
+      "direction": 6,
+      "arm": "left",
+      "frame": 7
+    },
+    {
+      "gait": "Run",
+      "direction": 6,
+      "arm": "right",
+      "frame": 0
+    },
+    {
+      "gait": "Run",
+      "direction": 6,
+      "arm": "right",
+      "frame": 3
+    },
+    {
+      "gait": "Run",
+      "direction": 7,
+      "arm": "right",
+      "frame": 0
+    },
+    {
+      "gait": "Run",
+      "direction": 7,
+      "arm": "right",
+      "frame": 6
+    }
+  ],
+  "before": "ArtDirection/review/CharacterMotionPolish_v005/before-20261203T234139436",
+  "after": "ArtDirection/review/CharacterMotionPolish_v005/after-20261204T014548175",
+  "changedContactSheets": 64,
+  "contactSheets": 64,
+  "changed": [
+    "Upper1-Run-Back.png",
+    "Upper1-Run-BackLeft.png",
+    "Upper1-Run-BackRight.png",
+    "Upper1-Run-Front.png",
+    "Upper1-Run-FrontLeft.png",
+    "Upper1-Run-FrontRight.png",
+    "Upper1-Run-Left.png",
+    "Upper1-Run-Right.png",
+    "Upper1-Walk-Back.png",
+    "Upper1-Walk-BackLeft.png",
+    "Upper1-Walk-BackRight.png",
+    "Upper1-Walk-Front.png",
+    "Upper1-Walk-FrontLeft.png",
+    "Upper1-Walk-FrontRight.png",
+    "Upper1-Walk-Left.png",
+    "Upper1-Walk-Right.png",
+    "Upper2-Run-Back.png",
+    "Upper2-Run-BackLeft.png",
+    "Upper2-Run-BackRight.png",
+    "Upper2-Run-Front.png",
+    "Upper2-Run-FrontLeft.png",
+    "Upper2-Run-FrontRight.png",
+    "Upper2-Run-Left.png",
+    "Upper2-Run-Right.png",
+    "Upper2-Walk-Back.png",
+    "Upper2-Walk-BackLeft.png",
+    "Upper2-Walk-BackRight.png",
+    "Upper2-Walk-Front.png",
+    "Upper2-Walk-FrontLeft.png",
+    "Upper2-Walk-FrontRight.png",
+    "Upper2-Walk-Left.png",
+    "Upper2-Walk-Right.png",
+    "Upper4-Run-Back.png",
+    "Upper4-Run-BackLeft.png",
+    "Upper4-Run-BackRight.png",
+    "Upper4-Run-Front.png",
+    "Upper4-Run-FrontLeft.png",
+    "Upper4-Run-FrontRight.png",
+    "Upper4-Run-Left.png",
+    "Upper4-Run-Right.png",
+    "Upper4-Walk-Back.png",
+    "Upper4-Walk-BackLeft.png",
+    "Upper4-Walk-BackRight.png",
+    "Upper4-Walk-Front.png",
+    "Upper4-Walk-FrontLeft.png",
+    "Upper4-Walk-FrontRight.png",
+    "Upper4-Walk-Left.png",
+    "Upper4-Walk-Right.png",
+    "Upper5-Run-Back.png",
+    "Upper5-Run-BackLeft.png",
+    "Upper5-Run-BackRight.png",
+    "Upper5-Run-Front.png",
+    "Upper5-Run-FrontLeft.png",
+    "Upper5-Run-FrontRight.png",
+    "Upper5-Run-Left.png",
+    "Upper5-Run-Right.png",
+    "Upper5-Walk-Back.png",
+    "Upper5-Walk-BackLeft.png",
+    "Upper5-Walk-BackRight.png",
+    "Upper5-Walk-Front.png",
+    "Upper5-Walk-FrontLeft.png",
+    "Upper5-Walk-FrontRight.png",
+    "Upper5-Walk-Left.png",
+    "Upper5-Walk-Right.png"
+  ],
+  "scope": "Source silhouettes unchanged; actual cosmetic output compared by SHA. Crossings describe the previous heuristic, not an artistic pass/fail."
+}

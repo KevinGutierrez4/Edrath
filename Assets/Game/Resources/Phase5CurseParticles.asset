@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4a32708ff59d4015b5de80194e09b9d5, type: 3}
+  m_Name: Phase5CurseParticles
+  m_EditorClassIdentifier: Edrath.MandateDemo::Edrath.Phase5.CurseParticleLibrary
+  ArtStatus: Candidate - human review pending
+  Entries:
+  - Id: edrath.phase5.curse.activation
+    Title: C1_BodyMotes50
+    PrefabSha256: 83a9ca6a60a4f1cf17c48316184d67105be01e4a522bc9da4c2f6e38cdbb4ccc
+    Prefab: {fileID: 1793060853235320129, guid: a785bf78334d38245a881fbff5c64e13, type: 3}
+    EmissionSeconds: 0.2
+  - Id: edrath.phase5.curse.expiry
+    Title: C2A_UnravellingResidue
+    PrefabSha256: 1e5f956ec8f35e953b8cd0825a65ff4633ecbb9ea0efb6460bafee058a90c4ee
+    Prefab: {fileID: 6482355603913382632, guid: 49c72b6a20a36034eb146c00161c8e17, type: 3}
+    EmissionSeconds: 0.2
+  - Id: edrath.phase5.curse.mitigation
+    Title: C2B_PartialRelease
+    PrefabSha256: 33fa052c7eba857e1fb293df546e5c57c80febf04c74470fa1bd8f6db0de9183
+    Prefab: {fileID: 1517195663307198387, guid: d6ddbf8d668f941488dc9e66d66cc842, type: 3}
+    EmissionSeconds: 0.28

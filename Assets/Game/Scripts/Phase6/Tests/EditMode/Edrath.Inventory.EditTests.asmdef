@@ -1,0 +1,1 @@
+{"name":"Edrath.Inventory.EditTests","references":["Edrath.Runtime","Edrath.Enemies","Edrath.InventoryDemo"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false}

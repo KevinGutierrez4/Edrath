@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-04T23:24:03.358Z",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "edrath-living-fbx-20261204-10_vaultcorner",
+  "arguments": {
+    "source_model_id": "01a24344-8742-788e-b65c-4851ffea11ae",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "pack_uv": false,
+    "name": "10_VaultCorner",
+    "idempotency_key": "edrath-living-fbx-20261204-10_vaultcorner"
+  },
+  "task": {
+    "create_time": "2026-12-04T23:24:02.411Z",
+    "export_id": "01a2435f-5131-7a79-bff7-99bf79a3b3af",
+    "finish_time": "2026-12-04T23:24:09.907Z",
+    "model_family": "smart_mesh",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a2435f-33db-7622-b353-926866b1edf0",
+    "task_type": "export_model",
+    "update_time": "2026-12-04T23:24:09.907Z"
+  }
+}

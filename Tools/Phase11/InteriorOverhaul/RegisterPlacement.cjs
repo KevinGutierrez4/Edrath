@@ -1,0 +1,11 @@
+const fs=require('fs'),{execFileSync}=require('child_process'),b='.phase-evidence/XalkoraInteriorPlacement_20261208';
+const rows=new Map(fs.readFileSync('ArtDirection/assets.jsonl','utf8').trim().split(/\r?\n/).map(JSON.parse).map(o=>[o.id,o]));
+const py='C:/Users/Kevin/VideoAI/FramePack/framepack_cu126_torch26/system/python/python.exe',reg='C:/Users/Kevin/.agents/skills/art-asset-registry/scripts/registry.py';
+const ids=['xalkora/archipelago-environments-20261207','xalkora/interior-art-and-shader-20261208','xalkora/interior-placement-verifier-20261208'];
+function append(o){const p=b+'/Registry-'+o.id.split('/').at(-1)+'.json';fs.writeFileSync(p,JSON.stringify(o,null,2));process.stdout.write(execFileSync(py,[reg,'record','--root',process.cwd(),'--json',p],{encoding:'utf8'}));}
+if(!process.argv.includes('--qa-only')){
+ for(const id of ids.slice(0,2)){const old=rows.get(id);append({id,kind:old.kind,source:old.source,status:'candidate',parent:old.parent,files:old.files.map(f=>({path:f.path,role:f.role})),tool:old.tool,note:'User rejected prior placement/scale. Root gateways12.5/14m on approach; hive18m, grotto17m and altar19m in rear niches with route clearance, grounded bases and adapted lighting. Existing models retained; no new generation. Human review pending.'});}
+ append({id:ids[2],kind:'other',source:'authored',status:'candidate',parent:[ids[1]],files:['Assets/Game/Scripts/Phase11/Runtime/XalkoraNativeVerification.cs','Assets/Game/Scripts/Phase11/Editor/XalkoraArchipelagoBuild.cs'].flatMap(path=>[{path,role:'shipped'},{path:path+'.meta',role:'shipped'}]),note:'Measured renderer bounds and spacing, oriented root approach, native path cameras. New cumulative build target20261208-02; prior delivered player retained.'});
+}
+if(process.argv.includes('--qa-only')){const dir=b+'/Native/archipelago-native-placement-03',id='xalkora/interior-placement-review-20261208';append({id,kind:'qa-sheet',source:'authored',status:'candidate',parent:[ids[1]],files:fs.readdirSync(dir).filter(n=>n.endsWith('.png')).map(n=>({path:dir+'/'+n,role:'preview'})),note:'Real native game/auxiliary captures after user-requested placement and scale correction. Human approval not assumed.'});ids.push(id);}
+fs.writeFileSync(b+'/RegistryIds.json',JSON.stringify(ids,null,2));

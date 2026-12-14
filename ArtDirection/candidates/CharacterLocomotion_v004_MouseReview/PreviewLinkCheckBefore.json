@@ -1,0 +1,43 @@
+{
+  "utc": "2026-12-03T23:26:01.797Z",
+  "target": ".phase-backups/CharacterMouseReviewPreviewBefore_20261203_01/Preview.html",
+  "passed": false,
+  "combinations": 256,
+  "urlsChecked": 1024,
+  "missing": 512,
+  "examples": [
+    {
+      "gait": "Walk",
+      "view": "Front",
+      "frame": 0,
+      "cloth": "0",
+      "id": "campaignOld",
+      "url": "../CharacterLocomotion_v003/Evidence/Campaign-20261203T102929197/0-Walk_Front_0.png"
+    },
+    {
+      "gait": "Walk",
+      "view": "Front",
+      "frame": 0,
+      "cloth": "0",
+      "id": "campaignNew",
+      "url": "Evidence/Campaign-20261203T143913357/0-Walk_Front_0.png"
+    },
+    {
+      "gait": "Walk",
+      "view": "Front",
+      "frame": 0,
+      "cloth": "1",
+      "id": "campaignOld",
+      "url": "../CharacterLocomotion_v003/Evidence/Campaign-20261203T102929197/1-Walk_Front_0.png"
+    },
+    {
+      "gait": "Walk",
+      "view": "Front",
+      "frame": 0,
+      "cloth": "1",
+      "id": "campaignNew",
+      "url": "Evidence/Campaign-20261203T143913357/1-Walk_Front_0.png"
+    }
+  ],
+  "scope": "Executes page JavaScript against DOM stubs; verifies every image path and PNG signature. Not a browser rendering test or Unity regression."
+}

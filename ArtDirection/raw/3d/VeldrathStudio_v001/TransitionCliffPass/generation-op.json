@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-25T23:20:19.894322+00:00",
+  "creation_tool": "tripo_text_to_model",
+  "idempotency_key": "veldrath-studio-v001-TransitionCliffPass-generation-01",
+  "arguments": {
+    "family": "hd",
+    "model_version": "v3.1-20260211",
+    "texture": true,
+    "texture_quality": "standard",
+    "pbr": true,
+    "quad": false,
+    "face_limit": 28000,
+    "idempotency_key": "veldrath-studio-v001-TransitionCliffPass-generation-01",
+    "prompt_text": "A natural passage framed by two unequal massive rocky shoulders with a central low opening blocked by a thick fallen rock slab, warm grey strata and old roots, broad stable base, no snow, no portal effects, no sign and no people. Coherent professional fantasy game environment art for Veldrath, an old green withered forest with ancient ruins. High geometric detail and complete three-dimensional volume, carefully bevelled edges, nuanced weathering, restrained sculpted detail and clean topology. Natural dark weathered oak, warm desaturated grey stone and subtle dark olive moss only in sheltered crevices. Stylized realism suitable beside detailed pixel-art characters, not a chunky toy, not blocky low-poly, not flat-shaded large facets, not bright lime-green moss. Physically plausible construction, readable silhouette, high-quality PBR surfaces. Isolated asset only, no background geometry, no floor plane, no people, no lettering or logos."
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:20:24.748Z",
+    "finish_time": "2026-11-25T23:22:27.635Z",
+    "model_family": "hd",
+    "model_ids": [
+      "01a21504-85b2-7ce3-93db-6873199e2436"
+    ],
+    "model_version": "v3.1-20260211",
+    "status": "success",
+    "task_id": "01a21502-a598-7827-8218-cfbe6523a23c",
+    "task_type": "text_to_model",
+    "update_time": "2026-11-25T23:22:27.635Z"
+  },
+  "lastReadUtc": "2026-11-25T23:22:41.870013+00:00"
+}

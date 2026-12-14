@@ -1,0 +1,7 @@
+const fs=require('fs'),{spawn}=require('child_process'),b='.phase-evidence/XalkoraInteriorPlacement_20261208';
+const failed=JSON.parse(fs.readFileSync(b+'/BuildResult.json'));const folder='Builds/Windows/edrath-f11-archipelago-cumulative-20261208-02';
+if(failed.success||failed.path!==folder+'/Edrath.exe'||fs.existsSync(folder+'/LEEME-XALKORA.md'))throw Error('Only retry own unpublished failed build');
+fs.copyFileSync(b+'/BuildResult.json',b+'/BuildResult.FailedDisk01.json');fs.writeFileSync(folder+'/.xalkora-unpublished-review.json',JSON.stringify({owner:'XalkoraInteriorPlacement_20261208',reason:'Retry own incomplete build after user-authorized removal of obsolete builds'}));
+let s=fs.readFileSync('Tools/Phase11/InteriorOverhaul/RunPlacement.cjs','utf8').replace('f11-placement-build-01','f11-placement-build-02').replace("EDRATH_F11_ARCHIPELAGO:'1'","EDRATH_F11_ARCHIPELAGO:'1',EDRATH_F11_ITERATE_UNPUBLISHED:'1'");fs.writeFileSync('Tools/Phase11/InteriorOverhaul/RunPlacementRetry.cjs',s);
+fs.appendFileSync(b+'/Plan.md','\nBuild01 failed copying resources due insufficient C: space (no source/compile failure). User explicitly authorized deleting obsolete builds:56 removed,69.34GiB physically freed; five current/rollback/in-progress builds retained. Manifest:BuildCleanup_20261208_01.json. Retrying the same unpublished build folder; last functional player remains untouched.\n');
+const child=spawn(process.execPath,['Tools/Phase11/InteriorOverhaul/RunPlacementRetry.cjs'],{stdio:'inherit',windowsHide:true});child.on('exit',code=>process.exitCode=code);

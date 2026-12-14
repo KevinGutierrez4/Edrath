@@ -1,0 +1,328 @@
+{
+  "utc": "2026-11-06T04:10:44.904Z",
+  "pass": true,
+  "kind": "Lower",
+  "rows": [
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/1_Front.png",
+      "components": [
+        1375
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/1_FrontLeft.png",
+      "components": [
+        1395
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/1_Left.png",
+      "components": [
+        843
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/1_BackLeft.png",
+      "components": [
+        1434
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/1_Back.png",
+      "components": [
+        1394
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/1_BackRight.png",
+      "components": [
+        1424
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/1_Right.png",
+      "components": [
+        866
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/1_FrontRight.png",
+      "components": [
+        1381
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/2_Front.png",
+      "components": [
+        1457
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/2_FrontLeft.png",
+      "components": [
+        1481
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/2_Left.png",
+      "components": [
+        932
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/2_BackLeft.png",
+      "components": [
+        1514
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/2_Back.png",
+      "components": [
+        1459
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/2_BackRight.png",
+      "components": [
+        1500
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/2_Right.png",
+      "components": [
+        919
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/2_FrontRight.png",
+      "components": [
+        1471
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/3_Front.png",
+      "components": [
+        1456
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/3_FrontLeft.png",
+      "components": [
+        1489
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/3_Left.png",
+      "components": [
+        928
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/3_BackLeft.png",
+      "components": [
+        1526
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/3_Back.png",
+      "components": [
+        1439
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/3_BackRight.png",
+      "components": [
+        1495
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/3_Right.png",
+      "components": [
+        922
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/3_FrontRight.png",
+      "components": [
+        1460
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/4_Front.png",
+      "components": [
+        1397
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/4_FrontLeft.png",
+      "components": [
+        1425
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/4_Left.png",
+      "components": [
+        878
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/4_BackLeft.png",
+      "components": [
+        1443
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/4_Back.png",
+      "components": [
+        1412
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/4_BackRight.png",
+      "components": [
+        1448
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/4_Right.png",
+      "components": [
+        852
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/4_FrontRight.png",
+      "components": [
+        1403
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    }
+  ],
+  "note": "Candidate technical gates only; game assembly and visual judgement remain required."
+}

@@ -1,0 +1,6 @@
+'use strict';
+const fs=require('fs'),path=require('path'),vm=require('vm');const root='Docs/DevelopmentRoadmap/Phase2Review/AnatomyMotion',file=root+'/Gallery.html',text=fs.readFileSync(file,'utf8'),script=text.match(/<script>([\s\S]*)<\/script>/)[1];new vm.Script(script,{filename:file});
+const links=[...text.matchAll(/(?:href|src)="([^"]+)"/g)].map(m=>m[1]).filter(p=>!p.includes('${')&&!p.includes('://'));
+const missing=links.filter(p=>!fs.existsSync(path.resolve(root,p)));
+const rows=JSON.parse(fs.readFileSync(root+'/Evidence/AnimationTimingDetailed.json')).rows;for(const row of rows)for(const p of row.spriteFiles){if(!fs.existsSync(p)||!fs.existsSync('.phase-backups/AnatomyMotionBefore_20261108_01/'+p))missing.push(p);}
+const out=process.argv[2];if(!out||fs.existsSync(out))throw Error('Fresh report required');const report={utc:new Date().toISOString(),syntaxValid:true,staticLinks:links.length,clips:rows.length,checkedSpriteSlots:rows.reduce((n,r)=>n+r.spriteFiles.length,0),missing,scope:'Static script syntax, local links and both source paths only; not a browser-interaction test.',success:!missing.length};fs.writeFileSync(out,JSON.stringify(report,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify(report));process.exitCode=report.success?0:1;

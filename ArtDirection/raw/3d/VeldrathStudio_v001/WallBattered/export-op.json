@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:05:19.455372+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-WallBattered-fbx-01",
+  "arguments": {
+    "source_model_id": "01a214f4-973e-7e4c-bec9-63dcad98c4c1",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "WallBattered",
+    "idempotency_key": "veldrath-studio-v001-WallBattered-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:05:23.26Z",
+    "export_id": "01a214f5-000e-74f2-b98e-cc63eb70d859",
+    "finish_time": "2026-11-25T23:05:30.382Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a214f4-e42e-7c10-a473-ae10f3d0b36a",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:05:30.382Z"
+  },
+  "lastReadUtc": "2026-11-25T23:05:38.746547+00:00"
+}

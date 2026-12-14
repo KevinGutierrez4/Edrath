@@ -1,0 +1,90 @@
+{
+  "id": "phase9/tripo-studio/v001/cliffstraight_v002/generation",
+  "kind": "mesh",
+  "class": "env-prop",
+  "status": "candidate",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight_v002/source.glb",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight_v002/prompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight_v002/generation-result.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight_v002/source-metrics.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight_v002/studio-preview.png",
+      "role": "preview"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight_v002/reference-intent.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight_v002/reference-provenance.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight_v002/reference.webp",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight_v002/texture-0.jpg",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight_v002/texture-1.jpg",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight_v002/texture-2.png",
+      "role": "source"
+    }
+  ],
+  "tool": {
+    "script": "Tools/TripoStudio/Production.py",
+    "version": "1"
+  },
+  "params": {
+    "model": "v3.1-20260211",
+    "prompt_file": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight_v002/reference-intent.txt",
+    "prompt_sha256": "2326f14240f548f3ce6b7d3025cae4533edcd1d6270c93bb2d2e4d9cc72935e9",
+    "server_label": "tripo-studio",
+    "target_triangles": 25000,
+    "generation_input": "image-guided budget revision"
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "spec:veldrath-studio-production-01",
+      "rev": 3
+    }
+  ],
+  "note": "Raw Studio candidate. No human artistic approval; no campaign replacement.",
+  "parent": [
+    "phase9/tripo-studio/v001/cliffstraight/generation"
+  ],
+  "inputs": [
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/CliffStraight/studio-preview.png",
+      "sha256": "164e75703ae8d2b3e30f74ac80405dd19e292744651c5aec1ada9bd4ee2aaabc"
+    }
+  ],
+  "gates": [
+    {
+      "name": "glb-header",
+      "value": true,
+      "limit": true,
+      "pass": true
+    }
+  ]
+}

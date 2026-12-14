@@ -1,0 +1,13 @@
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),assert=require('assert/strict');
+process.chdir(path.resolve(__dirname,'../..'));
+const root='ArtDirection/candidates/CharacterLocomotion_v003',target='Docs/DevelopmentRoadmap/CurrentTaskState.json',backup='.phase-backups/CharacterLocomotionProgressBefore_20261203_01';
+const hash=b=>crypto.createHash('sha256').update(b).digest('hex');
+const before=fs.readFileSync(target),state=JSON.parse(before.toString('utf8'));
+const edit=JSON.parse(fs.readFileSync(root+'/Evidence/edit-final-02/NativeResult.json')),play=JSON.parse(fs.readFileSync(root+'/Evidence/play-final-04/NativeResult.json')),build=JSON.parse(fs.readFileSync(root+'/Processes/edrath-f9-cumulative-20261203-02/NativeResult.json'));
+for(const r of [edit,play,build])assert(r.success&&r.fresh&&r.nativeExitCode===0);
+fs.mkdirSync(backup,{recursive:true});fs.writeFileSync(backup+'/CurrentTaskState.json',before,{flag:'wx'});assert.equal(hash(fs.readFileSync(backup+'/CurrentTaskState.json')),hash(before));
+fs.writeFileSync(backup+'/Manifest.json',JSON.stringify({utc:new Date().toISOString(),verified:true,entries:[{path:target,backup:backup+'/CurrentTaskState.json',sha256:hash(before),bytes:before.length}]},null,2),{flag:'wx'});
+const progress={dateLocal:'2026-12-03',updatedUtc:new Date().toISOString(),authority:'User: lo que tenias que hacer eran las animaciones del personaje; segui',phase:9,phaseClosed:false,phase2StatusUnchanged:true,humanArtApproved:false,status:'128 new walk/run poses integrated; 7 EditMode and 14 PlayMode final cases passed; cumulative build succeeded; native attempt02 running after turn interruption of attempt01',scene:'Assets/Scenes/VeldrathReference.unity',evidence:root,gallery:root+'/Gallery.html',build:'Builds/Windows/edrath-f9-cumulative-20261203-02/Edrath.exe',tests:{edit:7,play:14,combinations:1024,captures:256},nativePending:root+'/Processes/player-motion-v3-native-02/NativeResult.json',backup:'.phase-backups/CharacterLocomotionBefore_20261202_01/Manifest.json',pending:['Finish native regression and write final report with actual result','Human review of naturalness; no automatic artistic approval'],finalizationTool:'Tools/CharacterPolish/RecordMotionV3.cjs'};
+fs.writeFileSync(root+'/Progress.json',JSON.stringify(progress,null,2));state.phase9CharacterLocomotionV3Task=progress;
+const next=target+'.locomotion-progress.tmp';fs.writeFileSync(next,JSON.stringify(state,null,2)+'\n',{flag:'wx'});assert(fs.readFileSync(target).equals(before),'Concurrent state edit; preserve new work');fs.renameSync(next,target);
+console.log(JSON.stringify({updated:'phase9CharacterLocomotionV3Task',native:'pending',edit:7,play:14}));

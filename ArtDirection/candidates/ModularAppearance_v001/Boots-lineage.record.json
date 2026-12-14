@@ -1,0 +1,41 @@
+{
+  "status": "candidate",
+  "kind": "sheet",
+  "source": "generated",
+  "tool": {
+    "skill": "imagegen",
+    "script": "image_gen.imagegen"
+  },
+  "params": {
+    "prompt_file": "ArtDirection/candidates/ModularAppearance_v001/Boots_prompt.txt",
+    "prompt_sha256": "23041576f84b50ce1e07aaf851e2c0affd6d0adb8e4d83a474062c10d3dafeff"
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "art:direction",
+      "rev": 2
+    }
+  ],
+  "note": "Three directional footwear shapes; candidate. Lineage made explicit from the recorded generation reference and user request; metadata-only append, source image unchanged.",
+  "id": "artdirection/candidates/modularappearance-v001/boots-source",
+  "files": [
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Boots_source.png",
+      "role": "source"
+    }
+  ],
+  "parent": [
+    "artdirection/anchors/protagonist-v001-pixel-anchor"
+  ],
+  "inputs": [
+    {
+      "path": "ArtDirection/anchors/Protagonist_v001_pixel_anchor.png",
+      "sha256": "895636a57a09cf621d7ed603e3b8d71538673125caaf6558f069ced84b7e59db"
+    },
+    {
+      "path": "Docs/Phase3/ModularAppearanceRequest_20261104.txt",
+      "sha256": "43feba6fc2a4f6c9b2a2b6d56c2a78daab9c9b4b87e7e15d7d13e62e861eb117"
+    }
+  ]
+}

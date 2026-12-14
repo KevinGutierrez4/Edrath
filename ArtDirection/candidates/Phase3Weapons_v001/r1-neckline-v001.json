@@ -1,0 +1,1331 @@
+{
+  "name": "Axe_Front_0",
+  "path": "Assets/Game/Art/Phase3Weapons_v001/Poses/Axe_Front_0.png",
+  "candidate": "Docs/DevelopmentRoadmap/Phase2Review/R1Correction/Candidate/Axe_Front_0.png",
+  "reference": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Front_0.png",
+  "translation": [
+    50,
+    0
+  ],
+  "rectangle": [
+    114,
+    99,
+    31,
+    9
+  ],
+  "before": "c53b9610fe1dc64995fc6bcc47e16e3f1792b26eb53de4b7e1d27f3e5666f21b",
+  "after": "b644431964ebf06a7ddcfbd85e1fa93ad1dad550d6894d9feee06dfd7a1dd5fe",
+  "beforeRgba": "64a2bfd29b8b71544fae5d7001751c064c7c15bd176a08667c2164415fcdcfe1",
+  "afterRgba": "546d7e99346d23f850c7dc90442145b21c4ac53c93e5bd1b6f7afa2322b67d6a",
+  "changes": [
+    {
+      "x": 114,
+      "y": 99,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 118,
+      "y": 99,
+      "before": "4b555bff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 121,
+      "y": 99,
+      "before": "3f5b42ff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 122,
+      "y": 99,
+      "before": "45352dff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 123,
+      "y": 99,
+      "before": "45352dff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 125,
+      "y": 99,
+      "before": "45352dff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 126,
+      "y": 99,
+      "before": "704b43ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 127,
+      "y": 99,
+      "before": "cea184ff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 128,
+      "y": 99,
+      "before": "cea184ff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 129,
+      "y": 99,
+      "before": "cea184ff",
+      "after": "c78dabff"
+    },
+    {
+      "x": 130,
+      "y": 99,
+      "before": "cea184ff",
+      "after": "c78dabff"
+    },
+    {
+      "x": 131,
+      "y": 99,
+      "before": "45352dff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 134,
+      "y": 99,
+      "before": "674b38ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 135,
+      "y": 99,
+      "before": "674b38ff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 139,
+      "y": 99,
+      "before": "66716fff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 140,
+      "y": 99,
+      "before": "66716fff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 141,
+      "y": 99,
+      "before": "66716fff",
+      "after": "45352dff"
+    },
+    {
+      "x": 142,
+      "y": 99,
+      "before": "66716fff",
+      "after": "45352dff"
+    },
+    {
+      "x": 143,
+      "y": 99,
+      "before": "523252ff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 144,
+      "y": 99,
+      "before": "704b43ff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 114,
+      "y": 100,
+      "before": "4b555bff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 123,
+      "y": 100,
+      "before": "45352dff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 124,
+      "y": 100,
+      "before": "674b38ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 125,
+      "y": 100,
+      "before": "916c49ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 126,
+      "y": 100,
+      "before": "674b38ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 128,
+      "y": 100,
+      "before": "edc8a0ff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 129,
+      "y": 100,
+      "before": "edc8a0ff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 130,
+      "y": 100,
+      "before": "a8755fff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 132,
+      "y": 100,
+      "before": "45352dff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 133,
+      "y": 100,
+      "before": "2a2324ff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 134,
+      "y": 100,
+      "before": "704b43ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 141,
+      "y": 100,
+      "before": "66716fff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 142,
+      "y": 100,
+      "before": "674b38ff",
+      "after": "284235ff"
+    },
+    {
+      "x": 143,
+      "y": 100,
+      "before": "a8755fff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 144,
+      "y": 100,
+      "before": "a8755fff",
+      "after": "45352dff"
+    },
+    {
+      "x": 114,
+      "y": 101,
+      "before": "4b555bff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 123,
+      "y": 101,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 124,
+      "y": 101,
+      "before": "674b38ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 125,
+      "y": 101,
+      "before": "a8755fff",
+      "after": "45352dff"
+    },
+    {
+      "x": 126,
+      "y": 101,
+      "before": "674b38ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 127,
+      "y": 101,
+      "before": "916c49ff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 128,
+      "y": 101,
+      "before": "edc8a0ff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 129,
+      "y": 101,
+      "before": "d9dfc4ff",
+      "after": "c78dabff"
+    },
+    {
+      "x": 130,
+      "y": 101,
+      "before": "a8755fff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 132,
+      "y": 101,
+      "before": "916c49ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 133,
+      "y": 101,
+      "before": "674b38ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 135,
+      "y": 101,
+      "before": "4b555bff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 142,
+      "y": 101,
+      "before": "916c49ff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 143,
+      "y": 101,
+      "before": "a8755fff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 144,
+      "y": 101,
+      "before": "a8755fff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 114,
+      "y": 102,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 115,
+      "y": 102,
+      "before": "4b555bff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 116,
+      "y": 102,
+      "before": "3f5b42ff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 117,
+      "y": 102,
+      "before": "3f5b42ff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 123,
+      "y": 102,
+      "before": "4b555bff",
+      "after": "303940ff"
+    },
+    {
+      "x": 124,
+      "y": 102,
+      "before": "674b38ff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 125,
+      "y": 102,
+      "before": "916c49ff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 126,
+      "y": 102,
+      "before": "674b38ff",
+      "after": "916c49ff"
+    },
+    {
+      "x": 127,
+      "y": 102,
+      "before": "704b43ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 128,
+      "y": 102,
+      "before": "b1bba4ff",
+      "after": "c78dabff"
+    },
+    {
+      "x": 129,
+      "y": 102,
+      "before": "d9dfc4ff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 130,
+      "y": 102,
+      "before": "916c49ff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 131,
+      "y": 102,
+      "before": "916c49ff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 132,
+      "y": 102,
+      "before": "704b43ff",
+      "after": "11151dff"
+    },
+    {
+      "x": 133,
+      "y": 102,
+      "before": "704b43ff",
+      "after": "916c49ff"
+    },
+    {
+      "x": 134,
+      "y": 102,
+      "before": "4b555bff",
+      "after": "303940ff"
+    },
+    {
+      "x": 135,
+      "y": 102,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 141,
+      "y": 102,
+      "before": "45352dff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 142,
+      "y": 102,
+      "before": "916c49ff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 143,
+      "y": 102,
+      "before": "a8755fff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 144,
+      "y": 102,
+      "before": "a8755fff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 114,
+      "y": 103,
+      "before": "3f5b42ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 115,
+      "y": 103,
+      "before": "4b555bff",
+      "after": "284235ff"
+    },
+    {
+      "x": 116,
+      "y": 103,
+      "before": "303940ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 117,
+      "y": 103,
+      "before": "2a2324ff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 118,
+      "y": 103,
+      "before": "4b555bff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 123,
+      "y": 103,
+      "before": "4b555bff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 124,
+      "y": 103,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 125,
+      "y": 103,
+      "before": "704b43ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 126,
+      "y": 103,
+      "before": "674b38ff",
+      "after": "8a958aff"
+    },
+    {
+      "x": 127,
+      "y": 103,
+      "before": "704b43ff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 128,
+      "y": 103,
+      "before": "edc8a0ff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 129,
+      "y": 103,
+      "before": "d9dfc4ff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 130,
+      "y": 103,
+      "before": "916c49ff",
+      "after": "edc8a0ff"
+    },
+    {
+      "x": 131,
+      "y": 103,
+      "before": "674b38ff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 132,
+      "y": 103,
+      "before": "674b38ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 133,
+      "y": 103,
+      "before": "4b555bff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 134,
+      "y": 103,
+      "before": "4b555bff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 136,
+      "y": 103,
+      "before": "4b555bff",
+      "after": "303940ff"
+    },
+    {
+      "x": 137,
+      "y": 103,
+      "before": "4b555bff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 139,
+      "y": 103,
+      "before": "4b555bff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 140,
+      "y": 103,
+      "before": "674b38ff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 141,
+      "y": 103,
+      "before": "45352dff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 142,
+      "y": 103,
+      "before": "916c49ff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 143,
+      "y": 103,
+      "before": "a8755fff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 144,
+      "y": 103,
+      "before": "cea184ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 114,
+      "y": 104,
+      "before": "45352dff",
+      "after": "11151dff"
+    },
+    {
+      "x": 115,
+      "y": 104,
+      "before": "3f5b42ff",
+      "after": "303940ff"
+    },
+    {
+      "x": 116,
+      "y": 104,
+      "before": "2a2324ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 117,
+      "y": 104,
+      "before": "2a2324ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 118,
+      "y": 104,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 119,
+      "y": 104,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 120,
+      "y": 104,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 121,
+      "y": 104,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 122,
+      "y": 104,
+      "before": "4b555bff",
+      "after": "284235ff"
+    },
+    {
+      "x": 123,
+      "y": 104,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 124,
+      "y": 104,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 125,
+      "y": 104,
+      "before": "45352dff",
+      "after": "4b555bff"
+    },
+    {
+      "x": 126,
+      "y": 104,
+      "before": "45352dff",
+      "after": "916c49ff"
+    },
+    {
+      "x": 127,
+      "y": 104,
+      "before": "704b43ff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 128,
+      "y": 104,
+      "before": "edc8a0ff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 129,
+      "y": 104,
+      "before": "b1bba4ff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 130,
+      "y": 104,
+      "before": "704b43ff",
+      "after": "edc8a0ff"
+    },
+    {
+      "x": 131,
+      "y": 104,
+      "before": "45352dff",
+      "after": "edc8a0ff"
+    },
+    {
+      "x": 132,
+      "y": 104,
+      "before": "45352dff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 133,
+      "y": 104,
+      "before": "4b555bff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 134,
+      "y": 104,
+      "before": "4b555bff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 135,
+      "y": 104,
+      "before": "4b555bff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 136,
+      "y": 104,
+      "before": "4b555bff",
+      "after": "303940ff"
+    },
+    {
+      "x": 137,
+      "y": 104,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 139,
+      "y": 104,
+      "before": "3f5b42ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 140,
+      "y": 104,
+      "before": "45352dff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 142,
+      "y": 104,
+      "before": "916c49ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 143,
+      "y": 104,
+      "before": "a8755fff",
+      "after": "45352dff"
+    },
+    {
+      "x": 144,
+      "y": 104,
+      "before": "cea184ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 114,
+      "y": 105,
+      "before": "704b43ff",
+      "after": "00000000"
+    },
+    {
+      "x": 115,
+      "y": 105,
+      "before": "45352dff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 116,
+      "y": 105,
+      "before": "2a2324ff",
+      "after": "11151dff"
+    },
+    {
+      "x": 117,
+      "y": 105,
+      "before": "2a2324ff",
+      "after": "1e242bff"
+    },
+    {
+      "x": 118,
+      "y": 105,
+      "before": "4b555bff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 119,
+      "y": 105,
+      "before": "4b555bff",
+      "after": "303940ff"
+    },
+    {
+      "x": 120,
+      "y": 105,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 121,
+      "y": 105,
+      "before": "4b555bff",
+      "after": "303940ff"
+    },
+    {
+      "x": 122,
+      "y": 105,
+      "before": "4b555bff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 123,
+      "y": 105,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 124,
+      "y": 105,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 125,
+      "y": 105,
+      "before": "45352dff",
+      "after": "916c49ff"
+    },
+    {
+      "x": 126,
+      "y": 105,
+      "before": "45352dff",
+      "after": "704b43ff"
+    },
+    {
+      "x": 127,
+      "y": 105,
+      "before": "704b43ff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 128,
+      "y": 105,
+      "before": "a8755fff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 129,
+      "y": 105,
+      "before": "916c49ff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 130,
+      "y": 105,
+      "before": "704b43ff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 131,
+      "y": 105,
+      "before": "45352dff",
+      "after": "cea184ff"
+    },
+    {
+      "x": 132,
+      "y": 105,
+      "before": "4b555bff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 133,
+      "y": 105,
+      "before": "4b555bff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 134,
+      "y": 105,
+      "before": "4b555bff",
+      "after": "916c49ff"
+    },
+    {
+      "x": 135,
+      "y": 105,
+      "before": "4b555bff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 136,
+      "y": 105,
+      "before": "4b555bff",
+      "after": "303940ff"
+    },
+    {
+      "x": 137,
+      "y": 105,
+      "before": "4b555bff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 138,
+      "y": 105,
+      "before": "4b555bff",
+      "after": "284235ff"
+    },
+    {
+      "x": 139,
+      "y": 105,
+      "before": "45352dff",
+      "after": "303940ff"
+    },
+    {
+      "x": 140,
+      "y": 105,
+      "before": "45352dff",
+      "after": "303940ff"
+    },
+    {
+      "x": 141,
+      "y": 105,
+      "before": "45352dff",
+      "after": "303940ff"
+    },
+    {
+      "x": 142,
+      "y": 105,
+      "before": "cea184ff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 143,
+      "y": 105,
+      "before": "cea184ff",
+      "after": "11151dff"
+    },
+    {
+      "x": 144,
+      "y": 105,
+      "before": "cea184ff",
+      "after": "11151dff"
+    },
+    {
+      "x": 114,
+      "y": 106,
+      "before": "916c49ff",
+      "after": "00000000"
+    },
+    {
+      "x": 115,
+      "y": 106,
+      "before": "674b38ff",
+      "after": "00000000"
+    },
+    {
+      "x": 116,
+      "y": 106,
+      "before": "2a2324ff",
+      "after": "00000000"
+    },
+    {
+      "x": 117,
+      "y": 106,
+      "before": "45352dff",
+      "after": "00000000"
+    },
+    {
+      "x": 118,
+      "y": 106,
+      "before": "4b555bff",
+      "after": "11151dff"
+    },
+    {
+      "x": 119,
+      "y": 106,
+      "before": "4b555bff",
+      "after": "11151dff"
+    },
+    {
+      "x": 120,
+      "y": 106,
+      "before": "4b555bff",
+      "after": "303940ff"
+    },
+    {
+      "x": 121,
+      "y": 106,
+      "before": "4b555bff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 122,
+      "y": 106,
+      "before": "4b555bff",
+      "after": "11151dff"
+    },
+    {
+      "x": 123,
+      "y": 106,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 124,
+      "y": 106,
+      "before": "4b555bff",
+      "after": "66716fff"
+    },
+    {
+      "x": 125,
+      "y": 106,
+      "before": "3f5b42ff",
+      "after": "523252ff"
+    },
+    {
+      "x": 126,
+      "y": 106,
+      "before": "704b43ff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 127,
+      "y": 106,
+      "before": "704b43ff",
+      "after": "c78dabff"
+    },
+    {
+      "x": 128,
+      "y": 106,
+      "before": "45352dff",
+      "after": "c78dabff"
+    },
+    {
+      "x": 129,
+      "y": 106,
+      "before": "45352dff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 130,
+      "y": 106,
+      "before": "704b43ff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 131,
+      "y": 106,
+      "before": "674b38ff",
+      "after": "c78dabff"
+    },
+    {
+      "x": 132,
+      "y": 106,
+      "before": "4b555bff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 133,
+      "y": 106,
+      "before": "4b555bff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 134,
+      "y": 106,
+      "before": "4b555bff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 135,
+      "y": 106,
+      "before": "4b555bff",
+      "after": "704b43ff"
+    },
+    {
+      "x": 136,
+      "y": 106,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 137,
+      "y": 106,
+      "before": "4b555bff",
+      "after": "1e242bff"
+    },
+    {
+      "x": 138,
+      "y": 106,
+      "before": "4b555bff",
+      "after": "303940ff"
+    },
+    {
+      "x": 139,
+      "y": 106,
+      "before": "45352dff",
+      "after": "303940ff"
+    },
+    {
+      "x": 140,
+      "y": 106,
+      "before": "45352dff",
+      "after": "11151dff"
+    },
+    {
+      "x": 141,
+      "y": 106,
+      "before": "674b38ff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 142,
+      "y": 106,
+      "before": "8a958aff",
+      "after": "00000000"
+    },
+    {
+      "x": 143,
+      "y": 106,
+      "before": "cea184ff",
+      "after": "00000000"
+    },
+    {
+      "x": 144,
+      "y": 106,
+      "before": "cea184ff",
+      "after": "00000000"
+    },
+    {
+      "x": 114,
+      "y": 107,
+      "before": "a8755fff",
+      "after": "00000000"
+    },
+    {
+      "x": 115,
+      "y": 107,
+      "before": "674b38ff",
+      "after": "00000000"
+    },
+    {
+      "x": 116,
+      "y": 107,
+      "before": "2a2324ff",
+      "after": "00000000"
+    },
+    {
+      "x": 117,
+      "y": 107,
+      "before": "2a2324ff",
+      "after": "00000000"
+    },
+    {
+      "x": 118,
+      "y": 107,
+      "before": "4b555bff",
+      "after": "00000000"
+    },
+    {
+      "x": 119,
+      "y": 107,
+      "before": "4b555bff",
+      "after": "00000000"
+    },
+    {
+      "x": 120,
+      "y": 107,
+      "before": "4b555bff",
+      "after": "00000000"
+    },
+    {
+      "x": 121,
+      "y": 107,
+      "before": "4b555bff",
+      "after": "11151dff"
+    },
+    {
+      "x": 122,
+      "y": 107,
+      "before": "4b555bff",
+      "after": "11151dff"
+    },
+    {
+      "x": 123,
+      "y": 107,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 124,
+      "y": 107,
+      "before": "4b555bff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 125,
+      "y": 107,
+      "before": "4b555bff",
+      "after": "2a2324ff"
+    },
+    {
+      "x": 126,
+      "y": 107,
+      "before": "674b38ff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 127,
+      "y": 107,
+      "before": "674b38ff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 128,
+      "y": 107,
+      "before": "45352dff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 129,
+      "y": 107,
+      "before": "45352dff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 130,
+      "y": 107,
+      "before": "674b38ff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 131,
+      "y": 107,
+      "before": "674b38ff",
+      "after": "916c49ff"
+    },
+    {
+      "x": 132,
+      "y": 107,
+      "before": "4b555bff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 133,
+      "y": 107,
+      "before": "4b555bff",
+      "after": "a8755fff"
+    },
+    {
+      "x": 134,
+      "y": 107,
+      "before": "4b555bff",
+      "after": "45352dff"
+    },
+    {
+      "x": 135,
+      "y": 107,
+      "before": "4b555bff",
+      "after": "11151dff"
+    },
+    {
+      "x": 136,
+      "y": 107,
+      "before": "4b555bff",
+      "after": "674b38ff"
+    },
+    {
+      "x": 137,
+      "y": 107,
+      "before": "4b555bff",
+      "after": "11151dff"
+    },
+    {
+      "x": 138,
+      "y": 107,
+      "before": "3f5b42ff",
+      "after": "45352dff"
+    },
+    {
+      "x": 139,
+      "y": 107,
+      "before": "2a2324ff",
+      "after": "00000000"
+    },
+    {
+      "x": 140,
+      "y": 107,
+      "before": "45352dff",
+      "after": "00000000"
+    },
+    {
+      "x": 141,
+      "y": 107,
+      "before": "704b43ff",
+      "after": "00000000"
+    },
+    {
+      "x": 142,
+      "y": 107,
+      "before": "a8755fff",
+      "after": "00000000"
+    },
+    {
+      "x": 143,
+      "y": 107,
+      "before": "a8755fff",
+      "after": "00000000"
+    },
+    {
+      "x": 144,
+      "y": 107,
+      "before": "8a958aff",
+      "after": "00000000"
+    }
+  ],
+  "facePixelsProtected": 545
+}

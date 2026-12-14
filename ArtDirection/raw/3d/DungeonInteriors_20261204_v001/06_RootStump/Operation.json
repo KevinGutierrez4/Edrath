@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T22:50:02.831Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-06_RootStump-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-02-01.png",
+  "referenceSha256": "bc9ad324ad59c0cd32885a5309f9241a22153c37eeea55d250feb9cf2ef36f06",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 12000
+  },
+  "task": {
+    "create_time": "2026-12-04T22:50:02.721Z",
+    "finish_time": "2026-12-04T22:50:49.348Z",
+    "model_family": "smart_mesh",
+    "model_ids": [
+      "01a24340-ca83-7e2c-9f2f-c168cec1cd4f"
+    ],
+    "model_version": "Nexus-v1.0-20260214",
+    "status": "success",
+    "task_id": "01a24340-1450-7b32-8104-f7addbf28f8e",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T22:50:49.348Z"
+  },
+  "updatedUtc": "2026-12-04T22:50:58.781Z"
+}

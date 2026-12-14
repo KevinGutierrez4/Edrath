@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-25T23:18:11.118174+00:00",
+  "creation_tool": "tripo_text_to_model",
+  "idempotency_key": "veldrath-studio-v001-MonumentRuinedArch-generation-01",
+  "arguments": {
+    "family": "hd",
+    "model_version": "v3.1-20260211",
+    "texture": true,
+    "texture_quality": "standard",
+    "pbr": true,
+    "quad": false,
+    "face_limit": 28000,
+    "idempotency_key": "veldrath-studio-v001-MonumentRuinedArch-generation-01",
+    "prompt_text": "A monumental ancient ruined stone arch, two massive uneven masonry piers and a partially chipped curved lintel, warm grey blocks wrapped by a few old roots, restrained moss and an open readable void, no statues, writing, symbols or invented heraldry. Coherent professional fantasy game environment art for Veldrath, an old green withered forest with ancient ruins. High geometric detail and complete three-dimensional volume, carefully bevelled edges, nuanced weathering, restrained sculpted detail and clean topology. Natural dark weathered oak, warm desaturated grey stone and subtle dark olive moss only in sheltered crevices. Stylized realism suitable beside detailed pixel-art characters, not a chunky toy, not blocky low-poly, not flat-shaded large facets, not bright lime-green moss. Physically plausible construction, readable silhouette, high-quality PBR surfaces. Isolated asset only, no background geometry, no floor plane, no people, no lettering or logos."
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:18:14.989Z",
+    "finish_time": "2026-11-25T23:19:42.694Z",
+    "model_family": "hd",
+    "model_ids": [
+      "01a21502-0166-713f-998c-91c2797c18e3"
+    ],
+    "model_version": "v3.1-20260211",
+    "status": "success",
+    "task_id": "01a21500-aabb-741f-985a-5b79afdbe258",
+    "task_type": "text_to_model",
+    "update_time": "2026-11-25T23:19:42.694Z"
+  },
+  "lastReadUtc": "2026-11-25T23:19:46.499973+00:00"
+}

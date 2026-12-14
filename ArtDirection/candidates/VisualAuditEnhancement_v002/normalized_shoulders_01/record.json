@@ -1,0 +1,139 @@
+{
+  "id": "artdirection/candidates/visualauditenhancement-v002/normalized-shoulders-01",
+  "kind": "frames",
+  "source": "authored",
+  "files": [
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/registration.json",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/audit.json",
+      "role": "evidence"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/before-after.png",
+      "role": "evidence"
+    }
+  ],
+  "parent": [
+    "artdirection/candidates/visualauditenhancement-v002/shoulders-source-01"
+  ],
+  "tool": {
+    "skill": "codex-visual",
+    "script": "Tools/Art/NormalizeEnhancedGarments.cjs"
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "art:direction",
+      "rev": 2
+    }
+  ],
+  "gates": [
+    {
+      "name": "connected-binary-registered-palette",
+      "pass": true,
+      "value": 24,
+      "limit": 24
+    }
+  ],
+  "verdict": "green",
+  "note": "Original raw generation preserved; no shipped garment changed and no human artistic approval inferred."
+}

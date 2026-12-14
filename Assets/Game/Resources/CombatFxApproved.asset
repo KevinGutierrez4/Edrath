@@ -1,0 +1,119 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1be95163a3c53b949ba985d12c9a8cb2, type: 3}
+  m_Name: CombatFxApproved
+  m_EditorClassIdentifier: Edrath.Enemies::Edrath.Enemies.CombatFxLibrary
+  ApprovalEvidence: Docs/Phase4/Evidence/CartoonFXCombatIntegration/HumanArtisticApproval.json
+  Entries:
+  - Id: 0c2509361b13505428ce788b7f846686
+    Title: "Defensa \xB7 cruce de acero"
+    PrefabSha256: 98abc66f012193de57f2d5dee812655e1db4a6281a6024cb5eb10d71ebd2388b
+    Prefab: {fileID: 2582257382453386203, guid: 29f22c2713784f64ab581e5d55a01ebc, type: 3}
+    EmissionSeconds: 0.32
+  - Id: 6718dc24203da53468af9ada8fef7d6d
+    Title: "Parada \xB7 filo de plata"
+    PrefabSha256: 0d09a1f96bf4f8e98e83b930d0e5c6b84ae7b0a9b3d5a7482a3643d90a4012ca
+    Prefab: {fileID: 3555791977840643602, guid: 5f273af3d0e91a94f8618203de7f92d6, type: 3}
+    EmissionSeconds: 0.25
+  - Id: 798157bad7358b04499c9d71cd3c0d9b
+    Title: "Hacha \xB7 chispas de forja"
+    PrefabSha256: 8820da2747fdf0b1c3c44e82e1b82c1e03b6d5b8b555b55706fcb1ead33a9c1d
+    Prefab: {fileID: 2290670379398777219, guid: dc0646ebd5bbd1c4b9305d98179fae31, type: 3}
+    EmissionSeconds: 0.35
+  - Id: b85d21f3b8fed714bacf0c4fd50fa512
+    Title: "Estoque \xB7 cruce preciso"
+    PrefabSha256: 8b3ceef837d1a20229e319dcd5f73dfdf5ca824cfb1cffae341c2f95f769db65
+    Prefab: {fileID: 4705983507741158656, guid: c089c536f3938634382444aba84b73dc, type: 3}
+    EmissionSeconds: 0.28
+  - Id: bbeeb0ddc21369746aaaae5c5c1c09cf
+    Title: "Estado \xB7 niebla venenosa"
+    PrefabSha256: 922d75395474ed4902a3d2bd285139962760626bee398e5ba361bda45e75eeee
+    Prefab: {fileID: 100838274652603994, guid: abd35e7dcd2249843a9b5abba35bda0d, type: 3}
+    EmissionSeconds: 1
+  - Id: effb650189dc5714e9e9801b1cfb3991
+    Title: "Estado \xB7 residuo arcano"
+    PrefabSha256: cef97fe524967ade7f7f4b6da935d1561570e2d6c85501529bedcf14409e4eac
+    Prefab: {fileID: 8733737839032584635, guid: 2868c42041ab7b84c9e08fb8c8b79005, type: 3}
+    EmissionSeconds: 1.1
+  - Id: 3ef3ae421f71c5c4e97fe12dc2fc6312
+    Title: "Arco \xB7 estallido peque\xF1o"
+    PrefabSha256: 7271391cd2a27b72b1bffc41f75bca7bbfafc1c6ba97f5c8daf34c784806d37b
+    Prefab: {fileID: 3938125157106886066, guid: 9dc1619721cef0f419ae32666364acc7, type: 3}
+    EmissionSeconds: 0.55
+  - Id: 9fe8f8b3288e45a44af36ff8aa04486e
+    Title: "Impacto \xB7 polvo breve"
+    PrefabSha256: c0e08a1bdc7843a92db885def3b18fd60150e9920a8ad96a6483c04dbee5f3d4
+    Prefab: {fileID: 6125952838491538489, guid: 24f59ea051c8b444fa452c44e3d270f7, type: 3}
+    EmissionSeconds: 0.55
+  - Id: 59a35ab9f68edff40b6e5332bed330f5
+    Title: "Cr\xEDtico \xB7 destello breve"
+    PrefabSha256: 51ad8cdad1641f5347eef079967b5e05d63d7dc333408d5639c094fe4c1a7632
+    Prefab: {fileID: 7567573079239894046, guid: 1049052fdb5baa04f8c71cc7cc9316d7, type: 3}
+    EmissionSeconds: 0.18
+  - Id: 5c755f9bc5253ea418e919994537dcc7
+    Title: "Estoque \xB7 impacto breve"
+    PrefabSha256: a605478150bbdda620593aab5454d3176ad5c21749eec1f9e5382b73b63a7c92
+    Prefab: {fileID: 4625753414943642020, guid: 43ad934301f14ee409fdcedb06cfbcc8, type: 3}
+    EmissionSeconds: 0.24
+  - Id: 265d3a5ba69981a4698ceabcedf368b0
+    Title: "Hacha \xB7 impacto de hierro"
+    PrefabSha256: 05092ffc1eaacea3b11e9f6477ad07b657b190fc1cc5c077c94e43fba1469296
+    Prefab: {fileID: 3997700562356692681, guid: ce0609852b26cd144aa38e2b9d62acc4, type: 3}
+    EmissionSeconds: 0.48
+  - Id: 4bda94453d2ca7444a0fff05b2d425f5
+    Title: "Custodio \xB7 ceniza ritual"
+    PrefabSha256: 6621269e94855c184524c8c077851ab42981e71f864831505f6406f135bbe0a5
+    Prefab: {fileID: 5530277126398391535, guid: c1c3b936253f09d4cbdb1a0af24b42f4, type: 3}
+    EmissionSeconds: 1.15
+  - Id: a71be3e7990efb040a07565c43cbb198
+    Title: "Bast\xF3n \xB7 c\xEDrculo r\xFAnico"
+    PrefabSha256: 094c0b9916c10706f815bd5d117fa35878cf8a71e58234ac31625c1426b8c48b
+    Prefab: {fileID: 8715108837419208762, guid: ac41fc9f9a549c24f829cb6fcd282b9c, type: 3}
+    EmissionSeconds: 1.5
+  - Id: 3801a320e9ae1bf44a14efa194c86c3f
+    Title: "Bast\xF3n \xB7 motas del umbral"
+    PrefabSha256: d9d5011fd6457bfcf44c114e0dbc92da329a918e01c07f2698a93deab71eb5bb
+    Prefab: {fileID: 2954092188496170871, guid: afa2439311683cf43b5b76f58c2ed167, type: 3}
+    EmissionSeconds: 1.4
+  - Id: 6398d43fe79ea0140913dc5530c646af
+    Title: "Bast\xF3n \xB7 sello arcano"
+    PrefabSha256: cbdb05b5ade817ba93384621228cb8e0ce5837c9b28ff723357febe2a26ff834
+    Prefab: {fileID: 7073608144453155946, guid: bb7dae0d2b4cf484aa01a01498911285, type: 3}
+    EmissionSeconds: 0.5
+  - Id: 3ed0d324122d7b24eaec75c55c74aafc
+    Title: "Enemigo \xB7 ascua oscura"
+    PrefabSha256: 43be44b4a8dcb760539a007496411986cef1c1393854b0b2ce1f6ed859259359
+    Prefab: {fileID: 6505733509763753093, guid: a2dc28f447403b14f971ff2d2bb9c1ee, type: 3}
+    EmissionSeconds: 0.55
+  - Id: 6f34ef0d986e9db4199cf75805f79753
+    Title: "Enemigo \xB7 escarcha gris"
+    PrefabSha256: 38878b686d1c441df9dec171cfdeea3ad29e5ffc6571f7bb225ea1a37962dc15
+    Prefab: {fileID: 1509667443659921673, guid: 1b1c6c3604ecb7447a74f13bc67790fd, type: 3}
+    EmissionSeconds: 0.6
+  - Id: b5c8ca7ed10b61e499cce8ec3b6e2e4c
+    Title: "Muerte \xB7 almas del umbral"
+    PrefabSha256: b1cdac9a54c8ec2a162575b3c2789869867dd3ca06dbe665da152b6c47f47536
+    Prefab: {fileID: 6833469464175719935, guid: 3fdee5459f5958643927a7cf3b070176, type: 3}
+    EmissionSeconds: 1.1
+  - Id: bbf9e36a48d6c5648a13889afab076fd
+    Title: "Arco \xB7 descarga velada"
+    PrefabSha256: eb3ab4fc64e7d892aed3f0357c1e7e47436bb4ca99e785397461e904cd149447
+    Prefab: {fileID: 678966593812876210, guid: 2a33704954e9948489663d0b71fde1cd, type: 3}
+    EmissionSeconds: 0.4
+  - Id: 83036083a4ebcd34f98131bd3cf6f4d2
+    Title: "Arco \xB7 impacto de flecha"
+    PrefabSha256: f8b84c1eecd9d28761d4eeae068f913668ed4558a22f0a7fce3418b58695f463
+    Prefab: {fileID: 1411159998159443505, guid: 39ae92223b43e494a83c779d2805f6c7, type: 3}
+    EmissionSeconds: 0.26
+  InstanceLimit: 12
+  ParticleLimit: 256
+  PerFrameLimit: 5

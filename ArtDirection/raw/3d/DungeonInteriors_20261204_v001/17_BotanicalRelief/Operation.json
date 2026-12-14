@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T23:01:33.836Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-17_BotanicalRelief-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-09-02.png",
+  "referenceSha256": "c679cab89fa2301e82a2e0ff6582cf8b15254fe926643ec6e931809e8ae6a324",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 12000
+  },
+  "error": {
+    "error": true,
+    "data": {
+      "entitlement": {
+        "reason": "insufficient_balance",
+        "stage": "preview"
+      },
+      "code": "insufficient_balance",
+      "message": "There are not enough credits for this operation. Check the available balance. Purchase credits or choose a lower-cost option to continue.",
+      "retryable": false,
+      "category": "entitlement",
+      "action": "check_entitlement"
+    }
+  }
+}

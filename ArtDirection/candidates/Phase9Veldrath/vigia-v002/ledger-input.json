@@ -1,0 +1,46 @@
+{
+  "id": "phase9/canonical/vigia-v002",
+  "kind": "sheet",
+  "status": "candidate",
+  "source": "authored",
+  "files": [
+    {
+      "path": "ArtDirection/candidates/Phase9Veldrath/vigia-v002/vigia.png",
+      "role": "preview"
+    },
+    {
+      "path": "ArtDirection/candidates/Phase9Veldrath/vigia-v002/frames.json",
+      "role": "source"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "Tools/Art/AuthorVeldrathVigia.cjs"
+    }
+  ],
+  "tool": {
+    "skill": "art-asset-registry",
+    "script": "Tools/Art/AuthorVeldrathVigia.cjs"
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "art:direction",
+      "rev": 2
+    }
+  ],
+  "gates": [
+    {
+      "name": "complete-eight-poses-eight-views",
+      "value": 64,
+      "limit": 64,
+      "pass": true
+    },
+    {
+      "name": "binary-alpha-and-clear-frame-margin",
+      "pass": true
+    }
+  ],
+  "verdict": "green",
+  "note": "Candidate only. Requires source visual review and Unity/build review; no human approval inferred."
+}

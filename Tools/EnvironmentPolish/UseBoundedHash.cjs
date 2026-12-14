@@ -1,0 +1,1 @@
+const fs=require('node:fs'),path=require('node:path');for(const name of ['Check.cjs','VerifyDelivery.cjs','Gate.cjs']){const file=path.join(__dirname,name),source=fs.readFileSync(file,'utf8');fs.writeFileSync(file,source.replaceAll("crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex')","require('./Hash.cjs')(path.join(root,p))"));}

@@ -1,0 +1,9 @@
+'use strict';
+const fs=require('fs'),path=require('path'),crypto=require('crypto');process.chdir(path.resolve(__dirname,'../..'));
+const source='Docs/DevelopmentRoadmap/Phase2Review/AnatomyMotion/HeadForeground01/registration.json',r=JSON.parse(fs.readFileSync(source)),permanent='ArtDirection/candidates/Phase2Motion_v002/anatomical-foreground-v001.json',file='Assets/Game/Art/ModularAppearance_v001/parts.json',parts=JSON.parse(fs.readFileSync(file)),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const negative=JSON.parse(fs.readFileSync('Docs/Verification/Phase2Billboard/runs/anatomy-foreground-before-edit-20261108-01.json'));
+if(negative.passed!==1||negative.failed!==2||negative.skipped||negative.inconclusive||r.entries.length!==13||fs.existsSync(permanent))throw Error('Fresh controlled promotion with executed negative test required.');
+for(const e of r.entries){const s=parts.sources.find(s=>s.path===e.path);if(hash(e.path)!==e.before||hash(e.candidate)!==e.after||hash('.phase-backups/AnatomyMotionBefore_20261108_01/'+e.path)!==e.before||JSON.stringify(s)!==JSON.stringify(e.previous))throw Error('Source/candidate/backup/metadata changed '+e.name);}
+fs.writeFileSync(permanent,JSON.stringify({...r,status:'integrated-candidate-human-review-pending',source},null,2)+'\n',{flag:'wx'});
+for(const e of r.entries){const s=parts.sources.find(s=>s.path===e.path);fs.writeFileSync(e.path,fs.readFileSync(e.candidate));s.sha256=e.after;s.headPose.foreground=e.next.headPose.foreground;s.anatomicalForeground={registration:permanent,changedPixels:e.changes.length,removedFalseForeground:e.mask.length};}
+fs.writeFileSync(file,JSON.stringify(parts,null,2)+'\n');console.log('Integrated13 exact foreground repairs. Alpha, head pose, body, hands and camera unchanged; Editor foreground sync pending.');

@@ -1,0 +1,3 @@
+const fs=require('fs');const path='Docs/Phase3/ChargedSpecialAttackReview.md',ledger=JSON.parse(fs.readFileSync('Docs/Verification/ChargedSpecial/ledger-final-20261107-02.json')),text=fs.readFileSync(path,'utf8');
+if(!ledger.success||!Number.isInteger(ledger.files)||!text.includes('[object Object]'))throw Error('Specific documented ledger-count formatting repair required');
+const fixed=text.replace(/(\[Ledger actual\]\([^)]+\):).*? archivos comprobados/,(_,prefix)=>prefix+ledger.files+' archivos comprobados');if(fixed===text||fixed.includes('[object Object]'))throw Error('Count repair did not match exactly');fs.writeFileSync(path,fixed);console.log(JSON.stringify({report:path,ledgerFiles:ledger.files,documentationOnly:true}));

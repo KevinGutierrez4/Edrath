@@ -1,0 +1,13 @@
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{execFileSync}=require('node:child_process'),hash=require('../EnvironmentPolish/Hash.cjs');
+const root=path.resolve(__dirname,'../..'),doc='Docs/Phase9/NaturalWayfinding_20261201_01';
+assert.equal(execFileSync('powershell.exe',['-NoProfile','-Command','@(Get-Process Unity,Edrath -ErrorAction SilentlyContinue).Count'],{encoding:'utf8',windowsHide:true}).trim(),'0');
+for(const id of ['wayfinding-regression-edit-01','wayfinding-encounters-01','wayfinding-route-01','wayfinding-entrances-01','wayfinding-campaign-01'])assert(JSON.parse(fs.readFileSync(path.join(root,doc,'Processes',id,'NativeResult.json'))).success,id);
+const file='Assets/Game/Scripts/Phase7/Tests/PlayMode/NaturalWayfindingJourney.cs',backup='.phase-backups/NaturalWayfindingMidroadBefore_20261201_01';
+const target=path.join(root,backup,file);fs.mkdirSync(path.dirname(target),{recursive:true});fs.copyFileSync(path.join(root,file),target,fs.constants.COPYFILE_EXCL);assert.equal(hash(target),hash(path.join(root,file)));
+fs.writeFileSync(path.join(root,backup,'Manifest.json'),JSON.stringify({verified:true,files:[{path:file,sha256:hash(target)}]},null,2),{flag:'wx'});
+let source=fs.readFileSync(path.join(root,file),'utf8');
+const old='var marker = view.Markers.First(m => m.Dungeon == index);';assert.equal(source.split(old).length,2);
+source=source.replace(old,'var routeMarkers = view.Markers.Where(m => m.Dungeon == index).OrderBy(m => m.Distance).ToArray();\n                var marker = routeMarkers[routeMarkers.Length / 2];');
+const oldPlacement='"\\n" + string.Join("\\n", view.Omissions)';assert(source.includes(oldPlacement));
+source=source.replace(oldPlacement,'"\\n" + string.Join("\\n", view.Markers.Select(m => "D" + (m.Dungeon + 1) + " distance=" + m.Distance + " remaining=" + m.Remaining + " position=" + m.Position)) + "\\nOmissions: " + string.Join("; ", view.Omissions)');
+fs.writeFileSync(path.join(root,file),source);console.log('Only dedicated PlayMode diagnostic updated: middle-route coverage and complete placement receipt; production code unchanged.');

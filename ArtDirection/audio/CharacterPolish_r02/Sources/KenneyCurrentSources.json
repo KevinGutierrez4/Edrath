@@ -1,0 +1,17 @@
+[
+  {
+    "page": "https://kenney.nl/assets/impact-sounds",
+    "error": "HTTP Error 403: Forbidden",
+    "downloadSucceeded": false
+  },
+  {
+    "page": "https://kenney.nl/assets/rpg-audio",
+    "error": "HTTP Error 403: Forbidden",
+    "downloadSucceeded": false
+  },
+  {
+    "page": "https://kenney.nl/assets/voiceover-pack-fighter",
+    "error": "HTTP Error 403: Forbidden",
+    "downloadSucceeded": false
+  }
+]

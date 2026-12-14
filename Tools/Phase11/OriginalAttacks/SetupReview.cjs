@@ -1,0 +1,28 @@
+const fs=require('fs');
+const src='Assets/Game/Scripts/Phase11/Runtime/XalkoraMotionReview.cs',out='Assets/Game/Scripts/Phase11/Runtime/XalkoraOriginalAttackReview.cs';
+if(fs.existsSync(out))throw Error('Preserve authored review');
+let s=fs.readFileSync(src,'utf8').replaceAll('XalkoraMotionReview','XalkoraOriginalAttackReview').replaceAll('-edrath-xalkora-motion','-edrath-xalkora-original-attacks').replaceAll('MotionDiagnosticActors','OriginalAttackDiagnosticActors');
+s=s.replace('float nextCapture,orbit;','float nextCapture,orbit;bool wide;CharacterVitals fixture;');
+s=s.replace('float h=actor.Definition.Height;Vector3 at=actor.transform.position+Vector3.up*h*.46f;view.orthographic=true;view.orthographicSize=h*.73f;view.transform.position=at+Quaternion.Euler(0,angle,0)*new Vector3(0,h*.19f,-6);view.transform.LookAt(at);','float h=actor.Definition.Height;Vector3 at=actor.transform.position+Vector3.up*h*.46f;view.orthographic=true;if(wide){at=actor.transform.position+actor.Attack.LockedDirection*2.3f+Vector3.up*1.8f;view.orthographicSize=5.9f;view.transform.position=at+new Vector3(10,12,-14);}else{view.orthographicSize=h*.85f;view.transform.position=at+Quaternion.Euler(0,angle,0)*new Vector3(0,h*.19f,-6);}view.transform.LookAt(at);');
+s=s.replace('phase="Vista "+d;','phase="Vista "+d;');
+s=s.replace('recording=true;','wide=false;recording=true;');
+s=s.replace('Mathf.Min(2,attack.Range*.8f)','Mathf.Min(4.5f,attack.Range*.8f)');
+s=s.replace('int recoveryBefore=motion.RecoveryEvaluations;', 'wide=true;int recoveryBefore=motion.RecoveryEvaluations;');
+s=s.replace('phase="Preparación / golpe / recuperación: "+attack.Label;',`phase="Preparación / golpe / recuperación: "+attack.Label;
+                    var shape=new EnemyRepertoireChoreography();var subject=XalkoraRepertoire.Subject(data.Id);var move=EnemyRepertoireCatalogue.Move(data.Id,attack.RepertoireId);EnemyRepertoireChoreography.Volume contact=default;bool found=false;
+                    for(int sample=24;sample<100&&!found;sample++){shape.Evaluate(subject,move,1,sample/100f,Vector3.Distance(at,actor.transform.position));if(shape.Contacts.Count>0){contact=shape.Contacts[0];found=true;}}
+                    Check(found,"Attack has committed functional volume "+attack.RepertoireId);var point=actor.Attack.Repertoire.Frame.MultiplyPoint3x4(contact.point);fixture=CreateFixture(point,actor.transform.position.y);int damageBefore=fixture.DamageEvents;float healthBefore=fixture.Health.Value;`);
+s=s.replace('actor.Attack.Executed-=on;Check(emitted',`Check(fixture.DamageEvents>damageBefore,"Spatial volume actually damages receiver "+attack.RepertoireId);Check(healthBefore-fixture.Health.Value<=attack.Damage+.02f,"Multiple colliders cannot multiply damage "+attack.RepertoireId);Check(!actor.Attack.Repertoire.GeometryOverflowed,"No effect geometry overflow "+attack.RepertoireId);Destroy(fixture.gameObject);fixture=null;
+                    actor.Attack.Executed-=on;Check(emitted`);
+s=s.replace('yield return Sample(.5f,"Reposo final");','wide=false;yield return Sample(.5f,"Reposo final");');
+s=s.replace('        [Serializable]sealed class ClipInfo',`        CharacterVitals CreateFixture(Vector3 point,float floor)
+        {
+            var go=new GameObject("QA_multi_collider_receiver");go.transform.position=new Vector3(point.x,floor,point.z);var rules=ScriptableObject.CreateInstance<CharacterGameplayProfile>();rules.MaximumHealth=1000;rules.DamageProtection=0;var v=go.AddComponent<CharacterVitals>();v.Configure(rules,1);var c=go.AddComponent<CapsuleCollider>();c.height=1.8f;c.radius=.32f;c.center=Vector3.up*.9f;var second=new GameObject("SecondHurtCollider");second.transform.SetParent(go.transform,false);var box=second.AddComponent<BoxCollider>();box.size=new Vector3(.45f,1.6f,.45f);box.center=Vector3.up*.8f;return v;
+        }
+        [Serializable]sealed class ClipInfo`);
+fs.writeFileSync(out,s);
+let build=fs.readFileSync('Assets/Game/Scripts/Phase11/Editor/XalkoraMovementBuild.cs','utf8');build=build.slice(build.indexOf('using System;')).replaceAll('XalkoraMovementBuild','XalkoraOriginalAttackBuild').replaceAll('XalkoraMovementPolish_20261208','XalkoraOriginalAttacks_20261208').replaceAll('20261208-04','20261208-05').replaceAll('.motion-unpublished.json','.original-attacks-unpublished.json').replace('F11 movement candidate','F11 original attacks candidate');
+fs.writeFileSync('Assets/Game/Scripts/Phase11/Editor/XalkoraOriginalAttackBuild.cs',build);
+let run=fs.readFileSync('Tools/Phase11/OriginalAttacks/Run.cjs','utf8').replace('Edrath.Xalkora.Editor.XalkoraMovementBuild.Run','Edrath.Xalkora.Editor.XalkoraOriginalAttackBuild.Run');fs.writeFileSync('Tools/Phase11/OriginalAttacks/Run.cjs',run);
+let native=fs.readFileSync('Tools/Phase11/MovementPolish/RunNative.cjs','utf8').replaceAll('motion-native-','original-native-').replaceAll('XalkoraMovementPolish_20261208','XalkoraOriginalAttacks_20261208').replaceAll('20261208-04','20261208-05').replaceAll('-edrath-xalkora-motion','-edrath-xalkora-original-attacks');fs.writeFileSync('Tools/Phase11/OriginalAttacks/RunNative.cjs',native);
+let videos=fs.readFileSync('Tools/Phase11/MovementPolish/Videos.cjs','utf8').replaceAll('motion-native-','original-native-').replaceAll('XalkoraMovementPolish_20261208','XalkoraOriginalAttacks_20261208').replaceAll('Movimientos de Xal’Kora','Ataques propios y recortes de Xal’Kora').replace('Articulación continua sobre las hojas conservadas; no son fotogramas nuevos dibujados.','24 secuencias originales con volúmenes 3D; ocho hojas aisladas nuevas y dos conservadas. Cámara amplia durante cada ataque.');fs.writeFileSync('Tools/Phase11/OriginalAttacks/Videos.cjs',videos);

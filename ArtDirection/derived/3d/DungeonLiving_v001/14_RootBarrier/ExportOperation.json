@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-04T23:24:53.009Z",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "edrath-living-fbx-20261204-14_rootbarrier",
+  "arguments": {
+    "source_model_id": "01a24348-7297-7e0e-982e-7ee94a8d8ec1",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "pack_uv": false,
+    "name": "14_RootBarrier",
+    "idempotency_key": "edrath-living-fbx-20261204-14_rootbarrier"
+  },
+  "task": {
+    "create_time": "2026-12-04T23:24:52.062Z",
+    "export_id": "01a24360-10c8-73e8-b8ce-c77c9cd0f5a4",
+    "finish_time": "2026-12-04T23:24:58.954Z",
+    "model_family": "smart_mesh",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a2435f-f5cf-719b-9e97-0fcd34556c7b",
+    "task_type": "export_model",
+    "update_time": "2026-12-04T23:24:58.954Z"
+  }
+}

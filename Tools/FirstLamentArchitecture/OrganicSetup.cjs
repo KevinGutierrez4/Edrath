@@ -1,0 +1,11 @@
+const fs=require('node:fs'),path=require('node:path'),{spawnSync}=require('node:child_process');
+const root=path.resolve(__dirname,'../..'),doc='Docs/Phase9/FirstLamentOrganic_20261128_01';
+fs.mkdirSync(path.join(root,doc),{recursive:true});
+const files=['Assets/Scenes/VeldrathFirstLament.unity','Assets/Game/Art/Phase9FirstLamentArchitecture_v001/Navigation.asset','Assets/Tools/StudioMapIntegration/Tests/EditMode/FirstLamentArchitectureTests.cs','Docs/DevelopmentRoadmap/CurrentTaskState.json','Docs/DevelopmentRoadmap/ToolsLibrary/UsageLog.md','ArtDirection/assets.jsonl'];
+const b=spawnSync(process.execPath,['Tools/Verification/BackupFiles.cjs','FirstLamentOrganicBefore_20261128_01',...files],{cwd:root,encoding:'utf8'});console.log(b.stdout);if(b.status!==0)throw Error(b.stderr);
+let runner=fs.readFileSync(path.join(__dirname,'Run.cjs'),'utf8').replaceAll('Docs/Phase9/FirstLamentArchitecture_20261128_01',doc).replaceAll("'signal'","'signal','organic'").replace('FirstLamentArchitectureAuthor.RunBatch','FirstLamentArchitectureAuthor.RunOrganicBatch');
+fs.writeFileSync(path.join(__dirname,'RunOrganic.cjs'),runner,{flag:'wx'});
+fs.writeFileSync(path.join(root,doc,'Progress.md'),'# Corrección de la sensación de salas cuadradas\n\n28/11/2026. Autorización: «sego viendolo muy cuadrado», continuidad de la mejora autorizada. Diagnóstico: el pase anterior conservaba grandes ejes ortogonales, superficies planas y juntas regulares. Se preparan contornos curvos asimétricos, conexiones solapadas, bóvedas más bajas y pavimento irregular. Se conservan anclajes mecánicos y campaña; sin nuevos modelos remotos. No se cierra F9.\n\nRespaldo previo: .phase-backups/FirstLamentOrganicBefore_20261128_01/Manifest.json. Implementación/pruebas todavía pendientes.\n',{flag:'wx'});
+const f=path.join(root,'Docs/DevelopmentRoadmap/CurrentTaskState.json'),state=JSON.parse(fs.readFileSync(f,'utf8'));
+state.phase9FirstLamentOrganic={dateLocal:'2026-11-28',status:'In progress: human rejected the box-like impression of the previous pass',phaseClosed:false,humanArtApproved:false,evidence:doc,backup:'.phase-backups/FirstLamentOrganicBefore_20261128_01/Manifest.json',scope:'Existing first dungeon; curved asymmetrical shell and irregular pavers, same gameplay anchors/campaign'};
+fs.writeFileSync(f,JSON.stringify(state,null,2)+'\n');

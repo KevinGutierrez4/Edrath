@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T22:58:23.920Z",
+  "id": "13_RootStonePortal",
+  "name": "Portal con raíces",
+  "task_id": "01a24346-d74e-7499-89d0-4f4937fadc70",
+  "model_id": "01a24347-a90f-76a0-b4eb-a7a25a740e3b",
+  "model_version": "Nexus-v1.0-20260214",
+  "file": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/13_RootStonePortal/13_RootStonePortal.glb",
+  "bytes": 3520056,
+  "sha256": "25b5c07981826f486aaf9a266b1b81936a6b9751f029a8d702fd44e7583c0431",
+  "stats": {
+    "triangles": 19391,
+    "primitives": 1,
+    "uv": true,
+    "materials": 1,
+    "images": 3,
+    "textures": 3,
+    "extensionsRequired": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "extensionsUsed": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ]
+  },
+  "requestedFaces": 20000,
+  "withinRequestedBudget": true,
+  "within30000": true,
+  "unityIntegrated": false,
+  "humanModelApproved": false
+}

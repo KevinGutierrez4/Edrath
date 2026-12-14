@@ -1,0 +1,10 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');const root=path.resolve(__dirname,'../..'),doc='Docs/Phase9/SectorGround_20261130_01',backup='.phase-backups/SectorGroundBefore_20261130_01';
+const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),'utf8')),sha=p=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex');
+const gate=read(doc+'/BuildGate.json'),drift=gate.sources.filter(f=>!fs.existsSync(path.join(root,f.path))||sha(f.path)!==f.sha256).map(f=>f.path);
+const before=read(backup+'/Docs/DevelopmentRoadmap/CurrentTaskState.json'),after=read('Docs/DevelopmentRoadmap/CurrentTaskState.json'),alteredPriorStateKeys=Object.keys(before).filter(k=>JSON.stringify(before[k])!==JSON.stringify(after[k]));
+const oldUsage=fs.readFileSync(path.join(root,backup,'Docs/DevelopmentRoadmap/ToolsLibrary/UsageLog.md')),usage=fs.readFileSync(path.join(root,'Docs/DevelopmentRoadmap/ToolsLibrary/UsageLog.md'));
+const gallery=fs.readFileSync(path.join(root,doc,'Gallery.html'),'utf8'),images=[...gallery.matchAll(/src="([^"]+)"/g)].map(m=>m[1]),missingImages=images.filter(p=>!fs.existsSync(path.join(root,doc,p)));
+const builds=['edrath-f9-cumulative-20261130-01','edrath-f9-cumulative-20261130-03'].map(id=>({id,exists:fs.existsSync(path.join(root,'Builds/Windows',id,'Edrath.exe'))}));
+const result={utc:new Date().toISOString(),testedSourceFiles:gate.sources.length,drift,alteredPriorStateKeys,usageAppendOnly:usage.subarray(0,oldUsage.length).equals(oldUsage),galleryImages:images.length,missingImages,builds,scopeCheck:read(doc+'/SourceCheckFinal.json').success,phaseClosed:after.phase9SectorGroundTask.phaseClosed,humanArtApproved:after.phase9SectorGroundTask.humanArtApproved};
+result.success=!drift.length&&!alteredPriorStateKeys.length&&result.usageAppendOnly&&images.length===8&&!missingImages.length&&builds.every(b=>b.exists)&&result.scopeCheck&&!result.phaseClosed&&!result.humanArtApproved;
+fs.writeFileSync(path.join(root,doc,'DeliveryVerification.json'),JSON.stringify(result,null,2),{flag:'wx'});console.log(JSON.stringify(result));process.exitCode=result.success?0:2;

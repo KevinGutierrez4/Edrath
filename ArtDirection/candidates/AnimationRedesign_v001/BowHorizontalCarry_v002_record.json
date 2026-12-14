@@ -1,0 +1,28 @@
+{
+  "id": "animation-redesign/bowhorizontalcarry-v002",
+  "kind": "sheet",
+  "source": "generated",
+  "status": "unused",
+  "tool": {
+    "skill": "imagegen",
+    "mode": "built-in"
+  },
+  "params": {
+    "prompt_file": "ArtDirection/candidates/AnimationRedesign_v001/BowHorizontalCarry_v002_prompt_actual.txt",
+    "transparent_background": true
+  },
+  "parent": [
+    "animation-redesign/bowhorizontalcarry-v001"
+  ],
+  "files": [
+    {
+      "path": "ArtDirection/candidates/AnimationRedesign_v001/BowHorizontalCarry_v002_source.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/AnimationRedesign_v001/BowHorizontalCarry_v002_prompt_actual.txt",
+      "role": "metadata"
+    }
+  ],
+  "note": "Rejected for promotion: center grip is not consistently one-handed and profile projection collapses bow into a stump. Preserved as failed visual investigation, no runtime change."
+}

@@ -1,0 +1,36 @@
+{
+    "id": "WallButtress_v002",
+    "parent": "BridgeBankAbutment",
+    "source": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/WallButtress_v002/WallButtress_v002.obj",
+    "prefab": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/WallButtress_v002/Candidate_WallButtress_v002.prefab",
+    "recipe": "Complete masonry volume tapered to 35 percent depth at its top; analytic normal transform; all original UV surfaces retained.",
+    "collisionStatus": "Visual candidate; no high-density mesh collider. Existing campaign supports/colliders not replaced.",
+    "triangles": 7389,
+    "vertices": 5190,
+    "cutLoops": 0,
+    "cutGraphWarnings": 0,
+    "capTriangles": 0,
+    "uvComplete": true,
+    "normalsComplete": true,
+    "finiteVertices": true,
+    "urpMaterial": true,
+    "readableRestoredOff": true,
+    "exactMetric": true,
+    "size": {
+        "x": 1.2000000476837159,
+        "y": 3.0,
+        "z": 1.4000000953674317
+    },
+    "targetSize": {
+        "x": 1.2000000476837159,
+        "y": 3.0,
+        "z": 1.399999976158142
+    },
+    "captures": [
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231942877946Z\\Result\\WallButtress_v002-view0.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231942877946Z\\Result\\WallButtress_v002-view1.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231942877946Z\\Result\\WallButtress_v002-view2.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231942877946Z\\Result\\WallButtress_v002-view3.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231942877946Z\\Result\\WallButtress_v002-view4.png"
+    ]
+}

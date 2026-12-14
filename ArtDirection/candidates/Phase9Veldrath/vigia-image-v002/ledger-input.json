@@ -1,0 +1,25 @@
+{
+    "source":  "generated",
+    "id":  "phase9/canonical/vigia-image-v002",
+    "kind":  "sheet",
+    "parent":  [
+                   "phase9/canonical/vigia-image-v001"
+               ],
+    "inputs":  [
+                   {
+                       "path":  "ArtDirection/candidates/Phase9Veldrath/VigiaImagePrompt.txt"
+                   }
+               ],
+    "tool":  {
+                 "skill":  "imagegen",
+                 "script":  "builtin image_gen margin/completeness edit; no CLI/API key"
+             },
+    "files":  [
+                  {
+                      "path":  "ArtDirection/candidates/Phase9Veldrath/vigia-image-v002/source.png",
+                      "role":  "source"
+                  }
+              ],
+    "status":  "candidate",
+    "note":  "Eight poses and eight directions; margin pass visually inspected as candidate. Import, feet registration and Unity/build review pending. Not approved."
+}

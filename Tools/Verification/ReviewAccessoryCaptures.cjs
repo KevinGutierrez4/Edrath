@@ -1,0 +1,9 @@
+const fs=require('fs'),path=require('path');const {decode,encode,blank}=require('../Art/BuildPixelMotionAssets.cjs');
+const [source,out]=process.argv.slice(2);if(!source||!out||fs.existsSync(out))throw Error('Existing capture source and fresh review target required.');
+const report=JSON.parse(fs.readFileSync(source+'/index.json'));if(report.entries.length!==640)throw Error('Complete640 preview samples required.');fs.mkdirSync(out,{recursive:true});
+const groups=[...new Set(report.entries.map(e=>e.option+'-'+e.value))],crop={x:40,y:35,w:80,h:100},scale=3,files=[];
+for(const group of groups){const entries=report.entries.filter(e=>e.option+'-'+e.value===group),sheet=blank(crop.w*8*scale,crop.h*5*scale);
+for(const e of entries){const im=decode(source+'/'+e.file),row=[0,1,2,3,5].indexOf(e.mode);if(im.w!==160||im.h!==160)throw Error('Unexpected sprite dimensions');
+for(let y=0;y<crop.h;y++)for(let x=0;x<crop.w;x++)for(let yy=0;yy<scale;yy++)for(let xx=0;xx<scale;xx++){const dest=((row*crop.h*scale+y*scale+yy)*sheet.w+e.direction*crop.w*scale+x*scale+xx)*4,src=((crop.y+y)*im.w+crop.x+x)*4;if(im.rgba[src+3]===0){sheet.rgba[dest]=12;sheet.rgba[dest+1]=20;sheet.rgba[dest+2]=24;sheet.rgba[dest+3]=255;}else im.rgba.copy(sheet.rgba,dest,src,src+4);}}
+const name=entries[0].file.split('-d')[0]+'.png';fs.writeFileSync(out+'/'+name,encode(sheet),{flag:'wx'});files.push({group,file:name,entries});}
+fs.writeFileSync(out+'/index.json',JSON.stringify({source,crop,scale,method:'Exact nearest3x diagnostic crops of body and accessories; alpha0 shown on opaque #0c1418 matte so imported RGB bleed is not displayed as visible artwork. Columns8views, rows idle/walk/run/attack/charge. Original PNG/UI files preserved; no opaque pixel retouched.',files},null,2)+'\n',{flag:'wx'});console.log(JSON.stringify({out,sheets:files.length,samples:640}));

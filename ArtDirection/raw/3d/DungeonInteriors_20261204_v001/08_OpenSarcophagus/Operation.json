@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T22:52:03.846Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-08_OpenSarcophagus-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-05-02.png",
+  "referenceSha256": "84fac9e3b770dbb654cef61bddd7205af6d5b7e0e0668690288bda39d54216a0",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 12000
+  },
+  "task": {
+    "create_time": "2026-12-04T22:52:03.187Z",
+    "finish_time": "2026-12-04T22:52:46.83Z",
+    "model_family": "smart_mesh",
+    "model_ids": [
+      "01a24342-956d-7dad-aaaa-8f44c45140e0"
+    ],
+    "model_version": "Nexus-v1.0-20260214",
+    "status": "success",
+    "task_id": "01a24341-eae5-78b3-b068-09b8e2f78352",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T22:52:46.83Z"
+  },
+  "updatedUtc": "2026-12-04T22:52:59.295Z"
+}

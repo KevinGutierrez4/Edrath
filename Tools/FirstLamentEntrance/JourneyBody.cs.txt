@@ -1,0 +1,49 @@
+        float NearestEntrance(Camera camera,Vector2 uv,FirstLamentEntrancePresentation entrance)
+        {
+            var ray=camera.ViewportPointToRay(uv);float nearest=float.MaxValue;
+            foreach(var f in entrance.GetComponentsInChildren<MeshFilter>())
+            {
+                if(!f.GetComponent<Renderer>().enabled||!f.GetComponent<Renderer>().bounds.IntersectRay(ray))continue;
+                var vertices=f.sharedMesh.vertices;var tri=f.sharedMesh.triangles;var origin=f.transform.InverseTransformPoint(ray.origin);var direction=f.transform.InverseTransformVector(ray.direction);
+                for(int j=0;j<tri.Length;j+=3)
+                {
+                    var a=vertices[tri[j]];var e1=vertices[tri[j+1]]-a;var e2=vertices[tri[j+2]]-a;var h=Vector3.Cross(direction,e2);float det=Vector3.Dot(e1,h);if(Mathf.Abs(det)<.000001f)continue;
+                    var s=origin-a;float u=Vector3.Dot(s,h)/det;if(u<0||u>1)continue;var q=Vector3.Cross(s,e1);float v=Vector3.Dot(direction,q)/det;if(v<0||u+v>1)continue;float t=Vector3.Dot(e2,q)/det;if(t<0)continue;
+                    nearest=Mathf.Min(nearest,Vector3.Distance(ray.origin,f.transform.TransformPoint(origin+direction*t)));
+                }
+            }
+            return nearest;
+        }
+        [UnityTest,Timeout(180000)]public IEnumerator ReturnEntranceKeepsCameraClearRestoresPriorVisualsAndTravelsThroughCanonicalInteraction()
+        {
+            var entry=UnityEngine.Object.FindAnyObjectByType<FirstLamentEntrancePresentation>();yield return Wait(()=>entry!=null&&entry.Bound,"Entrance presentation");
+            var portal=world.gameObject.scene.GetRootGameObjects().Single(g=>g.name=="ReturnToVeldrath");
+            var old=portal.GetComponentsInChildren<Renderer>().Where(r=>r.name=="RootArchPillar").ToArray();Assert.That(old.Length,Is.EqualTo(2));Assert.IsTrue(old.All(r=>!r.enabled));
+            var colliders=portal.GetComponentsInChildren<Collider>();var before=colliders.Select(c=>UnityEditor.EditorJsonUtility.ToJson(c)).ToArray();
+            entry.enabled=false;Assert.IsTrue(old.All(r=>r.enabled));Assert.IsFalse(entry.Architecture.activeSelf);
+            entry.enabled=true;yield return null;Assert.IsTrue(entry.Bound&&entry.Architecture.activeInHierarchy&&old.All(r=>!r.enabled));
+            Time.timeScale=0;yield return null;Assert.IsTrue(entry.Bound&&entry.Architecture.activeInHierarchy);Time.timeScale=1;
+            var rig=world.Host.Arena.Binding.CameraRig;world.Host.Arena.Player.Teleport(new Vector3(0,.04f,6),Quaternion.identity);rig.SetOrbitAngles(0,17);for(int i=0;i<4;i++)yield return null;
+            float originalAspect=rig.Output.aspect;var distances=new System.Collections.Generic.List<float>();
+            try
+            {
+                foreach(float aspect in new[]{.75f,4f/3,16f/9,2560f/1080})
+                {
+                    rig.Output.aspect=aspect;rig.Output.ResetProjectionMatrix();
+                    foreach(var uv in new[]{new Vector2(.95f,.9f),new Vector2(.95f,.55f),new Vector2(.75f,.9f),new Vector2(.05f,.9f)})
+                    {float nearest=NearestEntrance(rig.Output,uv,entry);distances.Add(nearest);Assert.That(nearest,Is.GreaterThan(1.5f),"New entrance occludes a near entry corner at aspect "+aspect+" uv "+uv);}
+                }
+            }
+            finally{rig.Output.aspect=originalAspect;rig.Output.ResetProjectionMatrix();}
+            VeldrathCapture.RenderInteger(rig.Output,folder+"/Entry-away.png",1600,900);
+            world.Host.Arena.Player.Teleport(new Vector3(0,.04f,5),Quaternion.Euler(0,180,0));rig.SetOrbitAngles(180,17);for(int i=0;i<4;i++)yield return null;
+            VeldrathCapture.RenderInteger(rig.Output,folder+"/Entrance-front.png",1600,900);
+            Assert.IsTrue(before.SequenceEqual(colliders.Select(c=>UnityEditor.EditorJsonUtility.ToJson(c))),"Original portal capsule serialization unchanged");
+            File.WriteAllText(folder+"/CameraClearance.txt",string.Join("\n",distances.Select(d=>d==float.MaxValue?"clear":d.ToString("F5",System.Globalization.CultureInfo.InvariantCulture))));
+            world.Host.Arena.Player.Teleport(world.Canonical.PortalPosition+Vector3.forward*1.2f,Quaternion.identity);
+            Assert.IsTrue(world.Canonical.InteractSpecial(),"Actual existing E interaction returns to Veldrath");
+            yield return Wait(()=>!Bootstrap.Instance.Scenes.IsLoading&&Bootstrap.Instance.Scenes.CurrentContentPath==PhaseSevenScenes.Reference,"Canonical travel to exterior");
+            Assert.IsNull(UnityEngine.Object.FindAnyObjectByType<FirstLamentEntrancePresentation>(),"Presentation cleans up when first dungeon unloads");
+        }
+    }
+}

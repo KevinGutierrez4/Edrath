@@ -1,0 +1,36 @@
+{
+    "id": "WallCorner",
+    "parent": "WallStraight",
+    "source": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/WallCorner/WallCorner.obj",
+    "prefab": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/WallCorner/Candidate_WallCorner.prefab",
+    "recipe": "Two non-overlapping perpendicular wall arms, 2x2m outer footprint, 0.8m nominal thickness, corner pivot.",
+    "collisionStatus": "Visual candidate; no high-density mesh collider. Existing campaign supports/colliders not replaced.",
+    "triangles": 19054,
+    "vertices": 12978,
+    "cutLoops": 1,
+    "cutGraphWarnings": 1,
+    "capTriangles": 303,
+    "uvComplete": true,
+    "normalsComplete": true,
+    "finiteVertices": true,
+    "urpMaterial": true,
+    "readableRestoredOff": true,
+    "exactMetric": true,
+    "size": {
+        "x": 2.0,
+        "y": 3.5,
+        "z": 2.0
+    },
+    "targetSize": {
+        "x": 2.0,
+        "y": 3.5,
+        "z": 2.0
+    },
+    "captures": [
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\WallCorner-view0.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\WallCorner-view1.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\WallCorner-view2.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\WallCorner-view3.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\WallCorner-view4.png"
+    ]
+}

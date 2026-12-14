@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:03:12.543652+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-CliffStraight_v002-fbx-01",
+  "arguments": {
+    "source_model_id": "01a214f2-949c-7de3-81b5-54f0cb9c8ef2",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "CliffStraight_v002",
+    "idempotency_key": "veldrath-studio-v001-CliffStraight_v002-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:03:16.136Z",
+    "export_id": "01a214f3-0b25-70fa-959c-ae9c4bad99be",
+    "finish_time": "2026-11-25T23:03:22.149Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a214f2-f399-7c38-b092-484c0c68fae0",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:03:22.149Z"
+  },
+  "lastReadUtc": "2026-11-25T23:03:31.586817+00:00"
+}

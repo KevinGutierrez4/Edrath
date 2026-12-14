@@ -1,0 +1,19 @@
+{
+  "id": "edrath-f9-cumulative-20261203-04",
+  "startedUtc": "2026-12-04T01:52:27.819Z",
+  "finishedUtc": "2026-12-04T02:00:26.023Z",
+  "nativeExitCode": 0,
+  "signal": null,
+  "fresh": true,
+  "success": true,
+  "restored": [],
+  "result": {
+    "utc": "2026-12-04T02:00:22.5565608Z",
+    "output": "Builds/Windows/edrath-f9-cumulative-20261203-04/Edrath.exe",
+    "result": "Succeeded",
+    "errors": 0,
+    "warnings": 2,
+    "bytes": 996034160,
+    "seconds": 337.9672102
+  }
+}

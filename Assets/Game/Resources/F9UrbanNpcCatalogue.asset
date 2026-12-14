@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1e81c02aaac5744898a0132001f0377, type: 3}
+  m_Name: F9UrbanNpcCatalogue
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Veldrath.RegionalUrbanNpcCatalogue
+  Entries:
+  - ServiceId: campaign:f9:town0:service0
+    Label: Comerciante del cruce
+    Appearance:
+      Name: Comerciante del cruce
+      Skin: 1
+      Face: 1
+      HairStyle: 5
+      HairColor: 5
+      Eyes: 0
+      Outfit: 0
+      Accessory: 1
+      Mark: 0
+      Voice: 0
+      Upper: 2
+      Lower: 4
+      Footwear: 1
+      Cape: 2
+      Scarf: 1
+      Belt: 2
+      Gloves: 0
+      Shoulders: 0
+      HeadShape: 0
+      HiddenParts: 0
+    Art: {fileID: 11400000, guid: d0b66a11d63fa6443bfc50924e94ce66, type: 2}
+    Scale: 1.0924138
+    TargetHeight: 1.98
+    PresentationOffset: {x: 1.3, y: 0, z: -1.35}
+  - ServiceId: campaign:f9:town0:service2
+    Label: Herrero del cruce
+    Appearance:
+      Name: Herrero del cruce
+      Skin: 1
+      Face: 2
+      HairStyle: 3
+      HairColor: 3
+      Eyes: 0
+      Outfit: 0
+      Accessory: 0
+      Mark: 0
+      Voice: 0
+      Upper: 3
+      Lower: 2
+      Footwear: 2
+      Cape: 0
+      Scarf: 0
+      Belt: 1
+      Gloves: 1
+      Shoulders: 0
+      HeadShape: 1
+      HiddenParts: 0
+    Art: {fileID: 11400000, guid: beb5079dddebd494fb4c08720509e583, type: 2}
+    Scale: 1.2463158
+    TargetHeight: 2.22
+    PresentationOffset: {x: 1.3, y: 0, z: -1.35}
+  - ServiceId: campaign:f9:town1:service0
+    Label: Comerciante del norte
+    Appearance:
+      Name: Comerciante del norte
+      Skin: 2
+      Face: 1
+      HairStyle: 8
+      HairColor: 2
+      Eyes: 0
+      Outfit: 0
+      Accessory: 2
+      Mark: 0
+      Voice: 0
+      Upper: 5
+      Lower: 1
+      Footwear: 1
+      Cape: 1
+      Scarf: 2
+      Belt: 0
+      Gloves: 0
+      Shoulders: 0
+      HeadShape: 0
+      HiddenParts: 0
+    Art: {fileID: 11400000, guid: 84fbac96d5c527e46a0d1d1eb63aeb2c, type: 2}
+    Scale: 1.0924138
+    TargetHeight: 1.98
+    PresentationOffset: {x: 1.3, y: 0, z: -1.35}
+  - ServiceId: campaign:f9:town1:service2
+    Label: Herrero del norte
+    Appearance:
+      Name: Herrero del norte
+      Skin: 0
+      Face: 2
+      HairStyle: 4
+      HairColor: 4
+      Eyes: 0
+      Outfit: 0
+      Accessory: 0
+      Mark: 0
+      Voice: 0
+      Upper: 1
+      Lower: 3
+      Footwear: 2
+      Cape: 0
+      Scarf: 0
+      Belt: 1
+      Gloves: 2
+      Shoulders: 1
+      HeadShape: 1
+      HiddenParts: 0
+    Art: {fileID: 11400000, guid: 61b3d8fa7323d8547b7a4b178a350763, type: 2}
+    Scale: 1.2463158
+    TargetHeight: 2.22
+    PresentationOffset: {x: 1.3, y: 0, z: -1.35}

@@ -1,0 +1,12 @@
+const fs=require('fs'),cp=require('child_process');
+const root='Docs/VisualAuditAndCamera/Evidence/',report=JSON.parse(fs.readFileSync(root+'run-posture-candidate-20261107-03/registration.json'));
+const rows=()=>fs.readFileSync('ArtDirection/assets.jsonl','utf8').trim().split('\n').map(JSON.parse);
+function record(r,file){if(rows().some(x=>x.id===r.id))throw Error('Record already exists: '+r.id);fs.writeFileSync(file,JSON.stringify(r,null,2)+'\n',{flag:'wx'});cp.execFileSync(process.execPath,['Tools/Art/RegisterModularArtwork.cjs',file],{stdio:'inherit'});}
+const originalId='visual-audit/running-posture-original-64';
+record({id:originalId,kind:'frames',source:'unknown',files:report.entries.map(e=>({path:'.phase-backups/VisualAuditRunPostureBefore_20261107_01/'+e.path,role:'source'})),parent:['artdirection/anchors/protagonist-v001-pixel-anchor'],verdict:'amber',note:'Adopt immutable64 pre-correction running PNGs from verified checkpoint. Historical sources, not a new generation or human approval.'},root+'run-posture-source-before-20261107-01/original.record.json');
+const latest=new Map(rows().map(r=>[r.id,r])),anchorOwner=[...latest.values()].find(r=>r.files.some(f=>f.path===report.entries[0].donor));if(!anchorOwner)throw Error('Anatomical reference must have an existing ledger owner.');
+for(const n of ['01','02','03']){
+ const folder=root+'run-posture-candidate-20261107-'+n;
+ const files=fs.readdirSync(folder).filter(f=>f.endsWith('.png')||f==='registration.json').map(f=>({path:folder+'/'+f,role:f==='registration.json'?'source':'derived'}));
+ record({id:'visual-audit/running-posture-candidate-'+n,kind:'frames',source:'authored',status:n==='03'?'candidate':'diagnostic',files,parent:[originalId,anchorOwner.id],tool:{skill:'unity-animation',script:'Tools/Art/MotionPostureRegistration.cjs'},inputs:[{path:root+'run-posture-source-before-20261107-01/index.json'}],gates:[{name:'source-pixels-hands-preserved',pass:true,value:64,limit:64},{name:'source-visual-review',pass:n==='03'}],verdict:n==='03'?'green':'amber',note:n==='01'?'Rejected diagnostic: scalp-center fitting gives alternating frontal head roll.':n==='02'?'Rejected diagnostic: nearest clothing edge biases the frontal neck pivot.':'Reviewed candidate03: approved anatomical head attached to authored running neck; projected torso axis controls roll. Only source-frame technical review, not runtime acceptance or human artistic approval.'},folder+'/candidate.record.json');
+}

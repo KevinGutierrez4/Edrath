@@ -1,0 +1,11 @@
+'use strict';
+const fs=require('fs');const prefix='Docs/DevelopmentRoadmap/Phase2Review/AnatomyMotion/Evidence/';
+const actual=JSON.parse(fs.readFileSync(prefix+'VerificationDriver02.json')),play=actual.steps.find(r=>r.command==='play-tests').result;
+if(!play.success||play.passed!==120||play.failed||play.skipped||play.inconclusive)throw Error('Do not skip incomplete tests');
+let code=fs.readFileSync('Tools/Verification/RunAnatomyVerification.cjs','utf8').replace('VerificationDriver.json','VerificationDriver03.json');
+const start=code.indexOf(" await request('Temp/EdrathBillboardRequest.json','edit-tests'"),end=code.indexOf(' const source=snapshot');if(start<0||end<start)throw Error('Unexpected driver structure');
+code=code.slice(0,start)+` trace.previousTests='VerificationDriver02.json';trace.playModeResult=${JSON.stringify(play)};save();
+ await request('Temp/EdrathChargedSpecialRequest.json','recover-test-scene','anatomy-recover-test-scene-20261108-01','Docs/Verification/ChargedSpecial/anatomy-recover-test-scene-20261108-01/result.json');
+ await request('Temp/EdrathWindowsBuildRequest.json','restore-r1-build-settings','anatomy-prebuild-settings-20261108-02','Docs/Verification/WindowsBuilds/anatomy-prebuild-settings-20261108-02.json');
+`+code.slice(end);
+fs.writeFileSync('Tools/Verification/RunAnatomyVerification03.cjs',code,{flag:'wx'});

@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:13:00.298715+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-RockFlat-fbx-01",
+  "arguments": {
+    "source_model_id": "01a214fb-a28a-7e55-997a-44da43b0479f",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "RockFlat",
+    "idempotency_key": "veldrath-studio-v001-RockFlat-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:13:03.877Z",
+    "export_id": "01a214fc-30a1-71b6-a88f-c0663cdf7053",
+    "finish_time": "2026-11-25T23:13:21.569Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a214fb-eb78-70c6-ac78-950d0780ecb1",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:13:21.569Z"
+  },
+  "lastReadUtc": "2026-11-25T23:13:34.547996+00:00"
+}

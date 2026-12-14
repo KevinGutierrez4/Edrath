@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f83bb6097bb3b0244a52cd695d8ca450, type: 3}
+  m_Name: ThirdPersonOrbitSettings
+  m_EditorClassIdentifier: Edrath.Runtime::Edrath.CameraSystem.ThirdPersonOrbitSettings
+  MouseSensitivity: {x: 0.12, y: 0.12}
+  StickSpeed: {x: 140, y: 110}
+  InvertY: 0
+  MaximumInputDegreesPerFrame: 90
+  Distance: 6
+  Height: 2.8
+  InitialPitch: 17
+  MinimumPitch: -8
+  MaximumPitch: 40
+  RotationSmoothTime: 0.08
+  MaximumRotationSpeed: 360
+  FollowDamping: 0.18
+  FramingSmoothTime: 0.18
+  ObstacleRecoveryDamping: 0.8
+  Recenter: 0
+  RecenterDelay: 2
+  RecenterSpeed: 90

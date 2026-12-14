@@ -1,0 +1,4020 @@
+{
+  "id": "native01",
+  "build": "edrath-f9-cumulative-20261204-01",
+  "nativeExitCode": 0,
+  "signal": null,
+  "startedUtc": "2026-12-04T08:16:44.695Z",
+  "finishedUtc": "2026-12-04T08:24:04.677Z",
+  "fresh": true,
+  "success": true,
+  "result": {
+    "utc": "2026-12-04T08:16:59.1513170Z",
+    "error": "",
+    "completed": true,
+    "passed": 1000,
+    "failed": 0,
+    "runtimeErrors": 0,
+    "checks": [
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose0 view0",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose0 view1",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose0 view2",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose0 view3",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose0 view4",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose0 view5",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose0 view6",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose0 view7",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose1 view0",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose1 view1",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose1 view2",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose1 view3",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose1 view4",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose1 view5",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose1 view6",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del cruce pose1 view7",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose0 view0",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose0 view1",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose0 view2",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose0 view3",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose0 view4",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose0 view5",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose0 view6",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose0 view7",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose1 view0",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose1 view1",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose1 view2",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose1 view3",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose1 view4",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose1 view5",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose1 view6",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del cruce pose1 view7",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose0 view0",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose0 view1",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose0 view2",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose0 view3",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose0 view4",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose0 view5",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose0 view6",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose0 view7",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose1 view0",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose1 view1",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose1 view2",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose1 view3",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose1 view4",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose1 view5",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose1 view6",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Comerciante del norte pose1 view7",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose0 view0",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose0 view1",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose0 view2",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose0 view3",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose0 view4",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose0 view5",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose0 view6",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose0 view7",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose1 view0",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose1 view1",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose1 view2",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose1 view3",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose1 view4",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose1 view5",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose1 view6",
+        "passed": true
+      },
+      {
+        "name": "Opaque head/torso connection: Herrero del norte pose1 view7",
+        "passed": true
+      },
+      {
+        "name": "Normal campaign entry",
+        "passed": true
+      },
+      {
+        "name": "Six current bridges",
+        "passed": true
+      },
+      {
+        "name": "Bridge1 navigation connected",
+        "passed": true
+      },
+      {
+        "name": "Bridge1 real motor crossed",
+        "passed": true
+      },
+      {
+        "name": "Bridge2 navigation connected",
+        "passed": true
+      },
+      {
+        "name": "Bridge2 real motor crossed",
+        "passed": true
+      },
+      {
+        "name": "Bridge3 navigation connected",
+        "passed": true
+      },
+      {
+        "name": "Bridge3 real motor crossed",
+        "passed": true
+      },
+      {
+        "name": "Bridge4 navigation connected",
+        "passed": true
+      },
+      {
+        "name": "Bridge4 real motor crossed",
+        "passed": true
+      },
+      {
+        "name": "Bridge5 navigation connected",
+        "passed": true
+      },
+      {
+        "name": "Bridge5 real motor crossed",
+        "passed": true
+      },
+      {
+        "name": "Bridge6 navigation connected",
+        "passed": true
+      },
+      {
+        "name": "Bridge6 real motor crossed",
+        "passed": true
+      },
+      {
+        "name": "Pause freezes scaled water clock and motor",
+        "passed": true
+      },
+      {
+        "name": "Both reserved settlements populated",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town0:service0 physical service access",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town0:service0 existing service opens",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town0:service0 modal owns input",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town0:service0 modal releases input",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town0:service1 physical service access",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town0:service1 existing service opens",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town0:service1 modal owns input",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town0:service1 modal releases input",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town0:service2 physical service access",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town0:service2 existing service opens",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town0:service2 modal owns input",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town0:service2 modal releases input",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town1:service0 physical service access",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town1:service0 existing service opens",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town1:service0 modal owns input",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town1:service0 modal releases input",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town1:service1 physical service access",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town1:service1 existing service opens",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town1:service1 modal owns input",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town1:service1 modal releases input",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town1:service2 physical service access",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town1:service2 existing service opens",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town1:service2 modal owns input",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:town1:service2 modal releases input",
+        "passed": true
+      },
+      {
+        "name": "Eight integrated exterior zones",
+        "passed": true
+      },
+      {
+        "name": "Checkpoint before regional combat: ",
+        "passed": true
+      },
+      {
+        "name": "Pause freezes live regional encounter",
+        "passed": true
+      },
+      {
+        "name": "Fixture death uses existing damage receiver",
+        "passed": true
+      },
+      {
+        "name": "Death grants no regional clear or completion XP",
+        "passed": true
+      },
+      {
+        "name": "Death reload uses saved cumulative checkpoint",
+        "passed": true
+      },
+      {
+        "name": "Reload cancels encounter and clears actors",
+        "passed": true
+      },
+      {
+        "name": "Zone 0 starts through distance and state guards",
+        "passed": true
+      },
+      {
+        "name": "Zone 0 canonical spawns",
+        "passed": true
+      },
+      {
+        "name": "Regional encounter preserves legacy progress 0",
+        "passed": true
+      },
+      {
+        "name": "Zone 0 existing 2D AI active",
+        "passed": true
+      },
+      {
+        "name": "Zone 0 completion and claim committed",
+        "passed": true
+      },
+      {
+        "name": "Zone 0 cannot duplicate rewards",
+        "passed": true
+      },
+      {
+        "name": "Zone 1 starts through distance and state guards",
+        "passed": true
+      },
+      {
+        "name": "Zone 1 canonical spawns",
+        "passed": true
+      },
+      {
+        "name": "Regional encounter preserves legacy progress 1",
+        "passed": true
+      },
+      {
+        "name": "Zone 1 existing 2D AI active",
+        "passed": true
+      },
+      {
+        "name": "Zone 1 completion and claim committed",
+        "passed": true
+      },
+      {
+        "name": "Zone 1 cannot duplicate rewards",
+        "passed": true
+      },
+      {
+        "name": "Zone 2 starts through distance and state guards",
+        "passed": true
+      },
+      {
+        "name": "Zone 2 canonical spawns",
+        "passed": true
+      },
+      {
+        "name": "Regional encounter preserves legacy progress 2",
+        "passed": true
+      },
+      {
+        "name": "Zone 2 existing 2D AI active",
+        "passed": true
+      },
+      {
+        "name": "Zone 2 completion and claim committed",
+        "passed": true
+      },
+      {
+        "name": "Zone 2 cannot duplicate rewards",
+        "passed": true
+      },
+      {
+        "name": "Zone 3 starts through distance and state guards",
+        "passed": true
+      },
+      {
+        "name": "Zone 3 canonical spawns",
+        "passed": true
+      },
+      {
+        "name": "Regional encounter preserves legacy progress 3",
+        "passed": true
+      },
+      {
+        "name": "Zone 3 existing 2D AI active",
+        "passed": true
+      },
+      {
+        "name": "Zone 3 completion and claim committed",
+        "passed": true
+      },
+      {
+        "name": "Zone 3 cannot duplicate rewards",
+        "passed": true
+      },
+      {
+        "name": "Zone 4 starts through distance and state guards",
+        "passed": true
+      },
+      {
+        "name": "Zone 4 canonical spawns",
+        "passed": true
+      },
+      {
+        "name": "Regional encounter preserves legacy progress 4",
+        "passed": true
+      },
+      {
+        "name": "Zone 4 existing 2D AI active",
+        "passed": true
+      },
+      {
+        "name": "Zone 4 completion and claim committed",
+        "passed": true
+      },
+      {
+        "name": "Zone 4 cannot duplicate rewards",
+        "passed": true
+      },
+      {
+        "name": "Zone 5 starts through distance and state guards",
+        "passed": true
+      },
+      {
+        "name": "Zone 5 canonical spawns",
+        "passed": true
+      },
+      {
+        "name": "Regional encounter preserves legacy progress 5",
+        "passed": true
+      },
+      {
+        "name": "Zone 5 existing 2D AI active",
+        "passed": true
+      },
+      {
+        "name": "Zone 5 completion and claim committed",
+        "passed": true
+      },
+      {
+        "name": "Zone 5 cannot duplicate rewards",
+        "passed": true
+      },
+      {
+        "name": "Zone 6 starts through distance and state guards",
+        "passed": true
+      },
+      {
+        "name": "Zone 6 canonical spawns",
+        "passed": true
+      },
+      {
+        "name": "Regional encounter preserves legacy progress 6",
+        "passed": true
+      },
+      {
+        "name": "Zone 6 existing 2D AI active",
+        "passed": true
+      },
+      {
+        "name": "Zone 6 completion and claim committed",
+        "passed": true
+      },
+      {
+        "name": "Zone 6 cannot duplicate rewards",
+        "passed": true
+      },
+      {
+        "name": "Zone 7 starts through distance and state guards",
+        "passed": true
+      },
+      {
+        "name": "Zone 7 canonical spawns",
+        "passed": true
+      },
+      {
+        "name": "Regional encounter preserves legacy progress 7",
+        "passed": true
+      },
+      {
+        "name": "Zone 7 existing 2D AI active",
+        "passed": true
+      },
+      {
+        "name": "Zone 7 completion and claim committed",
+        "passed": true
+      },
+      {
+        "name": "Zone 7 cannot duplicate rewards",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:0 existing gathering grants resources",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:0 one-time XP cannot be farmed",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:1 existing gathering grants resources",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:1 one-time XP cannot be farmed",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:2 existing gathering grants resources",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:2 one-time XP cannot be farmed",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:3 existing gathering grants resources",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:3 one-time XP cannot be farmed",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:4 existing gathering grants resources",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:4 one-time XP cannot be farmed",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:5 existing gathering grants resources",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:5 one-time XP cannot be farmed",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:6 existing gathering grants resources",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:6 one-time XP cannot be farmed",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:7 existing gathering grants resources",
+        "passed": true
+      },
+      {
+        "name": "campaign:f9:resource:7 one-time XP cannot be farmed",
+        "passed": true
+      },
+      {
+        "name": "Real rest/save: ",
+        "passed": true
+      },
+      {
+        "name": "Regional campaign snapshot validates",
+        "passed": true
+      },
+      {
+        "name": "Real saved campaign reloads through existing owner",
+        "passed": true
+      },
+      {
+        "name": "Eight regional clears and XP survive restoration",
+        "passed": true
+      },
+      {
+        "name": "Resource and encounter claims survive disk reload",
+        "passed": true
+      },
+      {
+        "name": "No fabricated legacy victories",
+        "passed": true
+      },
+      {
+        "name": "Regional checkpoint exists on disk",
+        "passed": true
+      },
+      {
+        "name": "Continue is available for regional checkpoint",
+        "passed": true
+      },
+      {
+        "name": "Continue retains all eight exterior clears",
+        "passed": true
+      },
+      {
+        "name": "Continue retains exact experience",
+        "passed": true
+      },
+      {
+        "name": "Continue retains gathered one-time sources",
+        "passed": true
+      },
+      {
+        "name": "Continue cannot reopen cleared encounter",
+        "passed": true
+      },
+      {
+        "name": "Continue creates no duplicate service or resource IDs",
+        "passed": true
+      },
+      {
+        "name": "Continue and denied repeat leave checkpoint bytes unchanged",
+        "passed": true
+      },
+      {
+        "name": "R02 audio and animation components in resumed cumulative campaign",
+        "passed": true
+      },
+      {
+        "name": "R02 all sixteen approved clips included in player",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: axe-contact",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: axe-release",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: beast-response",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: block",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: bow-draw",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: bow-release",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: hero-effort",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: npc-apothecary",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: npc-explorer",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: npc-merchant",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: npc-smith",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: parry",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: rapier-contact",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: rapier-release",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: staff-contact",
+        "passed": true
+      },
+      {
+        "name": "R02 playable mono PCM recording: staff-release",
+        "passed": true
+      },
+      {
+        "name": "R02 distinct NPC gestures 0/1",
+        "passed": true
+      },
+      {
+        "name": "R02 distinct NPC gestures 0/2",
+        "passed": true
+      },
+      {
+        "name": "R02 distinct NPC gestures 0/3",
+        "passed": true
+      },
+      {
+        "name": "R02 distinct NPC gestures 1/2",
+        "passed": true
+      },
+      {
+        "name": "R02 distinct NPC gestures 1/3",
+        "passed": true
+      },
+      {
+        "name": "R02 distinct NPC gestures 2/3",
+        "passed": true
+      },
+      {
+        "name": "R02 approved release on actual pooled voice: Staff",
+        "passed": true
+      },
+      {
+        "name": "R02 voice pool pauses: Staff",
+        "passed": true
+      },
+      {
+        "name": "R02 no new sound while paused: Staff",
+        "passed": true
+      },
+      {
+        "name": "R02 voice pool resumes: Staff",
+        "passed": true
+      },
+      {
+        "name": "R02 approved release on actual pooled voice: Axe",
+        "passed": true
+      },
+      {
+        "name": "R02 voice pool pauses: Axe",
+        "passed": true
+      },
+      {
+        "name": "R02 no new sound while paused: Axe",
+        "passed": true
+      },
+      {
+        "name": "R02 voice pool resumes: Axe",
+        "passed": true
+      },
+      {
+        "name": "R02 approved release on actual pooled voice: Rapier",
+        "passed": true
+      },
+      {
+        "name": "R02 voice pool pauses: Rapier",
+        "passed": true
+      },
+      {
+        "name": "R02 no new sound while paused: Rapier",
+        "passed": true
+      },
+      {
+        "name": "R02 voice pool resumes: Rapier",
+        "passed": true
+      },
+      {
+        "name": "R02 approved release on actual pooled voice: Bow",
+        "passed": true
+      },
+      {
+        "name": "R02 voice pool pauses: Bow",
+        "passed": true
+      },
+      {
+        "name": "R02 no new sound while paused: Bow",
+        "passed": true
+      },
+      {
+        "name": "R02 voice pool resumes: Bow",
+        "passed": true
+      },
+      {
+        "name": "R02 native audio probe leaves checkpoint bytes unchanged",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe actual cumulative campaign scene",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe opens from actual cumulative pause menu",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe visible shirt control migrates legacy selection",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe actual exterior control selects jacket separately",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe independent shirt dye preserves exterior selection",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe incompatible long garments reject atomically",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe real tint page has independent material controls",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe Confirm persists profile and applies to actual campaign player",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe equip Staff",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe equip Axe",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe equip Rapier",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe equip Bow",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe 4 weapons x192 locomotion poses preserve exact registered grips",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe embedded attacks retain single weapon presentation",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe presentation respects paused actor and gait",
+        "passed": true
+      },
+      {
+        "name": "Wardrobe captured three independent outfits in eight directions",
+        "passed": true
+      },
+      {
+        "name": "Studio view can continue isolated campaign",
+        "passed": true
+      },
+      {
+        "name": "Art is in cumulative reference scene",
+        "passed": true
+      },
+      {
+        "name": "100 placed instances and six fitted crossings loaded in game",
+        "passed": true
+      },
+      {
+        "name": "All 27 prepared sources in campaign",
+        "passed": true
+      },
+      {
+        "name": "Bridge 1 production camera active",
+        "passed": true
+      },
+      {
+        "name": "Bridge 1 fitted art active",
+        "passed": true
+      },
+      {
+        "name": "Bridge 2 production camera active",
+        "passed": true
+      },
+      {
+        "name": "Bridge 2 fitted art active",
+        "passed": true
+      },
+      {
+        "name": "Bridge 3 production camera active",
+        "passed": true
+      },
+      {
+        "name": "Bridge 3 fitted art active",
+        "passed": true
+      },
+      {
+        "name": "Bridge 4 production camera active",
+        "passed": true
+      },
+      {
+        "name": "Bridge 4 fitted art active",
+        "passed": true
+      },
+      {
+        "name": "Bridge 5 production camera active",
+        "passed": true
+      },
+      {
+        "name": "Bridge 5 fitted art active",
+        "passed": true
+      },
+      {
+        "name": "Bridge 6 production camera active",
+        "passed": true
+      },
+      {
+        "name": "Bridge 6 fitted art active",
+        "passed": true
+      },
+      {
+        "name": "All integrated placements survived campaign entry and presentation comparison",
+        "passed": true
+      },
+      {
+        "name": "Actual hero/NPC/house scale and physical feet verified in native player",
+        "passed": true
+      },
+      {
+        "name": "Fresh isolated campaign for dungeon comparison",
+        "passed": true
+      },
+      {
+        "name": "Diagnostic driver resumed after scene focus Assets/Scenes/VeldrathReference.unity",
+        "passed": true
+      },
+      {
+        "name": "Collection absent from exterior",
+        "passed": true
+      },
+      {
+        "name": "First Lament exterior facade is installed in the cumulative world",
+        "passed": true
+      },
+      {
+        "name": "Exterior presentation binds to the existing D1 entrance",
+        "passed": true
+      },
+      {
+        "name": "Only the original D1 frame is hidden",
+        "passed": true
+      },
+      {
+        "name": "Existing D1 physics stays active",
+        "passed": true
+      },
+      {
+        "name": "Retained D1 physical posts align with the road-facing facade",
+        "passed": true
+      },
+      {
+        "name": "Facade matches the canonical interaction point",
+        "passed": true
+      },
+      {
+        "name": "Exterior geometry and collision counts remain bounded",
+        "passed": true
+      },
+      {
+        "name": "Presentation and physics have separate owners",
+        "passed": true
+      },
+      {
+        "name": "D2 retains canonical frame fallback under its authored presentation owner",
+        "passed": true
+      },
+      {
+        "name": "D2 retains canonical portal physics",
+        "passed": true
+      },
+      {
+        "name": "D3 retains canonical frame fallback under its authored presentation owner",
+        "passed": true
+      },
+      {
+        "name": "D3 retains canonical portal physics",
+        "passed": true
+      },
+      {
+        "name": "D4 retains canonical frame fallback under its authored presentation owner",
+        "passed": true
+      },
+      {
+        "name": "D4 retains canonical portal physics",
+        "passed": true
+      },
+      {
+        "name": "Exterior fire uses two capped scaled-time emitters",
+        "passed": true
+      },
+      {
+        "name": "Own irregular soil edge cutout survives material and shader validation",
+        "passed": true
+      },
+      {
+        "name": "Navigation reaches the real entrance approach after carving",
+        "passed": true
+      },
+      {
+        "name": "Four authored dungeon exterior sectors ship in the cumulative scene",
+        "passed": true
+      },
+      {
+        "name": "D1 uses the existing canonical entrance owner",
+        "passed": true
+      },
+      {
+        "name": "D1 has new batched Tripo structure instances",
+        "passed": true
+      },
+      {
+        "name": "D1 trees remain 2D sprite billboards",
+        "passed": true
+      },
+      {
+        "name": "D1 visual models do not own duplicate triangle collision",
+        "passed": true
+      },
+      {
+        "name": "D1 resolves all scenery materials in the actual player",
+        "passed": true
+      },
+      {
+        "name": "D2 uses the existing canonical entrance owner",
+        "passed": true
+      },
+      {
+        "name": "D2 has new batched Tripo structure instances",
+        "passed": true
+      },
+      {
+        "name": "D2 trees remain 2D sprite billboards",
+        "passed": true
+      },
+      {
+        "name": "D2 visual models do not own duplicate triangle collision",
+        "passed": true
+      },
+      {
+        "name": "D2 resolves all scenery materials in the actual player",
+        "passed": true
+      },
+      {
+        "name": "D3 uses the existing canonical entrance owner",
+        "passed": true
+      },
+      {
+        "name": "D3 has new batched Tripo structure instances",
+        "passed": true
+      },
+      {
+        "name": "D3 trees remain 2D sprite billboards",
+        "passed": true
+      },
+      {
+        "name": "D3 visual models do not own duplicate triangle collision",
+        "passed": true
+      },
+      {
+        "name": "D3 resolves all scenery materials in the actual player",
+        "passed": true
+      },
+      {
+        "name": "D4 uses the existing canonical entrance owner",
+        "passed": true
+      },
+      {
+        "name": "D4 has new batched Tripo structure instances",
+        "passed": true
+      },
+      {
+        "name": "D4 trees remain 2D sprite billboards",
+        "passed": true
+      },
+      {
+        "name": "D4 visual models do not own duplicate triangle collision",
+        "passed": true
+      },
+      {
+        "name": "D4 resolves all scenery materials in the actual player",
+        "passed": true
+      },
+      {
+        "name": "Seven landscape improvements are in the cumulative campaign",
+        "passed": true
+      },
+      {
+        "name": "Four canonical entrance labels use improved readable size",
+        "passed": true
+      },
+      {
+        "name": "Six regional approaches and eight optional lateral paths exist",
+        "passed": true
+      },
+      {
+        "name": "Additional foliage and trees remain shared 2D quads with existing pixel textures",
+        "passed": true
+      },
+      {
+        "name": "All additional foliage placements are accounted for in shared batches",
+        "passed": true
+      },
+      {
+        "name": "Real production motor completes D1_Vista at (-85.18, 4.11, -56.80)",
+        "passed": true
+      },
+      {
+        "name": "Real production motor completes D1_EnvironmentalDetail at (-97.13, 3.47, -66.77)",
+        "passed": true
+      },
+      {
+        "name": "Real production motor completes D2_Vista at (-11.63, 4.94, 334.12)",
+        "passed": true
+      },
+      {
+        "name": "Real production motor completes D2_EnvironmentalDetail at (-23.77, 5.08, 349.72)",
+        "passed": true
+      },
+      {
+        "name": "Real production motor completes D3_Vista at (564.01, 4.05, 169.07)",
+        "passed": true
+      },
+      {
+        "name": "Real production motor completes D3_EnvironmentalDetail at (583.38, 4.39, 173.93)",
+        "passed": true
+      },
+      {
+        "name": "Real production motor completes D4_Vista at (493.03, 8.71, 531.85)",
+        "passed": true
+      },
+      {
+        "name": "Real production motor completes D4_EnvironmentalDetail at (509.28, 6.85, 554.59)",
+        "passed": true
+      },
+      {
+        "name": "D1 entrance capture actually faces its approach target",
+        "passed": true
+      },
+      {
+        "name": "D2 entrance capture actually faces its approach target",
+        "passed": true
+      },
+      {
+        "name": "D3 entrance capture actually faces its approach target",
+        "passed": true
+      },
+      {
+        "name": "D4 entrance capture actually faces its approach target",
+        "passed": true
+      },
+      {
+        "name": "Scenic exploration cannot fabricate dungeon completion or rewards",
+        "passed": true
+      },
+      {
+        "name": "Four river arms use the actual natural-current shader",
+        "passed": true
+      },
+      {
+        "name": "Four weathered sector floors ship in the campaign",
+        "passed": true
+      },
+      {
+        "name": "All natural-finish scenery is accounted for in shared batches",
+        "passed": true
+      },
+      {
+        "name": "Rendered river current freezes exactly during pause",
+        "passed": true
+      },
+      {
+        "name": "Rendered river current advances again after resume",
+        "passed": true
+      },
+      {
+        "name": "Fifteen fresh 90-frame scenery measurement windows collected",
+        "passed": true
+      },
+      {
+        "name": "Four sectors retain authored relief and distinct environmental detail",
+        "passed": true
+      },
+      {
+        "name": "2D forest composition and visibility clearances integrated",
+        "passed": true
+      },
+      {
+        "name": "Regional and individual prefab plants leave all five view corridors clear after Start, including the river",
+        "passed": true
+      },
+      {
+        "name": "Settlement-to-First-Lament route is integrated",
+        "passed": true
+      },
+      {
+        "name": "Route fixture uses the existing world-relative harness input binding",
+        "passed": true
+      },
+      {
+        "name": "Route post exposes reading through interaction instead of floating text",
+        "passed": true
+      },
+      {
+        "name": "Route post exposes reading through interaction instead of floating text",
+        "passed": true
+      },
+      {
+        "name": "Route post exposes reading through interaction instead of floating text",
+        "passed": true
+      },
+      {
+        "name": "Production motor walks the entire settlement road and curved dungeon approach",
+        "passed": true
+      },
+      {
+        "name": "Three route guides identify the actual destination",
+        "passed": true
+      },
+      {
+        "name": "Walking the route fabricates no experience or dungeon completions",
+        "passed": true
+      },
+      {
+        "name": "Eight purposeful encounter layouts are in the cumulative campaign",
+        "passed": true
+      },
+      {
+        "name": "All eight regional encounters retain their existing owner",
+        "passed": true
+      },
+      {
+        "name": "Spatial fixture uses the existing world-relative input binding",
+        "passed": true
+      },
+      {
+        "name": "Encounter 0 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 0 flank",
+        "passed": true
+      },
+      {
+        "name": "Encounter 0 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 0 flank",
+        "passed": true
+      },
+      {
+        "name": "Encounter 1 has solid cover at actual character eye height",
+        "passed": true
+      },
+      {
+        "name": "Encounter 1 cover participates in navigation",
+        "passed": true
+      },
+      {
+        "name": "Encounter 1 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 1 flank",
+        "passed": true
+      },
+      {
+        "name": "Encounter 1 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 1 flank",
+        "passed": true
+      },
+      {
+        "name": "Encounter 2 has solid cover at actual character eye height",
+        "passed": true
+      },
+      {
+        "name": "Encounter 2 cover participates in navigation",
+        "passed": true
+      },
+      {
+        "name": "Encounter 2 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 2 flank",
+        "passed": true
+      },
+      {
+        "name": "Encounter 2 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 2 flank",
+        "passed": true
+      },
+      {
+        "name": "Encounter 3 has solid cover at actual character eye height",
+        "passed": true
+      },
+      {
+        "name": "Encounter 3 cover participates in navigation",
+        "passed": true
+      },
+      {
+        "name": "Encounter 3 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 3 flank",
+        "passed": true
+      },
+      {
+        "name": "Encounter 3 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 3 flank",
+        "passed": true
+      },
+      {
+        "name": "Encounter 4 has solid cover at actual character eye height",
+        "passed": true
+      },
+      {
+        "name": "Encounter 4 cover participates in navigation",
+        "passed": true
+      },
+      {
+        "name": "Encounter 4 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 4 flank",
+        "passed": true
+      },
+      {
+        "name": "Encounter 4 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 4 flank",
+        "passed": true
+      },
+      {
+        "name": "Encounter 5 has solid cover at actual character eye height",
+        "passed": true
+      },
+      {
+        "name": "Encounter 5 cover participates in navigation",
+        "passed": true
+      },
+      {
+        "name": "Encounter 5 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 5 flank",
+        "passed": true
+      },
+      {
+        "name": "Encounter 5 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 5 flank",
+        "passed": true
+      },
+      {
+        "name": "Encounter 6 has solid cover at actual character eye height",
+        "passed": true
+      },
+      {
+        "name": "Encounter 6 cover participates in navigation",
+        "passed": true
+      },
+      {
+        "name": "Encounter 6 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 6 flank",
+        "passed": true
+      },
+      {
+        "name": "Encounter 6 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 6 flank",
+        "passed": true
+      },
+      {
+        "name": "Encounter 7 has solid cover at actual character eye height",
+        "passed": true
+      },
+      {
+        "name": "Encounter 7 cover participates in navigation",
+        "passed": true
+      },
+      {
+        "name": "Encounter 7 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 7 flank",
+        "passed": true
+      },
+      {
+        "name": "Encounter 7 flank has a complete carved navigation path",
+        "passed": true
+      },
+      {
+        "name": "Production motor reaches encounter 7 flank",
+        "passed": true
+      },
+      {
+        "name": "Spatial exploration cannot grant encounter XP or clear flags",
+        "passed": true
+      },
+      {
+        "name": "Natural wayfinding is integrated in the existing campaign presentation",
+        "passed": true
+      },
+      {
+        "name": "All four destinations inspected without missing placements",
+        "passed": true
+      },
+      {
+        "name": "New roadside confirmation markers remain bounded",
+        "passed": true
+      },
+      {
+        "name": "Visual wayfinding adds no collision or navigation blockers",
+        "passed": true
+      },
+      {
+        "name": "Wayfinding reuses the existing camera",
+        "passed": true
+      },
+      {
+        "name": "Three verified First Lament guides remain sufficient and are not duplicated",
+        "passed": true
+      },
+      {
+        "name": "Existing destination receives missing route confirmations: 1",
+        "passed": true
+      },
+      {
+        "name": "Route post exposes reading through interaction instead of floating text",
+        "passed": true
+      },
+      {
+        "name": "Direction arrow still follows the road",
+        "passed": true
+      },
+      {
+        "name": "Existing destination receives missing route confirmations: 2",
+        "passed": true
+      },
+      {
+        "name": "Route post exposes reading through interaction instead of floating text",
+        "passed": true
+      },
+      {
+        "name": "Direction arrow still follows the road",
+        "passed": true
+      },
+      {
+        "name": "Existing destination receives missing route confirmations: 3",
+        "passed": true
+      },
+      {
+        "name": "Route post exposes reading through interaction instead of floating text",
+        "passed": true
+      },
+      {
+        "name": "Direction arrow still follows the road",
+        "passed": true
+      },
+      {
+        "name": "Wayfinding observation cannot grant XP or complete dungeons",
+        "passed": true
+      },
+      {
+        "name": "Existing and added route posts are registered once",
+        "passed": true
+      },
+      {
+        "name": "One existing selector chooses the nearby post",
+        "passed": true
+      },
+      {
+        "name": "Campaign interaction displays the canonical route information",
+        "passed": true
+      },
+      {
+        "name": "Reading leaves gameplay input available without a modal",
+        "passed": true
+      },
+      {
+        "name": "Paused sign cannot be read",
+        "passed": true
+      },
+      {
+        "name": "One existing selector chooses the nearby post",
+        "passed": true
+      },
+      {
+        "name": "Campaign interaction displays the canonical route information",
+        "passed": true
+      },
+      {
+        "name": "Reading leaves gameplay input available without a modal",
+        "passed": true
+      },
+      {
+        "name": "Paused sign cannot be read",
+        "passed": true
+      },
+      {
+        "name": "One existing selector chooses the nearby post",
+        "passed": true
+      },
+      {
+        "name": "Campaign interaction displays the canonical route information",
+        "passed": true
+      },
+      {
+        "name": "Reading leaves gameplay input available without a modal",
+        "passed": true
+      },
+      {
+        "name": "Paused sign cannot be read",
+        "passed": true
+      },
+      {
+        "name": "Reading changes no currency, XP or dungeon completion",
+        "passed": true
+      },
+      {
+        "name": "Route continuity is integrated with the existing scenery owner",
+        "passed": true
+      },
+      {
+        "name": "Continuity uses a bounded number of existing shared details",
+        "passed": true
+      },
+      {
+        "name": "Grass, old roots and masonry connect the three stages",
+        "passed": true
+      },
+      {
+        "name": "Continuity adds no collision or camera",
+        "passed": true
+      },
+      {
+        "name": "Shared instancing retains distance and per-batch budgets",
+        "passed": true
+      },
+      {
+        "name": "Continuity submits visible instances at stage Stage-24",
+        "passed": true
+      },
+      {
+        "name": "Continuity submits visible instances at stage Stage-52",
+        "passed": true
+      },
+      {
+        "name": "Continuity submits visible instances at stage Stage-82",
+        "passed": true
+      },
+      {
+        "name": "Previous exterior collection retained",
+        "passed": true
+      },
+      {
+        "name": "Actual exterior entrance enters first dungeon",
+        "passed": true
+      },
+      {
+        "name": "Diagnostic driver resumed after scene focus Assets/Scenes/VeldrathFirstLament.unity",
+        "passed": true
+      },
+      {
+        "name": "First dungeon active through campaign loader",
+        "passed": true
+      },
+      {
+        "name": "33 collection pieces inside first dungeon",
+        "passed": true
+      },
+      {
+        "name": "All source parts once, unchanged triangles",
+        "passed": true
+      },
+      {
+        "name": "Room visual finish adds no physics",
+        "passed": true
+      },
+      {
+        "name": "Controls start collapsed",
+        "passed": true
+      },
+      {
+        "name": "Full help opens without pausing or suspending gameplay",
+        "passed": true
+      },
+      {
+        "name": "Full help does not overlap inventory launcher",
+        "passed": true
+      },
+      {
+        "name": "Every help line fits its panel",
+        "passed": true
+      },
+      {
+        "name": "Full help fits actual viewport",
+        "passed": true
+      },
+      {
+        "name": "Help closes again",
+        "passed": true
+      },
+      {
+        "name": "Native local-light budget retained",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_00",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_00",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_01",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_01",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_02",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_02",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_03",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_03",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_04",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_04",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_05",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_05",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_06",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_06",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_07",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_07",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_08",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_08",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_09",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_09",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_10",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_10",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_11",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_11",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_12",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_12",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_13",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_13",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_14",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_14",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_15",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_15",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_16",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_16",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_17",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_17",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_18",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_18",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_19",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_19",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_20",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_20",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_21",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_21",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_22",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_22",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_23",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_23",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_24",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_24",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_25",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_25",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_26",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_26",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_27",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_27",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_28",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_28",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_29",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_29",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_30",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_30",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_31",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_31",
+        "passed": true
+      },
+      {
+        "name": "Placed FLP_32",
+        "passed": true
+      },
+      {
+        "name": "GPU-only source mesh FLP_32",
+        "passed": true
+      },
+      {
+        "name": "Separate bounded solid proxies",
+        "passed": true
+      },
+      {
+        "name": "Diagnostic checkpoint exposes mural without claiming a combat victory",
+        "passed": true
+      },
+      {
+        "name": "Real motor reaches (-9.00, 0.00, 24.70) actual (-8.79, 0.01, 24.54)",
+        "passed": true
+      },
+      {
+        "name": "Original floor supports actor",
+        "passed": true
+      },
+      {
+        "name": "Mural remains accessible",
+        "passed": true
+      },
+      {
+        "name": "Real motor reaches (-8.00, 0.00, 33.70) actual (-8.02, 0.02, 33.43)",
+        "passed": true
+      },
+      {
+        "name": "Original floor supports actor",
+        "passed": true
+      },
+      {
+        "name": "Totem accessible 0",
+        "passed": true
+      },
+      {
+        "name": "Real motor reaches (8.00, 0.00, 33.70) actual (7.76, 0.02, 33.70)",
+        "passed": true
+      },
+      {
+        "name": "Original floor supports actor",
+        "passed": true
+      },
+      {
+        "name": "Totem accessible 2",
+        "passed": true
+      },
+      {
+        "name": "Real motor reaches (0.00, 0.00, 35.70) actual (0.22, 0.02, 35.64)",
+        "passed": true
+      },
+      {
+        "name": "Original floor supports actor",
+        "passed": true
+      },
+      {
+        "name": "Totem accessible 1",
+        "passed": true
+      },
+      {
+        "name": "Unchanged I III II puzzle opens original gate",
+        "passed": true
+      },
+      {
+        "name": "Real motor reaches (-20.00, 0.00, 33.30) actual (-19.76, 0.01, 33.40)",
+        "passed": true
+      },
+      {
+        "name": "Original floor supports actor",
+        "passed": true
+      },
+      {
+        "name": "Original secret chest accessible",
+        "passed": true
+      },
+      {
+        "name": "Real motor reaches (0.00, 0.00, 53.00) actual (-0.01, 0.02, 52.74)",
+        "passed": true
+      },
+      {
+        "name": "Original floor supports actor",
+        "passed": true
+      },
+      {
+        "name": "Real motor reaches (0.00, 0.00, 77.00) actual (0.00, 0.01, 76.73)",
+        "passed": true
+      },
+      {
+        "name": "Original floor supports actor",
+        "passed": true
+      },
+      {
+        "name": "Real motor reaches (0.00, 0.00, 96.00) actual (0.00, 0.01, 95.72)",
+        "passed": true
+      },
+      {
+        "name": "Original floor supports actor",
+        "passed": true
+      },
+      {
+        "name": "Visual comparison preserves collisions Entry",
+        "passed": true
+      },
+      {
+        "name": "Production camera renders Entry",
+        "passed": true
+      },
+      {
+        "name": "Visual comparison preserves collisions Mural",
+        "passed": true
+      },
+      {
+        "name": "Production camera renders Mural",
+        "passed": true
+      },
+      {
+        "name": "Visual comparison preserves collisions Sap",
+        "passed": true
+      },
+      {
+        "name": "Production camera renders Sap",
+        "passed": true
+      },
+      {
+        "name": "Visual comparison preserves collisions Guardian",
+        "passed": true
+      },
+      {
+        "name": "Production camera renders Guardian",
+        "passed": true
+      },
+      {
+        "name": "Architecture floor supports Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=0 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=45 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=90 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=135 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=180 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=225 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=270 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=315 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=0 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=45 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=90 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=135 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=180 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=225 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=270 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=315 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=0 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=45 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=90 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=135 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=180 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=225 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=270 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Entry yaw=315 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Entry",
+        "passed": true
+      },
+      {
+        "name": "Architecture floor supports GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=0 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=45 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=90 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=135 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=180 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=225 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=270 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=315 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=0 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=45 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=90 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=135 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=180 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=225 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=270 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=315 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=0 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=45 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=90 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=135 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=180 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=225 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=270 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryA yaw=315 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryA",
+        "passed": true
+      },
+      {
+        "name": "Architecture floor supports Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=0 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=45 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=90 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=135 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=180 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=225 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=270 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=315 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=0 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=45 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=90 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=135 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=180 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=225 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=270 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=315 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=0 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=45 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=90 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=135 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=180 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=225 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=270 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Mural yaw=315 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Mural",
+        "passed": true
+      },
+      {
+        "name": "Real motor stays on supported ground while sliding against gallery sides -1 actual=(-1.55, 0.01, 42.73)",
+        "passed": true
+      },
+      {
+        "name": "Real motor stays on supported ground while sliding against gallery sides 1 actual=(4.37, 0.01, 45.73)",
+        "passed": true
+      },
+      {
+        "name": "Architecture floor supports GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=0 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=45 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=90 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=135 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=180 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=225 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=270 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=315 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=0 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=45 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=90 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=135 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=180 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=225 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=270 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=315 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=0 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=45 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=90 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=135 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=180 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=225 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=270 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryB yaw=315 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryB",
+        "passed": true
+      },
+      {
+        "name": "Architecture floor supports Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=0 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=45 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=90 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=135 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=180 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=225 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=270 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=315 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=0 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=45 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=90 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=135 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=180 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=225 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=270 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=315 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=0 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=45 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=90 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=135 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=180 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=225 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=270 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Sap yaw=315 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Sap",
+        "passed": true
+      },
+      {
+        "name": "Architecture floor supports GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=0 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=45 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=90 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=135 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=180 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=225 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=270 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=315 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=0 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=45 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=90 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=135 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=180 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=225 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=270 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=315 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=0 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=45 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=90 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=135 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=180 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=225 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=270 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry GalleryC yaw=315 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume GalleryC",
+        "passed": true
+      },
+      {
+        "name": "Architecture floor supports Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=0 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=45 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=90 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=135 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=180 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=225 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=270 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=315 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=0 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=45 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=90 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=135 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=180 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=225 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=270 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=315 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=0 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=45 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=90 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=135 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=180 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=225 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=270 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Guardian yaw=315 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Guardian",
+        "passed": true
+      },
+      {
+        "name": "Architecture floor supports Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=0 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=45 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=90 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=135 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=180 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=225 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=270 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=315 pitch=-8 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=0 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=45 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=90 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=135 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=180 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=225 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=270 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=315 pitch=17 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=0 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=45 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=90 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=135 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=180 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=225 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=270 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Near-plane envelope outside solid geometry Secret yaw=315 pitch=40 hit=",
+        "passed": true
+      },
+      {
+        "name": "Camera remains inside intended vertical volume Secret",
+        "passed": true
+      },
+      {
+        "name": "Equip under vault Staff",
+        "passed": true
+      },
+      {
+        "name": "Equip under vault Axe",
+        "passed": true
+      },
+      {
+        "name": "Equip under vault Rapier",
+        "passed": true
+      },
+      {
+        "name": "Equip under vault Bow",
+        "passed": true
+      },
+      {
+        "name": "Old shell collision stays disabled throughout orbit matrix",
+        "passed": true
+      },
+      {
+        "name": "Four opaque enclosure backgrounds cover roof apertures without changing the camera",
+        "passed": true
+      },
+      {
+        "name": "Only the three first-dungeon totems opt into safe world-label presentation",
+        "passed": true
+      },
+      {
+        "name": "Nearby centred totem label remains visible, positive control",
+        "passed": true
+      },
+      {
+        "name": "Visible totem text remains in the world area away from corner HUDs",
+        "passed": true
+      },
+      {
+        "name": "Off-frame totem provides the real negative visibility control",
+        "passed": true
+      },
+      {
+        "name": "Actual PlayMode OnDisable restores the original renderer state",
+        "passed": true
+      },
+      {
+        "name": "Roof-background witness uses the actual vertical framebuffer dimensions",
+        "passed": true
+      },
+      {
+        "name": "Diagnostic background-off control exposes at least200 actual clear-colour pixels in the upper world area; observed=1716",
+        "passed": true
+      },
+      {
+        "name": "At least99 percent of the same-pose missing-background mask is covered by opaque environment; remaining fraction=0",
+        "passed": true
+      },
+      {
+        "name": "Opaque environment restored after diagnostic screenshot",
+        "passed": true
+      },
+      {
+        "name": "Production camera clear state restored after sentinel diagnostics",
+        "passed": true
+      },
+      {
+        "name": "Target reference equipment Staff",
+        "passed": true
+      },
+      {
+        "name": "Target reference equipment Axe",
+        "passed": true
+      },
+      {
+        "name": "Target reference equipment Rapier",
+        "passed": true
+      },
+      {
+        "name": "Target reference equipment Bow",
+        "passed": true
+      },
+      {
+        "name": "Presentation keeps physical proxies in the existing collision owner",
+        "passed": true
+      },
+      {
+        "name": "Ninety smooth trunk contact proxies load in the existing collision owner",
+        "passed": true
+      },
+      {
+        "name": "Detailed finish binds only the first dungeon",
+        "passed": true
+      },
+      {
+        "name": "Fine dressing has no duplicate collision ownership",
+        "passed": true
+      },
+      {
+        "name": "Bounded detail budget: 216 connected branches,16 fern clusters,under100k extra triangles",
+        "passed": true
+      },
+      {
+        "name": "Six local ambience sources share four scene-local loops",
+        "passed": true
+      },
+      {
+        "name": "Existing single AudioListener retained",
+        "passed": true
+      },
+      {
+        "name": "Quiet mono ambience loaded LamentAmbience0",
+        "passed": true
+      },
+      {
+        "name": "Quiet mono ambience loaded LamentAmbience1",
+        "passed": true
+      },
+      {
+        "name": "Quiet mono ambience loaded LamentAmbience2",
+        "passed": true
+      },
+      {
+        "name": "Quiet mono ambience loaded LamentAmbience3",
+        "passed": true
+      },
+      {
+        "name": "Quiet mono ambience loaded LamentAmbience4",
+        "passed": true
+      },
+      {
+        "name": "Quiet mono ambience loaded LamentAmbience5",
+        "passed": true
+      },
+      {
+        "name": "Existing totems carry distinct Roman marks; interaction and sequence remain with canonical owner",
+        "passed": true
+      },
+      {
+        "name": "Compact Roman marks retain the proven height and size for the gameplay viewport",
+        "passed": true
+      },
+      {
+        "name": "Return label cannot expand across the actor from between camera and entrance",
+        "passed": true
+      },
+      {
+        "name": "Nearby return label is visible when centred and facing the exit",
+        "passed": true
+      },
+      {
+        "name": "Nearby mural label remains readable with the preserved interaction owner",
+        "passed": true
+      },
+      {
+        "name": "Seven-point polish subscribes to the actual canonical totem result",
+        "passed": true
+      },
+      {
+        "name": "Return arch visual crown lifted while retaining its original base",
+        "passed": true
+      },
+      {
+        "name": "Original two portal capsules retain radius and height",
+        "passed": true
+      },
+      {
+        "name": "Totem, gate and secret use separate scene-owned inlays",
+        "passed": true
+      },
+      {
+        "name": "Existing three bounce lights reused without additional shadow lights",
+        "passed": true
+      },
+      {
+        "name": "Visit clocks exclude paused time in actual player",
+        "passed": true
+      },
+      {
+        "name": "Per-room active time balances against the visit clock",
+        "passed": true
+      },
+      {
+        "name": "New entrance binds to the existing first-dungeon return owner",
+        "passed": true
+      },
+      {
+        "name": "Prior thin arch retained but hidden visually",
+        "passed": true
+      },
+      {
+        "name": "Original two portal capsules remain active",
+        "passed": true
+      },
+      {
+        "name": "Scene-owned entrance has bounded geometry and no duplicate physics",
+        "passed": true
+      },
+      {
+        "name": "Two amber lamps and one cool passage lamp stay bounded without shadow maps",
+        "passed": true
+      },
+      {
+        "name": "Two brazier flames are capped and follow scaled pause time",
+        "passed": true
+      },
+      {
+        "name": "Textured distant forest vista remains readable after material validation",
+        "passed": true
+      },
+      {
+        "name": "Entrance remains active after reverse-view capture",
+        "passed": true
+      },
+      {
+        "name": "Real motor reaches (0.00, 0.00, 4.00) actual (-0.01, 0.01, 4.25)",
+        "passed": true
+      },
+      {
+        "name": "Original floor supports actor",
+        "passed": true
+      },
+      {
+        "name": "Dungeon rest persists ",
+        "passed": true
+      },
+      {
+        "name": "Real motor reaches (0.00, 0.00, 2.20) actual (0.00, 0.01, 2.46)",
+        "passed": true
+      },
+      {
+        "name": "Original floor supports actor",
+        "passed": true
+      },
+      {
+        "name": "Return portal works",
+        "passed": true
+      },
+      {
+        "name": "Diagnostic driver resumed after scene focus Assets/Scenes/VeldrathReference.unity",
+        "passed": true
+      },
+      {
+        "name": "Exterior still has no dungeon kit",
+        "passed": true
+      },
+      {
+        "name": "Exterior ambient and fog restore after leaving the dungeon",
+        "passed": true
+      },
+      {
+        "name": "Load existing dungeon rest from exterior",
+        "passed": true
+      },
+      {
+        "name": "Diagnostic driver resumed after scene focus Assets/Scenes/VeldrathFirstLament.unity",
+        "passed": true
+      },
+      {
+        "name": "Collection survives real save/scene reload",
+        "passed": true
+      },
+      {
+        "name": "Puzzle progress survives",
+        "passed": true
+      }
+    ]
+  }
+}

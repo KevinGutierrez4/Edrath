@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "utc": "2026-12-04T08:25:28.747Z",
+  "build": "edrath-f9-cumulative-20261204-01",
+  "exeSha256": "6456584d36a1ed8f5a4662a524f11bf1da4c580870aa6257e4cf086300f4f615",
+  "editTests": 37,
+  "playTests": 16,
+  "nativeChecks": 1000,
+  "wardrobeNativeChecks": 16,
+  "buildErrors": 0,
+  "buildWarnings": 2,
+  "sourceHashes": 12717,
+  "protectedOriginals": 196,
+  "verifiedBackups": 11,
+  "previousBuildPreserved": true,
+  "humanArtApproved": false,
+  "scope": "Automated technical verification only; F2 human acceptance and F9 remain open"
+}

@@ -1,0 +1,43 @@
+{
+  "kind": "qa-sheet",
+  "source": "authored",
+  "files": [
+    {
+      "path": "Docs/Verification/ModularAppearance/parts-20261105T044301109/Accessories-overview.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/parts-20261105T044301109/Cape-overview.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/parts-20261105T044301109/Color-overview.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/parts-20261105T044301109/Combination-overview.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/parts-20261105T044301109/Hair-overview.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/parts-20261105T044301109/Lower-overview.png",
+      "role": "evidence"
+    },
+    {
+      "path": "Docs/Verification/ModularAppearance/parts-20261105T044301109/Upper-overview.png",
+      "role": "evidence"
+    }
+  ],
+  "parent": [
+    "assets/game/art/modularappearance-v001/hair/1-front"
+  ],
+  "tool": {
+    "skill": "art-asset-registry",
+    "script": "Tools/Art/BuildModularGallery.cjs"
+  },
+  "verdict": "green",
+  "note": "Technical composition review at exact palette/pixel registration. Does not substitute native game verification or human art approval."
+}

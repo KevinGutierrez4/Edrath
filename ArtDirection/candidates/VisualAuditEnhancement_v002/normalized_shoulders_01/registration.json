@@ -1,0 +1,734 @@
+{
+  "utc": "2026-11-07T06:05:16.218Z",
+  "status": "candidate not promoted",
+  "kind": "Shoulders",
+  "raw": "ArtDirection/candidates/VisualAuditEnhancement_v002/Shoulders_source_01.png",
+  "rawSha256": "c5e231366b5a127617d2e2eac1ff880ddc98cc32aeb71f2e9000b23555f3bc01",
+  "rawSize": [
+    2048,
+    768
+  ],
+  "method": "Connected garment silhouette; Boots/Shoulders retain up to two substantial vertically overlapping pieces. Registered bounds/canvas preserved; coverage-aware binary alpha and existing 20 cloth/leather/ink palette colors. No skin colors. Left/right review cells show current/candidate.",
+  "entries": [
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_Front.png",
+      "kind": "Shoulders",
+      "variant": 1,
+      "direction": 0,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        24,
+        584,
+        208,
+        80
+      ],
+      "rawComponents": [
+        4984,
+        4918
+      ],
+      "retainedComponents": [
+        4984,
+        4918
+      ],
+      "before": "5eec35d8d669b21467996dea7c6cf171db4ee99d6c967cefff774f13d1d330a8",
+      "after": "b441838060d0ab7a75adbc9745319cc41fe39e0a97bbe23348215b6f5b77ff54",
+      "changedPixels": 442
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_FrontLeft.png",
+      "kind": "Shoulders",
+      "variant": 1,
+      "direction": 1,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        286,
+        581,
+        199,
+        88
+      ],
+      "rawComponents": [
+        5317,
+        4203
+      ],
+      "retainedComponents": [
+        5317,
+        4203
+      ],
+      "before": "e9a3f9a206191e7f9a9a213134525141ff9e96d3d76bc4d53e49aa55a85ed849",
+      "after": "2d1588d94a41ea67168c7a20bafc2c657fdf0c2c392ef302407d1e1e9b74eb9b",
+      "changedPixels": 406
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_Left.png",
+      "kind": "Shoulders",
+      "variant": 1,
+      "direction": 2,
+      "bounds": {
+        "x": 18,
+        "y": 62,
+        "w": 28,
+        "h": 18
+      },
+      "sourceBounds": [
+        555,
+        578,
+        170,
+        91
+      ],
+      "rawComponents": [
+        5856,
+        2250
+      ],
+      "retainedComponents": [
+        5856,
+        2250
+      ],
+      "before": "f4d2c2ebb252b3a3517b3a2ab83eb08c99df6308343f3fa27d2e82b592c757ee",
+      "after": "b1a12c340167f766f461ec79d9140ac68a33195ad426493484819b9047bd5613",
+      "changedPixels": 245
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_BackLeft.png",
+      "kind": "Shoulders",
+      "variant": 1,
+      "direction": 3,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        793,
+        581,
+        198,
+        87
+      ],
+      "rawComponents": [
+        4989,
+        4030
+      ],
+      "retainedComponents": [
+        4989,
+        4030
+      ],
+      "before": "820e8a4c4f4de817bba322d340bb78dd0af3fde482e55020a6b0d281cd9fa610",
+      "after": "5f919274b7205f2d41fef56dcd8a54aa7e5aba57a23330993c2b00ecbb332fb1",
+      "changedPixels": 386
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_Back.png",
+      "kind": "Shoulders",
+      "variant": 1,
+      "direction": 4,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        1051,
+        590,
+        203,
+        74
+      ],
+      "rawComponents": [
+        5154,
+        5086
+      ],
+      "retainedComponents": [
+        5154,
+        5086
+      ],
+      "before": "c61d81209a024c10607511391583c8614242939db40a948f785738f11419b889",
+      "after": "45aaa85bfa60903891ed655a645a2f87eca7ea740f280876fb251580bb37b57b",
+      "changedPixels": 474
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_BackRight.png",
+      "kind": "Shoulders",
+      "variant": 1,
+      "direction": 5,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        1312,
+        581,
+        193,
+        88
+      ],
+      "rawComponents": [
+        5168,
+        4016
+      ],
+      "retainedComponents": [
+        5168,
+        4016
+      ],
+      "before": "f22e091bd38a463be8da5f13da72a2e36bde47d646ed2ff4a1826de6906d50f4",
+      "after": "f42a221b88a8b1692e6b4eaf5fe73536bfcfb9adb11def71ebc5a8f71d20073e",
+      "changedPixels": 394
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_Right.png",
+      "kind": "Shoulders",
+      "variant": 1,
+      "direction": 6,
+      "bounds": {
+        "x": 18,
+        "y": 62,
+        "w": 28,
+        "h": 18
+      },
+      "sourceBounds": [
+        1576,
+        578,
+        170,
+        91
+      ],
+      "rawComponents": [
+        5853,
+        2236
+      ],
+      "retainedComponents": [
+        5853,
+        2236
+      ],
+      "before": "998b4cde589e05cea0f74e1abc057dc184c0b29a2735eeefeb762abc07e82812",
+      "after": "3094ca16d57bde782b6ef5a9fa8ea92cc60559665cef2b0de9d258e0399227b3",
+      "changedPixels": 257
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_FrontRight.png",
+      "kind": "Shoulders",
+      "variant": 1,
+      "direction": 7,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        1819,
+        581,
+        202,
+        85
+      ],
+      "rawComponents": [
+        5237,
+        4127
+      ],
+      "retainedComponents": [
+        5237,
+        4127
+      ],
+      "before": "31c4876575b0a9953a0ea74f37e8f44b6b52627053f329d3ec999313b8133db9",
+      "after": "a98f982991a5e71571fee84842fcf9400f6cb134361262014ad6fcc3abcabf74",
+      "changedPixels": 407
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_Front.png",
+      "kind": "Shoulders",
+      "variant": 2,
+      "direction": 0,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        16,
+        338,
+        223,
+        107
+      ],
+      "rawComponents": [
+        7357,
+        6554
+      ],
+      "retainedComponents": [
+        7357,
+        6554
+      ],
+      "before": "a009af904c9ece3dd7a5f09a31d065389d7c267f9c44be84f9b9f5df6694e69f",
+      "after": "768f7b21b410838693135f6fa50852e325721ce54fbb23c20b2d98619678c152",
+      "changedPixels": 375
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_FrontLeft.png",
+      "kind": "Shoulders",
+      "variant": 2,
+      "direction": 1,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        277,
+        329,
+        210,
+        112
+      ],
+      "rawComponents": [
+        8266,
+        4571
+      ],
+      "retainedComponents": [
+        8266,
+        4571
+      ],
+      "before": "f1817ee4d2c9a13e40b8074814ef80a50bdf8d289c6c9a81b87f01210b693d81",
+      "after": "455cbc73c383dd0022071b266d6422ba3c3d1f34730dd8702e05b31c91de7ff0",
+      "changedPixels": 340
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_Left.png",
+      "kind": "Shoulders",
+      "variant": 2,
+      "direction": 2,
+      "bounds": {
+        "x": 18,
+        "y": 62,
+        "w": 28,
+        "h": 18
+      },
+      "sourceBounds": [
+        546,
+        326,
+        186,
+        115
+      ],
+      "rawComponents": [
+        8848,
+        2991
+      ],
+      "retainedComponents": [
+        8848,
+        2991
+      ],
+      "before": "765c094b548017b30683a7e8f1caf66cead36701880d1db54ae4853c2853b126",
+      "after": "28812da1e5bc7447de73c54b6ed17b345a13a25f70025cdc6132bf00ef000a7c",
+      "changedPixels": 259
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_BackLeft.png",
+      "kind": "Shoulders",
+      "variant": 2,
+      "direction": 3,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        786,
+        335,
+        211,
+        106
+      ],
+      "rawComponents": [
+        7995,
+        4357
+      ],
+      "retainedComponents": [
+        7995,
+        4357
+      ],
+      "before": "deabe3a581941541a225fd3d84311adff3cfdb7974c41d0b898465e9e861603a",
+      "after": "f67fde9a5ae0031678f935305891d822b48d08fea34173115a38ec0e369e5c5f",
+      "changedPixels": 343
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_Back.png",
+      "kind": "Shoulders",
+      "variant": 2,
+      "direction": 4,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        1045,
+        345,
+        215,
+        91
+      ],
+      "rawComponents": [
+        6190,
+        6077
+      ],
+      "retainedComponents": [
+        6190,
+        6077
+      ],
+      "before": "c2b6545f28baa7bfb0830f64887f2feafebffba5b747123492038e62267e9c1a",
+      "after": "e8b18baca4c37a46cda52010545e97627e37b06050403958a72347e7e75c7ef8",
+      "changedPixels": 413
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_BackRight.png",
+      "kind": "Shoulders",
+      "variant": 2,
+      "direction": 5,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        1311,
+        328,
+        209,
+        113
+      ],
+      "rawComponents": [
+        8191,
+        4631
+      ],
+      "retainedComponents": [
+        8191,
+        4631
+      ],
+      "before": "c51f7e21790a7606565cd37f8875a35aa7bb4941d765b75f3ae727ddc39d70af",
+      "after": "79c513435a54aa570723bff5d3bc6cd21b2b0f7289060fbfb41899ac05625e12",
+      "changedPixels": 367
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_Right.png",
+      "kind": "Shoulders",
+      "variant": 2,
+      "direction": 6,
+      "bounds": {
+        "x": 18,
+        "y": 62,
+        "w": 28,
+        "h": 18
+      },
+      "sourceBounds": [
+        1571,
+        323,
+        190,
+        118
+      ],
+      "rawComponents": [
+        9219,
+        3396
+      ],
+      "retainedComponents": [
+        9219,
+        3396
+      ],
+      "before": "0790023b58f4673a0225ba052e9c77f13c134939d12a30924cdd29acded2d0d0",
+      "after": "233f02ee43e5aee6193bca79054ccc24389c9f9a575a757fd9a2f250d0a7c96a",
+      "changedPixels": 246
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_FrontRight.png",
+      "kind": "Shoulders",
+      "variant": 2,
+      "direction": 7,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        1816,
+        331,
+        216,
+        110
+      ],
+      "rawComponents": [
+        8206,
+        5061
+      ],
+      "retainedComponents": [
+        8206,
+        5061
+      ],
+      "before": "8eadb4e6b68e9217a2a2636a88fdc66ff1d74fb936b5d1b0c583ae61595c6936",
+      "after": "72c14cf34a0bc1726769e8ff59e6c26cd45e28d42a5283db5f0a4a3e39042c47",
+      "changedPixels": 365
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_Front.png",
+      "kind": "Shoulders",
+      "variant": 3,
+      "direction": 0,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        16,
+        81,
+        221,
+        113
+      ],
+      "rawComponents": [
+        6520,
+        6152
+      ],
+      "retainedComponents": [
+        6520,
+        6152
+      ],
+      "before": "b1788de4737a21349d0a4ac37711046aad07a672ffac5d68d288c147d0e3d3cb",
+      "after": "e88d4558b609789225901ebe1e2b94b8e02fe218434784eb10b3699001691dba",
+      "changedPixels": 370
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_FrontLeft.png",
+      "kind": "Shoulders",
+      "variant": 3,
+      "direction": 1,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        279,
+        72,
+        209,
+        128
+      ],
+      "rawComponents": [
+        7990,
+        4335
+      ],
+      "retainedComponents": [
+        7990,
+        4335
+      ],
+      "before": "d47a45f74f1dd116c637a8685ae7348574199290b4abbe215c4eda3075ee4677",
+      "after": "6a9d2ee342faf2b831b16fac6924c1ca6a250bdafb73d602c2201e46521f22de",
+      "changedPixels": 306
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_Left.png",
+      "kind": "Shoulders",
+      "variant": 3,
+      "direction": 2,
+      "bounds": {
+        "x": 18,
+        "y": 62,
+        "w": 28,
+        "h": 18
+      },
+      "sourceBounds": [
+        547,
+        68,
+        184,
+        132
+      ],
+      "rawComponents": [
+        8558,
+        2492
+      ],
+      "retainedComponents": [
+        8558,
+        2492
+      ],
+      "before": "8e4e3b31f94147eba9de9731439a6b33a12cfe2e57824904b46aec515e71da83",
+      "after": "a60f4e80c774810082f81b4e8e9a073a6da5cfea8952b9d986f0aae77fbb1c7d",
+      "changedPixels": 215
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_BackLeft.png",
+      "kind": "Shoulders",
+      "variant": 3,
+      "direction": 3,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        788,
+        75,
+        206,
+        124
+      ],
+      "rawComponents": [
+        7644,
+        4280
+      ],
+      "retainedComponents": [
+        7644,
+        4280
+      ],
+      "before": "f87c189b71630694e56ddc38eab25285d68f7c99a6208ed40c46f2903e146821",
+      "after": "092b7b7f227db4e694050152aaa8ee590478321d6a3a1e8a48a4e6ed8b9d7549",
+      "changedPixels": 337
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_Back.png",
+      "kind": "Shoulders",
+      "variant": 3,
+      "direction": 4,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        1046,
+        86,
+        211,
+        101
+      ],
+      "rawComponents": [
+        5691,
+        5505
+      ],
+      "retainedComponents": [
+        5691,
+        5505
+      ],
+      "before": "43729b4a5b01b3efdd85a94d168d7156120fad39102e4095c82bc40e5d7dcf08",
+      "after": "ad0b8237e9e35c9cfd0092c2ad27818a769b676d4369ab1c4096b6abb9df9e23",
+      "changedPixels": 360
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_BackRight.png",
+      "kind": "Shoulders",
+      "variant": 3,
+      "direction": 5,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        1311,
+        72,
+        203,
+        126
+      ],
+      "rawComponents": [
+        7651,
+        4226
+      ],
+      "retainedComponents": [
+        7651,
+        4226
+      ],
+      "before": "44a20e9f224fac117b5b76be186812b17ec74689a4308a326322b87952676e62",
+      "after": "9c3c4ef1fd76f1064d1d10256968796d63ec14a8a4c2eeccd53f13308c5ee56a",
+      "changedPixels": 314
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_Right.png",
+      "kind": "Shoulders",
+      "variant": 3,
+      "direction": 6,
+      "bounds": {
+        "x": 18,
+        "y": 62,
+        "w": 28,
+        "h": 18
+      },
+      "sourceBounds": [
+        1571,
+        68,
+        186,
+        131
+      ],
+      "rawComponents": [
+        8842,
+        2557
+      ],
+      "retainedComponents": [
+        8842,
+        2557
+      ],
+      "before": "beea64d4d73a46435be08db706f27ec9dafdfae8a4202bfc3ab99f7edb0a595c",
+      "after": "c7a922ae08a99162ea4e2e66e10ea828a557fab1851fa6521eb3617c4da3ed3c",
+      "changedPixels": 232
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_FrontRight.png",
+      "kind": "Shoulders",
+      "variant": 3,
+      "direction": 7,
+      "bounds": {
+        "x": 11,
+        "y": 62,
+        "w": 42,
+        "h": 18
+      },
+      "sourceBounds": [
+        1816,
+        75,
+        216,
+        123
+      ],
+      "rawComponents": [
+        7819,
+        4642
+      ],
+      "retainedComponents": [
+        7819,
+        4642
+      ],
+      "before": "8e3dd0452b0a3b76f4c3bc0f5a6fcc33df0c4c9eb9cea0254d1f38bc8b219faa",
+      "after": "241cdb23a324519c64b7b6ed9824c8546c0388cec37251fb91436239b97b094a",
+      "changedPixels": 323
+    }
+  ]
+}

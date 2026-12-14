@@ -1,0 +1,69 @@
+{
+  "dateLocal": "2026-12-04",
+  "utc": "2026-12-05T01:13:13.758965+00:00",
+  "passed": true,
+  "executions": [
+    {
+      "id": "edit02",
+      "passed": 33,
+      "sourceReceipt": "ArtDirection/candidates/Phase10Start_v001/Evidence/edit02/NativeResult.json"
+    },
+    {
+      "id": "play02",
+      "passed": 16,
+      "sourceReceipt": "ArtDirection/candidates/Phase10Start_v001/Evidence/play02/NativeResult.json"
+    },
+    {
+      "id": "play03",
+      "passed": 10,
+      "sourceReceipt": "ArtDirection/candidates/Phase10Start_v001/Evidence/play03/NativeResult.json"
+    }
+  ],
+  "initialPlayFailureRetained": "play01: 15/16; pause verifier matched pending-destruction canvas",
+  "sourceHashes": [
+    {
+      "path": "Assets/Game/Scripts/Runtime/Save/SaveData.cs",
+      "sha256": "73f3106eea0b12c7e6232c0db2e607603248147647a6556625cd81cdcdb6c6c1"
+    },
+    {
+      "path": "Assets/Game/Scripts/Runtime/Save/SaveStore.cs",
+      "sha256": "7f7a807b1ea9051d868384637e4eb50f042f7f822bc660c95231ff5747f02ffc"
+    },
+    {
+      "path": "Assets/Game/Scripts/Runtime/Exploration/NivoriaState.cs",
+      "sha256": "dc63cb45c2e569e0971e29071a0e3ae120bd0fdd1dec42ed7682991330f7f2b6"
+    },
+    {
+      "path": "Assets/Game/Scripts/Phase7/Runtime/VeldrathWorldDirector.cs",
+      "sha256": "729a7b398b36d3b732da9d661ff5dd27ebc5f03e238d034c4bd1d88ead212f61"
+    },
+    {
+      "path": "Assets/Game/Scripts/Phase7/Runtime/HybridWardrobeAcceptance.cs",
+      "sha256": "933a039e088d94b4c1fffe9d78d307c46a9cd882ac09eda9a7c525d5ab16a2cb"
+    },
+    {
+      "path": "Assets/Game/Scripts/Phase10/Runtime/NivoriaFrontier.cs",
+      "sha256": "e6958d935d6063305a22a0642a01564f934953820143eae5882e78b2b3db78b1"
+    },
+    {
+      "path": "Assets/Game/Scripts/Phase10/Runtime/Edrath.Nivoria.asmref",
+      "sha256": "a8eff6cc0a14f2fc7c6119a8564abecae2914cd48ef2f82ea922fe57d874e13d"
+    },
+    {
+      "path": "Assets/Game/Tests/EditMode/NivoriaStartTests.cs",
+      "sha256": "bcd7d9552401c0e981b48250a5aefc91d87d971e74d4ab23d505ce060d0100d9"
+    },
+    {
+      "path": "Assets/Game/Scripts/Phase10/Tests/PlayMode/NivoriaFrontierJourney.cs",
+      "sha256": "72f31e9556d573733a12307327a1278fe50363d86657ba7a5dbef2127d5e3109"
+    },
+    {
+      "path": "Assets/Game/Scripts/Phase10/Tests/PlayMode/Edrath.Nivoria.PlayTests.asmref",
+      "sha256": "f32c3218ba3b62aff5341cc9b00fc71ca6f57c69c01e2ed9affb20d6ca78bd47"
+    }
+  ],
+  "newBuildCreated": false,
+  "phase9ClosedByUser": true,
+  "phase10Complete": false,
+  "scope": "First connected blockout sector, not complete Nivoria or artistic acceptance"
+}

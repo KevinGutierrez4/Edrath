@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T22:47:59.489Z",
+  "id": "03_RootCanopyArch",
+  "name": "Arco de dosel",
+  "task_id": "01a2433d-4e09-7e52-bce9-96cf8209fe4f",
+  "model_id": "01a2433d-feb2-7601-8d47-e56934d47071",
+  "model_version": "Nexus-v1.0-20260214",
+  "file": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/03_RootCanopyArch/03_RootCanopyArch.glb",
+  "bytes": 3522284,
+  "sha256": "1baddb45b5bda8427bfc61ab58f385fa78f180349c27b444b2c0e8bce5d64f6b",
+  "stats": {
+    "triangles": 19023,
+    "primitives": 1,
+    "uv": true,
+    "materials": 1,
+    "images": 3,
+    "textures": 3,
+    "extensionsRequired": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "extensionsUsed": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ]
+  },
+  "requestedFaces": 20000,
+  "withinRequestedBudget": true,
+  "within30000": true,
+  "unityIntegrated": false,
+  "humanModelApproved": false
+}

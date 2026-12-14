@@ -1,0 +1,786 @@
+[
+  {
+    "path": "Assets/Scenes/VeldrathReference.unity",
+    "sha256": "69964394a35219210203a2c5073b87743b3b6094c02449bf7950a26529f2e42a"
+  },
+  {
+    "path": "Assets/Game/Resources/ModularAppearanceLibrary.asset",
+    "sha256": "6d76ddfb5798576fc31c6e87b495ba7ebfbe7ea3aefcb58adc87f2ad0b9d7c13"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/PixelMotion.asset",
+    "sha256": "4c37f5aa964aef8194b9311bd35f348af7b5aa8dfdbf737a5d20355c657d31cf"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Back_0.png",
+    "sha256": "4fab3fce997091cd92b52504a1229025802f0b06802890a37c9ca943a71ea9a4"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Back_1.png",
+    "sha256": "4fab3fce997091cd92b52504a1229025802f0b06802890a37c9ca943a71ea9a4"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Back_2.png",
+    "sha256": "ae43b33246cc28c28c7bd572a130c805a2649feef102fd616e14264f5a00a8c6"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Back_3.png",
+    "sha256": "ae43b33246cc28c28c7bd572a130c805a2649feef102fd616e14264f5a00a8c6"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Back_4.png",
+    "sha256": "0f3748c5dcfd968109b5ace743ca4e6221a5eff9d7362a14988d896aaac353bf"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Back_5.png",
+    "sha256": "ae43b33246cc28c28c7bd572a130c805a2649feef102fd616e14264f5a00a8c6"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Back_6.png",
+    "sha256": "ae43b33246cc28c28c7bd572a130c805a2649feef102fd616e14264f5a00a8c6"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Back_7.png",
+    "sha256": "4fab3fce997091cd92b52504a1229025802f0b06802890a37c9ca943a71ea9a4"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackLeft_0.png",
+    "sha256": "270632a86742069428b093050c9a9b8960665b7c63190a3dd1fea9a982c5fb0d"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackLeft_1.png",
+    "sha256": "270632a86742069428b093050c9a9b8960665b7c63190a3dd1fea9a982c5fb0d"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackLeft_2.png",
+    "sha256": "72bcf468e7b2ba1c1c897088a6ea32e44638bade5005bf92b8316a25a20230e4"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackLeft_3.png",
+    "sha256": "72bcf468e7b2ba1c1c897088a6ea32e44638bade5005bf92b8316a25a20230e4"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackLeft_4.png",
+    "sha256": "ef88a21ceab2a81fb75c6137617a19caf71e87796e71ec0ba45bd6c7b6d8d792"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackLeft_5.png",
+    "sha256": "72bcf468e7b2ba1c1c897088a6ea32e44638bade5005bf92b8316a25a20230e4"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackLeft_6.png",
+    "sha256": "72bcf468e7b2ba1c1c897088a6ea32e44638bade5005bf92b8316a25a20230e4"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackLeft_7.png",
+    "sha256": "270632a86742069428b093050c9a9b8960665b7c63190a3dd1fea9a982c5fb0d"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackRight_0.png",
+    "sha256": "1303b4ce69b2058549db8ae3360db8569fcb333e9eff2624049e4771adeee1e3"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackRight_1.png",
+    "sha256": "1303b4ce69b2058549db8ae3360db8569fcb333e9eff2624049e4771adeee1e3"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackRight_2.png",
+    "sha256": "0e56c5c51a6f8206dbd3829c050f1d70fe5433280e979690952793245783d039"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackRight_3.png",
+    "sha256": "0e56c5c51a6f8206dbd3829c050f1d70fe5433280e979690952793245783d039"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackRight_4.png",
+    "sha256": "1bb0c8d51a4e7f21ce9c0bab7e1173ac5a22d8ce74dc61b8dcd5137e4daa2aba"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackRight_5.png",
+    "sha256": "0e56c5c51a6f8206dbd3829c050f1d70fe5433280e979690952793245783d039"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackRight_6.png",
+    "sha256": "0e56c5c51a6f8206dbd3829c050f1d70fe5433280e979690952793245783d039"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_BackRight_7.png",
+    "sha256": "1303b4ce69b2058549db8ae3360db8569fcb333e9eff2624049e4771adeee1e3"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Front_0.png",
+    "sha256": "1b65bc401b303fc6b0fd441aa16dd5aa1e70b51f9d7f35700e1b957be9535ac3"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Front_1.png",
+    "sha256": "1b65bc401b303fc6b0fd441aa16dd5aa1e70b51f9d7f35700e1b957be9535ac3"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Front_2.png",
+    "sha256": "bd23a4fb02f73d307350fbb9a59488f7518a39b29740c9d02c3642d0258dcfe6"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Front_3.png",
+    "sha256": "bd23a4fb02f73d307350fbb9a59488f7518a39b29740c9d02c3642d0258dcfe6"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Front_4.png",
+    "sha256": "874053009195ef4fc3ee5094ce4fe06715ca0c635d1ede834a2d3bacc52cd973"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Front_5.png",
+    "sha256": "bd23a4fb02f73d307350fbb9a59488f7518a39b29740c9d02c3642d0258dcfe6"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Front_6.png",
+    "sha256": "bd23a4fb02f73d307350fbb9a59488f7518a39b29740c9d02c3642d0258dcfe6"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Front_7.png",
+    "sha256": "1b65bc401b303fc6b0fd441aa16dd5aa1e70b51f9d7f35700e1b957be9535ac3"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontLeft_0.png",
+    "sha256": "32caf5211331002e2e72dbe7e208d13102fa86d7a07550794b4333f9ab1eb3a9"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontLeft_1.png",
+    "sha256": "32caf5211331002e2e72dbe7e208d13102fa86d7a07550794b4333f9ab1eb3a9"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontLeft_2.png",
+    "sha256": "81ae735eb927d1fa3107446434d91b1b59e3841ee8e94bad54f2e409723491d0"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontLeft_3.png",
+    "sha256": "81ae735eb927d1fa3107446434d91b1b59e3841ee8e94bad54f2e409723491d0"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontLeft_4.png",
+    "sha256": "c047251d84249195bfa7217192cf0183e335efc106445b9290a059c960ac8e4c"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontLeft_5.png",
+    "sha256": "81ae735eb927d1fa3107446434d91b1b59e3841ee8e94bad54f2e409723491d0"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontLeft_6.png",
+    "sha256": "81ae735eb927d1fa3107446434d91b1b59e3841ee8e94bad54f2e409723491d0"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontLeft_7.png",
+    "sha256": "32caf5211331002e2e72dbe7e208d13102fa86d7a07550794b4333f9ab1eb3a9"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontRight_0.png",
+    "sha256": "e1b90ae1543a0d12132b67c30b9f0bc45c3e824f453d797037919fd8c823d1d8"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontRight_1.png",
+    "sha256": "e1b90ae1543a0d12132b67c30b9f0bc45c3e824f453d797037919fd8c823d1d8"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontRight_2.png",
+    "sha256": "c0393025f96f98dd652fbc7235706cd4b90daa9542ab58e5241a8e6908379f6e"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontRight_3.png",
+    "sha256": "c0393025f96f98dd652fbc7235706cd4b90daa9542ab58e5241a8e6908379f6e"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontRight_4.png",
+    "sha256": "84e046078542f1896283dc50a5b873fecfb4fef00cb16b0d57f219eeeffd497e"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontRight_5.png",
+    "sha256": "c0393025f96f98dd652fbc7235706cd4b90daa9542ab58e5241a8e6908379f6e"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontRight_6.png",
+    "sha256": "c0393025f96f98dd652fbc7235706cd4b90daa9542ab58e5241a8e6908379f6e"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_FrontRight_7.png",
+    "sha256": "e1b90ae1543a0d12132b67c30b9f0bc45c3e824f453d797037919fd8c823d1d8"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Left_0.png",
+    "sha256": "d54083f5d642df1e2939eb9eed638cea99a9e94fc11dbf6f5ce154994c6933ca"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Left_1.png",
+    "sha256": "d54083f5d642df1e2939eb9eed638cea99a9e94fc11dbf6f5ce154994c6933ca"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Left_2.png",
+    "sha256": "69fd93203e7b2d777130ca4e04adbb6cf40ed205b6776d3a7bd32e3ea8beaf63"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Left_3.png",
+    "sha256": "69fd93203e7b2d777130ca4e04adbb6cf40ed205b6776d3a7bd32e3ea8beaf63"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Left_4.png",
+    "sha256": "6443b7de5d600353be43648d6a7a17e435a6a6f176fe313b01fdc9d9cdd973da"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Left_5.png",
+    "sha256": "69fd93203e7b2d777130ca4e04adbb6cf40ed205b6776d3a7bd32e3ea8beaf63"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Left_6.png",
+    "sha256": "69fd93203e7b2d777130ca4e04adbb6cf40ed205b6776d3a7bd32e3ea8beaf63"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Left_7.png",
+    "sha256": "d54083f5d642df1e2939eb9eed638cea99a9e94fc11dbf6f5ce154994c6933ca"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Right_0.png",
+    "sha256": "831a06fe3e710a7f72b873bcd293d0263d8a2b5174742bc49f094f17eedac56a"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Right_1.png",
+    "sha256": "831a06fe3e710a7f72b873bcd293d0263d8a2b5174742bc49f094f17eedac56a"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Right_2.png",
+    "sha256": "de94ae8759f8ca83b440bf26d96b1a7118c537c6417cdbd9b7211aea906e6dbe"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Right_3.png",
+    "sha256": "de94ae8759f8ca83b440bf26d96b1a7118c537c6417cdbd9b7211aea906e6dbe"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Right_4.png",
+    "sha256": "f10d77605d2e9a2b516cdc3761a375504392b5a7e364e705eb4e490531380cef"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Right_5.png",
+    "sha256": "de94ae8759f8ca83b440bf26d96b1a7118c537c6417cdbd9b7211aea906e6dbe"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Right_6.png",
+    "sha256": "de94ae8759f8ca83b440bf26d96b1a7118c537c6417cdbd9b7211aea906e6dbe"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Right_7.png",
+    "sha256": "831a06fe3e710a7f72b873bcd293d0263d8a2b5174742bc49f094f17eedac56a"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Back_0.png",
+    "sha256": "c637477e1db4add5aa04aebb290e2e1f4dc90539eea5567dd142cbbc37e00e18"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Back_1.png",
+    "sha256": "cc4f8830e983e737cd387017fc0a24a50fb5da8f58e1f0dfd36f98958dfcced4"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Back_2.png",
+    "sha256": "8da9d88d67c31f13e9cd0203fc8df9a8d778cf5b2fc3755b630a156682818e0a"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Back_3.png",
+    "sha256": "843b17231683d1cc779c4fa757b9b7e8d86b91382f65837479b48fdb45088ff0"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Back_4.png",
+    "sha256": "4ee7978eb74d80621c1b2a4a26aa5051d0336d966680c0dcec7f01ea8687adf2"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Back_5.png",
+    "sha256": "17e8f408b06876e573672b81d091f9bc6eea2b5f010768e6d1633291c77a4a14"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Back_6.png",
+    "sha256": "37135eefcee1539df20e818e85da48aed5cfea310f1a7cddf459c65d0ef3145d"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Back_7.png",
+    "sha256": "ed42c0e34420ee0dc924be4139b02f5cb9570872d6dfa228ee6cfa14e2a03d1d"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackLeft_0.png",
+    "sha256": "87587dd517051d44c38eef2190bf4af581b3ed8be859fe8469d9d1222e03f0f8"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackLeft_1.png",
+    "sha256": "254ec3a47b1f8b43fe0bd5ac7493867dabdd497f9c1e1dacb4fc012412d2b59b"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackLeft_2.png",
+    "sha256": "c3fdf1bb6fa7d64e0e9e7760219da3abef67766689c59fa78e739598740458fd"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackLeft_3.png",
+    "sha256": "8d63ee5cd8c12d2b9e87532173308609b94c693060b3d8a43f9fd4b36d912cc4"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackLeft_4.png",
+    "sha256": "a2643b77b62aaa80ab1dd66cbf3eddc1e8bf21bb5ab513f4dab5f0edadb4c4b5"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackLeft_5.png",
+    "sha256": "139e2b8e9bb0de379d558b8e3aba24ea9220a933e904380e2470c79e66a28b2e"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackLeft_6.png",
+    "sha256": "0fd3de51abef6598d8a24f0ce82ce1d4875204447b15846b2f9162edbef1612d"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackLeft_7.png",
+    "sha256": "2933bdf72cda59a6f5923714e0ae58042fb7251b1994b102a2182520914b3a0e"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackRight_0.png",
+    "sha256": "315987d62615870cc0b4954718b39db8aa47e8bdafd4cf879b5ce50a06ba0913"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackRight_1.png",
+    "sha256": "b6e89de00d0b5be94a9af63a8d4546feefadfbdcbd638ce83df6a96ae41729dd"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackRight_2.png",
+    "sha256": "e1aa5880184d671646856f88052f78d95f65e12e106c0b49c30a16cb4833a574"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackRight_3.png",
+    "sha256": "a1f6da519a56a3c9a37fedb5703ab71e5e8d1b52a56345752eed8503c352082b"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackRight_4.png",
+    "sha256": "616960b7e1a1d88741b31410fca7a29fa032b33525b63489c3d2e6c7b91274bb"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackRight_5.png",
+    "sha256": "75e5a17c8128f0f6ce682c981ed65cfc0273b7397c25b47f80ac59781af86b68"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackRight_6.png",
+    "sha256": "6c2e3e017cf1ff6290fd08a9837c35f5a5e927cc16315eed80636e763d815a72"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_BackRight_7.png",
+    "sha256": "032761f70d802cccd25fb9fb34068caec69f337595b5abb31c40145e1d53f01f"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Front_0.png",
+    "sha256": "2c74a44b7ab114ffcd1a9a4fb479e87b8c40cf62c895c4c71f5f5ffa98725dc1"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Front_1.png",
+    "sha256": "113f7f300b22d2d555f82f6ca4e883309acee603f16253c9717d7ddb18732b0b"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Front_2.png",
+    "sha256": "00ebabdb573c232db45cd74a2695ec7ea03d006b888020efb30474b9b4dc9bd4"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Front_3.png",
+    "sha256": "ad5faa2ad5c79d3236db12ec14125ef13bd5dd680492f4efea5a3c62f354ee94"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Front_4.png",
+    "sha256": "cc24d5269d5a6ea2a854ae33ad77338675a8bbd5e8c3eb78624805bbe9bd5137"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Front_5.png",
+    "sha256": "9268ac963bef935a7a9caf405adb20437ae0ad504f25ee83742554fd57901bd3"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Front_6.png",
+    "sha256": "d55cf06fe17524507b66d85f904d77f509e61df627c78b71525836041ffab041"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Front_7.png",
+    "sha256": "0604e249db84e8aaf92e5c8f4ff14c0229a076f50506515c300d7a12c69e4377"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontLeft_0.png",
+    "sha256": "6ff228a12570b480a6908f1f5e7b544f16c0e12d36f8f8eeed91444745375617"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontLeft_1.png",
+    "sha256": "6fac207fad8523840e7a7d3e163ee674d14f73e0ca66b63b6d59cd0272d63253"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontLeft_2.png",
+    "sha256": "c63a6cac42ba15b4e6028b333b2efc32c403afa093c60fc0d991aa954c713bf6"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontLeft_3.png",
+    "sha256": "14a89a9a3b701db5439a997e4ef3f95abf9c5b0e8ff158bfed46fbdaa60ee87e"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontLeft_4.png",
+    "sha256": "b57eee388c2e8ce8fdc2d7dca470bd9ee7de16f155a7f5eead22fe3756f81798"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontLeft_5.png",
+    "sha256": "a4b549dd911848d793b301b2bcc9640a9b5733b68223aafb3acbbc107cdb5066"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontLeft_6.png",
+    "sha256": "f9ac68274e1741a8355ff63e2afe06517745721a7e91ffa2134c057c1d8af5e1"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontLeft_7.png",
+    "sha256": "38bc193117f054a4ba488d7e7547d36603ba1a6bbf36d922344ffb88a8d4ec52"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontRight_0.png",
+    "sha256": "8f0a2cdc0d3ee293fd5d4b398260eb13b47f0963eb0c6fc8a94c0143e89f90fc"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontRight_1.png",
+    "sha256": "0266dc41aaaafcdc19c132439d99615041823c768745c0440ec9d808438792e7"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontRight_2.png",
+    "sha256": "cacb6b5ee359b1b2b639175c8854bd39aee9b587640395cd075b76b83aa55fcd"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontRight_3.png",
+    "sha256": "fda06346ccbbad4c934a37982a18ef534ea04b542a7eaf761c959e2de71a93b0"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontRight_4.png",
+    "sha256": "310e0fb754129c01a0e9a99719ff976ec8dd904a01e61ab2f5173ff6331c3d56"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontRight_5.png",
+    "sha256": "94992ecf2e2777b2e65e61adafa2c2bc8a1dd481ff4a695312b569c0985a4733"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontRight_6.png",
+    "sha256": "754c73ffdf37d4949fc35e0de8a9dae967bcd0b78e2ae45ea12c6acb62298158"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_FrontRight_7.png",
+    "sha256": "4a1c14d50c321bd513e1b0f2ba1d5f52fec758dbfe6044c6a0541235c46d790e"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Left_0.png",
+    "sha256": "7f1af73239735d3aedfc6fca255e84b5795dcba16a68a75c297b07c2fa5ffbca"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Left_1.png",
+    "sha256": "d844598e84482258d419bcc7f5c68c2db34ee37d58849f98ed2996928235f614"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Left_2.png",
+    "sha256": "146049e63724cf1ad4930c1758240508a454f9a68bb260e9d7fea7187e13067f"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Left_3.png",
+    "sha256": "db3c142cc1a92a72356d1fc20711bbf563696025b3951edab766b10883871f56"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Left_4.png",
+    "sha256": "a1cf067f14365271238914e335591fc3fb22ee32ce369ff96cf61a60b4c56bdb"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Left_5.png",
+    "sha256": "76e0ecbf623ea26a19391f186eced1961c7774e1a24ae18492279ef7b9a41dcc"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Left_6.png",
+    "sha256": "7ff04fcb6086acaa809e0fbe0c551e480de294a1831bcfc5856306f2c404fcdb"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Left_7.png",
+    "sha256": "8b57f6710374a11c33684c5d4c006116373dc07a992bf2bf00901660cbb0c267"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Right_0.png",
+    "sha256": "67c2738fb8d4f8d68dadf96063ffbafec0782f5daf24320e494dbda4d1026bb6"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Right_1.png",
+    "sha256": "c616262faaf796c2be42aebad6d82f34b3ad908c40e83b23e754bdf64a2ad805"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Right_2.png",
+    "sha256": "9fc50fa76553240a94eb6f41bcbb7153ad08228a1f8da41f64762605233ce71a"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Right_3.png",
+    "sha256": "fbb53b127565bed432e25a01eab0f1d42f5c912e434f142957de9ff6a5a33207"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Right_4.png",
+    "sha256": "09afca42ac16fef1df5e8f813febd23227ad70b976a8f2ab5a99d47378e97ad3"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Right_5.png",
+    "sha256": "8c099b66038d2ea6d3112e7832d4d398237727e8560ed6207e2a890231b3cb35"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Right_6.png",
+    "sha256": "2f7335beeeaeafc3cb6df0d71148a8b1de0aa7df2d2b36ab361292519d047c14"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Run_Right_7.png",
+    "sha256": "058f0ef7d4f9dfeca9a3b5c916a78e91caad844fde33ef8192897411c6e4e537"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Back_0.png",
+    "sha256": "4648c9381e700e087d483231deb18c3ed0f6b8e16b7b7bbdb30a0e4b70b81ca8"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Back_1.png",
+    "sha256": "bb8895715d5abb0bb526d3fdf13439b1fec6ce087cd387468ca4939dedb434d1"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Back_2.png",
+    "sha256": "227e2dea2439f1936a13a898b7f8e23f66c9a8b20c83e1a9745ea8547326dbc4"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Back_3.png",
+    "sha256": "0a436428020ce3e9e7ca4e0b6e74079eddb1865ea33b72ab73cf42049839caf8"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Back_4.png",
+    "sha256": "48b312d0065de3fe3facf6c1b081adecc32a666268123145b9c146de117dfea5"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Back_5.png",
+    "sha256": "fec0e5e6753fea814f6285866c70670d1c1b0ba855da52f90cd6e3b2c52c80c9"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Back_6.png",
+    "sha256": "fee851376dbff4a5467231f2d87fb9a96d0dec94defc4a011eae834b196c31ef"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Back_7.png",
+    "sha256": "899fd272fe2ff8eb0b41167484466e3e9c1afe627bbdb4f081e5152be5a8471d"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackLeft_0.png",
+    "sha256": "31f9d91c1099364d44ff75b317fc45587c7a681b2b261f39929fe3583351ab54"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackLeft_1.png",
+    "sha256": "8abac1346e626b4378cf8d28fa4e1762a17d42d13645ff6c9d64ccb59fe54cc1"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackLeft_2.png",
+    "sha256": "8c5c0e206e7d757e66d2edc30a501aa1c978cb7330f90bd52bb64545d3b87db6"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackLeft_3.png",
+    "sha256": "407c25d8a6032fe895aba5a57b8428832fb725ec84c884ad2e745f9d9e0885bd"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackLeft_4.png",
+    "sha256": "0d34df8329da209895a05e408d4baafc50609c64253a0b5c7661dc78a80e703e"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackLeft_5.png",
+    "sha256": "4be6046da0f050d60503d3acff1cd04b429d90a3b792b3d1e3a41c071b50cef2"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackLeft_6.png",
+    "sha256": "a6a89b5e514a1c4bc62aafec27e483570f7262381a731c12aed7cedf9e826824"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackLeft_7.png",
+    "sha256": "8b0b02250b2b2dd8a14888fa095a6659a7f1162598a1b268d168654da8a5f5d1"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackRight_0.png",
+    "sha256": "236dc9a38a8fa6968388ed89324476e228e65dd2bb892b9d5a8eb4d57f05752e"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackRight_1.png",
+    "sha256": "d8da661fa6ced0915efde24e6804005236c9aa3bc29fc0cda467b8bf3630db15"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackRight_2.png",
+    "sha256": "2214ef6f6e30b834a4b7b63acb3eb4f174a530aaab762166e63d550ea68a205f"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackRight_3.png",
+    "sha256": "10f99ea8d17731012c1f9ec8a586b79b7ba823b04cc8dc5c205a7bb70f40e961"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackRight_4.png",
+    "sha256": "0938043d6e147e9b1d22bc52446f376da450176eb687004583c7fe3e486c54e5"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackRight_5.png",
+    "sha256": "f5ebd2685f51e1f45e8dd724e396017261d75886c44a6351cb19d25a5413fb33"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackRight_6.png",
+    "sha256": "136a728ed75d6c858198d54a99e7e19bf7ae85c843940137e72309ef2d8d93b2"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackRight_7.png",
+    "sha256": "fa9b0858dbe3d61be31c0ff70d40617a793309dac91ea9f73ec37360de90efd1"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Front_0.png",
+    "sha256": "8430205911f1cac8480f8ef51dd1bc3da53f6bde9829d7293c0dde7c5bbb9c60"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Front_1.png",
+    "sha256": "c1b8665a05b20b3426e3b3f691a08baf5338a308cdf883d42769f724b29208af"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Front_2.png",
+    "sha256": "ae20fdec220d29c2f98b2bf1aa918fe6a5c4a37f39f3baaff5d68c59a1ff392b"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Front_3.png",
+    "sha256": "f131dbc8fa6ebbb5006174ac177e8d0d68b3e95d409e5b0671aa854423138295"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Front_4.png",
+    "sha256": "8819ab7273f8ed227f1d59e9c23bb1171c63ff0e5115e5caa63d28db49506afa"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Front_5.png",
+    "sha256": "a55efa8d38bb1bd2bf16f405d9e55fac728357a3a65deb7ee4fd0c7a5eaa209f"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Front_6.png",
+    "sha256": "6bc5f1dbc299499eb488d8c2f0964080f49489e49dfcb27c6bd8d6bb4eaf8d86"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Front_7.png",
+    "sha256": "97ae4b7cf963a694345c6e0cc9a2a41dd92e96678db6e2fce1552546ca142609"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontLeft_0.png",
+    "sha256": "43dfe758a8292425aa51431cf1d8e67564b690212459810a1c15c4b51874f2b7"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontLeft_1.png",
+    "sha256": "9b23f3779195b983aba685ec5b06edcd6865f7a4c4b5653908930fb8986b6b05"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontLeft_2.png",
+    "sha256": "628907b1966e32913f6f92c5784caa87fb6cab8ea22b23a2e06faf0b06e9c12c"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontLeft_3.png",
+    "sha256": "306e216c5ab25646c5e5940964aca384bf3898b372ab19acb76dd752543c318a"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontLeft_4.png",
+    "sha256": "18acaeca745f7e3c6deead51d4439603c7629a0d612d6f9f3e29ba8d969f2711"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontLeft_5.png",
+    "sha256": "a6f56e22b2854c3054e6860d941425aa5cb771a392b758f1336f38954e406c92"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontLeft_6.png",
+    "sha256": "4f0ced646f97d8bb94fe2c1bd8e881484695ccdc54f53f50e5fff81cce48a9ce"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontLeft_7.png",
+    "sha256": "4500127e33a242f1e4dea69b83f57a7b464cab2efd2fbb558771749708327582"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontRight_0.png",
+    "sha256": "b87c4db049f69490452f44ceb02ed5e75bd0e29c3aaee343bc1f3902ccc2d76a"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontRight_1.png",
+    "sha256": "ad94ae0b4f882ba37e607211d7de2009f1ba926093f4d1ba0c1460ae6a6488e0"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontRight_2.png",
+    "sha256": "b7064f283ef00c6ed99efd37fdf33057a048eaee53910caafb3893d817f0589e"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontRight_3.png",
+    "sha256": "e49fbe92f2385ff96f5562167238fbe0db62bac2c4aeca4f426919aefb6d2258"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontRight_4.png",
+    "sha256": "2f914a0109a9759c4576b3491dc8d7f8b4e496e136deaecd0eba3dec1f814ea6"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontRight_5.png",
+    "sha256": "108b659e3e614716858027bec8a23aed3facb167d175f13daae00904bfa6017c"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontRight_6.png",
+    "sha256": "b1960483eb4de5efd9b3a0a0512a2dc2f2e59aaa8811718bebf59234424f3fa2"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontRight_7.png",
+    "sha256": "f75f6ef4dacd4de114dad616fab5313805e49794226a0cec9aeeff3392c670a9"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Left_0.png",
+    "sha256": "317952bc773d3fa2ada300a7599dfb427ea412750b0bba8074d33eb6f3034195"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Left_1.png",
+    "sha256": "734d2cec8dd85403a264f606cde26ab5fdf390840e65bb4718f6be4bdccf23e6"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Left_2.png",
+    "sha256": "0355f794363584eaa73b46114994f718ca3a6c1bdd947c057862e2194e05a6d0"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Left_3.png",
+    "sha256": "1dd124d487de6e757ec0bb8bc46b88fb9bc16ff47af438da44a13fdef342fb8f"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Left_4.png",
+    "sha256": "ee480f2736e8656c584b9891143882342ac4401a12adf3d167b320894bdcc655"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Left_5.png",
+    "sha256": "ed2bb466e1af14e2f1c58bd46b9c87a5031b4339dd4718782dfc1b0482527b04"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Left_6.png",
+    "sha256": "2d30d5aafbc68603aa766e003ccface57c93420a64ea1c635417cf5ee52b6777"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Left_7.png",
+    "sha256": "81b8da69d67e055fefb6aea3c641798fe624e4841765ba6f704ca89ed94bb8f1"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Right_0.png",
+    "sha256": "daff157c6235f3d9024c3f6c2f7d909d87efc26e5c1aff0e169f12e41e41d49e"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Right_1.png",
+    "sha256": "d706bd045f4df81fae1319126369f53e3a756fe12668f76af849be05727832b6"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Right_2.png",
+    "sha256": "b5055d14a9a8f7ed6159ec8896a3fdbde8cbae7cff4c9cfbc9c378ba4cfe2cfa"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Right_3.png",
+    "sha256": "5ed248a28fb32756d8742557355b788eaf17027bf1d8e7a75912fd6271cea881"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Right_4.png",
+    "sha256": "e36f510ca62987faca41aafe442beaeb8e1b90fe81e5fbf8b6ad37817356835c"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Right_5.png",
+    "sha256": "7a5f992855d48132bdaf144c0ffaaf16a2d6ca2d15eebc2ff5b0dc3ac6889029"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Right_6.png",
+    "sha256": "2c18e92d1760b10489b3a770eb0864ddbfc6b95814b7cfaaa7b6d182a012e828"
+  },
+  {
+    "path": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_Right_7.png",
+    "sha256": "1b93ca1ccf05800358a76efa6869091a2a18cca244f73d8f4e19c092bbda6a89"
+  },
+  {
+    "path": "Assets/Game/Scripts/Runtime/Weapons/WeaponHandSockets.cs",
+    "sha256": "cfea3ec427fa5d7600cdd282a0613e3ce9b8f53116e15cabdbd0f44b7bb62edc"
+  }
+]

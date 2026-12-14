@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c526c144f5f374345959751471c081bd, type: 3}
+  m_Name: EnemyVisualLibrary
+  m_EditorClassIdentifier: Edrath.Enemies::Edrath.Enemies.EnemyVisualLibrary
+  Styles:
+  - Role: 0
+    Tint: {r: 0.9, g: 0.87, b: 0.8, a: 1}
+    Accent: {r: 0.55, g: 0.36, b: 0.22, a: 1}
+    Scale: 1
+    Stride: 0.72
+    StepHeight: 0.09
+    Breath: 0.008
+    AttackAngle: 65
+    HurtAngle: 9
+  - Role: 1
+    Tint: {r: 0.85, g: 0.88, b: 0.92, a: 1}
+    Accent: {r: 0.48, g: 0.4, b: 0.3, a: 1}
+    Scale: 1.1
+    Stride: 0.64
+    StepHeight: 0.055
+    Breath: 0.008
+    AttackAngle: 80
+    HurtAngle: 5
+  - Role: 2
+    Tint: {r: 0.8, g: 0.87, b: 0.95, a: 1}
+    Accent: {r: 0.46, g: 0.55, b: 0.7, a: 1}
+    Scale: 1
+    Stride: 0.78
+    StepHeight: 0.09
+    Breath: 0.008
+    AttackAngle: 65
+    HurtAngle: 9
+  - Role: 3
+    Tint: {r: 0.83, g: 0.78, b: 0.93, a: 1}
+    Accent: {r: 0.52, g: 0.42, b: 0.64, a: 1}
+    Scale: 1
+    Stride: 0.85
+    StepHeight: 0.09
+    Breath: 0.015
+    AttackAngle: 75
+    HurtAngle: 9
+  - Role: 4
+    Tint: {r: 0.82, g: 0.88, b: 0.65, a: 1}
+    Accent: {r: 0.49, g: 0.67, b: 0.18, a: 1}
+    Scale: 1
+    Stride: 0.62
+    StepHeight: 0.09
+    Breath: 0.012
+    AttackAngle: 65
+    HurtAngle: 9
+  - Role: 5
+    Tint: {r: 0.75, g: 0.9, b: 0.85, a: 1}
+    Accent: {r: 0.27, g: 0.64, b: 0.52, a: 1}
+    Scale: 1
+    Stride: 0.68
+    StepHeight: 0.09
+    Breath: 0.01
+    AttackAngle: 65
+    HurtAngle: 9
+  - Role: 6
+    Tint: {r: 1, g: 0.87, b: 0.72, a: 1}
+    Accent: {r: 0.72, g: 0.34, b: 0.18, a: 1}
+    Scale: 1.08
+    Stride: 0.88
+    StepHeight: 0.1
+    Breath: 0.008
+    AttackAngle: 85
+    HurtAngle: 9
+  - Role: 7
+    Tint: {r: 0.9, g: 0.84, b: 0.74, a: 1}
+    Accent: {r: 0.74, g: 0.46, b: 0.21, a: 1}
+    Scale: 1.32
+    Stride: 0.9
+    StepHeight: 0.065
+    Breath: 0.008
+    AttackAngle: 85
+    HurtAngle: 4
+  ParticleLimit: 96
+  BurstLimit: 16

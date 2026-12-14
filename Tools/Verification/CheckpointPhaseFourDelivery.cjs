@@ -1,0 +1,31 @@
+
+'use strict';
+const fs=require('fs'),path=require('path'),crypto=require('crypto');
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const walk=d=>fs.readdirSync(d,{withFileTypes:true}).flatMap(e=>e.isSymbolicLink()?[]:e.isDirectory()?walk(d+'/'+e.name):[d+'/'+e.name]);
+const state=JSON.parse(fs.readFileSync('Docs/DevelopmentRoadmap/CurrentTaskState.json','utf8'));
+if(state.tasks.length!==292||state.tasks.filter(t=>t.phase===4&&t.status==='verified').length!==11||!state.phase4Started||state.firstPendingPhase!==2)throw Error('Task state mismatch');
+const masterPath='Docs/DevelopmentRoadmap/DefinitiveMasterChecklist.md';
+let master=fs.readFileSync(masterPath,'utf8').replace(/Actualización: [^.]+\.[0-9]{3}Z\./,'Actualización: '+new Date().toISOString()+'.');
+fs.writeFileSync(masterPath,master);
+const baseline=JSON.parse(fs.readFileSync('Docs/Phase4/Evidence/Baseline.json','utf8'));
+const immutable=baseline.files.filter(r=>/GDD|original\.txt|AnimationRedesign|RegisteredArmed|Phase2PixelMotion|ThirdPersonCamera|CharacterMotor3D|GameplayInput/.test(r.path));
+const changedImmutable=immutable.filter(r=>!fs.existsSync(r.path)||sha(r.path)!==r.sha256).map(r=>r.path);
+if(changedImmutable.length)throw Error('Immutable source changed: '+changedImmutable.join(','));
+const sourceFiles=['Assets','Packages','ProjectSettings'].flatMap(walk);
+const snapshot={utc:new Date().toISOString(),build:'Builds/Windows/phase4-demo-20261109-03/Edrath.exe',files:sourceFiles.map(p=>({path:p,sha256:sha(p),bytes:fs.statSync(p).size}))};
+fs.writeFileSync('Docs/Phase4/Evidence/DeliverySourceSnapshot-20261109-03.json',JSON.stringify(snapshot,null,2)+'\n',{flag:'wx'});
+const archive='.phase-backups/Phase4Delivery_20261109_03';
+const resolved=path.resolve(archive),workspace=fs.realpathSync('.');
+if(!resolved.startsWith(workspace+path.sep)||fs.existsSync(archive))throw Error('Fresh project checkpoint required');
+const files=['Assets/Game/Scripts/Phase4','Assets/Game/Data/Phase4Demo','Docs/Phase4'].flatMap(walk).concat(['Assets/Scenes/Phase4CombatDemo.unity','Assets/Scenes/Phase4CombatDemo.unity.meta','ProjectSettings/EditorBuildSettings.asset','Assets/Game/Scripts/Runtime/Core/PhaseFourScenes.cs','Assets/Game/Scripts/Runtime/SceneFlow/Bootstrap.cs','Assets/Game/Scripts/Runtime/SceneFlow/SceneLoader.cs','Assets/Game/Scripts/Runtime/Weapons/WeaponWorld.cs','Docs/DevelopmentRoadmap/CurrentTaskState.json',masterPath,'Docs/DevelopmentRoadmap/ProgressHistory.jsonl','Docs/DevelopmentRoadmap/ToolsLibrary/UsageLog.md','Tools/Verification/FinalizePhaseFourDelivery.cjs','Tools/Verification/VerifyPhaseFourConservation.cjs','Tools/Verification/RunPhaseFourPlayer.cjs']);
+const copies=[];
+for(const p of [...new Set(files)]){if(!fs.existsSync(p))throw Error('Missing checkpoint source '+p);const out=archive+'/'+p;fs.mkdirSync(path.dirname(out),{recursive:true});fs.copyFileSync(p,out,fs.constants.COPYFILE_EXCL);if(sha(p)!==sha(out))throw Error('Backup mismatch '+p);copies.push({path:p,sha256:sha(p),bytes:fs.statSync(p).size});}
+fs.writeFileSync(archive+'/Manifest.json',JSON.stringify({utc:new Date().toISOString(),files:copies,originalRollback:'.phase-backups/Phase4Before_20261109_01',documentationRollback:'.phase-backups/Phase4DocumentationBefore_20261109_03'},null,2)+'\n',{flag:'wx'});
+const links=[...fs.readFileSync('Docs/Phase4/ImplementationReport.md','utf8').matchAll(/\]\(([^)]+)\)/g)].map(m=>m[1]).filter(p=>!/^https?:/.test(p));
+const missingLinks=links.filter(p=>!fs.existsSync(path.resolve('Docs/Phase4',p)));
+if(missingLinks.length)throw Error('Missing report links '+missingLinks.join(','));
+const artifactFiles=walk('Builds/Windows/phase4-demo-20261109-03');
+const acceptance={utc:new Date().toISOString(),success:true,sourceFiles:sourceFiles.length,immutableCompared:immutable.length,immutableChanges:changedImmutable,backup:archive,verifiedCopies:copies.length,buildFiles:artifactFiles.length,buildBytes:artifactFiles.reduce((sum,p)=>sum+fs.statSync(p).size,0),exeSha256:sha('Builds/Windows/phase4-demo-20261109-03/Edrath.exe'),reportLinksChecked:links.length,phase4Closed:false,phase2Closed:false};
+fs.writeFileSync('Docs/Phase4/Evidence/DeliveryAcceptance-20261109-03.json',JSON.stringify(acceptance,null,2)+'\n',{flag:'wx'});
+console.log(JSON.stringify(acceptance));

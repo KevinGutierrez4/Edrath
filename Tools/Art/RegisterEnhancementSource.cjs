@@ -1,0 +1,7 @@
+// Record a preserved built-in generation; never promotes a candidate or approves art.
+const fs=require('fs'),path=require('path'),cp=require('child_process');const [kind,source,prompt]=process.argv.slice(2);
+if(!['Capes','Shoulders','Gloves','Scarf','Belt'].includes(kind)||!source||!prompt)throw Error('Known kind, source and actual prompt file required.');
+for(const file of [source,prompt,'ArtDirection/candidates/ModularAppearance_v001/'+kind+'_source.png'])if(!fs.existsSync(file))throw Error('Missing input '+file);
+const out=source.replace(/\.png$/,'.record.json');if(out===source||fs.existsSync(out))throw Error('Fresh source record required.');
+const record={id:'artdirection/candidates/visualauditenhancement-v002/'+path.basename(source,'.png').toLowerCase().replaceAll('_','-'),kind:'sheet',source:'generated',files:[{path:source,role:'source'}],parent:['artdirection/anchors/protagonist-v001-pixel-anchor'],tool:{skill:'imagegen',builtin:true},params:{prompt_file:prompt,promptNormalization:'trim before invocation',transparent_background:true},inputs:[{path:'ArtDirection/anchors/Protagonist_v001_pixel_anchor.png'},{path:'ArtDirection/candidates/ModularAppearance_v001/'+kind+'_source.png'}],links:[{rel:'made-under',to:'art:direction',rev:2}],verdict:'amber',note:'Built-in raw candidate,3 existing categories x8 views; preserve original output. No promotion or human artistic approval.'};
+fs.writeFileSync(out,JSON.stringify(record,null,2)+'\n',{flag:'wx'});cp.execFileSync(process.execPath,['Tools/Art/RegisterModularArtwork.cjs',out],{stdio:'inherit'});

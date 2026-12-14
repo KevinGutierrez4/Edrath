@@ -1,0 +1,170 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea3a7b2112964ee4e88e53d3014f64ac, type: 3}
+  m_Name: PrologueContent
+  m_EditorClassIdentifier: Edrath.Runtime::Edrath.Prologue.PrologueContent
+  lines:
+  - id: opening0
+    speaker: Explorador
+    text: "Antes de la marca, antes de aquella voz, solo conoc\xEDa los caminos de
+      mi aldea."
+    clip: {fileID: 8300000, guid: 81cd93f6b3844db4a9394fe30b80bd2a, type: 3}
+  - id: opening1
+    speaker: Explorador
+    text: "Aquella ma\xF1ana, mi hogar parec\xEDa tan tranquilo como siempre."
+    clip: {fileID: 8300000, guid: 229c5661a1fe5f24a9fe9c4158559bbc, type: 3}
+  - id: opening2
+    speaker: Explorador
+    text: "Prepar\xE9 mis cosas. Quer\xEDa ver qu\xE9 quedaba m\xE1s all\xE1 de los
+      senderos conocidos."
+    clip: {fileID: 8300000, guid: 371527f12bf0e9047979d3dd59139879, type: 3}
+  - id: opening3
+    speaker: Explorador
+    text: "Las ruinas llevaban all\xED mucho antes que nosotros. Nadie se acercaba
+      a ellas."
+    clip: {fileID: 8300000, guid: 408d62f7788af704fa95897db485d366, type: 3}
+  - id: opening4
+    speaker: Explorador
+    text: "Cuanto m\xE1s avanzaba, m\xE1s lejos parec\xEDa quedar la aldea."
+    clip: {fileID: 8300000, guid: b5e9bad1002764449ab39a3a2f4306db, type: 3}
+  - id: opening5
+    speaker: Explorador
+    text: "Deb\xED dar la vuelta. Pero necesitaba saber qu\xE9 hab\xEDa al otro lado."
+    clip: {fileID: 8300000, guid: 7ebe4a783cea9e647ac97b4cd0be2afc, type: 3}
+  - id: ruins-entry
+    speaker: Explorador
+    text: "Desde fuera no parec\xEDa tan grande\u2026"
+    clip: {fileID: 8300000, guid: 4590c89c235be7d449ba4533c2818d86, type: 3}
+  - id: inscription
+    speaker: Explorador
+    text: "Alguien tall\xF3 esto con mucho cuidado. Apenas se distingue."
+    clip: {fileID: 8300000, guid: 71c4d1df5f7b0004bbe3224d2a7ca82c, type: 3}
+  - id: mechanism
+    speaker: Explorador
+    text: "Todav\xEDa se mueve. Ese contrapeso debe abrir la puerta."
+    clip: {fileID: 8300000, guid: c20a9724d99db154aba93994f00862b3, type: 3}
+  - id: discovery
+    speaker: Explorador
+    text: "Hay algo ah\xED\u2026 \xBFDe d\xF3nde viene esa luz?"
+    clip: {fileID: 8300000, guid: 16965d9c99adc974fb89aa1202d071dc, type: 3}
+  - id: contact
+    speaker: Explorador
+    text: "Solo quiero verlo m\xE1s de cerca\u2026"
+    clip: {fileID: 8300000, guid: 30bd43c7e8904b8468e7f6ec34e2dd95, type: 3}
+  - id: pain
+    speaker: Explorador
+    text: "\xA1Ah! \xBFQu\xE9\u2026 qu\xE9 me est\xE1 pasando?"
+    clip: {fileID: 8300000, guid: 3289777686d001c4a80ff75c617e021f, type: 3}
+  - id: mandate0
+    speaker: El Mandato
+    text: "Lev\xE1ntate."
+    clip: {fileID: 8300000, guid: f959febad887fab41874c60cf0b0a033, type: 3}
+  - id: mandate1
+    speaker: El Mandato
+    text: Tu camino acaba de comenzar.
+    clip: {fileID: 8300000, guid: 5f1684feea57b74469f5649c60de0f16, type: 3}
+  - id: mandate2
+    speaker: El Mandato
+    text: "Los sellos deben restaurarse. Recorrer\xE1s los cuatro continentes."
+    clip: {fileID: 8300000, guid: e67a5efe083ba0840ae34685df711205, type: 3}
+  - id: refusal
+    speaker: Explorador
+    text: "No\u2026 No puedo hacer esto."
+    clip: {fileID: 8300000, guid: cfeae0e562f5b2145be0daf057a2223c, type: 3}
+  - id: mandate3
+    speaker: El Mandato
+    text: No tienes permitido negarte.
+    clip: {fileID: 8300000, guid: 3e09432c69d7fd5499256fc88cad3fc7, type: 3}
+  - id: ending
+    speaker: Explorador
+    text: "La voz call\xF3. La marca permaneci\xF3. Y el camino hacia Veldrath ya
+      no era una elecci\xF3n."
+    clip: {fileID: 8300000, guid: e07e92bcf936b534c8e037b8f1a1a45d, type: 3}
+  villageBed: {fileID: 8300000, guid: 91e0822ccefbc2c418d630f08c07cb95, type: 3}
+  ruinsBed: {fileID: 8300000, guid: 36929f09a684047408eb287e64bef003, type: 3}
+  villageScore: {fileID: 8300000, guid: 81e39bd23d23a0f468bd798b4b5aa565, type: 3}
+  ruinsScore: {fileID: 8300000, guid: 0311d1d98b0724745828a978c335efa3, type: 3}
+  swell: {fileID: 8300000, guid: 9b445e21e2e3c504ba57ad31a89545a8, type: 3}
+  impact: {fileID: 8300000, guid: 5994fe6bb44b65a46a34429f2c16cd31, type: 3}
+  pulse: {fileID: 8300000, guid: 5c9b8dd9a9644fc4a97b3384a08a190d, type: 3}
+  mechanism: {fileID: 8300000, guid: f6f397d42ba626c4fabb8739aa9e2fa4, type: 3}
+  earthStep: {fileID: 8300000, guid: dd744f39bf5695b469af515dfc2d2b6a, type: 3}
+  stoneStep: {fileID: 8300000, guid: f6c82add1ba60af4e99aa2fe05def898, type: 3}
+  actingController: {fileID: 9100000, guid: ace9813515b525d418b6aa06b823913c, type: 2}
+  contactFrames:
+  - {fileID: 21300000, guid: 1ac4afca3dbf70d4f83c71c87d20e845, type: 3}
+  - {fileID: 21300000, guid: 63792926b1d89304c8bc467ea5a28405, type: 3}
+  - {fileID: 21300000, guid: 17d680723bcfea94d8489f54a4b5551e, type: 3}
+  - {fileID: 21300000, guid: 2d726f051ea8a754fbd25fd64958baee, type: 3}
+  - {fileID: 21300000, guid: 41e6b0103ce1b3742a9aafae70042b13, type: 3}
+  - {fileID: 21300000, guid: 3215f1fa23112c4468defa9d2d1a8223, type: 3}
+  - {fileID: 21300000, guid: 0fbec306c24ae004cbde8ef2d4fd8095, type: 3}
+  - {fileID: 21300000, guid: e7a01cd5860538747827e446a4d560a2, type: 3}
+  - {fileID: 21300000, guid: 41ea7909cd5ff764ab70dfe284edf3d7, type: 3}
+  - {fileID: 21300000, guid: 80d227286d5e16e44a0012650156d9c0, type: 3}
+  - {fileID: 21300000, guid: 4316e19438951254caabe62047bd635a, type: 3}
+  - {fileID: 21300000, guid: 9fd6a5c87dedf684daa7e25db4b0b897, type: 3}
+  - {fileID: 21300000, guid: 2f084e6eb3012014796308f7965aeb76, type: 3}
+  - {fileID: 21300000, guid: 3564a73b9d6da4940be4d065d31092dc, type: 3}
+  - {fileID: 21300000, guid: 7eb7e573b0b0a5c4a99b58b8db021355, type: 3}
+  - {fileID: 21300000, guid: eabef6672d7f44e4caef1644234ff163, type: 3}
+  standingFrames:
+  - {fileID: 21300000, guid: edac4c0ba45ed674c8e48cfc726f9ad1, type: 3}
+  - {fileID: 21300000, guid: 22f21dfadf8f49b4cb5baa5b84340470, type: 3}
+  - {fileID: 21300000, guid: d103ab822fd6c7347b1f6176276fb74b, type: 3}
+  - {fileID: 21300000, guid: ab1ecb2a3345cf642be61b1912b69ce1, type: 3}
+  - {fileID: 21300000, guid: 4a0a46d598a0ed84bab61ea3bde37697, type: 3}
+  - {fileID: 21300000, guid: a343f77dd99acb543be98761547f2173, type: 3}
+  - {fileID: 21300000, guid: f4ef95ccefccd634aac940c487323d3e, type: 3}
+  - {fileID: 21300000, guid: e8e63c92618860545be620f936e331c7, type: 3}
+  - {fileID: 21300000, guid: f42839908a08aef4b91685cf9c3856b0, type: 3}
+  - {fileID: 21300000, guid: bb5050ae64537674098be4adf01f5f30, type: 3}
+  - {fileID: 21300000, guid: 21be02e95e6ecb542991364eeff161a2, type: 3}
+  - {fileID: 21300000, guid: 6085648e359a0a6419d0043b08a154e5, type: 3}
+  - {fileID: 21300000, guid: 6ec0e4be93dcf5e498f202d0d437276b, type: 3}
+  - {fileID: 21300000, guid: 31afb53df3ea8f44186b99e1f9fa36df, type: 3}
+  - {fileID: 21300000, guid: 80417f69f0c98134ab40a06d44648fd7, type: 3}
+  - {fileID: 21300000, guid: cb6efe6aec0f1cd40818bc6131e73c2e, type: 3}
+  markPoints:
+  - {x: 66, y: 73}
+  - {x: 64, y: 71}
+  - {x: 58, y: 63}
+  - {x: 57, y: 58}
+  - {x: 48, y: 61}
+  - {x: 35, y: 65}
+  - {x: 32, y: 59}
+  - {x: 39, y: 49}
+  - {x: 56, y: 68}
+  - {x: 72, y: 61}
+  - {x: 76, y: 69}
+  - {x: 71, y: 65}
+  - {x: 75, y: 61}
+  - {x: 71, y: 72}
+  - {x: 71, y: 81}
+  - {x: 71, y: 84}
+  touchPoints:
+  - {x: 64, y: 74.41071}
+  - {x: 61, y: 70.86275}
+  - {x: 54, y: 62.617645}
+  - {x: 54, y: 60.720932}
+  - {x: 44, y: 61.15625}
+  - {x: 32, y: 65.548386}
+  - {x: 29, y: 58.294117}
+  - {x: 35, y: 49.214287}
+  - {x: 52, y: 68.52381}
+  - {x: 65, y: 69.246376}
+  - {x: 72, y: 70.617645}
+  - {x: 65, y: 68.8}
+  - {x: 64, y: 77.204544}
+  - {x: 63, y: 80.96154}
+  - {x: 68, y: 81.75676}
+  - {x: 67, y: 86.44118}

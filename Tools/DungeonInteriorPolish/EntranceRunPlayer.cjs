@@ -1,0 +1,9 @@
+const fs=require('node:fs'),path=require('node:path'),{spawn}=require('node:child_process');
+const root=path.resolve(__dirname,'../..'),doc='Docs/Phase9/Entrances_20261205_01';
+const build=JSON.parse(fs.readFileSync(path.join(root,doc,'BuildResult.json'),'utf8'));
+if(build.result!=='Succeeded'||build.errors!==0)throw Error('Successful cumulative build required');
+const folder=path.join(root,doc,'PlayerCheckVisible');if(fs.existsSync(folder))throw Error('Preserve earlier player evidence');fs.mkdirSync(folder);
+const args=['-batchmode','-force-d3d11','-screen-width','1280','-screen-height','720','-logFile',path.join(folder,'Player.log'),'-edrath-entrances-check','-edrath-evidence',folder];
+const startedUtc=new Date().toISOString(),child=spawn(path.join(root,build.path),args,{cwd:root,windowsHide:true,stdio:'ignore'});fs.writeFileSync(path.join(folder,'Launch.json'),JSON.stringify({startedUtc,pid:child.pid,executable:build.path,args},null,2));console.log(JSON.stringify({player:build.path,pid:child.pid}));
+const timer=setTimeout(()=>{fs.writeFileSync(path.join(folder,'Timeout.json'),JSON.stringify({utc:new Date().toISOString(),seconds:420}));child.kill();},420000);
+child.on('exit',(code,signal)=>{clearTimeout(timer);const p=path.join(folder,'Result.json'),fresh=fs.existsSync(p)&&fs.statSync(p).mtimeMs>=Date.parse(startedUtc),r=fresh?JSON.parse(fs.readFileSync(p,'utf8')):null;const log=fs.readFileSync(path.join(folder,'Player.log'),'utf8'),shaderErrors=/Shader error|Failed to create shader|FallbackErrorShader/.test(log);const result={startedUtc,finishedUtc:new Date().toISOString(),exit:code,signal,fresh,shaderErrors,success:code===0&&fresh&&r?.success&&r.views===8&&r.frames>=40&&!shaderErrors,report:r};fs.writeFileSync(path.join(folder,'NativeResult.json'),JSON.stringify(result,null,2));console.log(JSON.stringify(result));process.exitCode=result.success?0:2;});

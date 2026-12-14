@@ -1,0 +1,12 @@
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),hash=require('../EnvironmentPolish/Hash.cjs');
+const root=path.resolve(__dirname,'../..'),doc='Docs/Phase9/PurposefulEncounters_20261201_01';const read=p=>JSON.parse(fs.readFileSync(path.join(root,p)));
+const delivery=read(`${doc}/DeliveryVerification.json`),gate=read(`${doc}/BuildGate.json`),state=read('Docs/DevelopmentRoadmap/CurrentTaskState.json');assert(delivery.passed&&state.phase9PurposefulEncountersTask.phaseClosed===false);
+for(const f of gate.sources)assert.equal(hash(path.join(root,f.path)),f.sha256,f.path);
+const initial=read(`${doc}/BeforeSources.json`),oldPaths=new Set(initial.map(f=>f.path)),added=gate.sources.filter(f=>!oldPaths.has(f.path));assert.equal(added.length,13);for(const f of added)assert(f.path.startsWith('Assets/Game/Art/Phase9PurposefulEncounters_v001')||/\/(PurposefulEncounters|PurposefulEncounterAcceptance|PurposefulEncounterTests|PurposefulEncounterJourney|PurposefulEncountersAuthor)\.cs(?:\.meta)?$/.test(f.path),f.path);
+const html=fs.readFileSync(path.join(root,doc,'Gallery.html'),'utf8');for(const match of html.matchAll(/(?:href|src)="([^"]+)"/g))assert(fs.existsSync(path.resolve(root,doc,match[1])),match[1]);
+const report=fs.readFileSync(path.join(root,doc,'ImplementationReport.md'),'utf8');assert(report.split('\n').length>60,'Readable Markdown report');assert(report.includes('900 segundos')&&report.includes('298 capturas'));
+for(const f of read('.phase-backups/PurposefulEncountersBefore_20261201_01/Manifest.json').files)assert.equal(hash(path.join(root,'.phase-backups/PurposefulEncountersBefore_20261201_01',f.path)),f.sha256);
+const refresh=read(`${doc}/CleanupGuardsRefresh.json`);assert(refresh.passed&&refresh.deleted===0&&refresh.selectedStillPresentAndHashMatched===298);
+for(const f of read('Docs/DevelopmentRoadmap/UnusedCleanup_20261130_01/MetadataGuards.json'))assert.equal(hash(path.join(root,f.path)),f.sha256,f.path);
+const exe=`Builds/Windows/${delivery.build}/Edrath.exe`;const proof={passed:true,utc:new Date().toISOString(),sourceFiles:gate.sources.length,sourceDrift:0,galleryReferencesChecked:true,backupsVerified:true,cleanupDeleted:0,phase9Open:true,build:delivery.build,executableSha256:hash(path.join(root,exe)),executableBytes:fs.statSync(path.join(root,exe)).size};
+fs.writeFileSync(path.join(root,doc,'FinalCheck.json'),JSON.stringify(proof,null,2),{flag:'wx'});console.log(JSON.stringify(proof));

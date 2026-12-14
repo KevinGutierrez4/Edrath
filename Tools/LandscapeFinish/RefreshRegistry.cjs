@@ -1,0 +1,10 @@
+const fs=require('node:fs'),crypto=require('node:crypto'),path=require('node:path');
+const root=path.resolve(__dirname,'../..'),doc='Docs/Phase9/LandscapeFinish_20261130_01',asset='Assets/Game/Art/Phase9LandscapeFinish_v001/RootedGreenEarth.mat';
+const current=crypto.createHash('sha256').update(fs.readFileSync(path.join(root,asset))).digest('hex');
+const gate=JSON.parse(fs.readFileSync(path.join(root,doc,'BuildGate.json'))).sources.find(f=>f.path===asset);
+const native=JSON.parse(fs.readFileSync(path.join(root,doc,'Processes/player-landscape-native-01/NativeResult.json')));
+if(!gate||gate.sha256!==current||!native.success)throw Error('Only register the actually tested and built source');
+const before=JSON.parse(fs.readFileSync(path.join(root,doc,'Registry/phase9_landscape-finish_authored-environment-v001.json')));
+before.note+=' Registry correction after SourceCheckFinal.json reported stale hash of own RootedGreenEarth.mat. Actual current SHA256 matches the final Edit/Play source BuildGate and the source-verified successful Windows build. No game files changed for this ledger correction; prior row preserved. Human art review remains pending.';
+const out=path.join(root,doc,'Registry/AuthoredEnvironmentRevision02.json');fs.writeFileSync(out,JSON.stringify(before,null,2),{flag:'wx'});
+console.log(JSON.stringify({file:out,gateHash:current}));

@@ -1,0 +1,13 @@
+        [UnityTest,Timeout(360000)]public IEnumerator LegacyBalanceCreditUsesEarnedLedgerAndCannotRepeat()
+        {
+            var bag=world.Host.Actor.Session;Assert.False(bag.HasClaimed("campaign:f10:wolf"));Assert.True(bag.Claim("campaign:f10:wolf",30,Array.Empty<ItemStack>()));int xp=bag.Experience;
+            var snapshot=world.Host.CaptureSnapshot();snapshot.nivoria.balanceRevision=0;frontier.ValidateRestore(snapshot);frontier.RestoreFrom(snapshot);
+            yield return Wait(()=>frontier.CaptureState().balanceRevision==1,"Earned reward migration");Assert.AreEqual(xp+90,bag.Experience);Assert.False(bag.HasClaimed("campaign:f10:balance-revision1:gallery:captain"),"Unplayed bosses grant nothing");
+            snapshot=world.Host.CaptureSnapshot();snapshot.nivoria.balanceRevision=0;frontier.RestoreFrom(snapshot);yield return Wait(()=>frontier.CaptureState().balanceRevision==1,"Repeated old revision");Assert.AreEqual(xp+90,bag.Experience);
+        }
+        [UnityTest,Timeout(360000)]public IEnumerator RegionalAttackReservationSeparatesNearbyPreparations()
+        {
+            frontier.enabled=false;foreach(var e in frontier.RegionalEnemies){e.Brain.enabled=false;e.Attack.Cancel();e.Mover.Stop();}
+            var knight=frontier.FamilyEnemy(0);var priest=frontier.FamilyEnemy(4);var p=NivoriaFrontier.Origin+new Vector3(0,.05f,90);Assert.True(knight.Mover.Warp(p));Assert.True(priest.Mover.Warp(p+Vector3.right*2));world.Host.Arena.Player.Teleport(p+Vector3.forward*2,Quaternion.identity);Physics.SyncTransforms();yield return null;
+            var target=world.Host.Arena.Player.transform.position;Assert.True(knight.Attack.TryBegin(knight.Definition.Attacks[0],target));Assert.False(priest.Attack.CanUse(priest.Definition.Attacks[0],target),"Two nearby windups cannot overlap");knight.Attack.Cancel();Assert.True(priest.Attack.CanUse(priest.Definition.Attacks[0],target),"Cancellation releases the regional turn");Time.timeScale=0;Assert.False(priest.Attack.TryBegin(priest.Definition.Attacks[0],target));Time.timeScale=1;
+        }

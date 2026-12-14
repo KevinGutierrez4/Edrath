@@ -1,0 +1,5973 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 09b902fbb603d354b953d85f9306f21d, type: 3}
+  m_Name: Library04
+  m_EditorClassIdentifier: Edrath.Runtime::Edrath.Weapons.WeaponPresentationLibrary
+  Bundles:
+  - Kind: 1
+    Controller: {fileID: 22100000, guid: dbd74973405bec84d934164aec08247c, type: 2}
+    GuardStates: []
+    EnabledForPrototype: 0
+  Sources:
+  - Sprite: {fileID: 21300000, guid: 4e3afef1c6a8a184080018b83440cf8e, type: 3}
+    Direction: 0
+    Cut: 105
+    Head: {x: 124, y: 133}
+    LeftHand: {x: 142, y: 70}
+    RightHand: {x: 108, y: 57}
+    Neck: {x: 124, y: 105}
+    Waist: {x: 124, y: 76}
+    ShoulderLeft: {x: 136, y: 89}
+    ShoulderRight: {x: 112, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 106
+      y: 69
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 76}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: e7cc17ad7fabb8946869fa9b76b5d475, type: 3}
+    Direction: 0
+    Cut: 105
+    Head: {x: 124, y: 133}
+    LeftHand: {x: 142, y: 70}
+    RightHand: {x: 108, y: 57}
+    Neck: {x: 124, y: 105}
+    Waist: {x: 124, y: 76}
+    ShoulderLeft: {x: 136, y: 89}
+    ShoulderRight: {x: 112, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 106
+      y: 69
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 76}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 84774ba598556a8458acd6a46bb1d0d0, type: 3}
+    Direction: 0
+    Cut: 105
+    Head: {x: 124, y: 133}
+    LeftHand: {x: 142, y: 70}
+    RightHand: {x: 108, y: 57}
+    Neck: {x: 124, y: 105}
+    Waist: {x: 124, y: 76}
+    ShoulderLeft: {x: 136, y: 89}
+    ShoulderRight: {x: 112, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 106
+      y: 69
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 76}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: c84b0433cb4f1094a86d5a0a4dce1f07, type: 3}
+    Direction: 0
+    Cut: 105
+    Head: {x: 124, y: 133}
+    LeftHand: {x: 142, y: 70}
+    RightHand: {x: 108, y: 57}
+    Neck: {x: 124, y: 105}
+    Waist: {x: 124, y: 76}
+    ShoulderLeft: {x: 136, y: 89}
+    ShoulderRight: {x: 112, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 106
+      y: 69
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 76}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: d1f44699ed4182e478f547e2eb534207, type: 3}
+    Direction: 0
+    Cut: 106
+    Head: {x: 124, y: 134}
+    LeftHand: {x: 142, y: 71}
+    RightHand: {x: 108, y: 58}
+    Neck: {x: 124, y: 106}
+    Waist: {x: 124, y: 77}
+    ShoulderLeft: {x: 136, y: 90}
+    ShoulderRight: {x: 112, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 106
+      y: 70
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 77}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: d15d761d28aca5f4aa86bd5721421d19, type: 3}
+    Direction: 0
+    Cut: 105
+    Head: {x: 124, y: 133}
+    LeftHand: {x: 142, y: 70}
+    RightHand: {x: 108, y: 57}
+    Neck: {x: 124, y: 105}
+    Waist: {x: 124, y: 76}
+    ShoulderLeft: {x: 136, y: 89}
+    ShoulderRight: {x: 112, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 106
+      y: 69
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 76}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 2728c80e3d369f145b13bae4a7716fc7, type: 3}
+    Direction: 0
+    Cut: 105
+    Head: {x: 124, y: 133}
+    LeftHand: {x: 142, y: 70}
+    RightHand: {x: 108, y: 57}
+    Neck: {x: 124, y: 105}
+    Waist: {x: 124, y: 76}
+    ShoulderLeft: {x: 136, y: 89}
+    ShoulderRight: {x: 112, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 106
+      y: 69
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 76}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 1329a007186b2d948998dedf78fbc047, type: 3}
+    Direction: 0
+    Cut: 105
+    Head: {x: 124, y: 133}
+    LeftHand: {x: 142, y: 70}
+    RightHand: {x: 108, y: 57}
+    Neck: {x: 124, y: 105}
+    Waist: {x: 124, y: 76}
+    ShoulderLeft: {x: 136, y: 89}
+    ShoulderRight: {x: 112, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 106
+      y: 69
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 76}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: f304fb4e575592e498ca7b43c39fa11e, type: 3}
+    Direction: 1
+    Cut: 105
+    Head: {x: 123, y: 133}
+    LeftHand: {x: 137, y: 73}
+    RightHand: {x: 105, y: 62}
+    Neck: {x: 123, y: 105}
+    Waist: {x: 124, y: 77}
+    ShoulderLeft: {x: 135, y: 92}
+    ShoulderRight: {x: 113, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 70
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 77}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 3aeefb21bcb92ce47bd6cd90be323022, type: 3}
+    Direction: 1
+    Cut: 105
+    Head: {x: 123, y: 133}
+    LeftHand: {x: 137, y: 73}
+    RightHand: {x: 105, y: 62}
+    Neck: {x: 123, y: 105}
+    Waist: {x: 124, y: 77}
+    ShoulderLeft: {x: 135, y: 92}
+    ShoulderRight: {x: 113, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 70
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 77}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 4b61da876ff61fe4e9ba3d716d3f1c8d, type: 3}
+    Direction: 1
+    Cut: 105
+    Head: {x: 123, y: 133}
+    LeftHand: {x: 137, y: 73}
+    RightHand: {x: 105, y: 62}
+    Neck: {x: 123, y: 105}
+    Waist: {x: 124, y: 77}
+    ShoulderLeft: {x: 135, y: 92}
+    ShoulderRight: {x: 113, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 70
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 77}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: c3d995ded034dc340b6e44a071ba2570, type: 3}
+    Direction: 1
+    Cut: 105
+    Head: {x: 123, y: 133}
+    LeftHand: {x: 137, y: 73}
+    RightHand: {x: 105, y: 62}
+    Neck: {x: 123, y: 105}
+    Waist: {x: 124, y: 77}
+    ShoulderLeft: {x: 135, y: 92}
+    ShoulderRight: {x: 113, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 70
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 77}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: e28904365778acb46abe9cf5ac5f2ec6, type: 3}
+    Direction: 1
+    Cut: 105
+    Head: {x: 123, y: 133}
+    LeftHand: {x: 137, y: 73}
+    RightHand: {x: 105, y: 62}
+    Neck: {x: 123, y: 105}
+    Waist: {x: 124, y: 77}
+    ShoulderLeft: {x: 135, y: 92}
+    ShoulderRight: {x: 113, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 70
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 77}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: b8ff44f368f70a94ebf9614bc77af546, type: 3}
+    Direction: 1
+    Cut: 105
+    Head: {x: 123, y: 133}
+    LeftHand: {x: 137, y: 73}
+    RightHand: {x: 105, y: 62}
+    Neck: {x: 123, y: 105}
+    Waist: {x: 124, y: 77}
+    ShoulderLeft: {x: 135, y: 92}
+    ShoulderRight: {x: 113, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 70
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 77}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 4832ce683da28fa499ee982e99d74716, type: 3}
+    Direction: 1
+    Cut: 105
+    Head: {x: 123, y: 133}
+    LeftHand: {x: 137, y: 73}
+    RightHand: {x: 105, y: 62}
+    Neck: {x: 123, y: 105}
+    Waist: {x: 124, y: 77}
+    ShoulderLeft: {x: 135, y: 92}
+    ShoulderRight: {x: 113, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 70
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 77}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 415102265ac238143b575243acb84e25, type: 3}
+    Direction: 1
+    Cut: 105
+    Head: {x: 123, y: 133}
+    LeftHand: {x: 137, y: 73}
+    RightHand: {x: 105, y: 62}
+    Neck: {x: 123, y: 105}
+    Waist: {x: 124, y: 77}
+    ShoulderLeft: {x: 135, y: 92}
+    ShoulderRight: {x: 113, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 70
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 77}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: f649567b36c90024bb0f2c41ca7ff299, type: 3}
+    Direction: 2
+    Cut: 109
+    Head: {x: 120, y: 137}
+    LeftHand: {x: 104, y: 71}
+    RightHand: {x: 127, y: 79}
+    Neck: {x: 121, y: 109}
+    Waist: {x: 123, y: 77}
+    ShoulderLeft: {x: 118, y: 95}
+    ShoulderRight: {x: 126, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 113
+      y: 69
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 123, y: 77}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 78bf0369b1059a04fbfdbce9ba3dc5c7, type: 3}
+    Direction: 2
+    Cut: 109
+    Head: {x: 120, y: 137}
+    LeftHand: {x: 104, y: 71}
+    RightHand: {x: 127, y: 79}
+    Neck: {x: 121, y: 109}
+    Waist: {x: 123, y: 77}
+    ShoulderLeft: {x: 118, y: 95}
+    ShoulderRight: {x: 126, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 113
+      y: 69
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 123, y: 77}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: a8cb1d296858096488eef06832d3780d, type: 3}
+    Direction: 2
+    Cut: 110
+    Head: {x: 120, y: 138}
+    LeftHand: {x: 104, y: 72}
+    RightHand: {x: 127, y: 80}
+    Neck: {x: 121, y: 110}
+    Waist: {x: 123, y: 78}
+    ShoulderLeft: {x: 118, y: 96}
+    ShoulderRight: {x: 126, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 113
+      y: 70
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 123, y: 78}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: dbbc2e94b8065124f9125a3858c6ee61, type: 3}
+    Direction: 2
+    Cut: 110
+    Head: {x: 120, y: 138}
+    LeftHand: {x: 104, y: 72}
+    RightHand: {x: 127, y: 80}
+    Neck: {x: 121, y: 110}
+    Waist: {x: 123, y: 78}
+    ShoulderLeft: {x: 118, y: 96}
+    ShoulderRight: {x: 126, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 113
+      y: 70
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 123, y: 78}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 9e5a3d14b9e6b374783477957b24b474, type: 3}
+    Direction: 2
+    Cut: 110
+    Head: {x: 120, y: 138}
+    LeftHand: {x: 104, y: 72}
+    RightHand: {x: 127, y: 80}
+    Neck: {x: 121, y: 110}
+    Waist: {x: 123, y: 78}
+    ShoulderLeft: {x: 118, y: 96}
+    ShoulderRight: {x: 126, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 113
+      y: 70
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 123, y: 78}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 1b92f1cc9d62e744cb2567880a531c4a, type: 3}
+    Direction: 2
+    Cut: 110
+    Head: {x: 120, y: 138}
+    LeftHand: {x: 104, y: 72}
+    RightHand: {x: 127, y: 80}
+    Neck: {x: 121, y: 110}
+    Waist: {x: 123, y: 78}
+    ShoulderLeft: {x: 118, y: 96}
+    ShoulderRight: {x: 126, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 113
+      y: 70
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 123, y: 78}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 3fd96e7e11de3fd4092e55a228d84c99, type: 3}
+    Direction: 2
+    Cut: 110
+    Head: {x: 120, y: 138}
+    LeftHand: {x: 104, y: 72}
+    RightHand: {x: 127, y: 80}
+    Neck: {x: 121, y: 110}
+    Waist: {x: 123, y: 78}
+    ShoulderLeft: {x: 118, y: 96}
+    ShoulderRight: {x: 126, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 113
+      y: 70
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 123, y: 78}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 345acac20783b76409458084f28a2e35, type: 3}
+    Direction: 2
+    Cut: 109
+    Head: {x: 120, y: 137}
+    LeftHand: {x: 104, y: 71}
+    RightHand: {x: 127, y: 79}
+    Neck: {x: 121, y: 109}
+    Waist: {x: 123, y: 77}
+    ShoulderLeft: {x: 118, y: 95}
+    ShoulderRight: {x: 126, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 113
+      y: 69
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 123, y: 77}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 643580107ae2e2f49b4bbe288290dddc, type: 3}
+    Direction: 3
+    Cut: 107
+    Head: {x: 132, y: 135}
+    LeftHand: {x: 114, y: 76}
+    RightHand: {x: 145, y: 77}
+    Neck: {x: 131, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 119, y: 95}
+    ShoulderRight: {x: 141, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 1b64da099e9ece5428552d25e03db6ec, type: 3}
+    Direction: 3
+    Cut: 107
+    Head: {x: 132, y: 135}
+    LeftHand: {x: 114, y: 76}
+    RightHand: {x: 145, y: 77}
+    Neck: {x: 131, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 119, y: 95}
+    ShoulderRight: {x: 141, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 0caf7a74cdda7a649b3545b8f7805430, type: 3}
+    Direction: 3
+    Cut: 107
+    Head: {x: 132, y: 135}
+    LeftHand: {x: 114, y: 76}
+    RightHand: {x: 145, y: 77}
+    Neck: {x: 131, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 119, y: 95}
+    ShoulderRight: {x: 141, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: f933533bea345fc488b3a9d45b0b4efb, type: 3}
+    Direction: 3
+    Cut: 107
+    Head: {x: 132, y: 135}
+    LeftHand: {x: 114, y: 76}
+    RightHand: {x: 145, y: 77}
+    Neck: {x: 131, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 119, y: 95}
+    ShoulderRight: {x: 141, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: e3054dce8ba800344a06db376205a985, type: 3}
+    Direction: 3
+    Cut: 107
+    Head: {x: 132, y: 135}
+    LeftHand: {x: 114, y: 76}
+    RightHand: {x: 145, y: 77}
+    Neck: {x: 131, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 119, y: 95}
+    ShoulderRight: {x: 141, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 1bf5a3dd09edbbd4e8d696f799b2d8c0, type: 3}
+    Direction: 3
+    Cut: 107
+    Head: {x: 132, y: 135}
+    LeftHand: {x: 114, y: 76}
+    RightHand: {x: 145, y: 77}
+    Neck: {x: 131, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 119, y: 95}
+    ShoulderRight: {x: 141, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 081a9e42e06f0f14baad7e8b1ba619a0, type: 3}
+    Direction: 3
+    Cut: 107
+    Head: {x: 132, y: 135}
+    LeftHand: {x: 114, y: 76}
+    RightHand: {x: 145, y: 77}
+    Neck: {x: 131, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 119, y: 95}
+    ShoulderRight: {x: 141, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 29ef0e198c28bd04f8e0c63ee2f37a58, type: 3}
+    Direction: 3
+    Cut: 107
+    Head: {x: 132, y: 135}
+    LeftHand: {x: 114, y: 76}
+    RightHand: {x: 145, y: 77}
+    Neck: {x: 131, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 119, y: 95}
+    ShoulderRight: {x: 141, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 57253566fb579014881e2c2f4cfc2922, type: 3}
+    Direction: 4
+    Cut: 107
+    Head: {x: 128, y: 135}
+    LeftHand: {x: 115, y: 75}
+    RightHand: {x: 148, y: 76}
+    Neck: {x: 128, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 117, y: 93}
+    ShoulderRight: {x: 139, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 66
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: fa08e1803a0f76a41bf905e891f0a3a3, type: 3}
+    Direction: 4
+    Cut: 107
+    Head: {x: 128, y: 135}
+    LeftHand: {x: 115, y: 75}
+    RightHand: {x: 148, y: 76}
+    Neck: {x: 128, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 117, y: 93}
+    ShoulderRight: {x: 139, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 66
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 8d1f34ed18dd779439a49252027561c5, type: 3}
+    Direction: 4
+    Cut: 107
+    Head: {x: 128, y: 135}
+    LeftHand: {x: 115, y: 75}
+    RightHand: {x: 148, y: 76}
+    Neck: {x: 128, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 117, y: 93}
+    ShoulderRight: {x: 139, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 66
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 748a8e768cd3be249a47bfa7eb28cecd, type: 3}
+    Direction: 4
+    Cut: 107
+    Head: {x: 128, y: 135}
+    LeftHand: {x: 115, y: 75}
+    RightHand: {x: 148, y: 76}
+    Neck: {x: 128, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 117, y: 93}
+    ShoulderRight: {x: 139, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 66
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 3ed5d0e2724279a4db6481f81e15381b, type: 3}
+    Direction: 4
+    Cut: 108
+    Head: {x: 128, y: 136}
+    LeftHand: {x: 115, y: 76}
+    RightHand: {x: 148, y: 77}
+    Neck: {x: 128, y: 108}
+    Waist: {x: 129, y: 76}
+    ShoulderLeft: {x: 117, y: 94}
+    ShoulderRight: {x: 139, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 67
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 76}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 786a9bd42de38c74da8fcdb202e79527, type: 3}
+    Direction: 4
+    Cut: 107
+    Head: {x: 128, y: 135}
+    LeftHand: {x: 115, y: 75}
+    RightHand: {x: 148, y: 76}
+    Neck: {x: 128, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 117, y: 93}
+    ShoulderRight: {x: 139, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 66
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 3eac5c7bd5fc2c04097c5361092a36c7, type: 3}
+    Direction: 4
+    Cut: 107
+    Head: {x: 128, y: 135}
+    LeftHand: {x: 115, y: 75}
+    RightHand: {x: 148, y: 76}
+    Neck: {x: 128, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 117, y: 93}
+    ShoulderRight: {x: 139, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 66
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 3327dc2d76c00024fa9c2ab997d92408, type: 3}
+    Direction: 4
+    Cut: 107
+    Head: {x: 128, y: 135}
+    LeftHand: {x: 115, y: 75}
+    RightHand: {x: 148, y: 76}
+    Neck: {x: 128, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 117, y: 93}
+    ShoulderRight: {x: 139, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 66
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 757dd30aeb561034891641a850592409, type: 3}
+    Direction: 5
+    Cut: 107
+    Head: {x: 122, y: 135}
+    LeftHand: {x: 131, y: 76}
+    RightHand: {x: 136, y: 80}
+    Neck: {x: 123, y: 107}
+    Waist: {x: 125, y: 75}
+    ShoulderLeft: {x: 134, y: 95}
+    ShoulderRight: {x: 134, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 125, y: 75}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 0992f69d9c1fcce42b0b02a49fdb8f10, type: 3}
+    Direction: 5
+    Cut: 107
+    Head: {x: 122, y: 135}
+    LeftHand: {x: 131, y: 76}
+    RightHand: {x: 136, y: 80}
+    Neck: {x: 123, y: 107}
+    Waist: {x: 125, y: 75}
+    ShoulderLeft: {x: 134, y: 95}
+    ShoulderRight: {x: 134, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 125, y: 75}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 86681b0c24f9d8f49be030529228306b, type: 3}
+    Direction: 5
+    Cut: 108
+    Head: {x: 122, y: 136}
+    LeftHand: {x: 131, y: 77}
+    RightHand: {x: 136, y: 81}
+    Neck: {x: 123, y: 108}
+    Waist: {x: 125, y: 76}
+    ShoulderLeft: {x: 134, y: 96}
+    ShoulderRight: {x: 134, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 67
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 125, y: 76}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: f724741d08c73924cb0b613c0122f52c, type: 3}
+    Direction: 5
+    Cut: 108
+    Head: {x: 122, y: 136}
+    LeftHand: {x: 131, y: 77}
+    RightHand: {x: 136, y: 81}
+    Neck: {x: 123, y: 108}
+    Waist: {x: 125, y: 76}
+    ShoulderLeft: {x: 134, y: 96}
+    ShoulderRight: {x: 134, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 67
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 125, y: 76}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 61d4ff102e525684f94e6a02ada2525a, type: 3}
+    Direction: 5
+    Cut: 108
+    Head: {x: 122, y: 136}
+    LeftHand: {x: 131, y: 77}
+    RightHand: {x: 136, y: 81}
+    Neck: {x: 123, y: 108}
+    Waist: {x: 125, y: 76}
+    ShoulderLeft: {x: 134, y: 96}
+    ShoulderRight: {x: 134, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 67
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 125, y: 76}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 60b6a6d6b6c001346b359822002767b7, type: 3}
+    Direction: 5
+    Cut: 108
+    Head: {x: 122, y: 136}
+    LeftHand: {x: 131, y: 77}
+    RightHand: {x: 136, y: 81}
+    Neck: {x: 123, y: 108}
+    Waist: {x: 125, y: 76}
+    ShoulderLeft: {x: 134, y: 96}
+    ShoulderRight: {x: 134, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 67
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 125, y: 76}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: ed1e95b8b5357a94a946b6c8c97dca9f, type: 3}
+    Direction: 5
+    Cut: 108
+    Head: {x: 122, y: 136}
+    LeftHand: {x: 131, y: 77}
+    RightHand: {x: 136, y: 81}
+    Neck: {x: 123, y: 108}
+    Waist: {x: 125, y: 76}
+    ShoulderLeft: {x: 134, y: 96}
+    ShoulderRight: {x: 134, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 67
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 125, y: 76}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 1ca7605d28bf24540835b75441dcc131, type: 3}
+    Direction: 5
+    Cut: 107
+    Head: {x: 122, y: 135}
+    LeftHand: {x: 131, y: 76}
+    RightHand: {x: 136, y: 80}
+    Neck: {x: 123, y: 107}
+    Waist: {x: 125, y: 75}
+    ShoulderLeft: {x: 134, y: 95}
+    ShoulderRight: {x: 134, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 125, y: 75}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: c2b01260ba2261a4cb399bca23c2a9f2, type: 3}
+    Direction: 6
+    Cut: 108
+    Head: {x: 134, y: 136}
+    LeftHand: {x: 129, y: 79}
+    RightHand: {x: 152, y: 70}
+    Neck: {x: 133, y: 108}
+    Waist: {x: 131, y: 77}
+    ShoulderLeft: {x: 128, y: 95}
+    ShoulderRight: {x: 136, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 119
+      y: 68
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 77}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: e3d02bf7b69578b498a04dca19b762a9, type: 3}
+    Direction: 6
+    Cut: 108
+    Head: {x: 134, y: 136}
+    LeftHand: {x: 129, y: 79}
+    RightHand: {x: 152, y: 70}
+    Neck: {x: 133, y: 108}
+    Waist: {x: 131, y: 77}
+    ShoulderLeft: {x: 128, y: 95}
+    ShoulderRight: {x: 136, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 119
+      y: 68
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 77}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 06695c6bdd6beee468097e5c1efa178b, type: 3}
+    Direction: 6
+    Cut: 109
+    Head: {x: 134, y: 137}
+    LeftHand: {x: 129, y: 80}
+    RightHand: {x: 152, y: 71}
+    Neck: {x: 133, y: 109}
+    Waist: {x: 131, y: 78}
+    ShoulderLeft: {x: 128, y: 96}
+    ShoulderRight: {x: 136, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 119
+      y: 69
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 78}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: a5bbd35c73f04ca4fba9d21c731b0199, type: 3}
+    Direction: 6
+    Cut: 109
+    Head: {x: 134, y: 137}
+    LeftHand: {x: 129, y: 80}
+    RightHand: {x: 152, y: 71}
+    Neck: {x: 133, y: 109}
+    Waist: {x: 131, y: 78}
+    ShoulderLeft: {x: 128, y: 96}
+    ShoulderRight: {x: 136, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 119
+      y: 69
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 78}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 41cdfe6fe3451874e875fd5868ebaf30, type: 3}
+    Direction: 6
+    Cut: 109
+    Head: {x: 134, y: 137}
+    LeftHand: {x: 129, y: 80}
+    RightHand: {x: 152, y: 71}
+    Neck: {x: 133, y: 109}
+    Waist: {x: 131, y: 78}
+    ShoulderLeft: {x: 128, y: 96}
+    ShoulderRight: {x: 136, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 119
+      y: 69
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 78}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 94cba90187f8ad94297ccd16bd618571, type: 3}
+    Direction: 6
+    Cut: 109
+    Head: {x: 134, y: 137}
+    LeftHand: {x: 129, y: 80}
+    RightHand: {x: 152, y: 71}
+    Neck: {x: 133, y: 109}
+    Waist: {x: 131, y: 78}
+    ShoulderLeft: {x: 128, y: 96}
+    ShoulderRight: {x: 136, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 119
+      y: 69
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 78}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 0dfa60fe0d8329b4abc9fc7992bdc350, type: 3}
+    Direction: 6
+    Cut: 109
+    Head: {x: 134, y: 137}
+    LeftHand: {x: 129, y: 80}
+    RightHand: {x: 152, y: 71}
+    Neck: {x: 133, y: 109}
+    Waist: {x: 131, y: 78}
+    ShoulderLeft: {x: 128, y: 96}
+    ShoulderRight: {x: 136, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 119
+      y: 69
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 78}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 5cc243167c9821441a36c6681e190e89, type: 3}
+    Direction: 6
+    Cut: 108
+    Head: {x: 134, y: 136}
+    LeftHand: {x: 129, y: 79}
+    RightHand: {x: 152, y: 70}
+    Neck: {x: 133, y: 108}
+    Waist: {x: 131, y: 77}
+    ShoulderLeft: {x: 128, y: 95}
+    ShoulderRight: {x: 136, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 119
+      y: 68
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 77}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 8f22e77d9b0a66b4e964a6b75711badb, type: 3}
+    Direction: 7
+    Cut: 104
+    Head: {x: 129, y: 132}
+    LeftHand: {x: 149, y: 61}
+    RightHand: {x: 117, y: 72}
+    Neck: {x: 129, y: 104}
+    Waist: {x: 128, y: 76}
+    ShoulderLeft: {x: 139, y: 91}
+    ShoulderRight: {x: 117, y: 91}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 69
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 76}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: c7a5adcfe22f0b149811f29345b5d921, type: 3}
+    Direction: 7
+    Cut: 104
+    Head: {x: 129, y: 132}
+    LeftHand: {x: 149, y: 61}
+    RightHand: {x: 117, y: 72}
+    Neck: {x: 129, y: 104}
+    Waist: {x: 128, y: 76}
+    ShoulderLeft: {x: 139, y: 91}
+    ShoulderRight: {x: 117, y: 91}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 69
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 76}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: e25168a85adea3344ba55f9c21fee802, type: 3}
+    Direction: 7
+    Cut: 104
+    Head: {x: 129, y: 132}
+    LeftHand: {x: 149, y: 61}
+    RightHand: {x: 117, y: 72}
+    Neck: {x: 129, y: 104}
+    Waist: {x: 128, y: 76}
+    ShoulderLeft: {x: 139, y: 91}
+    ShoulderRight: {x: 117, y: 91}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 69
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 76}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: fe14b3cf425f641419aeb2b2eb6fe7b6, type: 3}
+    Direction: 7
+    Cut: 104
+    Head: {x: 129, y: 132}
+    LeftHand: {x: 149, y: 61}
+    RightHand: {x: 117, y: 72}
+    Neck: {x: 129, y: 104}
+    Waist: {x: 128, y: 76}
+    ShoulderLeft: {x: 139, y: 91}
+    ShoulderRight: {x: 117, y: 91}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 69
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 76}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: bea250653a961dc47acca7969258af3b, type: 3}
+    Direction: 7
+    Cut: 105
+    Head: {x: 129, y: 133}
+    LeftHand: {x: 149, y: 62}
+    RightHand: {x: 117, y: 73}
+    Neck: {x: 129, y: 105}
+    Waist: {x: 128, y: 77}
+    ShoulderLeft: {x: 139, y: 92}
+    ShoulderRight: {x: 117, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 70
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 77}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: b41b2bf0c657c2942bca5fb80d9caf03, type: 3}
+    Direction: 7
+    Cut: 104
+    Head: {x: 129, y: 132}
+    LeftHand: {x: 149, y: 61}
+    RightHand: {x: 117, y: 72}
+    Neck: {x: 129, y: 104}
+    Waist: {x: 128, y: 76}
+    ShoulderLeft: {x: 139, y: 91}
+    ShoulderRight: {x: 117, y: 91}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 69
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 76}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: a53f3b383b619e44e99aa46ee55e9fdb, type: 3}
+    Direction: 7
+    Cut: 104
+    Head: {x: 129, y: 132}
+    LeftHand: {x: 149, y: 61}
+    RightHand: {x: 117, y: 72}
+    Neck: {x: 129, y: 104}
+    Waist: {x: 128, y: 76}
+    ShoulderLeft: {x: 139, y: 91}
+    ShoulderRight: {x: 117, y: 91}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 69
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 76}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: c7b81338a51581c4d847bef344645a90, type: 3}
+    Direction: 7
+    Cut: 104
+    Head: {x: 129, y: 132}
+    LeftHand: {x: 149, y: 61}
+    RightHand: {x: 117, y: 72}
+    Neck: {x: 129, y: 104}
+    Waist: {x: 128, y: 76}
+    ShoulderLeft: {x: 139, y: 91}
+    ShoulderRight: {x: 117, y: 91}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 69
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 76}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 80a488e5ef93e1b458a5ce690b24ab53, type: 3}
+    Direction: 0
+    Cut: 103
+    Head: {x: 126, y: 131}
+    LeftHand: {x: 144, y: 68}
+    RightHand: {x: 110, y: 55}
+    Neck: {x: 126, y: 103}
+    Waist: {x: 126, y: 74}
+    ShoulderLeft: {x: 138, y: 87}
+    ShoulderRight: {x: 114, y: 87}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 67
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 126, y: 74}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 6f9b522b3b91bc54e86580a16e67a1f2, type: 3}
+    Direction: 0
+    Cut: 103
+    Head: {x: 123, y: 131}
+    LeftHand: {x: 141, y: 68}
+    RightHand: {x: 107, y: 55}
+    Neck: {x: 123, y: 103}
+    Waist: {x: 123, y: 74}
+    ShoulderLeft: {x: 135, y: 87}
+    ShoulderRight: {x: 111, y: 87}
+    Torso:
+      serializedVersion: 2
+      x: 105
+      y: 67
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 123, y: 74}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 9255d3f7df63eaa4f807b27c0e7b4c33, type: 3}
+    Direction: 0
+    Cut: 103
+    Head: {x: 124, y: 131}
+    LeftHand: {x: 142, y: 68}
+    RightHand: {x: 108, y: 55}
+    Neck: {x: 124, y: 103}
+    Waist: {x: 124, y: 74}
+    ShoulderLeft: {x: 136, y: 87}
+    ShoulderRight: {x: 112, y: 87}
+    Torso:
+      serializedVersion: 2
+      x: 106
+      y: 67
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 74}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 3bce8314f994d404297a6646b8613219, type: 3}
+    Direction: 0
+    Cut: 104
+    Head: {x: 124, y: 132}
+    LeftHand: {x: 142, y: 69}
+    RightHand: {x: 108, y: 56}
+    Neck: {x: 124, y: 104}
+    Waist: {x: 124, y: 75}
+    ShoulderLeft: {x: 136, y: 88}
+    ShoulderRight: {x: 112, y: 88}
+    Torso:
+      serializedVersion: 2
+      x: 106
+      y: 68
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 75}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 3c8461f9811598647b397302f841fec0, type: 3}
+    Direction: 0
+    Cut: 102
+    Head: {x: 125, y: 130}
+    LeftHand: {x: 143, y: 67}
+    RightHand: {x: 109, y: 54}
+    Neck: {x: 125, y: 102}
+    Waist: {x: 125, y: 73}
+    ShoulderLeft: {x: 137, y: 86}
+    ShoulderRight: {x: 113, y: 86}
+    Torso:
+      serializedVersion: 2
+      x: 107
+      y: 66
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 125, y: 73}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 59940751758bd8040977ad18b3db21d1, type: 3}
+    Direction: 0
+    Cut: 103
+    Head: {x: 126, y: 131}
+    LeftHand: {x: 144, y: 68}
+    RightHand: {x: 110, y: 55}
+    Neck: {x: 126, y: 103}
+    Waist: {x: 126, y: 74}
+    ShoulderLeft: {x: 138, y: 87}
+    ShoulderRight: {x: 114, y: 87}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 67
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 126, y: 74}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 848475a21b75a624f91c61053670de3f, type: 3}
+    Direction: 0
+    Cut: 103
+    Head: {x: 125, y: 131}
+    LeftHand: {x: 143, y: 68}
+    RightHand: {x: 109, y: 55}
+    Neck: {x: 125, y: 103}
+    Waist: {x: 125, y: 74}
+    ShoulderLeft: {x: 137, y: 87}
+    ShoulderRight: {x: 113, y: 87}
+    Torso:
+      serializedVersion: 2
+      x: 107
+      y: 67
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 125, y: 74}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 26b9555a4f98377429cbba10ee6f5797, type: 3}
+    Direction: 0
+    Cut: 105
+    Head: {x: 125, y: 133}
+    LeftHand: {x: 143, y: 70}
+    RightHand: {x: 109, y: 57}
+    Neck: {x: 125, y: 105}
+    Waist: {x: 125, y: 76}
+    ShoulderLeft: {x: 137, y: 89}
+    ShoulderRight: {x: 113, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 107
+      y: 69
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 125, y: 76}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: a7852f535ec4d5549b0028012e9f0338, type: 3}
+    Direction: 1
+    Cut: 102
+    Head: {x: 135, y: 130}
+    LeftHand: {x: 149, y: 70}
+    RightHand: {x: 117, y: 59}
+    Neck: {x: 135, y: 102}
+    Waist: {x: 136, y: 74}
+    ShoulderLeft: {x: 147, y: 89}
+    ShoulderRight: {x: 125, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 120
+      y: 67
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 136, y: 74}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: bb1635b3798420e409e5d89d1ecc7937, type: 3}
+    Direction: 1
+    Cut: 102
+    Head: {x: 129, y: 130}
+    LeftHand: {x: 143, y: 70}
+    RightHand: {x: 111, y: 59}
+    Neck: {x: 129, y: 102}
+    Waist: {x: 130, y: 74}
+    ShoulderLeft: {x: 141, y: 89}
+    ShoulderRight: {x: 119, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 114
+      y: 67
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 74}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: d71a1a4f5cf495b458e59111d25c46b2, type: 3}
+    Direction: 1
+    Cut: 102
+    Head: {x: 134, y: 130}
+    LeftHand: {x: 148, y: 70}
+    RightHand: {x: 116, y: 59}
+    Neck: {x: 134, y: 102}
+    Waist: {x: 135, y: 74}
+    ShoulderLeft: {x: 146, y: 89}
+    ShoulderRight: {x: 124, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 119
+      y: 67
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 135, y: 74}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 1e9fff52dbd8e6b448c3c2e7bcd17c51, type: 3}
+    Direction: 1
+    Cut: 103
+    Head: {x: 131, y: 131}
+    LeftHand: {x: 145, y: 71}
+    RightHand: {x: 113, y: 60}
+    Neck: {x: 131, y: 103}
+    Waist: {x: 132, y: 75}
+    ShoulderLeft: {x: 143, y: 90}
+    ShoulderRight: {x: 121, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 116
+      y: 68
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 132, y: 75}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 53b8dc26c5f89de428a6304f4812af33, type: 3}
+    Direction: 1
+    Cut: 102
+    Head: {x: 134, y: 130}
+    LeftHand: {x: 148, y: 70}
+    RightHand: {x: 116, y: 59}
+    Neck: {x: 134, y: 102}
+    Waist: {x: 135, y: 74}
+    ShoulderLeft: {x: 146, y: 89}
+    ShoulderRight: {x: 124, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 119
+      y: 67
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 135, y: 74}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: c63ccc68653bb974b9eb89b49376ff33, type: 3}
+    Direction: 1
+    Cut: 102
+    Head: {x: 128, y: 130}
+    LeftHand: {x: 142, y: 70}
+    RightHand: {x: 110, y: 59}
+    Neck: {x: 128, y: 102}
+    Waist: {x: 129, y: 74}
+    ShoulderLeft: {x: 140, y: 89}
+    ShoulderRight: {x: 118, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 113
+      y: 67
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 74}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 454be904b8f8c1d4e95411524d4ac3cd, type: 3}
+    Direction: 1
+    Cut: 102
+    Head: {x: 126, y: 130}
+    LeftHand: {x: 140, y: 70}
+    RightHand: {x: 108, y: 59}
+    Neck: {x: 126, y: 102}
+    Waist: {x: 127, y: 74}
+    ShoulderLeft: {x: 138, y: 89}
+    ShoulderRight: {x: 116, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 67
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 127, y: 74}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 809989fec009d4844b029fa942fd4b0b, type: 3}
+    Direction: 1
+    Cut: 104
+    Head: {x: 129, y: 132}
+    LeftHand: {x: 143, y: 72}
+    RightHand: {x: 111, y: 61}
+    Neck: {x: 129, y: 104}
+    Waist: {x: 130, y: 76}
+    ShoulderLeft: {x: 141, y: 91}
+    ShoulderRight: {x: 119, y: 91}
+    Torso:
+      serializedVersion: 2
+      x: 114
+      y: 69
+      width: 34
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 76}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 5a910925ae6cfd748901810a80c8bc0f, type: 3}
+    Direction: 2
+    Cut: 104
+    Head: {x: 132, y: 132}
+    LeftHand: {x: 116, y: 66}
+    RightHand: {x: 139, y: 74}
+    Neck: {x: 133, y: 104}
+    Waist: {x: 135, y: 72}
+    ShoulderLeft: {x: 130, y: 90}
+    ShoulderRight: {x: 138, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 125
+      y: 64
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 135, y: 72}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 6de341bfe18ee2f468a122728133d345, type: 3}
+    Direction: 2
+    Cut: 104
+    Head: {x: 125, y: 132}
+    LeftHand: {x: 109, y: 66}
+    RightHand: {x: 132, y: 74}
+    Neck: {x: 126, y: 104}
+    Waist: {x: 128, y: 72}
+    ShoulderLeft: {x: 123, y: 90}
+    ShoulderRight: {x: 131, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 118
+      y: 64
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 72}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 0876f2688c214fd4f9751d1b8c4b3e9a, type: 3}
+    Direction: 2
+    Cut: 106
+    Head: {x: 123, y: 134}
+    LeftHand: {x: 107, y: 67}
+    RightHand: {x: 130, y: 75}
+    Neck: {x: 124, y: 106}
+    Waist: {x: 126, y: 73.5}
+    ShoulderLeft: {x: 121, y: 92}
+    ShoulderRight: {x: 129, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 116
+      y: 66
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 126, y: 73}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 4a73f808f8fab7442b6273798b2d6b85, type: 3}
+    Direction: 2
+    Cut: 105
+    Head: {x: 132, y: 133}
+    LeftHand: {x: 116, y: 67}
+    RightHand: {x: 139, y: 75}
+    Neck: {x: 133, y: 105}
+    Waist: {x: 135, y: 73}
+    ShoulderLeft: {x: 130, y: 91}
+    ShoulderRight: {x: 138, y: 91}
+    Torso:
+      serializedVersion: 2
+      x: 125
+      y: 65
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 135, y: 73}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: ef606164711cc624ca60fc749d17f261, type: 3}
+    Direction: 2
+    Cut: 104
+    Head: {x: 121, y: 132}
+    LeftHand: {x: 105, y: 66}
+    RightHand: {x: 128, y: 74}
+    Neck: {x: 122, y: 104}
+    Waist: {x: 124, y: 72}
+    ShoulderLeft: {x: 119, y: 90}
+    ShoulderRight: {x: 127, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 114
+      y: 64
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 72}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: baaff6f6a8122124ba3decb65ca1736b, type: 3}
+    Direction: 2
+    Cut: 104
+    Head: {x: 124, y: 132}
+    LeftHand: {x: 108, y: 66}
+    RightHand: {x: 131, y: 74}
+    Neck: {x: 125, y: 104}
+    Waist: {x: 127, y: 72}
+    ShoulderLeft: {x: 122, y: 90}
+    ShoulderRight: {x: 130, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 117
+      y: 64
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 127, y: 72}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: e7be515962bdaae46b39f0b64a2394d0, type: 3}
+    Direction: 2
+    Cut: 104
+    Head: {x: 124, y: 132}
+    LeftHand: {x: 108, y: 66}
+    RightHand: {x: 131, y: 74}
+    Neck: {x: 125, y: 104}
+    Waist: {x: 127, y: 72}
+    ShoulderLeft: {x: 122, y: 90}
+    ShoulderRight: {x: 130, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 117
+      y: 64
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 127, y: 72}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 92450501d58d08343abdcb0a8c12a420, type: 3}
+    Direction: 2
+    Cut: 103
+    Head: {x: 131, y: 131}
+    LeftHand: {x: 115, y: 65}
+    RightHand: {x: 138, y: 73}
+    Neck: {x: 132, y: 103}
+    Waist: {x: 134, y: 71}
+    ShoulderLeft: {x: 129, y: 89}
+    ShoulderRight: {x: 137, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 124
+      y: 63
+      width: 22
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 134, y: 71}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: ab430bb4cbcd82c468cb0571a88aef51, type: 3}
+    Direction: 3
+    Cut: 108
+    Head: {x: 133, y: 136}
+    LeftHand: {x: 115, y: 77}
+    RightHand: {x: 146, y: 78}
+    Neck: {x: 132, y: 108}
+    Waist: {x: 130, y: 76}
+    ShoulderLeft: {x: 120, y: 96}
+    ShoulderRight: {x: 142, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 112
+      y: 67
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 76}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 72717114cd5640a478362c02ae3e765d, type: 3}
+    Direction: 3
+    Cut: 108
+    Head: {x: 132, y: 136}
+    LeftHand: {x: 114, y: 77}
+    RightHand: {x: 145, y: 78}
+    Neck: {x: 131, y: 108}
+    Waist: {x: 129, y: 76}
+    ShoulderLeft: {x: 119, y: 96}
+    ShoulderRight: {x: 141, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 67
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 76}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 7f8e19dce214b444eb01ac243a324178, type: 3}
+    Direction: 3
+    Cut: 107
+    Head: {x: 132, y: 135}
+    LeftHand: {x: 114, y: 76}
+    RightHand: {x: 145, y: 77}
+    Neck: {x: 131, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 119, y: 95}
+    ShoulderRight: {x: 141, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 336921d05506f7b41afdaa91654048f7, type: 3}
+    Direction: 3
+    Cut: 109
+    Head: {x: 133, y: 137}
+    LeftHand: {x: 115, y: 78}
+    RightHand: {x: 146, y: 79}
+    Neck: {x: 132, y: 109}
+    Waist: {x: 130, y: 77}
+    ShoulderLeft: {x: 120, y: 97}
+    ShoulderRight: {x: 142, y: 97}
+    Torso:
+      serializedVersion: 2
+      x: 112
+      y: 68
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 77}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: c2149b661a879c34d9174a89ea467f53, type: 3}
+    Direction: 3
+    Cut: 107
+    Head: {x: 132, y: 135}
+    LeftHand: {x: 114, y: 76}
+    RightHand: {x: 145, y: 77}
+    Neck: {x: 131, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 119, y: 95}
+    ShoulderRight: {x: 141, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 7fced3ed51f97ff4084d7dd1fd419517, type: 3}
+    Direction: 3
+    Cut: 109
+    Head: {x: 132, y: 137}
+    LeftHand: {x: 114, y: 78}
+    RightHand: {x: 145, y: 79}
+    Neck: {x: 131, y: 109}
+    Waist: {x: 129, y: 77}
+    ShoulderLeft: {x: 119, y: 97}
+    ShoulderRight: {x: 141, y: 97}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 68
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 77}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 630f22cec3e799a42834f893d44dd7cd, type: 3}
+    Direction: 3
+    Cut: 107
+    Head: {x: 132, y: 135}
+    LeftHand: {x: 114, y: 76}
+    RightHand: {x: 145, y: 77}
+    Neck: {x: 131, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 119, y: 95}
+    ShoulderRight: {x: 141, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 7bbbcd984566f33438472d3b44825423, type: 3}
+    Direction: 3
+    Cut: 108
+    Head: {x: 131, y: 136}
+    LeftHand: {x: 113, y: 77}
+    RightHand: {x: 144, y: 78}
+    Neck: {x: 130, y: 108}
+    Waist: {x: 128, y: 76}
+    ShoulderLeft: {x: 118, y: 96}
+    ShoulderRight: {x: 140, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 67
+      width: 33
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 76}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: bee1dd793b2c8cc4ab10760251599c0e, type: 3}
+    Direction: 4
+    Cut: 107
+    Head: {x: 129, y: 135}
+    LeftHand: {x: 116, y: 75}
+    RightHand: {x: 149, y: 76}
+    Neck: {x: 129, y: 107}
+    Waist: {x: 130, y: 75}
+    ShoulderLeft: {x: 118, y: 93}
+    ShoulderRight: {x: 140, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 75}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 6dacbc9f8300bca4caaa10e1b2287cfa, type: 3}
+    Direction: 4
+    Cut: 107
+    Head: {x: 129, y: 135}
+    LeftHand: {x: 116, y: 75}
+    RightHand: {x: 149, y: 76}
+    Neck: {x: 129, y: 107}
+    Waist: {x: 130, y: 75}
+    ShoulderLeft: {x: 118, y: 93}
+    ShoulderRight: {x: 140, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 75}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 1c13ccd69a95f4e4a9a8749041180f81, type: 3}
+    Direction: 4
+    Cut: 107
+    Head: {x: 128, y: 135}
+    LeftHand: {x: 115, y: 75}
+    RightHand: {x: 148, y: 76}
+    Neck: {x: 128, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 117, y: 93}
+    ShoulderRight: {x: 139, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 66
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 78d3b1008c97d4c44a6038c8e941051c, type: 3}
+    Direction: 4
+    Cut: 106
+    Head: {x: 125, y: 134}
+    LeftHand: {x: 112, y: 74}
+    RightHand: {x: 145, y: 75}
+    Neck: {x: 125, y: 106}
+    Waist: {x: 126, y: 74}
+    ShoulderLeft: {x: 114, y: 92}
+    ShoulderRight: {x: 136, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 107
+      y: 65
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 126, y: 74}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 912b74de0e1a1bd4c942e2bfa38a58a7, type: 3}
+    Direction: 4
+    Cut: 106
+    Head: {x: 128, y: 134}
+    LeftHand: {x: 115, y: 74}
+    RightHand: {x: 148, y: 75}
+    Neck: {x: 128, y: 106}
+    Waist: {x: 129, y: 74}
+    ShoulderLeft: {x: 117, y: 92}
+    ShoulderRight: {x: 139, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 65
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 74}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 438e7777f0892a042873ff6ad8acd108, type: 3}
+    Direction: 4
+    Cut: 107
+    Head: {x: 129, y: 135}
+    LeftHand: {x: 116, y: 75}
+    RightHand: {x: 149, y: 76}
+    Neck: {x: 129, y: 107}
+    Waist: {x: 130, y: 75}
+    ShoulderLeft: {x: 118, y: 93}
+    ShoulderRight: {x: 140, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 66
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 75}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 10e6e27d84f93fb4b9d703c9fcb8b996, type: 3}
+    Direction: 4
+    Cut: 107
+    Head: {x: 128, y: 135}
+    LeftHand: {x: 115, y: 75}
+    RightHand: {x: 148, y: 76}
+    Neck: {x: 128, y: 107}
+    Waist: {x: 129, y: 75}
+    ShoulderLeft: {x: 117, y: 93}
+    ShoulderRight: {x: 139, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 66
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 75}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 663ae3d1025a09c46987982073a8f1c1, type: 3}
+    Direction: 4
+    Cut: 106
+    Head: {x: 130, y: 134}
+    LeftHand: {x: 117, y: 74}
+    RightHand: {x: 150, y: 75}
+    Neck: {x: 130, y: 106}
+    Waist: {x: 131, y: 74}
+    ShoulderLeft: {x: 119, y: 92}
+    ShoulderRight: {x: 141, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 112
+      y: 65
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 74}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: d2b94b5f461db7f45a937290f9906681, type: 3}
+    Direction: 5
+    Cut: 106
+    Head: {x: 123, y: 134}
+    LeftHand: {x: 132, y: 75}
+    RightHand: {x: 137, y: 79}
+    Neck: {x: 124, y: 106}
+    Waist: {x: 126, y: 74}
+    ShoulderLeft: {x: 135, y: 94}
+    ShoulderRight: {x: 135, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 112
+      y: 65
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 126, y: 74}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: d0020d5c586e3114bb59857e9a374186, type: 3}
+    Direction: 5
+    Cut: 106
+    Head: {x: 125, y: 134}
+    LeftHand: {x: 134, y: 75}
+    RightHand: {x: 139, y: 79}
+    Neck: {x: 126, y: 106}
+    Waist: {x: 128, y: 74}
+    ShoulderLeft: {x: 137, y: 94}
+    ShoulderRight: {x: 137, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 114
+      y: 65
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 74}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 740f61b6b04c9b443b1915ad92c63191, type: 3}
+    Direction: 5
+    Cut: 106
+    Head: {x: 121, y: 134}
+    LeftHand: {x: 130, y: 75}
+    RightHand: {x: 135, y: 79}
+    Neck: {x: 122, y: 106}
+    Waist: {x: 124, y: 74}
+    ShoulderLeft: {x: 133, y: 94}
+    ShoulderRight: {x: 133, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 65
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 74}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 49ae17ed16e08da4996b90111cd3724b, type: 3}
+    Direction: 5
+    Cut: 106
+    Head: {x: 122, y: 134}
+    LeftHand: {x: 131, y: 75}
+    RightHand: {x: 136, y: 79}
+    Neck: {x: 123, y: 106}
+    Waist: {x: 125, y: 74}
+    ShoulderLeft: {x: 134, y: 94}
+    ShoulderRight: {x: 134, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 65
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 125, y: 74}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 4bf4eb70adade2047a8c481e956f313b, type: 3}
+    Direction: 5
+    Cut: 106
+    Head: {x: 128, y: 134}
+    LeftHand: {x: 137, y: 75}
+    RightHand: {x: 142, y: 79}
+    Neck: {x: 129, y: 106}
+    Waist: {x: 131, y: 74}
+    ShoulderLeft: {x: 140, y: 94}
+    ShoulderRight: {x: 140, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 117
+      y: 65
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 74}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: b1908e3676f78c84f943fbfd6e68c2d5, type: 3}
+    Direction: 5
+    Cut: 106
+    Head: {x: 119, y: 134}
+    LeftHand: {x: 128, y: 75}
+    RightHand: {x: 133, y: 79}
+    Neck: {x: 120, y: 106}
+    Waist: {x: 122, y: 74}
+    ShoulderLeft: {x: 131, y: 94}
+    ShoulderRight: {x: 131, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 65
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 122, y: 74}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: c5090504561184f4684d60190006ff28, type: 3}
+    Direction: 5
+    Cut: 106
+    Head: {x: 121, y: 134}
+    LeftHand: {x: 130, y: 75}
+    RightHand: {x: 135, y: 79}
+    Neck: {x: 122, y: 106}
+    Waist: {x: 124, y: 74}
+    ShoulderLeft: {x: 133, y: 94}
+    ShoulderRight: {x: 133, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 65
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 124, y: 74}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 5ba9e3556201d744a8c1a7cb6cf929d5, type: 3}
+    Direction: 5
+    Cut: 106
+    Head: {x: 122, y: 134}
+    LeftHand: {x: 131, y: 75}
+    RightHand: {x: 136, y: 79}
+    Neck: {x: 123, y: 106}
+    Waist: {x: 125, y: 74}
+    ShoulderLeft: {x: 134, y: 94}
+    ShoulderRight: {x: 134, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 65
+      width: 32
+      height: 32
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 125, y: 74}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: a5c531329859bfb47b6b6458da0700ef, type: 3}
+    Direction: 6
+    Cut: 104
+    Head: {x: 132, y: 132}
+    LeftHand: {x: 126, y: 74}
+    RightHand: {x: 149, y: 65}
+    Neck: {x: 131, y: 104}
+    Waist: {x: 128.5, y: 72.5}
+    ShoulderLeft: {x: 126, y: 91}
+    ShoulderRight: {x: 134, y: 91}
+    Torso:
+      serializedVersion: 2
+      x: 117
+      y: 64
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 72}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: ae15ebe2f5bc4ac4ab395ce4196a901a, type: 3}
+    Direction: 6
+    Cut: 103
+    Head: {x: 127, y: 131}
+    LeftHand: {x: 121, y: 73}
+    RightHand: {x: 144, y: 64}
+    Neck: {x: 126, y: 103}
+    Waist: {x: 123.5, y: 71.5}
+    ShoulderLeft: {x: 121, y: 90}
+    ShoulderRight: {x: 129, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 112
+      y: 63
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 123, y: 71}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 5a37e264eec345946a32d0e0f25cb2fd, type: 3}
+    Direction: 6
+    Cut: 104
+    Head: {x: 126, y: 132}
+    LeftHand: {x: 120, y: 74}
+    RightHand: {x: 143, y: 65}
+    Neck: {x: 125, y: 104}
+    Waist: {x: 122.5, y: 72.5}
+    ShoulderLeft: {x: 120, y: 91}
+    ShoulderRight: {x: 128, y: 91}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 64
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 122, y: 72}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 6fc2417aa6e066c4aad829db4899bd4c, type: 3}
+    Direction: 6
+    Cut: 103
+    Head: {x: 125, y: 131}
+    LeftHand: {x: 119, y: 73}
+    RightHand: {x: 142, y: 64}
+    Neck: {x: 124, y: 103}
+    Waist: {x: 121.5, y: 71.5}
+    ShoulderLeft: {x: 119, y: 90}
+    ShoulderRight: {x: 127, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 63
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 121, y: 71}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: e609c0e0b7b32c345ac98edb8876ab1d, type: 3}
+    Direction: 6
+    Cut: 104
+    Head: {x: 132, y: 132}
+    LeftHand: {x: 127, y: 74}
+    RightHand: {x: 150, y: 65}
+    Neck: {x: 131, y: 104}
+    Waist: {x: 129, y: 72.5}
+    ShoulderLeft: {x: 126, y: 91}
+    ShoulderRight: {x: 134, y: 91}
+    Torso:
+      serializedVersion: 2
+      x: 117
+      y: 64
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 72}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: d412e82e263bb4d4e89398133c7a3706, type: 3}
+    Direction: 6
+    Cut: 103
+    Head: {x: 123, y: 131}
+    LeftHand: {x: 118, y: 73}
+    RightHand: {x: 141, y: 64}
+    Neck: {x: 122, y: 103}
+    Waist: {x: 120, y: 71.5}
+    ShoulderLeft: {x: 117, y: 90}
+    ShoulderRight: {x: 125, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 63
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 120, y: 71}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 6e1a5d3fbf833114480151a3a2fbad29, type: 3}
+    Direction: 6
+    Cut: 103
+    Head: {x: 133, y: 131}
+    LeftHand: {x: 128, y: 74}
+    RightHand: {x: 151, y: 65}
+    Neck: {x: 132, y: 103}
+    Waist: {x: 130, y: 72}
+    ShoulderLeft: {x: 127, y: 90}
+    ShoulderRight: {x: 135, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 118
+      y: 63
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 72}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: c9af4b73ce0cb22459e36521fef07410, type: 3}
+    Direction: 6
+    Cut: 103
+    Head: {x: 125, y: 131}
+    LeftHand: {x: 119, y: 73}
+    RightHand: {x: 142, y: 64}
+    Neck: {x: 124, y: 103}
+    Waist: {x: 121.5, y: 71.5}
+    ShoulderLeft: {x: 119, y: 90}
+    ShoulderRight: {x: 127, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 63
+      width: 19
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 121, y: 71}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 2447c632d3c8dbd448c1b6e45a1f155f, type: 3}
+    Direction: 7
+    Cut: 101
+    Head: {x: 128, y: 129}
+    LeftHand: {x: 148, y: 58}
+    RightHand: {x: 116, y: 69}
+    Neck: {x: 128, y: 101}
+    Waist: {x: 127, y: 73}
+    ShoulderLeft: {x: 138, y: 88}
+    ShoulderRight: {x: 116, y: 88}
+    Torso:
+      serializedVersion: 2
+      x: 109
+      y: 66
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 127, y: 73}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: fd7022ff21afc234e921511dfc067731, type: 3}
+    Direction: 7
+    Cut: 101
+    Head: {x: 128, y: 129}
+    LeftHand: {x: 148, y: 58}
+    RightHand: {x: 116, y: 69}
+    Neck: {x: 128, y: 101}
+    Waist: {x: 127, y: 73}
+    ShoulderLeft: {x: 138, y: 88}
+    ShoulderRight: {x: 116, y: 88}
+    Torso:
+      serializedVersion: 2
+      x: 109
+      y: 66
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 127, y: 73}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 32278902ef9e01f4c8085e1dd299cf83, type: 3}
+    Direction: 7
+    Cut: 102
+    Head: {x: 133, y: 130}
+    LeftHand: {x: 153, y: 59}
+    RightHand: {x: 121, y: 70}
+    Neck: {x: 133, y: 102}
+    Waist: {x: 132, y: 74}
+    ShoulderLeft: {x: 143, y: 89}
+    ShoulderRight: {x: 121, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 114
+      y: 67
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 132, y: 74}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: eed19c8aea895dd4b8605543a12a7113, type: 3}
+    Direction: 7
+    Cut: 100
+    Head: {x: 129, y: 128}
+    LeftHand: {x: 149, y: 57}
+    RightHand: {x: 117, y: 68}
+    Neck: {x: 129, y: 100}
+    Waist: {x: 128, y: 72}
+    ShoulderLeft: {x: 139, y: 87}
+    ShoulderRight: {x: 117, y: 87}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 65
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 72}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 0df4ca9d76bc87d4c976d251fa0ed3d1, type: 3}
+    Direction: 7
+    Cut: 102
+    Head: {x: 133, y: 130}
+    LeftHand: {x: 153, y: 59}
+    RightHand: {x: 121, y: 70}
+    Neck: {x: 133, y: 102}
+    Waist: {x: 132, y: 74}
+    ShoulderLeft: {x: 143, y: 89}
+    ShoulderRight: {x: 121, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 114
+      y: 67
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 132, y: 74}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 71bf4e20a5e05e9498ef59a0f6fa971d, type: 3}
+    Direction: 7
+    Cut: 100
+    Head: {x: 134, y: 128}
+    LeftHand: {x: 154, y: 57}
+    RightHand: {x: 122, y: 68}
+    Neck: {x: 134, y: 100}
+    Waist: {x: 133, y: 72}
+    ShoulderLeft: {x: 144, y: 87}
+    ShoulderRight: {x: 122, y: 87}
+    Torso:
+      serializedVersion: 2
+      x: 115
+      y: 65
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 133, y: 72}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 21d74367290340e4e8667106900f66dc, type: 3}
+    Direction: 7
+    Cut: 101
+    Head: {x: 129, y: 129}
+    LeftHand: {x: 149, y: 58}
+    RightHand: {x: 117, y: 69}
+    Neck: {x: 129, y: 101}
+    Waist: {x: 128, y: 73}
+    ShoulderLeft: {x: 139, y: 88}
+    ShoulderRight: {x: 117, y: 88}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 66
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 73}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 3877e8db2af48784d872f2231e7210e3, type: 3}
+    Direction: 7
+    Cut: 101
+    Head: {x: 129, y: 129}
+    LeftHand: {x: 149, y: 58}
+    RightHand: {x: 117, y: 69}
+    Neck: {x: 129, y: 101}
+    Waist: {x: 128, y: 73}
+    ShoulderLeft: {x: 139, y: 88}
+    ShoulderRight: {x: 117, y: 88}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 66
+      width: 35
+      height: 25
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 73}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 45006e0baff3c7e4fbbacdce5f051ccf, type: 3}
+    Direction: 0
+    Cut: 102
+    Head: {x: 123, y: 130}
+    LeftHand: {x: 141, y: 67}
+    RightHand: {x: 107, y: 54}
+    Neck: {x: 123, y: 102}
+    Waist: {x: 123, y: 73}
+    ShoulderLeft: {x: 135, y: 86}
+    ShoulderRight: {x: 111, y: 86}
+    Torso:
+      serializedVersion: 2
+      x: 105
+      y: 66
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 123, y: 73}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 8b125851641b1ca46bf0de8cee0c9c60, type: 3}
+    Direction: 0
+    Cut: 99
+    Head: {x: 115, y: 127}
+    LeftHand: {x: 133, y: 64}
+    RightHand: {x: 99, y: 51}
+    Neck: {x: 115, y: 99}
+    Waist: {x: 115, y: 70}
+    ShoulderLeft: {x: 127, y: 83}
+    ShoulderRight: {x: 103, y: 83}
+    Torso:
+      serializedVersion: 2
+      x: 97
+      y: 63
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 115, y: 70}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 887a04008f4442c45bdea5cf3de88ca8, type: 3}
+    Direction: 0
+    Cut: 102
+    Head: {x: 130, y: 130}
+    LeftHand: {x: 148, y: 67}
+    RightHand: {x: 114, y: 54}
+    Neck: {x: 130, y: 102}
+    Waist: {x: 130, y: 73}
+    ShoulderLeft: {x: 142, y: 86}
+    ShoulderRight: {x: 118, y: 86}
+    Torso:
+      serializedVersion: 2
+      x: 112
+      y: 66
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 73}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 53d878514b2999544bf61ff4ea3072cf, type: 3}
+    Direction: 0
+    Cut: 104
+    Head: {x: 119, y: 132}
+    LeftHand: {x: 137, y: 69}
+    RightHand: {x: 103, y: 56}
+    Neck: {x: 119, y: 104}
+    Waist: {x: 119, y: 75}
+    ShoulderLeft: {x: 131, y: 88}
+    ShoulderRight: {x: 107, y: 88}
+    Torso:
+      serializedVersion: 2
+      x: 101
+      y: 68
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 119, y: 75}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 2a14c99f92434574b96c698f5bb8a531, type: 3}
+    Direction: 0
+    Cut: 102
+    Head: {x: 123, y: 130}
+    LeftHand: {x: 141, y: 67}
+    RightHand: {x: 107, y: 54}
+    Neck: {x: 123, y: 102}
+    Waist: {x: 123, y: 73}
+    ShoulderLeft: {x: 135, y: 86}
+    ShoulderRight: {x: 111, y: 86}
+    Torso:
+      serializedVersion: 2
+      x: 105
+      y: 66
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 123, y: 73}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 559757d0970196c4181b085a2331edd9, type: 3}
+    Direction: 0
+    Cut: 99
+    Head: {x: 114, y: 127}
+    LeftHand: {x: 132, y: 64}
+    RightHand: {x: 98, y: 51}
+    Neck: {x: 114, y: 99}
+    Waist: {x: 114, y: 70}
+    ShoulderLeft: {x: 126, y: 83}
+    ShoulderRight: {x: 102, y: 83}
+    Torso:
+      serializedVersion: 2
+      x: 96
+      y: 63
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 114, y: 70}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: c8319a3486b32b54aac5761d3ec97332, type: 3}
+    Direction: 0
+    Cut: 101
+    Head: {x: 126, y: 129}
+    LeftHand: {x: 144, y: 66}
+    RightHand: {x: 110, y: 53}
+    Neck: {x: 126, y: 101}
+    Waist: {x: 126, y: 72}
+    ShoulderLeft: {x: 138, y: 85}
+    ShoulderRight: {x: 114, y: 85}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 65
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 126, y: 72}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: c919c0ae1c5b18847a4f4d18a9d58aa3, type: 3}
+    Direction: 0
+    Cut: 103
+    Head: {x: 125, y: 131}
+    LeftHand: {x: 143, y: 68}
+    RightHand: {x: 109, y: 55}
+    Neck: {x: 125, y: 103}
+    Waist: {x: 125, y: 74}
+    ShoulderLeft: {x: 137, y: 87}
+    ShoulderRight: {x: 113, y: 87}
+    Torso:
+      serializedVersion: 2
+      x: 107
+      y: 67
+      width: 36
+      height: 23
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 125, y: 74}
+      ReferencePivot: {x: 79, y: 78}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 1bd931a08b902d74cb9574dbfe445e12, type: 3}
+    Direction: 1
+    Cut: 101
+    Head: {x: 120, y: 129}
+    LeftHand: {x: 144, y: 72}
+    RightHand: {x: 114, y: 55}
+    Neck: {x: 125, y: 101}
+    Waist: {x: 131, y: 74}
+    ShoulderLeft: {x: 139, y: 91}
+    ShoulderRight: {x: 118, y: 87}
+    Torso:
+      serializedVersion: 2
+      x: 112
+      y: 64
+      width: 38
+      height: 31
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 984808
+      SinMicros: 173648
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 74}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 3ce14b31cb54e624698a7cf417b793fc, type: 3}
+    Direction: 1
+    Cut: 97
+    Head: {x: 120, y: 125}
+    LeftHand: {x: 143, y: 68}
+    RightHand: {x: 113, y: 52}
+    Neck: {x: 125, y: 97}
+    Waist: {x: 130, y: 70}
+    ShoulderLeft: {x: 139, y: 87}
+    ShoulderRight: {x: 117, y: 83}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 61
+      width: 38
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 987688
+      SinMicros: 156434
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 70}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 010a53f9a43b4c6408ca560aceb35d9c, type: 3}
+    Direction: 1
+    Cut: 101
+    Head: {x: 120, y: 129}
+    LeftHand: {x: 144, y: 72}
+    RightHand: {x: 114, y: 55}
+    Neck: {x: 125, y: 101}
+    Waist: {x: 131, y: 74}
+    ShoulderLeft: {x: 139, y: 91}
+    ShoulderRight: {x: 118, y: 87}
+    Torso:
+      serializedVersion: 2
+      x: 112
+      y: 64
+      width: 38
+      height: 31
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 984808
+      SinMicros: 173648
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 74}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: c52e49ae357c57e4fb84407ffd76ba98, type: 3}
+    Direction: 1
+    Cut: 99
+    Head: {x: 122, y: 127}
+    LeftHand: {x: 145, y: 70}
+    RightHand: {x: 115, y: 54}
+    Neck: {x: 127, y: 99}
+    Waist: {x: 132, y: 72}
+    ShoulderLeft: {x: 141, y: 89}
+    ShoulderRight: {x: 119, y: 85}
+    Torso:
+      serializedVersion: 2
+      x: 113
+      y: 63
+      width: 38
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 987688
+      SinMicros: 156434
+      ReferenceCut: 109
+      Pivot: {x: 132, y: 72}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 3c7e53c5c32e80a49b320efafd456dcb, type: 3}
+    Direction: 1
+    Cut: 101
+    Head: {x: 117, y: 129}
+    LeftHand: {x: 140, y: 72}
+    RightHand: {x: 110, y: 56}
+    Neck: {x: 122, y: 101}
+    Waist: {x: 127, y: 74}
+    ShoulderLeft: {x: 136, y: 91}
+    ShoulderRight: {x: 114, y: 87}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 65
+      width: 38
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 987688
+      SinMicros: 156434
+      ReferenceCut: 109
+      Pivot: {x: 127, y: 74}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 08c6164b670da0f47863bcafd9a90af7, type: 3}
+    Direction: 1
+    Cut: 96
+    Head: {x: 120, y: 124}
+    LeftHand: {x: 144, y: 67}
+    RightHand: {x: 114, y: 50}
+    Neck: {x: 125, y: 96}
+    Waist: {x: 131, y: 69}
+    ShoulderLeft: {x: 139, y: 86}
+    ShoulderRight: {x: 118, y: 82}
+    Torso:
+      serializedVersion: 2
+      x: 112
+      y: 59
+      width: 38
+      height: 31
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 984808
+      SinMicros: 173648
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 69}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: f8c12cfde62f40648a921135cf907aa8, type: 3}
+    Direction: 1
+    Cut: 101
+    Head: {x: 122, y: 128}
+    LeftHand: {x: 144, y: 70}
+    RightHand: {x: 114, y: 55}
+    Neck: {x: 126, y: 101}
+    Waist: {x: 131, y: 73}
+    ShoulderLeft: {x: 140, y: 89}
+    ShoulderRight: {x: 118, y: 86}
+    Torso:
+      serializedVersion: 2
+      x: 113
+      y: 64
+      width: 37
+      height: 29
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 990268
+      SinMicros: 139173
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 73}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 6d5babb760b4c4d4c9638ba1a5eb2ab8, type: 3}
+    Direction: 1
+    Cut: 105
+    Head: {x: 119, y: 133}
+    LeftHand: {x: 145, y: 76}
+    RightHand: {x: 116, y: 59}
+    Neck: {x: 125, y: 105}
+    Waist: {x: 132, y: 78}
+    ShoulderLeft: {x: 140, y: 95}
+    ShoulderRight: {x: 118, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 113
+      y: 68
+      width: 38
+      height: 31
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 978148
+      SinMicros: 207912
+      ReferenceCut: 109
+      Pivot: {x: 132, y: 78}
+      ReferencePivot: {x: 80, y: 79}
+      ReferenceHead: {x: 80.5, y: 135}
+      Reference: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: e3ac23de44e63ca45ac1dc56823caa38, type: 3}
+    Direction: 2
+    Cut: 105
+    Head: {x: 109, y: 131}
+    LeftHand: {x: 109, y: 63}
+    RightHand: {x: 129, y: 76}
+    Neck: {x: 116, y: 105}
+    Waist: {x: 126, y: 74}
+    ShoulderLeft: {x: 117, y: 90}
+    ShoulderRight: {x: 125, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 64
+      width: 29
+      height: 33
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 970296
+      SinMicros: 241922
+      ReferenceCut: 109
+      Pivot: {x: 126, y: 74}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 490f36ca40a231344bbc54bdc1ca3516, type: 3}
+    Direction: 2
+    Cut: 100
+    Head: {x: 109, y: 126}
+    LeftHand: {x: 118, y: 58}
+    RightHand: {x: 137, y: 74}
+    Neck: {x: 120, y: 100}
+    Waist: {x: 134, y: 71}
+    ShoulderLeft: {x: 123, y: 86}
+    ShoulderRight: {x: 130, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 117
+      y: 60
+      width: 31
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 927184
+      SinMicros: 374607
+      ReferenceCut: 109
+      Pivot: {x: 134, y: 71}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 93ce6980cddcccd469262d14f17fad33, type: 3}
+    Direction: 2
+    Cut: 101
+    Head: {x: 113, y: 127}
+    LeftHand: {x: 125, y: 59}
+    RightHand: {x: 143, y: 76}
+    Neck: {x: 125, y: 101}
+    Waist: {x: 140, y: 73}
+    ShoulderLeft: {x: 128, y: 87}
+    ShoulderRight: {x: 135, y: 91}
+    Torso:
+      serializedVersion: 2
+      x: 122
+      y: 62
+      width: 32
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 913545
+      SinMicros: 406737
+      ReferenceCut: 109
+      Pivot: {x: 140, y: 73}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 8d58572800609e84ba91a687f3d3a597, type: 3}
+    Direction: 2
+    Cut: 97
+    Head: {x: 116, y: 123}
+    LeftHand: {x: 128, y: 55}
+    RightHand: {x: 146, y: 72}
+    Neck: {x: 128, y: 97}
+    Waist: {x: 143, y: 69}
+    ShoulderLeft: {x: 131, y: 83}
+    ShoulderRight: {x: 138, y: 87}
+    Torso:
+      serializedVersion: 2
+      x: 125
+      y: 58
+      width: 32
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 913545
+      SinMicros: 406737
+      ReferenceCut: 109
+      Pivot: {x: 143, y: 69}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 05f4daf1904798842b35de613060980c, type: 3}
+    Direction: 2
+    Cut: 106
+    Head: {x: 110, y: 133}
+    LeftHand: {x: 107, y: 65}
+    RightHand: {x: 128, y: 77}
+    Neck: {x: 116, y: 106}
+    Waist: {x: 125, y: 75}
+    ShoulderLeft: {x: 116, y: 92}
+    ShoulderRight: {x: 124, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 65
+      width: 27
+      height: 33
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 978148
+      SinMicros: 207912
+      ReferenceCut: 109
+      Pivot: {x: 125, y: 75}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 355cd95f42985b44083bd5a86f8fa17d, type: 3}
+    Direction: 2
+    Cut: 100
+    Head: {x: 110, y: 126}
+    LeftHand: {x: 118, y: 58}
+    RightHand: {x: 137, y: 74}
+    Neck: {x: 121, y: 100}
+    Waist: {x: 134, y: 71}
+    ShoulderLeft: {x: 123, y: 86}
+    ShoulderRight: {x: 130, y: 89}
+    Torso:
+      serializedVersion: 2
+      x: 117
+      y: 60
+      width: 31
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 933580
+      SinMicros: 358368
+      ReferenceCut: 109
+      Pivot: {x: 134, y: 71}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: c8381d335165ba047afea4c09eec0594, type: 3}
+    Direction: 2
+    Cut: 102
+    Head: {x: 112, y: 128}
+    LeftHand: {x: 124, y: 60}
+    RightHand: {x: 142, y: 77}
+    Neck: {x: 124, y: 102}
+    Waist: {x: 139, y: 74}
+    ShoulderLeft: {x: 127, y: 88}
+    ShoulderRight: {x: 134, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 121
+      y: 63
+      width: 32
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 913545
+      SinMicros: 406737
+      ReferenceCut: 109
+      Pivot: {x: 139, y: 74}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: fd2723ceac678bb4eb7a20d3b882d4db, type: 3}
+    Direction: 2
+    Cut: 105
+    Head: {x: 111, y: 131}
+    LeftHand: {x: 119, y: 63}
+    RightHand: {x: 138, y: 79}
+    Neck: {x: 122, y: 105}
+    Waist: {x: 135, y: 76}
+    ShoulderLeft: {x: 124, y: 91}
+    ShoulderRight: {x: 131, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 118
+      y: 65
+      width: 31
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 933580
+      SinMicros: 358368
+      ReferenceCut: 109
+      Pivot: {x: 135, y: 76}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 69b268464e6fb7841aac5b4953b00dab, type: 3}
+    Direction: 3
+    Cut: 104
+    Head: {x: 112, y: 130}
+    LeftHand: {x: 115, y: 68}
+    RightHand: {x: 144, y: 80}
+    Neck: {x: 121, y: 104}
+    Waist: {x: 130, y: 73}
+    ShoulderLeft: {x: 114, y: 88}
+    ShoulderRight: {x: 134, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 105
+      y: 58
+      width: 42
+      height: 42
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 939693
+      SinMicros: 342020
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 73}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 29b9ab9c94f30df4394f8a33299b1d09, type: 3}
+    Direction: 3
+    Cut: 102
+    Head: {x: 120, y: 128}
+    LeftHand: {x: 124, y: 66}
+    RightHand: {x: 153, y: 78}
+    Neck: {x: 129, y: 102}
+    Waist: {x: 139, y: 71}
+    ShoulderLeft: {x: 122, y: 86}
+    ShoulderRight: {x: 143, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 114
+      y: 56
+      width: 42
+      height: 42
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 933580
+      SinMicros: 358368
+      ReferenceCut: 109
+      Pivot: {x: 139, y: 71}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 4c606055ef210c24fa93908cad929868, type: 3}
+    Direction: 3
+    Cut: 102
+    Head: {x: 115, y: 130}
+    LeftHand: {x: 113, y: 67}
+    RightHand: {x: 143, y: 76}
+    Neck: {x: 122, y: 102}
+    Waist: {x: 128, y: 71}
+    ShoulderLeft: {x: 113, y: 88}
+    ShoulderRight: {x: 134, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 105
+      y: 58
+      width: 40
+      height: 39
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 965926
+      SinMicros: 258819
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 71}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 9d0a2e0ef2a26cf42aa621d6d081e534, type: 3}
+    Direction: 3
+    Cut: 109
+    Head: {x: 114, y: 136}
+    LeftHand: {x: 116, y: 73}
+    RightHand: {x: 145, y: 84}
+    Neck: {x: 122, y: 109}
+    Waist: {x: 131, y: 78}
+    ShoulderLeft: {x: 115, y: 94}
+    ShoulderRight: {x: 136, y: 101}
+    Torso:
+      serializedVersion: 2
+      x: 106
+      y: 64
+      width: 42
+      height: 41
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 945519
+      SinMicros: 325568
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 78}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: bc254601acf1b6c43a308b60e65f8395, type: 3}
+    Direction: 3
+    Cut: 104
+    Head: {x: 114, y: 131}
+    LeftHand: {x: 115, y: 69}
+    RightHand: {x: 144, y: 79}
+    Neck: {x: 122, y: 104}
+    Waist: {x: 130, y: 73}
+    ShoulderLeft: {x: 114, y: 89}
+    ShoulderRight: {x: 135, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 106
+      y: 59
+      width: 41
+      height: 41
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 951057
+      SinMicros: 309017
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 73}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 96bba6c9e3f8a3c449e912d90df17926, type: 3}
+    Direction: 3
+    Cut: 102
+    Head: {x: 119, y: 128}
+    LeftHand: {x: 123, y: 66}
+    RightHand: {x: 152, y: 78}
+    Neck: {x: 128, y: 102}
+    Waist: {x: 138, y: 71}
+    ShoulderLeft: {x: 121, y: 86}
+    ShoulderRight: {x: 142, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 113
+      y: 56
+      width: 42
+      height: 42
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 933580
+      SinMicros: 358368
+      ReferenceCut: 109
+      Pivot: {x: 138, y: 71}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 3afb6d277a93bc74ebdda8f8c4605d1c, type: 3}
+    Direction: 3
+    Cut: 102
+    Head: {x: 121, y: 129}
+    LeftHand: {x: 126, y: 67}
+    RightHand: {x: 155, y: 79}
+    Neck: {x: 131, y: 102}
+    Waist: {x: 141, y: 72}
+    ShoulderLeft: {x: 124, y: 87}
+    ShoulderRight: {x: 145, y: 95}
+    Torso:
+      serializedVersion: 2
+      x: 116
+      y: 57
+      width: 42
+      height: 42
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 927184
+      SinMicros: 374607
+      ReferenceCut: 109
+      Pivot: {x: 141, y: 72}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: bfd3bfdfa4cef324e8d648a0cc35b6fc, type: 3}
+    Direction: 3
+    Cut: 109
+    Head: {x: 114, y: 136}
+    LeftHand: {x: 116, y: 73}
+    RightHand: {x: 145, y: 84}
+    Neck: {x: 122, y: 109}
+    Waist: {x: 131, y: 78}
+    ShoulderLeft: {x: 115, y: 94}
+    ShoulderRight: {x: 136, y: 101}
+    Torso:
+      serializedVersion: 2
+      x: 106
+      y: 64
+      width: 42
+      height: 41
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 945519
+      SinMicros: 325568
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 78}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 5786aad312dd65b4c930293f2ea42257, type: 3}
+    Direction: 4
+    Cut: 108
+    Head: {x: 127, y: 136}
+    LeftHand: {x: 114, y: 76}
+    RightHand: {x: 147, y: 77}
+    Neck: {x: 127, y: 108}
+    Waist: {x: 128, y: 76}
+    ShoulderLeft: {x: 116, y: 94}
+    ShoulderRight: {x: 138, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 109
+      y: 67
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 76}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 1b084c333ecebb54ebaa3564608f122e, type: 3}
+    Direction: 4
+    Cut: 108
+    Head: {x: 127, y: 136}
+    LeftHand: {x: 114, y: 76}
+    RightHand: {x: 147, y: 77}
+    Neck: {x: 127, y: 108}
+    Waist: {x: 128, y: 76}
+    ShoulderLeft: {x: 116, y: 94}
+    ShoulderRight: {x: 138, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 109
+      y: 67
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 76}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: aced8e0816dd5204bbc7f0599b35d274, type: 3}
+    Direction: 4
+    Cut: 108
+    Head: {x: 126, y: 136}
+    LeftHand: {x: 113, y: 76}
+    RightHand: {x: 146, y: 77}
+    Neck: {x: 126, y: 108}
+    Waist: {x: 127, y: 76}
+    ShoulderLeft: {x: 115, y: 94}
+    ShoulderRight: {x: 137, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 67
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 127, y: 76}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: e979d66d9a2f2a049ae92cb697d42cc7, type: 3}
+    Direction: 4
+    Cut: 115
+    Head: {x: 126, y: 143}
+    LeftHand: {x: 113, y: 83}
+    RightHand: {x: 146, y: 84}
+    Neck: {x: 126, y: 115}
+    Waist: {x: 127, y: 83}
+    ShoulderLeft: {x: 115, y: 101}
+    ShoulderRight: {x: 137, y: 101}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 74
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 127, y: 83}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: f5217043a268d574184258204175de7c, type: 3}
+    Direction: 4
+    Cut: 108
+    Head: {x: 127, y: 136}
+    LeftHand: {x: 114, y: 76}
+    RightHand: {x: 147, y: 77}
+    Neck: {x: 127, y: 108}
+    Waist: {x: 128, y: 76}
+    ShoulderLeft: {x: 116, y: 94}
+    ShoulderRight: {x: 138, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 109
+      y: 67
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 76}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: f28c270577ae97846a014c925821fa35, type: 3}
+    Direction: 4
+    Cut: 108
+    Head: {x: 127, y: 136}
+    LeftHand: {x: 114, y: 76}
+    RightHand: {x: 147, y: 77}
+    Neck: {x: 127, y: 108}
+    Waist: {x: 128, y: 76}
+    ShoulderLeft: {x: 116, y: 94}
+    ShoulderRight: {x: 138, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 109
+      y: 67
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 76}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 2e51b08b39b782947816bfa9222bd210, type: 3}
+    Direction: 4
+    Cut: 108
+    Head: {x: 126, y: 136}
+    LeftHand: {x: 113, y: 76}
+    RightHand: {x: 146, y: 77}
+    Neck: {x: 126, y: 108}
+    Waist: {x: 127, y: 76}
+    ShoulderLeft: {x: 115, y: 94}
+    ShoulderRight: {x: 137, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 67
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 127, y: 76}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: d2926746564401140b3c2320afd6b98b, type: 3}
+    Direction: 4
+    Cut: 114
+    Head: {x: 126, y: 142}
+    LeftHand: {x: 113, y: 82}
+    RightHand: {x: 146, y: 83}
+    Neck: {x: 126, y: 114}
+    Waist: {x: 127, y: 82}
+    ShoulderLeft: {x: 115, y: 100}
+    ShoulderRight: {x: 137, y: 100}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 73
+      width: 33
+      height: 30
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 1000000
+      SinMicros: 0
+      ReferenceCut: 109
+      Pivot: {x: 127, y: 82}
+      ReferencePivot: {x: 80, y: 75}
+      ReferenceHead: {x: 79.5, y: 135}
+      Reference: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: cf539de88d47b4d4e96662e8690795e6, type: 3}
+    Direction: 5
+    Cut: 107
+    Head: {x: 146, y: 134}
+    LeftHand: {x: 136, y: 75}
+    RightHand: {x: 142, y: 77}
+    Neck: {x: 138, y: 107}
+    Waist: {x: 131, y: 76}
+    ShoulderLeft: {x: 145, y: 92}
+    ShoulderRight: {x: 145, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 115
+      y: 62
+      width: 40
+      height: 40
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 956305
+      SinMicros: -292372
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 76}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 3b3a789910a5c194b9ab3b511aec9b6e, type: 3}
+    Direction: 5
+    Cut: 106
+    Head: {x: 148, y: 133}
+    LeftHand: {x: 136, y: 74}
+    RightHand: {x: 142, y: 76}
+    Neck: {x: 140, y: 106}
+    Waist: {x: 131, y: 75}
+    ShoulderLeft: {x: 146, y: 91}
+    ShoulderRight: {x: 146, y: 91}
+    Torso:
+      serializedVersion: 2
+      x: 115
+      y: 61
+      width: 41
+      height: 40
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 945519
+      SinMicros: -325568
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 75}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 1835296e11b614842b9164ceced85b78, type: 3}
+    Direction: 5
+    Cut: 108
+    Head: {x: 148, y: 135}
+    LeftHand: {x: 136, y: 76}
+    RightHand: {x: 142, y: 78}
+    Neck: {x: 140, y: 108}
+    Waist: {x: 131, y: 77}
+    ShoulderLeft: {x: 146, y: 93}
+    ShoulderRight: {x: 146, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 115
+      y: 63
+      width: 41
+      height: 40
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 945519
+      SinMicros: -325568
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 77}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 43518320a4f0a794db17d1aff7f02157, type: 3}
+    Direction: 5
+    Cut: 113
+    Head: {x: 147, y: 140}
+    LeftHand: {x: 132, y: 81}
+    RightHand: {x: 138, y: 83}
+    Neck: {x: 137, y: 113}
+    Waist: {x: 127, y: 83}
+    ShoulderLeft: {x: 143, y: 98}
+    ShoulderRight: {x: 143, y: 98}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 68
+      width: 41
+      height: 42
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 927184
+      SinMicros: -374607
+      ReferenceCut: 109
+      Pivot: {x: 127, y: 83}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 8c88639031a37214b9f171ad50e5aa32, type: 3}
+    Direction: 5
+    Cut: 107
+    Head: {x: 146, y: 134}
+    LeftHand: {x: 136, y: 75}
+    RightHand: {x: 142, y: 77}
+    Neck: {x: 138, y: 107}
+    Waist: {x: 131, y: 76}
+    ShoulderLeft: {x: 145, y: 92}
+    ShoulderRight: {x: 145, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 115
+      y: 62
+      width: 40
+      height: 40
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 956305
+      SinMicros: -292372
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 76}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: c7c0dd0ba36ff7a4b9803cdb71a18db2, type: 3}
+    Direction: 5
+    Cut: 106
+    Head: {x: 149, y: 132}
+    LeftHand: {x: 135, y: 73}
+    RightHand: {x: 141, y: 75}
+    Neck: {x: 140, y: 106}
+    Waist: {x: 130, y: 75}
+    ShoulderLeft: {x: 146, y: 90}
+    ShoulderRight: {x: 146, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 114
+      y: 60
+      width: 41
+      height: 41
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 933580
+      SinMicros: -358368
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 75}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 2a423225b9361ea43884954381f61d96, type: 3}
+    Direction: 5
+    Cut: 108
+    Head: {x: 149, y: 134}
+    LeftHand: {x: 135, y: 75}
+    RightHand: {x: 141, y: 77}
+    Neck: {x: 140, y: 108}
+    Waist: {x: 130, y: 77}
+    ShoulderLeft: {x: 146, y: 92}
+    ShoulderRight: {x: 146, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 114
+      y: 62
+      width: 41
+      height: 41
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 933580
+      SinMicros: -358368
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 77}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 843699438e3f4324aaa1b246d630b426, type: 3}
+    Direction: 5
+    Cut: 112
+    Head: {x: 147, y: 138}
+    LeftHand: {x: 133, y: 79}
+    RightHand: {x: 139, y: 81}
+    Neck: {x: 138, y: 112}
+    Waist: {x: 128, y: 81}
+    ShoulderLeft: {x: 144, y: 96}
+    ShoulderRight: {x: 144, y: 96}
+    Torso:
+      serializedVersion: 2
+      x: 112
+      y: 66
+      width: 41
+      height: 41
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 933580
+      SinMicros: -358368
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 81}
+      ReferencePivot: {x: 83, y: 75}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 2388f9c745163b241ad90eee660b287c, type: 3}
+    Direction: 6
+    Cut: 99
+    Head: {x: 148, y: 126}
+    LeftHand: {x: 127, y: 72}
+    RightHand: {x: 147, y: 57}
+    Neck: {x: 139, y: 99}
+    Waist: {x: 129, y: 70}
+    ShoulderLeft: {x: 131, y: 88}
+    ShoulderRight: {x: 139, y: 86}
+    Torso:
+      serializedVersion: 2
+      x: 115
+      y: 59
+      width: 27
+      height: 34
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 961262
+      SinMicros: -275637
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 70}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: e669522c043d43543a28f8608e3adbdf, type: 3}
+    Direction: 6
+    Cut: 99
+    Head: {x: 148, y: 126}
+    LeftHand: {x: 128, y: 72}
+    RightHand: {x: 148, y: 57}
+    Neck: {x: 140, y: 99}
+    Waist: {x: 130, y: 70}
+    ShoulderLeft: {x: 132, y: 88}
+    ShoulderRight: {x: 139, y: 86}
+    Torso:
+      serializedVersion: 2
+      x: 116
+      y: 59
+      width: 26
+      height: 34
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 965926
+      SinMicros: -258819
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 70}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: de4db01b3db959a4e883a2b7ace9b83e, type: 3}
+    Direction: 6
+    Cut: 101
+    Head: {x: 154, y: 127}
+    LeftHand: {x: 129, y: 75}
+    RightHand: {x: 148, y: 59}
+    Neck: {x: 143, y: 101}
+    Waist: {x: 131, y: 73}
+    ShoulderLeft: {x: 134, y: 91}
+    ShoulderRight: {x: 142, y: 88}
+    Torso:
+      serializedVersion: 2
+      x: 117
+      y: 62
+      width: 28
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 939693
+      SinMicros: -342020
+      ReferenceCut: 109
+      Pivot: {x: 131, y: 73}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: e0f136f2f49a9fe49862b5a22c33b0cf, type: 3}
+    Direction: 6
+    Cut: 97
+    Head: {x: 150, y: 123}
+    LeftHand: {x: 125, y: 71}
+    RightHand: {x: 144, y: 55}
+    Neck: {x: 139, y: 97}
+    Waist: {x: 127, y: 69}
+    ShoulderLeft: {x: 130, y: 87}
+    ShoulderRight: {x: 138, y: 84}
+    Torso:
+      serializedVersion: 2
+      x: 113
+      y: 58
+      width: 28
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 939693
+      SinMicros: -342020
+      ReferenceCut: 109
+      Pivot: {x: 127, y: 69}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 44417e556df1ac94fa5167527e3df1e8, type: 3}
+    Direction: 6
+    Cut: 99
+    Head: {x: 150, y: 125}
+    LeftHand: {x: 127, y: 72}
+    RightHand: {x: 146, y: 57}
+    Neck: {x: 140, y: 99}
+    Waist: {x: 129, y: 70}
+    ShoulderLeft: {x: 132, y: 88}
+    ShoulderRight: {x: 139, y: 86}
+    Torso:
+      serializedVersion: 2
+      x: 115
+      y: 59
+      width: 27
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 951057
+      SinMicros: -309017
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 70}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: f30f319fbed05c64da51a9c186a5af55, type: 3}
+    Direction: 6
+    Cut: 99
+    Head: {x: 150, y: 125}
+    LeftHand: {x: 127, y: 72}
+    RightHand: {x: 146, y: 57}
+    Neck: {x: 140, y: 99}
+    Waist: {x: 129, y: 70}
+    ShoulderLeft: {x: 132, y: 88}
+    ShoulderRight: {x: 139, y: 86}
+    Torso:
+      serializedVersion: 2
+      x: 115
+      y: 59
+      width: 27
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 951057
+      SinMicros: -309017
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 70}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: d31893ee21b756b4997ed22b7d604dc4, type: 3}
+    Direction: 6
+    Cut: 100
+    Head: {x: 153, y: 126}
+    LeftHand: {x: 128, y: 74}
+    RightHand: {x: 147, y: 58}
+    Neck: {x: 142, y: 100}
+    Waist: {x: 130, y: 72}
+    ShoulderLeft: {x: 133, y: 90}
+    ShoulderRight: {x: 141, y: 87}
+    Torso:
+      serializedVersion: 2
+      x: 116
+      y: 61
+      width: 28
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 939693
+      SinMicros: -342020
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 72}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: af5615b38d676c54c9885e6deca66674, type: 3}
+    Direction: 6
+    Cut: 96
+    Head: {x: 147, y: 121}
+    LeftHand: {x: 117, y: 71}
+    RightHand: {x: 134, y: 54}
+    Neck: {x: 134, y: 96}
+    Waist: {x: 119, y: 69}
+    ShoulderLeft: {x: 124, y: 87}
+    ShoulderRight: {x: 131, y: 83}
+    Torso:
+      serializedVersion: 2
+      x: 104
+      y: 58
+      width: 30
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 906308
+      SinMicros: -422618
+      ReferenceCut: 109
+      Pivot: {x: 119, y: 69}
+      ReferencePivot: {x: 76, y: 75}
+      ReferenceHead: {x: 79.5, y: 134}
+      Reference: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 3f72cb846348c5844b0748023fd4b1e6, type: 3}
+    Direction: 7
+    Cut: 102
+    Head: {x: 147, y: 129}
+    LeftHand: {x: 144, y: 55}
+    RightHand: {x: 117, y: 75}
+    Neck: {x: 139, y: 102}
+    Waist: {x: 129, y: 76}
+    ShoulderLeft: {x: 144, y: 87}
+    ShoulderRight: {x: 123, y: 94}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 64
+      width: 41
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 951057
+      SinMicros: -309017
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 76}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 3908ebb86ccfd054f9f45b2b24b7f12c, type: 3}
+    Direction: 7
+    Cut: 100
+    Head: {x: 146, y: 127}
+    LeftHand: {x: 143, y: 53}
+    RightHand: {x: 116, y: 73}
+    Neck: {x: 138, y: 100}
+    Waist: {x: 128, y: 74}
+    ShoulderLeft: {x: 143, y: 85}
+    ShoulderRight: {x: 122, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 109
+      y: 62
+      width: 41
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 951057
+      SinMicros: -309017
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 74}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 9d73834903e417d4b823799a67399228, type: 3}
+    Direction: 7
+    Cut: 98
+    Head: {x: 149, y: 124}
+    LeftHand: {x: 140, y: 50}
+    RightHand: {x: 115, y: 72}
+    Neck: {x: 138, y: 98}
+    Waist: {x: 127, y: 72}
+    ShoulderLeft: {x: 143, y: 82}
+    ShoulderRight: {x: 122, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 59
+      width: 42
+      height: 36
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 927184
+      SinMicros: -374607
+      ReferenceCut: 109
+      Pivot: {x: 127, y: 72}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 25429dc7e46fc0e4db7dba94782e536e, type: 3}
+    Direction: 7
+    Cut: 101
+    Head: {x: 147, y: 128}
+    LeftHand: {x: 142, y: 54}
+    RightHand: {x: 116, y: 74}
+    Neck: {x: 138, y: 101}
+    Waist: {x: 128, y: 75}
+    ShoulderLeft: {x: 143, y: 86}
+    ShoulderRight: {x: 122, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 109
+      y: 63
+      width: 41
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 945519
+      SinMicros: -325568
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 75}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 290d0aea89351bd40a7a11081251ce1f, type: 3}
+    Direction: 7
+    Cut: 101
+    Head: {x: 147, y: 128}
+    LeftHand: {x: 145, y: 54}
+    RightHand: {x: 118, y: 74}
+    Neck: {x: 139, y: 101}
+    Waist: {x: 130, y: 75}
+    ShoulderLeft: {x: 145, y: 86}
+    ShoulderRight: {x: 124, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 111
+      y: 63
+      width: 41
+      height: 34
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 956305
+      SinMicros: -292372
+      ReferenceCut: 109
+      Pivot: {x: 130, y: 75}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 02c26e57e5fb22940abf8dab4910690c, type: 3}
+    Direction: 7
+    Cut: 100
+    Head: {x: 146, y: 127}
+    LeftHand: {x: 144, y: 53}
+    RightHand: {x: 117, y: 73}
+    Neck: {x: 138, y: 100}
+    Waist: {x: 129, y: 74}
+    ShoulderLeft: {x: 144, y: 85}
+    ShoulderRight: {x: 123, y: 92}
+    Torso:
+      serializedVersion: 2
+      x: 110
+      y: 62
+      width: 41
+      height: 34
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 956305
+      SinMicros: -292372
+      ReferenceCut: 109
+      Pivot: {x: 129, y: 74}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: 412602d13731bcc45806a9d070e52b86, type: 3}
+    Direction: 7
+    Cut: 98
+    Head: {x: 149, y: 124}
+    LeftHand: {x: 140, y: 50}
+    RightHand: {x: 115, y: 72}
+    Neck: {x: 138, y: 98}
+    Waist: {x: 127, y: 72}
+    ShoulderLeft: {x: 143, y: 82}
+    ShoulderRight: {x: 122, y: 90}
+    Torso:
+      serializedVersion: 2
+      x: 108
+      y: 59
+      width: 42
+      height: 36
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 927184
+      SinMicros: -374607
+      ReferenceCut: 109
+      Pivot: {x: 127, y: 72}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  - Sprite: {fileID: 21300000, guid: b88fea3b5b5f126459b39c57b3c19428, type: 3}
+    Direction: 7
+    Cut: 101
+    Head: {x: 147, y: 128}
+    LeftHand: {x: 142, y: 54}
+    RightHand: {x: 116, y: 74}
+    Neck: {x: 138, y: 101}
+    Waist: {x: 128, y: 75}
+    ShoulderLeft: {x: 143, y: 86}
+    ShoulderRight: {x: 122, y: 93}
+    Torso:
+      serializedVersion: 2
+      x: 109
+      y: 63
+      width: 41
+      height: 35
+    EmbeddedWeapon: 1
+    HeadPose:
+      Enabled: 1
+      CosMicros: 945519
+      SinMicros: -325568
+      ReferenceCut: 109
+      Pivot: {x: 128, y: 75}
+      ReferencePivot: {x: 78, y: 79}
+      ReferenceHead: {x: 78.5, y: 135}
+      Reference: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+      Foreground: []
+  HandFrames:
+  - Sprite: {fileID: 21300000, guid: 4e3afef1c6a8a184080018b83440cf8e, type: 3}
+    Left: {x: 142, y: 70}
+    Right: {x: 108, y: 57}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e7cc17ad7fabb8946869fa9b76b5d475, type: 3}
+    Left: {x: 142, y: 70}
+    Right: {x: 108, y: 57}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 84774ba598556a8458acd6a46bb1d0d0, type: 3}
+    Left: {x: 142, y: 70}
+    Right: {x: 108, y: 57}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c84b0433cb4f1094a86d5a0a4dce1f07, type: 3}
+    Left: {x: 142, y: 70}
+    Right: {x: 108, y: 57}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d1f44699ed4182e478f547e2eb534207, type: 3}
+    Left: {x: 142, y: 71}
+    Right: {x: 108, y: 58}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d15d761d28aca5f4aa86bd5721421d19, type: 3}
+    Left: {x: 142, y: 70}
+    Right: {x: 108, y: 57}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 2728c80e3d369f145b13bae4a7716fc7, type: 3}
+    Left: {x: 142, y: 70}
+    Right: {x: 108, y: 57}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1329a007186b2d948998dedf78fbc047, type: 3}
+    Left: {x: 142, y: 70}
+    Right: {x: 108, y: 57}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f304fb4e575592e498ca7b43c39fa11e, type: 3}
+    Left: {x: 137, y: 73}
+    Right: {x: 105, y: 62}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3aeefb21bcb92ce47bd6cd90be323022, type: 3}
+    Left: {x: 137, y: 73}
+    Right: {x: 105, y: 62}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 4b61da876ff61fe4e9ba3d716d3f1c8d, type: 3}
+    Left: {x: 137, y: 73}
+    Right: {x: 105, y: 62}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c3d995ded034dc340b6e44a071ba2570, type: 3}
+    Left: {x: 137, y: 73}
+    Right: {x: 105, y: 62}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e28904365778acb46abe9cf5ac5f2ec6, type: 3}
+    Left: {x: 137, y: 73}
+    Right: {x: 105, y: 62}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: b8ff44f368f70a94ebf9614bc77af546, type: 3}
+    Left: {x: 137, y: 73}
+    Right: {x: 105, y: 62}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 4832ce683da28fa499ee982e99d74716, type: 3}
+    Left: {x: 137, y: 73}
+    Right: {x: 105, y: 62}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 415102265ac238143b575243acb84e25, type: 3}
+    Left: {x: 137, y: 73}
+    Right: {x: 105, y: 62}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f649567b36c90024bb0f2c41ca7ff299, type: 3}
+    Left: {x: 104, y: 71}
+    Right: {x: 127, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 78bf0369b1059a04fbfdbce9ba3dc5c7, type: 3}
+    Left: {x: 104, y: 71}
+    Right: {x: 127, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a8cb1d296858096488eef06832d3780d, type: 3}
+    Left: {x: 104, y: 72}
+    Right: {x: 127, y: 80}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: dbbc2e94b8065124f9125a3858c6ee61, type: 3}
+    Left: {x: 104, y: 72}
+    Right: {x: 127, y: 80}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 9e5a3d14b9e6b374783477957b24b474, type: 3}
+    Left: {x: 104, y: 72}
+    Right: {x: 127, y: 80}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1b92f1cc9d62e744cb2567880a531c4a, type: 3}
+    Left: {x: 104, y: 72}
+    Right: {x: 127, y: 80}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3fd96e7e11de3fd4092e55a228d84c99, type: 3}
+    Left: {x: 104, y: 72}
+    Right: {x: 127, y: 80}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 345acac20783b76409458084f28a2e35, type: 3}
+    Left: {x: 104, y: 71}
+    Right: {x: 127, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 643580107ae2e2f49b4bbe288290dddc, type: 3}
+    Left: {x: 114, y: 76}
+    Right: {x: 145, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1b64da099e9ece5428552d25e03db6ec, type: 3}
+    Left: {x: 114, y: 76}
+    Right: {x: 145, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 0caf7a74cdda7a649b3545b8f7805430, type: 3}
+    Left: {x: 114, y: 76}
+    Right: {x: 145, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f933533bea345fc488b3a9d45b0b4efb, type: 3}
+    Left: {x: 114, y: 76}
+    Right: {x: 145, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e3054dce8ba800344a06db376205a985, type: 3}
+    Left: {x: 114, y: 76}
+    Right: {x: 145, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1bf5a3dd09edbbd4e8d696f799b2d8c0, type: 3}
+    Left: {x: 114, y: 76}
+    Right: {x: 145, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 081a9e42e06f0f14baad7e8b1ba619a0, type: 3}
+    Left: {x: 114, y: 76}
+    Right: {x: 145, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 29ef0e198c28bd04f8e0c63ee2f37a58, type: 3}
+    Left: {x: 114, y: 76}
+    Right: {x: 145, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 57253566fb579014881e2c2f4cfc2922, type: 3}
+    Left: {x: 115, y: 75}
+    Right: {x: 148, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: fa08e1803a0f76a41bf905e891f0a3a3, type: 3}
+    Left: {x: 115, y: 75}
+    Right: {x: 148, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 8d1f34ed18dd779439a49252027561c5, type: 3}
+    Left: {x: 115, y: 75}
+    Right: {x: 148, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 748a8e768cd3be249a47bfa7eb28cecd, type: 3}
+    Left: {x: 115, y: 75}
+    Right: {x: 148, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3ed5d0e2724279a4db6481f81e15381b, type: 3}
+    Left: {x: 115, y: 76}
+    Right: {x: 148, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 786a9bd42de38c74da8fcdb202e79527, type: 3}
+    Left: {x: 115, y: 75}
+    Right: {x: 148, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3eac5c7bd5fc2c04097c5361092a36c7, type: 3}
+    Left: {x: 115, y: 75}
+    Right: {x: 148, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3327dc2d76c00024fa9c2ab997d92408, type: 3}
+    Left: {x: 115, y: 75}
+    Right: {x: 148, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 757dd30aeb561034891641a850592409, type: 3}
+    Left: {x: 131, y: 76}
+    Right: {x: 136, y: 80}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 0992f69d9c1fcce42b0b02a49fdb8f10, type: 3}
+    Left: {x: 131, y: 76}
+    Right: {x: 136, y: 80}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 86681b0c24f9d8f49be030529228306b, type: 3}
+    Left: {x: 131, y: 77}
+    Right: {x: 136, y: 81}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f724741d08c73924cb0b613c0122f52c, type: 3}
+    Left: {x: 131, y: 77}
+    Right: {x: 136, y: 81}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 61d4ff102e525684f94e6a02ada2525a, type: 3}
+    Left: {x: 131, y: 77}
+    Right: {x: 136, y: 81}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 60b6a6d6b6c001346b359822002767b7, type: 3}
+    Left: {x: 131, y: 77}
+    Right: {x: 136, y: 81}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: ed1e95b8b5357a94a946b6c8c97dca9f, type: 3}
+    Left: {x: 131, y: 77}
+    Right: {x: 136, y: 81}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1ca7605d28bf24540835b75441dcc131, type: 3}
+    Left: {x: 131, y: 76}
+    Right: {x: 136, y: 80}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c2b01260ba2261a4cb399bca23c2a9f2, type: 3}
+    Left: {x: 129, y: 79}
+    Right: {x: 152, y: 70}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e3d02bf7b69578b498a04dca19b762a9, type: 3}
+    Left: {x: 129, y: 79}
+    Right: {x: 152, y: 70}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 06695c6bdd6beee468097e5c1efa178b, type: 3}
+    Left: {x: 129, y: 80}
+    Right: {x: 152, y: 71}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a5bbd35c73f04ca4fba9d21c731b0199, type: 3}
+    Left: {x: 129, y: 80}
+    Right: {x: 152, y: 71}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 41cdfe6fe3451874e875fd5868ebaf30, type: 3}
+    Left: {x: 129, y: 80}
+    Right: {x: 152, y: 71}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 94cba90187f8ad94297ccd16bd618571, type: 3}
+    Left: {x: 129, y: 80}
+    Right: {x: 152, y: 71}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 0dfa60fe0d8329b4abc9fc7992bdc350, type: 3}
+    Left: {x: 129, y: 80}
+    Right: {x: 152, y: 71}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 5cc243167c9821441a36c6681e190e89, type: 3}
+    Left: {x: 129, y: 79}
+    Right: {x: 152, y: 70}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 8f22e77d9b0a66b4e964a6b75711badb, type: 3}
+    Left: {x: 149, y: 61}
+    Right: {x: 117, y: 72}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c7a5adcfe22f0b149811f29345b5d921, type: 3}
+    Left: {x: 149, y: 61}
+    Right: {x: 117, y: 72}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e25168a85adea3344ba55f9c21fee802, type: 3}
+    Left: {x: 149, y: 61}
+    Right: {x: 117, y: 72}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: fe14b3cf425f641419aeb2b2eb6fe7b6, type: 3}
+    Left: {x: 149, y: 61}
+    Right: {x: 117, y: 72}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: bea250653a961dc47acca7969258af3b, type: 3}
+    Left: {x: 149, y: 62}
+    Right: {x: 117, y: 73}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: b41b2bf0c657c2942bca5fb80d9caf03, type: 3}
+    Left: {x: 149, y: 61}
+    Right: {x: 117, y: 72}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a53f3b383b619e44e99aa46ee55e9fdb, type: 3}
+    Left: {x: 149, y: 61}
+    Right: {x: 117, y: 72}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c7b81338a51581c4d847bef344645a90, type: 3}
+    Left: {x: 149, y: 61}
+    Right: {x: 117, y: 72}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 80a488e5ef93e1b458a5ce690b24ab53, type: 3}
+    Left: {x: 144, y: 68}
+    Right: {x: 110, y: 55}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 6f9b522b3b91bc54e86580a16e67a1f2, type: 3}
+    Left: {x: 141, y: 68}
+    Right: {x: 107, y: 55}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 9255d3f7df63eaa4f807b27c0e7b4c33, type: 3}
+    Left: {x: 142, y: 68}
+    Right: {x: 108, y: 55}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3bce8314f994d404297a6646b8613219, type: 3}
+    Left: {x: 142, y: 69}
+    Right: {x: 108, y: 56}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3c8461f9811598647b397302f841fec0, type: 3}
+    Left: {x: 143, y: 67}
+    Right: {x: 109, y: 54}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 59940751758bd8040977ad18b3db21d1, type: 3}
+    Left: {x: 144, y: 68}
+    Right: {x: 110, y: 55}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 848475a21b75a624f91c61053670de3f, type: 3}
+    Left: {x: 143, y: 68}
+    Right: {x: 109, y: 55}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 26b9555a4f98377429cbba10ee6f5797, type: 3}
+    Left: {x: 143, y: 70}
+    Right: {x: 109, y: 57}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a7852f535ec4d5549b0028012e9f0338, type: 3}
+    Left: {x: 149, y: 70}
+    Right: {x: 117, y: 59}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: bb1635b3798420e409e5d89d1ecc7937, type: 3}
+    Left: {x: 143, y: 70}
+    Right: {x: 111, y: 59}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d71a1a4f5cf495b458e59111d25c46b2, type: 3}
+    Left: {x: 148, y: 70}
+    Right: {x: 116, y: 59}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1e9fff52dbd8e6b448c3c2e7bcd17c51, type: 3}
+    Left: {x: 145, y: 71}
+    Right: {x: 113, y: 60}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 53b8dc26c5f89de428a6304f4812af33, type: 3}
+    Left: {x: 148, y: 70}
+    Right: {x: 116, y: 59}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c63ccc68653bb974b9eb89b49376ff33, type: 3}
+    Left: {x: 142, y: 70}
+    Right: {x: 110, y: 59}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 454be904b8f8c1d4e95411524d4ac3cd, type: 3}
+    Left: {x: 140, y: 70}
+    Right: {x: 108, y: 59}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 809989fec009d4844b029fa942fd4b0b, type: 3}
+    Left: {x: 143, y: 72}
+    Right: {x: 111, y: 61}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 5a910925ae6cfd748901810a80c8bc0f, type: 3}
+    Left: {x: 116, y: 66}
+    Right: {x: 139, y: 74}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 6de341bfe18ee2f468a122728133d345, type: 3}
+    Left: {x: 109, y: 66}
+    Right: {x: 132, y: 74}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 0876f2688c214fd4f9751d1b8c4b3e9a, type: 3}
+    Left: {x: 107, y: 67}
+    Right: {x: 130, y: 75}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 4a73f808f8fab7442b6273798b2d6b85, type: 3}
+    Left: {x: 116, y: 67}
+    Right: {x: 139, y: 75}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: ef606164711cc624ca60fc749d17f261, type: 3}
+    Left: {x: 105, y: 66}
+    Right: {x: 128, y: 74}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: baaff6f6a8122124ba3decb65ca1736b, type: 3}
+    Left: {x: 108, y: 66}
+    Right: {x: 131, y: 74}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e7be515962bdaae46b39f0b64a2394d0, type: 3}
+    Left: {x: 108, y: 66}
+    Right: {x: 131, y: 74}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 92450501d58d08343abdcb0a8c12a420, type: 3}
+    Left: {x: 115, y: 65}
+    Right: {x: 138, y: 73}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: ab430bb4cbcd82c468cb0571a88aef51, type: 3}
+    Left: {x: 115, y: 77}
+    Right: {x: 146, y: 78}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 72717114cd5640a478362c02ae3e765d, type: 3}
+    Left: {x: 114, y: 77}
+    Right: {x: 145, y: 78}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 7f8e19dce214b444eb01ac243a324178, type: 3}
+    Left: {x: 114, y: 76}
+    Right: {x: 145, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 336921d05506f7b41afdaa91654048f7, type: 3}
+    Left: {x: 115, y: 78}
+    Right: {x: 146, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c2149b661a879c34d9174a89ea467f53, type: 3}
+    Left: {x: 114, y: 76}
+    Right: {x: 145, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 7fced3ed51f97ff4084d7dd1fd419517, type: 3}
+    Left: {x: 114, y: 78}
+    Right: {x: 145, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 630f22cec3e799a42834f893d44dd7cd, type: 3}
+    Left: {x: 114, y: 76}
+    Right: {x: 145, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 7bbbcd984566f33438472d3b44825423, type: 3}
+    Left: {x: 113, y: 77}
+    Right: {x: 144, y: 78}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: bee1dd793b2c8cc4ab10760251599c0e, type: 3}
+    Left: {x: 116, y: 75}
+    Right: {x: 149, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 6dacbc9f8300bca4caaa10e1b2287cfa, type: 3}
+    Left: {x: 116, y: 75}
+    Right: {x: 149, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1c13ccd69a95f4e4a9a8749041180f81, type: 3}
+    Left: {x: 115, y: 75}
+    Right: {x: 148, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 78d3b1008c97d4c44a6038c8e941051c, type: 3}
+    Left: {x: 112, y: 74}
+    Right: {x: 145, y: 75}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 912b74de0e1a1bd4c942e2bfa38a58a7, type: 3}
+    Left: {x: 115, y: 74}
+    Right: {x: 148, y: 75}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 438e7777f0892a042873ff6ad8acd108, type: 3}
+    Left: {x: 116, y: 75}
+    Right: {x: 149, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 10e6e27d84f93fb4b9d703c9fcb8b996, type: 3}
+    Left: {x: 115, y: 75}
+    Right: {x: 148, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 663ae3d1025a09c46987982073a8f1c1, type: 3}
+    Left: {x: 117, y: 74}
+    Right: {x: 150, y: 75}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d2b94b5f461db7f45a937290f9906681, type: 3}
+    Left: {x: 132, y: 75}
+    Right: {x: 137, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d0020d5c586e3114bb59857e9a374186, type: 3}
+    Left: {x: 134, y: 75}
+    Right: {x: 139, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 740f61b6b04c9b443b1915ad92c63191, type: 3}
+    Left: {x: 130, y: 75}
+    Right: {x: 135, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 49ae17ed16e08da4996b90111cd3724b, type: 3}
+    Left: {x: 131, y: 75}
+    Right: {x: 136, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 4bf4eb70adade2047a8c481e956f313b, type: 3}
+    Left: {x: 137, y: 75}
+    Right: {x: 142, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: b1908e3676f78c84f943fbfd6e68c2d5, type: 3}
+    Left: {x: 128, y: 75}
+    Right: {x: 133, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c5090504561184f4684d60190006ff28, type: 3}
+    Left: {x: 130, y: 75}
+    Right: {x: 135, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 5ba9e3556201d744a8c1a7cb6cf929d5, type: 3}
+    Left: {x: 131, y: 75}
+    Right: {x: 136, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a5c531329859bfb47b6b6458da0700ef, type: 3}
+    Left: {x: 126, y: 74}
+    Right: {x: 149, y: 65}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: ae15ebe2f5bc4ac4ab395ce4196a901a, type: 3}
+    Left: {x: 121, y: 73}
+    Right: {x: 144, y: 64}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 5a37e264eec345946a32d0e0f25cb2fd, type: 3}
+    Left: {x: 120, y: 74}
+    Right: {x: 143, y: 65}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 6fc2417aa6e066c4aad829db4899bd4c, type: 3}
+    Left: {x: 119, y: 73}
+    Right: {x: 142, y: 64}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e609c0e0b7b32c345ac98edb8876ab1d, type: 3}
+    Left: {x: 127, y: 74}
+    Right: {x: 150, y: 65}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d412e82e263bb4d4e89398133c7a3706, type: 3}
+    Left: {x: 118, y: 73}
+    Right: {x: 141, y: 64}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 6e1a5d3fbf833114480151a3a2fbad29, type: 3}
+    Left: {x: 128, y: 74}
+    Right: {x: 151, y: 65}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c9af4b73ce0cb22459e36521fef07410, type: 3}
+    Left: {x: 119, y: 73}
+    Right: {x: 142, y: 64}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 2447c632d3c8dbd448c1b6e45a1f155f, type: 3}
+    Left: {x: 148, y: 58}
+    Right: {x: 116, y: 69}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: fd7022ff21afc234e921511dfc067731, type: 3}
+    Left: {x: 148, y: 58}
+    Right: {x: 116, y: 69}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 32278902ef9e01f4c8085e1dd299cf83, type: 3}
+    Left: {x: 153, y: 59}
+    Right: {x: 121, y: 70}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: eed19c8aea895dd4b8605543a12a7113, type: 3}
+    Left: {x: 149, y: 57}
+    Right: {x: 117, y: 68}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 0df4ca9d76bc87d4c976d251fa0ed3d1, type: 3}
+    Left: {x: 153, y: 59}
+    Right: {x: 121, y: 70}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 71bf4e20a5e05e9498ef59a0f6fa971d, type: 3}
+    Left: {x: 154, y: 57}
+    Right: {x: 122, y: 68}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 21d74367290340e4e8667106900f66dc, type: 3}
+    Left: {x: 149, y: 58}
+    Right: {x: 117, y: 69}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3877e8db2af48784d872f2231e7210e3, type: 3}
+    Left: {x: 149, y: 58}
+    Right: {x: 117, y: 69}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 45006e0baff3c7e4fbbacdce5f051ccf, type: 3}
+    Left: {x: 141, y: 67}
+    Right: {x: 107, y: 54}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 8b125851641b1ca46bf0de8cee0c9c60, type: 3}
+    Left: {x: 133, y: 64}
+    Right: {x: 99, y: 51}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 887a04008f4442c45bdea5cf3de88ca8, type: 3}
+    Left: {x: 148, y: 67}
+    Right: {x: 114, y: 54}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 53d878514b2999544bf61ff4ea3072cf, type: 3}
+    Left: {x: 137, y: 69}
+    Right: {x: 103, y: 56}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 2a14c99f92434574b96c698f5bb8a531, type: 3}
+    Left: {x: 141, y: 67}
+    Right: {x: 107, y: 54}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 559757d0970196c4181b085a2331edd9, type: 3}
+    Left: {x: 132, y: 64}
+    Right: {x: 98, y: 51}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c8319a3486b32b54aac5761d3ec97332, type: 3}
+    Left: {x: 144, y: 66}
+    Right: {x: 110, y: 53}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c919c0ae1c5b18847a4f4d18a9d58aa3, type: 3}
+    Left: {x: 143, y: 68}
+    Right: {x: 109, y: 55}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1bd931a08b902d74cb9574dbfe445e12, type: 3}
+    Left: {x: 144, y: 72}
+    Right: {x: 114, y: 55}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3ce14b31cb54e624698a7cf417b793fc, type: 3}
+    Left: {x: 143, y: 68}
+    Right: {x: 113, y: 52}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 010a53f9a43b4c6408ca560aceb35d9c, type: 3}
+    Left: {x: 144, y: 72}
+    Right: {x: 114, y: 55}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c52e49ae357c57e4fb84407ffd76ba98, type: 3}
+    Left: {x: 145, y: 70}
+    Right: {x: 115, y: 54}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3c7e53c5c32e80a49b320efafd456dcb, type: 3}
+    Left: {x: 140, y: 72}
+    Right: {x: 110, y: 56}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 08c6164b670da0f47863bcafd9a90af7, type: 3}
+    Left: {x: 144, y: 67}
+    Right: {x: 114, y: 50}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f8c12cfde62f40648a921135cf907aa8, type: 3}
+    Left: {x: 144, y: 70}
+    Right: {x: 114, y: 55}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 6d5babb760b4c4d4c9638ba1a5eb2ab8, type: 3}
+    Left: {x: 145, y: 76}
+    Right: {x: 116, y: 59}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e3ac23de44e63ca45ac1dc56823caa38, type: 3}
+    Left: {x: 109, y: 63}
+    Right: {x: 129, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 490f36ca40a231344bbc54bdc1ca3516, type: 3}
+    Left: {x: 118, y: 58}
+    Right: {x: 137, y: 74}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 93ce6980cddcccd469262d14f17fad33, type: 3}
+    Left: {x: 125, y: 59}
+    Right: {x: 143, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 8d58572800609e84ba91a687f3d3a597, type: 3}
+    Left: {x: 128, y: 55}
+    Right: {x: 146, y: 72}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 05f4daf1904798842b35de613060980c, type: 3}
+    Left: {x: 107, y: 65}
+    Right: {x: 128, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 355cd95f42985b44083bd5a86f8fa17d, type: 3}
+    Left: {x: 118, y: 58}
+    Right: {x: 137, y: 74}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c8381d335165ba047afea4c09eec0594, type: 3}
+    Left: {x: 124, y: 60}
+    Right: {x: 142, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: fd2723ceac678bb4eb7a20d3b882d4db, type: 3}
+    Left: {x: 119, y: 63}
+    Right: {x: 138, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 69b268464e6fb7841aac5b4953b00dab, type: 3}
+    Left: {x: 115, y: 68}
+    Right: {x: 144, y: 80}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 29b9ab9c94f30df4394f8a33299b1d09, type: 3}
+    Left: {x: 124, y: 66}
+    Right: {x: 153, y: 78}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 4c606055ef210c24fa93908cad929868, type: 3}
+    Left: {x: 113, y: 67}
+    Right: {x: 143, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 9d0a2e0ef2a26cf42aa621d6d081e534, type: 3}
+    Left: {x: 116, y: 73}
+    Right: {x: 145, y: 84}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: bc254601acf1b6c43a308b60e65f8395, type: 3}
+    Left: {x: 115, y: 69}
+    Right: {x: 144, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 96bba6c9e3f8a3c449e912d90df17926, type: 3}
+    Left: {x: 123, y: 66}
+    Right: {x: 152, y: 78}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3afb6d277a93bc74ebdda8f8c4605d1c, type: 3}
+    Left: {x: 126, y: 67}
+    Right: {x: 155, y: 79}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: bfd3bfdfa4cef324e8d648a0cc35b6fc, type: 3}
+    Left: {x: 116, y: 73}
+    Right: {x: 145, y: 84}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 5786aad312dd65b4c930293f2ea42257, type: 3}
+    Left: {x: 114, y: 76}
+    Right: {x: 147, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1b084c333ecebb54ebaa3564608f122e, type: 3}
+    Left: {x: 114, y: 76}
+    Right: {x: 147, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: aced8e0816dd5204bbc7f0599b35d274, type: 3}
+    Left: {x: 113, y: 76}
+    Right: {x: 146, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e979d66d9a2f2a049ae92cb697d42cc7, type: 3}
+    Left: {x: 113, y: 83}
+    Right: {x: 146, y: 84}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f5217043a268d574184258204175de7c, type: 3}
+    Left: {x: 114, y: 76}
+    Right: {x: 147, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f28c270577ae97846a014c925821fa35, type: 3}
+    Left: {x: 114, y: 76}
+    Right: {x: 147, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 2e51b08b39b782947816bfa9222bd210, type: 3}
+    Left: {x: 113, y: 76}
+    Right: {x: 146, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d2926746564401140b3c2320afd6b98b, type: 3}
+    Left: {x: 113, y: 82}
+    Right: {x: 146, y: 83}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: cf539de88d47b4d4e96662e8690795e6, type: 3}
+    Left: {x: 136, y: 75}
+    Right: {x: 142, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3b3a789910a5c194b9ab3b511aec9b6e, type: 3}
+    Left: {x: 136, y: 74}
+    Right: {x: 142, y: 76}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1835296e11b614842b9164ceced85b78, type: 3}
+    Left: {x: 136, y: 76}
+    Right: {x: 142, y: 78}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 43518320a4f0a794db17d1aff7f02157, type: 3}
+    Left: {x: 132, y: 81}
+    Right: {x: 138, y: 83}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 8c88639031a37214b9f171ad50e5aa32, type: 3}
+    Left: {x: 136, y: 75}
+    Right: {x: 142, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c7c0dd0ba36ff7a4b9803cdb71a18db2, type: 3}
+    Left: {x: 135, y: 73}
+    Right: {x: 141, y: 75}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 2a423225b9361ea43884954381f61d96, type: 3}
+    Left: {x: 135, y: 75}
+    Right: {x: 141, y: 77}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 843699438e3f4324aaa1b246d630b426, type: 3}
+    Left: {x: 133, y: 79}
+    Right: {x: 139, y: 81}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 2388f9c745163b241ad90eee660b287c, type: 3}
+    Left: {x: 127, y: 72}
+    Right: {x: 147, y: 57}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e669522c043d43543a28f8608e3adbdf, type: 3}
+    Left: {x: 128, y: 72}
+    Right: {x: 148, y: 57}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: de4db01b3db959a4e883a2b7ace9b83e, type: 3}
+    Left: {x: 129, y: 75}
+    Right: {x: 148, y: 59}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e0f136f2f49a9fe49862b5a22c33b0cf, type: 3}
+    Left: {x: 125, y: 71}
+    Right: {x: 144, y: 55}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 44417e556df1ac94fa5167527e3df1e8, type: 3}
+    Left: {x: 127, y: 72}
+    Right: {x: 146, y: 57}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f30f319fbed05c64da51a9c186a5af55, type: 3}
+    Left: {x: 127, y: 72}
+    Right: {x: 146, y: 57}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d31893ee21b756b4997ed22b7d604dc4, type: 3}
+    Left: {x: 128, y: 74}
+    Right: {x: 147, y: 58}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: af5615b38d676c54c9885e6deca66674, type: 3}
+    Left: {x: 117, y: 71}
+    Right: {x: 134, y: 54}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3f72cb846348c5844b0748023fd4b1e6, type: 3}
+    Left: {x: 144, y: 55}
+    Right: {x: 117, y: 75}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3908ebb86ccfd054f9f45b2b24b7f12c, type: 3}
+    Left: {x: 143, y: 53}
+    Right: {x: 116, y: 73}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 9d73834903e417d4b823799a67399228, type: 3}
+    Left: {x: 140, y: 50}
+    Right: {x: 115, y: 72}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 25429dc7e46fc0e4db7dba94782e536e, type: 3}
+    Left: {x: 142, y: 54}
+    Right: {x: 116, y: 74}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 290d0aea89351bd40a7a11081251ce1f, type: 3}
+    Left: {x: 145, y: 54}
+    Right: {x: 118, y: 74}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 02c26e57e5fb22940abf8dab4910690c, type: 3}
+    Left: {x: 144, y: 53}
+    Right: {x: 117, y: 73}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 412602d13731bcc45806a9d070e52b86, type: 3}
+    Left: {x: 140, y: 50}
+    Right: {x: 115, y: 72}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: b88fea3b5b5f126459b39c57b3c19428, type: 3}
+    Left: {x: 142, y: 54}
+    Right: {x: 116, y: 74}
+    Embedded: 1

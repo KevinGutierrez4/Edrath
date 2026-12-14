@@ -1,0 +1,36 @@
+{
+    "id": "BridgePier",
+    "parent": "BridgeBankAbutment",
+    "source": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/BridgePier/BridgePier.obj",
+    "prefab": "Assets/Game/Art/Phase9TripoStudioCandidates_v001/BridgePier/Candidate_BridgePier.prefab",
+    "recipe": "Central stone shaft extracted below abutment deck; closed cuts, 1.5x4x1.5, base-centre.",
+    "collisionStatus": "Visual candidate; no high-density mesh collider. Existing campaign supports/colliders not replaced.",
+    "triangles": 826,
+    "vertices": 1038,
+    "cutLoops": 5,
+    "cutGraphWarnings": 0,
+    "capTriangles": 751,
+    "uvComplete": true,
+    "normalsComplete": true,
+    "finiteVertices": true,
+    "urpMaterial": true,
+    "readableRestoredOff": true,
+    "exactMetric": true,
+    "size": {
+        "x": 1.5,
+        "y": 3.999999523162842,
+        "z": 1.5
+    },
+    "targetSize": {
+        "x": 1.5,
+        "y": 4.0,
+        "z": 1.5
+    },
+    "captures": [
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\BridgePier-view0.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\BridgePier-view1.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\BridgePier-view2.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\BridgePier-view3.png",
+        "C:\\Users\\Kevin\\EDRARH\\Docs\\Phase9\\TripoStudioProduction_20261125_01\\Unity\\studio-derived-20261125T231534175528Z\\Result\\BridgePier-view4.png"
+    ]
+}

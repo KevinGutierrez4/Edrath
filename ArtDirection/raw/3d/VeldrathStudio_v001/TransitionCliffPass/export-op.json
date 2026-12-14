@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:22:49.893492+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-TransitionCliffPass-fbx-01",
+  "arguments": {
+    "source_model_id": "01a21504-85b2-7ce3-93db-6873199e2436",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "TransitionCliffPass",
+    "idempotency_key": "veldrath-studio-v001-TransitionCliffPass-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:22:53.594Z",
+    "export_id": "01a21505-070a-7bce-8e2a-2f68895526b1",
+    "finish_time": "2026-11-25T23:23:00.747Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a21504-eb0b-755e-bad9-d41085e44bca",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:23:00.747Z"
+  },
+  "lastReadUtc": "2026-11-25T23:23:09.025972+00:00"
+}

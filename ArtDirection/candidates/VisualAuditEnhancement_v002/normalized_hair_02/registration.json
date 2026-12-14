@@ -1,0 +1,1068 @@
+{
+  "utc": "2026-11-05T09:51:52.000Z",
+  "status": "candidate not promoted",
+  "raw": "ArtDirection/candidates/VisualAuditEnhancement_v002/Hair_source_02.png",
+  "rawSize": [
+    1448,
+    1086
+  ],
+  "method": "Existing target bounds/canvas/pivot; nearest neighbour and same five approved hair colors. Left half of each review cell is current, right half candidate.",
+  "entries": [
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/1_Front.png",
+      "kind": "Hair",
+      "variant": 1,
+      "direction": 0,
+      "bounds": {
+        "x": 17,
+        "y": 56,
+        "w": 30,
+        "h": 23
+      },
+      "sourceBounds": [
+        56,
+        947,
+        125,
+        104
+      ],
+      "changedPixels": 294,
+      "before": "951d84444d781b2f32cc748ef50caecbe3963ead7831f59e85afe13f0304dc89",
+      "after": "6a95f9b860ec9522c1a819ba090639572edda26dfb45d0f0cda42e84f462aa8b"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/1_FrontLeft.png",
+      "kind": "Hair",
+      "variant": 1,
+      "direction": 1,
+      "bounds": {
+        "x": 17,
+        "y": 56,
+        "w": 30,
+        "h": 23
+      },
+      "sourceBounds": [
+        181,
+        946,
+        179,
+        105
+      ],
+      "changedPixels": 390,
+      "before": "712b29d9344b116d26389a54193f22fea75c1ea117bd7f89881573928172552b",
+      "after": "22a22fa8f783f8ac5b5620f8fc037bffa00e00032c803282e8de370890d9bc00"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/1_Left.png",
+      "kind": "Hair",
+      "variant": 1,
+      "direction": 2,
+      "bounds": {
+        "x": 19,
+        "y": 56,
+        "w": 26,
+        "h": 23
+      },
+      "sourceBounds": [
+        403,
+        934,
+        132,
+        117
+      ],
+      "changedPixels": 232,
+      "before": "3eb1b8ac79fe7175d48a09d09fb66910755bfbea75b44989888c525b0a6a8de9",
+      "after": "dd65f3b511fca24d8714ce5cdd560acb1dd9b2577fdf6425b30a49f3d172cae8"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/1_BackLeft.png",
+      "kind": "Hair",
+      "variant": 1,
+      "direction": 3,
+      "bounds": {
+        "x": 17,
+        "y": 56,
+        "w": 30,
+        "h": 23
+      },
+      "sourceBounds": [
+        574,
+        934,
+        131,
+        117
+      ],
+      "changedPixels": 292,
+      "before": "f50bc520b0af5fc0ec8263f694020244fba55cd12fea65722ea6da771f2149a8",
+      "after": "628bfe14e75b96f11a97fd89ec5205eb86995ad43068b5668597e92c92cfdc3d"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/1_Back.png",
+      "kind": "Hair",
+      "variant": 1,
+      "direction": 4,
+      "bounds": {
+        "x": 17,
+        "y": 56,
+        "w": 30,
+        "h": 23
+      },
+      "sourceBounds": [
+        746,
+        931,
+        130,
+        120
+      ],
+      "changedPixels": 259,
+      "before": "36df0fc2383c3c03994ac9817e264d59dcb41350ce9cdd9b375b503f0df6028d",
+      "after": "41efd711e02e22eef2f965372156f362375c0448e3adb049c61637cc5bf2d871"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/1_BackRight.png",
+      "kind": "Hair",
+      "variant": 1,
+      "direction": 5,
+      "bounds": {
+        "x": 17,
+        "y": 56,
+        "w": 30,
+        "h": 23
+      },
+      "sourceBounds": [
+        917,
+        934,
+        127,
+        117
+      ],
+      "changedPixels": 287,
+      "before": "e6d0b8f5298d77756656ef2d93421cb9bfae7bd000ef48df493349a101bcc536",
+      "after": "08e50ffcdb1f7d052776935766a064ebc2f3a1b733b4cb5f1676f792c9990aa0"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/1_Right.png",
+      "kind": "Hair",
+      "variant": 1,
+      "direction": 6,
+      "bounds": {
+        "x": 19,
+        "y": 56,
+        "w": 26,
+        "h": 23
+      },
+      "sourceBounds": [
+        1088,
+        935,
+        179,
+        116
+      ],
+      "changedPixels": 246,
+      "before": "e34a6c445ed540e10e0fe7605cb7f1095026f936d8f5ba89edd42f5188dff869",
+      "after": "0d909c84eb8d272cee80a90c8cecfed40ea3cc7021cacf64082d99a3d8ab6145"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/1_FrontRight.png",
+      "kind": "Hair",
+      "variant": 1,
+      "direction": 7,
+      "bounds": {
+        "x": 17,
+        "y": 56,
+        "w": 30,
+        "h": 23
+      },
+      "sourceBounds": [
+        1267,
+        943,
+        127,
+        108
+      ],
+      "changedPixels": 275,
+      "before": "db8492f98ddb3edc9829fb45ff152b588b2634507ebd02839416b9cd7a778299",
+      "after": "ec5d998f9621654b6de4b21c8bc887432390b5bcc90fde47e2d5f90fd5596cf0"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/2_Front.png",
+      "kind": "Hair",
+      "variant": 2,
+      "direction": 0,
+      "bounds": {
+        "x": 17,
+        "y": 58,
+        "w": 31,
+        "h": 21
+      },
+      "sourceBounds": [
+        55,
+        781,
+        126,
+        108
+      ],
+      "changedPixels": 255,
+      "before": "99ef1d81bd1e1a18b8727f96e38614d2d573201d03417da3069561d6735ff9a0",
+      "after": "95d1d047d3afb7f8adbc8f00353b8f31221d60f25626a680db1a70a6f9a434d3"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/2_FrontLeft.png",
+      "kind": "Hair",
+      "variant": 2,
+      "direction": 1,
+      "bounds": {
+        "x": 17,
+        "y": 58,
+        "w": 31,
+        "h": 21
+      },
+      "sourceBounds": [
+        181,
+        775,
+        181,
+        113
+      ],
+      "changedPixels": 315,
+      "before": "b99098c3eb4e40104c3881f6a7999edd46e032cbf7e3fb4f8d689d77a42d5488",
+      "after": "8c7dc2ec176f2385815eb8df2b264448ccad7f0e40f7516eb4fc7c3654561ff9"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/2_Left.png",
+      "kind": "Hair",
+      "variant": 2,
+      "direction": 2,
+      "bounds": {
+        "x": 19,
+        "y": 58,
+        "w": 27,
+        "h": 21
+      },
+      "sourceBounds": [
+        362,
+        769,
+        173,
+        119
+      ],
+      "changedPixels": 249,
+      "before": "13e800585f8dc2ec62d819c38f63227610d27d1344b062d813374008ca04ed06",
+      "after": "c1269d1a7d621473ff8782080d2131c4e7f7f38288f7229381ff99127035b6fa"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/2_BackLeft.png",
+      "kind": "Hair",
+      "variant": 2,
+      "direction": 3,
+      "bounds": {
+        "x": 17,
+        "y": 58,
+        "w": 31,
+        "h": 21
+      },
+      "sourceBounds": [
+        574,
+        765,
+        136,
+        123
+      ],
+      "changedPixels": 267,
+      "before": "ec8426665e5bcd8adff144625cd0b7f3058dbc9d3ddc5adaad19ccc86cedcb1b",
+      "after": "47240f67322336ddc6e8e0e8ba7a91993664a1da21a4fb6322b4b6874bf05153"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/2_Back.png",
+      "kind": "Hair",
+      "variant": 2,
+      "direction": 4,
+      "bounds": {
+        "x": 17,
+        "y": 58,
+        "w": 31,
+        "h": 21
+      },
+      "sourceBounds": [
+        746,
+        765,
+        133,
+        123
+      ],
+      "changedPixels": 253,
+      "before": "1b54ef970ebb85da6c45a7c402a5d3755b969d0fab062ce7f4fffe1e62e40ac7",
+      "after": "fbb1ba9cab4e9c73e420cff788f6938f80732b8e2a3e6e4b3f802a245db39658"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/2_BackRight.png",
+      "kind": "Hair",
+      "variant": 2,
+      "direction": 5,
+      "bounds": {
+        "x": 17,
+        "y": 58,
+        "w": 31,
+        "h": 21
+      },
+      "sourceBounds": [
+        917,
+        765,
+        131,
+        123
+      ],
+      "changedPixels": 264,
+      "before": "ffc880c5fed042e9b97cc9629a006e7e62250bf2ac3844a01342c857ae097048",
+      "after": "b4ddc56020f2596fbbbe2edb29d9a91f571019c758229036cf714eb66dbdbf95"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/2_Right.png",
+      "kind": "Hair",
+      "variant": 2,
+      "direction": 6,
+      "bounds": {
+        "x": 19,
+        "y": 58,
+        "w": 27,
+        "h": 21
+      },
+      "sourceBounds": [
+        1088,
+        772,
+        179,
+        116
+      ],
+      "changedPixels": 235,
+      "before": "f376a6db0f9ec937635aac008424b44a38698f9c1f393567c75fb518e2f3ce39",
+      "after": "c9cb1c93e17a5f4a0410926b84fa4c2cdaab73bf7dd1f3cdd0aec336e75db46c"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/2_FrontRight.png",
+      "kind": "Hair",
+      "variant": 2,
+      "direction": 7,
+      "bounds": {
+        "x": 17,
+        "y": 58,
+        "w": 31,
+        "h": 21
+      },
+      "sourceBounds": [
+        1267,
+        776,
+        129,
+        112
+      ],
+      "changedPixels": 264,
+      "before": "c62abcb6cf75a6155b91d148124fd239a4a0d82fc560e907f3d9d3df0e6a6296",
+      "after": "1f1466b81b2c2bc1c5d850a76cf8f2719b22585b2116d0f04383656f7bddbc50"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/3_Front.png",
+      "kind": "Hair",
+      "variant": 3,
+      "direction": 0,
+      "bounds": {
+        "x": 16,
+        "y": 51,
+        "w": 33,
+        "h": 28
+      },
+      "sourceBounds": [
+        51,
+        543,
+        130,
+        178
+      ],
+      "changedPixels": 297,
+      "before": "34eed50bad3408140a7fa7149d038bbc918a23328d20dc3a860fb98ef19f90ad",
+      "after": "3b21cf8db678abda375603e884f414d0310f82b6180c44ce7221895acf7cfd8f"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/3_FrontLeft.png",
+      "kind": "Hair",
+      "variant": 3,
+      "direction": 1,
+      "bounds": {
+        "x": 16,
+        "y": 51,
+        "w": 33,
+        "h": 28
+      },
+      "sourceBounds": [
+        181,
+        543,
+        181,
+        178
+      ],
+      "changedPixels": 376,
+      "before": "810c4a40655bad701c91519b8d1fc08ff1d26cfcacd28611d997ad62bc6a1c51",
+      "after": "fa44c66a604c3e2ebca23249115e3b5cb1d1fd7d29763a17d73273dbc235e3f3"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/3_Left.png",
+      "kind": "Hair",
+      "variant": 3,
+      "direction": 2,
+      "bounds": {
+        "x": 18,
+        "y": 51,
+        "w": 28,
+        "h": 28
+      },
+      "sourceBounds": [
+        362,
+        543,
+        173,
+        177
+      ],
+      "changedPixels": 279,
+      "before": "2663398ca92ab2c9c062c91ccdca6774adccaa31e7054d6e21e3f2547afbc330",
+      "after": "d4a7bb4f686baacfdf4013f033b776f306f06786ce268aaf568261e3e1eed897"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/3_BackLeft.png",
+      "kind": "Hair",
+      "variant": 3,
+      "direction": 3,
+      "bounds": {
+        "x": 16,
+        "y": 51,
+        "w": 33,
+        "h": 28
+      },
+      "sourceBounds": [
+        574,
+        543,
+        136,
+        178
+      ],
+      "changedPixels": 306,
+      "before": "e8e8caa16b4c32ae5a6d69ccb0f6bc6db96ed395ba348e32ceff9f562ab59e03",
+      "after": "0e9fbf6642ad55be82d2ccd18ab021df3383cfd8975bb64c7ca3fcb87e4bbed3"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/3_Back.png",
+      "kind": "Hair",
+      "variant": 3,
+      "direction": 4,
+      "bounds": {
+        "x": 16,
+        "y": 51,
+        "w": 33,
+        "h": 28
+      },
+      "sourceBounds": [
+        741,
+        543,
+        139,
+        178
+      ],
+      "changedPixels": 331,
+      "before": "fa36132a040464481c8b530b98c6dd2086128384c2b19aa7d7096d49da02bf64",
+      "after": "0ae11399f98c71a1a4fd13ff60329c64cc029ce8a36a87a9eea46f8f39fa00ce"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/3_BackRight.png",
+      "kind": "Hair",
+      "variant": 3,
+      "direction": 5,
+      "bounds": {
+        "x": 16,
+        "y": 51,
+        "w": 33,
+        "h": 28
+      },
+      "sourceBounds": [
+        916,
+        543,
+        132,
+        178
+      ],
+      "changedPixels": 326,
+      "before": "c7bb660118c77dc1835441da296b1dea7f88a4dedbd583249d892344b291c9b4",
+      "after": "0728f328582390e714572ae17d1515c9e75dbe8c0debcd80510b60e39baf7468"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/3_Right.png",
+      "kind": "Hair",
+      "variant": 3,
+      "direction": 6,
+      "bounds": {
+        "x": 18,
+        "y": 51,
+        "w": 28,
+        "h": 28
+      },
+      "sourceBounds": [
+        1088,
+        543,
+        179,
+        177
+      ],
+      "changedPixels": 262,
+      "before": "7f410ac74ca362d85f070b940d3c893d434735c39f14ec96d03214832bd0364d",
+      "after": "a09ebfac521c8c012ff1ba796e4992f844d6c7a19437e089358404ebb65ac6a4"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/3_FrontRight.png",
+      "kind": "Hair",
+      "variant": 3,
+      "direction": 7,
+      "bounds": {
+        "x": 16,
+        "y": 51,
+        "w": 33,
+        "h": 28
+      },
+      "sourceBounds": [
+        1267,
+        543,
+        131,
+        177
+      ],
+      "changedPixels": 282,
+      "before": "47fa6c1c652e1d03aecea3966de7d989c90a8c3554b03dd5973b4eef7d59561c",
+      "after": "66172aad331e787f7d536ac4c295b7af0de5d9f6501f0f6e96fb5fd5b9c48283"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/4_Front.png",
+      "kind": "Hair",
+      "variant": 4,
+      "direction": 0,
+      "bounds": {
+        "x": 16,
+        "y": 44,
+        "w": 33,
+        "h": 35
+      },
+      "sourceBounds": [
+        54,
+        362,
+        127,
+        181
+      ],
+      "changedPixels": 402,
+      "before": "4e202044958221df990726b184e3fe3b5660bd0ea3b5e03b24163d47ee14912c",
+      "after": "9c644bdd99acb2159261cf26816b6701ec4bbd4c875a80364398790354a1b855"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/4_FrontLeft.png",
+      "kind": "Hair",
+      "variant": 4,
+      "direction": 1,
+      "bounds": {
+        "x": 16,
+        "y": 44,
+        "w": 33,
+        "h": 35
+      },
+      "sourceBounds": [
+        181,
+        362,
+        181,
+        181
+      ],
+      "changedPixels": 491,
+      "before": "0c7d27b5ea64e54df98ec03bdd6171000fcd146ff3be8ec8b94cc0d5ee317942",
+      "after": "10d6ec3bc06ab46d5da406069740622e2f6c92360e191d5e96a2041d73121460"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/4_Left.png",
+      "kind": "Hair",
+      "variant": 4,
+      "direction": 2,
+      "bounds": {
+        "x": 18,
+        "y": 44,
+        "w": 28,
+        "h": 35
+      },
+      "sourceBounds": [
+        362,
+        362,
+        172,
+        181
+      ],
+      "changedPixels": 354,
+      "before": "efb2989123c5332ace86b749e77df4c91029a21f42e7367ca900ac46ca059047",
+      "after": "bf78cede8a86ec2bc5b6f70e7ae5407d5e56cbacd91425f10eaa27c572fbbb03"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/4_BackLeft.png",
+      "kind": "Hair",
+      "variant": 4,
+      "direction": 3,
+      "bounds": {
+        "x": 16,
+        "y": 44,
+        "w": 33,
+        "h": 35
+      },
+      "sourceBounds": [
+        574,
+        362,
+        133,
+        181
+      ],
+      "changedPixels": 406,
+      "before": "2afa6a3499f0ac1827cd73c51efa4818caf5f09afd66da9306563e66fa65a498",
+      "after": "acda2fee1daeb49018a38a87c88cd7c6eb52f41ff90e76efacaf2902ccbb8064"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/4_Back.png",
+      "kind": "Hair",
+      "variant": 4,
+      "direction": 4,
+      "bounds": {
+        "x": 16,
+        "y": 44,
+        "w": 33,
+        "h": 35
+      },
+      "sourceBounds": [
+        746,
+        362,
+        133,
+        181
+      ],
+      "changedPixels": 381,
+      "before": "cfcb3df7e34ad71b7aeaa9f1f6cd3f83333813a29efb9eac8f97d27acb5bda8c",
+      "after": "3f81310e41f2bf76fbd19dd9e62c5fc210e9577432deb81c8b4f42c3d6228be2"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/4_BackRight.png",
+      "kind": "Hair",
+      "variant": 4,
+      "direction": 5,
+      "bounds": {
+        "x": 16,
+        "y": 44,
+        "w": 33,
+        "h": 35
+      },
+      "sourceBounds": [
+        917,
+        362,
+        131,
+        181
+      ],
+      "changedPixels": 386,
+      "before": "69b9685544c8518ad89f913db05c348d44726afee74cceadd86f80449acab6a0",
+      "after": "051939ac1541b941d063b3809cb3022b79ca29dd668f77734e73d6db6a03d0be"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/4_Right.png",
+      "kind": "Hair",
+      "variant": 4,
+      "direction": 6,
+      "bounds": {
+        "x": 18,
+        "y": 44,
+        "w": 28,
+        "h": 35
+      },
+      "sourceBounds": [
+        1088,
+        362,
+        179,
+        181
+      ],
+      "changedPixels": 351,
+      "before": "071ef68c142d8d8ae51e5cf3800a20801ed037f486346d9a38db112c7ce958f1",
+      "after": "06eb1826df2ac97684decdccae27834cfe269d355a7c195ca1870b4c88cfd7b0"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/4_FrontRight.png",
+      "kind": "Hair",
+      "variant": 4,
+      "direction": 7,
+      "bounds": {
+        "x": 16,
+        "y": 44,
+        "w": 33,
+        "h": 35
+      },
+      "sourceBounds": [
+        1267,
+        362,
+        131,
+        181
+      ],
+      "changedPixels": 359,
+      "before": "8730ab9af3f09ad360143e484f7fa9b78e876a2ac4f36ede7f9fa80b276855a2",
+      "after": "19671df35e79e29826d07779033aea8b63ec5b6798bc7354bf3c8f2f49c2fd72"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/5_Front.png",
+      "kind": "Hair",
+      "variant": 5,
+      "direction": 0,
+      "bounds": {
+        "x": 14,
+        "y": 36,
+        "w": 36,
+        "h": 43
+      },
+      "sourceBounds": [
+        52,
+        181,
+        129,
+        181
+      ],
+      "changedPixels": 610,
+      "before": "f2f7e934827090f655f5d1bec12dbdb5da4140e3879956455595039dd7e6a5f6",
+      "after": "f75cc6bb1c4f028a35818a9111a0a63b744e0abd93eedd4c8c3a826be562516d"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/5_FrontLeft.png",
+      "kind": "Hair",
+      "variant": 5,
+      "direction": 1,
+      "bounds": {
+        "x": 14,
+        "y": 36,
+        "w": 36,
+        "h": 43
+      },
+      "sourceBounds": [
+        181,
+        181,
+        181,
+        181
+      ],
+      "changedPixels": 703,
+      "before": "fe54c2de6c0feab257e202863d4dea98124edb12d9357c59d1cc7edbf1293005",
+      "after": "67a2d93eaae49db557303d1b25b0e7498e1a413c00cefb973be4c7f88f90ac9c"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/5_Left.png",
+      "kind": "Hair",
+      "variant": 5,
+      "direction": 2,
+      "bounds": {
+        "x": 17,
+        "y": 36,
+        "w": 31,
+        "h": 43
+      },
+      "sourceBounds": [
+        362,
+        181,
+        170,
+        181
+      ],
+      "changedPixels": 558,
+      "before": "abd00f46147b42d1e5d27f99228a4d25aefd47136822ee606a255198da56d5f1",
+      "after": "92eeaaf0165475bb08d0fc49d847e685b5cbd43b9ae39dd68cee257390d543e0"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/5_BackLeft.png",
+      "kind": "Hair",
+      "variant": 5,
+      "direction": 3,
+      "bounds": {
+        "x": 14,
+        "y": 36,
+        "w": 36,
+        "h": 43
+      },
+      "sourceBounds": [
+        574,
+        181,
+        133,
+        181
+      ],
+      "changedPixels": 621,
+      "before": "ccee5b2e5582596f917dacdd4588481359922e852c4d27630f8ec5a0cf2d54d3",
+      "after": "50e3b34c8a97005d7731ea61d505afc082c0d1bdc47dcaac8d26a957d26b4a28"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/5_Back.png",
+      "kind": "Hair",
+      "variant": 5,
+      "direction": 4,
+      "bounds": {
+        "x": 14,
+        "y": 36,
+        "w": 36,
+        "h": 43
+      },
+      "sourceBounds": [
+        749,
+        181,
+        127,
+        181
+      ],
+      "changedPixels": 711,
+      "before": "c7435da26a69565ea2a6f2619e16e84e4c8ae1ba1371f2352126cf8571a097e5",
+      "after": "aa9ca4d696b2915e8e0389ad7685abcd75e6ea4095a6046990eac3ffa7273aba"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/5_BackRight.png",
+      "kind": "Hair",
+      "variant": 5,
+      "direction": 5,
+      "bounds": {
+        "x": 14,
+        "y": 36,
+        "w": 36,
+        "h": 43
+      },
+      "sourceBounds": [
+        915,
+        181,
+        133,
+        181
+      ],
+      "changedPixels": 598,
+      "before": "1f0134ddb62fee7a3be588f944c99f24f93cd57c8b67a66bec0b70ae84465a1b",
+      "after": "8c690fa744161113bf724f71d6c87587bd7277e2997a91715088841c1160d4cf"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/5_Right.png",
+      "kind": "Hair",
+      "variant": 5,
+      "direction": 6,
+      "bounds": {
+        "x": 17,
+        "y": 36,
+        "w": 31,
+        "h": 43
+      },
+      "sourceBounds": [
+        1088,
+        181,
+        179,
+        181
+      ],
+      "changedPixels": 530,
+      "before": "e513c6e5b65c13a0dad1e5c61e32b6f9cdbb19d10978294375169c87f27b8134",
+      "after": "5f437d35962fbdc02ef00ff76bfa5dabb563b670ee3f02fac16396d25ae4e0a5"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/5_FrontRight.png",
+      "kind": "Hair",
+      "variant": 5,
+      "direction": 7,
+      "bounds": {
+        "x": 14,
+        "y": 36,
+        "w": 36,
+        "h": 43
+      },
+      "sourceBounds": [
+        1267,
+        181,
+        128,
+        181
+      ],
+      "changedPixels": 578,
+      "before": "864eaa1bd4bcfe37b3d9cc8e78277af4578d3e5bea2888a1fbab865a32f9b0be",
+      "after": "07d509d4b30720f01ccf6ff058c5b950cfc3ddae5f1165713b9ca99844f4f040"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/6_Front.png",
+      "kind": "Hair",
+      "variant": 6,
+      "direction": 0,
+      "bounds": {
+        "x": 15,
+        "y": 32,
+        "w": 34,
+        "h": 47
+      },
+      "sourceBounds": [
+        52,
+        34,
+        129,
+        147
+      ],
+      "changedPixels": 753,
+      "before": "493b5d6a3adb257344f30a4708a40e774ee5c8811b920b1d1bada1041298c6ea",
+      "after": "f0a27c5a5ba17b5af32282e4d42dfa18875d94b4ff116befbe6e4ae4f24b5ca9"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/6_FrontLeft.png",
+      "kind": "Hair",
+      "variant": 6,
+      "direction": 1,
+      "bounds": {
+        "x": 15,
+        "y": 32,
+        "w": 34,
+        "h": 47
+      },
+      "sourceBounds": [
+        181,
+        37,
+        181,
+        144
+      ],
+      "changedPixels": 669,
+      "before": "f08a4c5f264d2055a425e100676baab170969135dcf30495a8e9e401ca2d41ba",
+      "after": "f5e133dcf63106649f57de264d351f2c0792f412e53cf4a6538f80ccb5a33ce1"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/6_Left.png",
+      "kind": "Hair",
+      "variant": 6,
+      "direction": 2,
+      "bounds": {
+        "x": 18,
+        "y": 32,
+        "w": 29,
+        "h": 47
+      },
+      "sourceBounds": [
+        403,
+        30,
+        132,
+        151
+      ],
+      "changedPixels": 471,
+      "before": "adac9c84a574a869d3e650c2e09192a18504f7f96904c849151ef11e53adafb7",
+      "after": "83f99a3dbc0b4e86c83f739e83fd119e8ac3a3223d57b52cfedf38d180ee938a"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/6_BackLeft.png",
+      "kind": "Hair",
+      "variant": 6,
+      "direction": 3,
+      "bounds": {
+        "x": 15,
+        "y": 32,
+        "w": 34,
+        "h": 47
+      },
+      "sourceBounds": [
+        574,
+        29,
+        131,
+        152
+      ],
+      "changedPixels": 602,
+      "before": "f687bae121c9fbb99a7fc9db7d1ff92def5bab69badf3551612916665af1ee67",
+      "after": "a6f5b760c31893da4456b22757577149262cdca697a09e7ecf45588df69bd24c"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/6_Back.png",
+      "kind": "Hair",
+      "variant": 6,
+      "direction": 4,
+      "bounds": {
+        "x": 15,
+        "y": 32,
+        "w": 34,
+        "h": 47
+      },
+      "sourceBounds": [
+        748,
+        26,
+        129,
+        155
+      ],
+      "changedPixels": 646,
+      "before": "eabc1a9e89e3ff7866b59fc962c646a2ef497f35f97810326dc49361efa66523",
+      "after": "6f502c82cfa113da345c03e6e27ac2c67ef6361aae7dc88491c165246bb28b14"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/6_BackRight.png",
+      "kind": "Hair",
+      "variant": 6,
+      "direction": 5,
+      "bounds": {
+        "x": 15,
+        "y": 32,
+        "w": 34,
+        "h": 47
+      },
+      "sourceBounds": [
+        918,
+        30,
+        129,
+        151
+      ],
+      "changedPixels": 707,
+      "before": "b12114e8b0be440f2851e49e21397dd45a022e2c1f96cb6d1c5615f53d6da5ba",
+      "after": "3c36a52b977e637d69fc881ed2e3441e4158616aabedc8261ab5711b178cc4dd"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/6_Right.png",
+      "kind": "Hair",
+      "variant": 6,
+      "direction": 6,
+      "bounds": {
+        "x": 18,
+        "y": 32,
+        "w": 29,
+        "h": 47
+      },
+      "sourceBounds": [
+        1088,
+        34,
+        179,
+        147
+      ],
+      "changedPixels": 473,
+      "before": "8619d1381c7d63b503a865955216e681f748844340126d040ae0b7c88d73bbfd",
+      "after": "93c2a98f5770c804b48a5b9919dccada00cd105ddc5a616e5fb5e944a202f33f"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_02/6_FrontRight.png",
+      "kind": "Hair",
+      "variant": 6,
+      "direction": 7,
+      "bounds": {
+        "x": 15,
+        "y": 32,
+        "w": 34,
+        "h": 47
+      },
+      "sourceBounds": [
+        1267,
+        34,
+        131,
+        147
+      ],
+      "changedPixels": 587,
+      "before": "43801bfdb92718be892513d4fa5236d993c04cc159f1835b2f44afe0cedf2e00",
+      "after": "d00d0f3a510073f4e2a0e023a164a90193b6405d68bbfc98058c513d149b10dc"
+    }
+  ]
+}

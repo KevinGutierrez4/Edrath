@@ -1,0 +1,40 @@
+{
+  "id": "artdirection/candidates/visualauditenhancement-v002/boots-source-01",
+  "kind": "sheet",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/Boots_source_01.png",
+      "role": "source"
+    }
+  ],
+  "parent": [
+    "artdirection/anchors/protagonist-v001-pixel-anchor"
+  ],
+  "tool": {
+    "skill": "imagegen",
+    "builtin": true
+  },
+  "params": {
+    "prompt_file": "ArtDirection/candidates/VisualAuditEnhancement_v002/Boots_prompt_01.txt",
+    "promptNormalization": "trim before invocation",
+    "transparent_background": true
+  },
+  "inputs": [
+    {
+      "path": "ArtDirection/anchors/Protagonist_v001_pixel_anchor.png"
+    },
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Boots_source.png"
+    }
+  ],
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "art:direction",
+      "rev": 2
+    }
+  ],
+  "verdict": "amber",
+  "note": "Built-in Imagegen raw candidate. 24 boot-pair cells across the three existing categories/eight views. Exact prompt/raw retained. No promotion/human approval; pair segmentation required."
+}

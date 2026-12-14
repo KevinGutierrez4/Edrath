@@ -1,0 +1,7 @@
+// Byte correspondence lets a review of actual diagnostic texels remain attributable
+// after an unrelated native assertion is fixed and the executable is rebuilt.
+const fs=require('fs'),crypto=require('crypto');const base='Docs/Verification/WindowsBuilds/accessories-win64-20261107-',a=base+'01-player/accessories',b=base+'02-player/accessories',out='Docs/Verification/Accessories/native-pixel-correspondence-20261107-01.json';if(fs.existsSync(out))throw Error('Fresh output required');
+const old=JSON.parse(fs.readFileSync(a+'/index.json')),now=JSON.parse(fs.readFileSync(b+'/index.json')),sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex'),changed=[],files=[];
+if(old.entries.length!==336||now.entries.length!==336)throw Error('Both native runs must actually contain336 samples');
+for(const e of now.entries){const p=a+'/'+e.file,q=b+'/'+e.file;if(!fs.existsSync(p)||sha(p)!==sha(q))changed.push(e.file);files.push({path:q,sha256:sha(q)});}
+const result={utc:new Date().toISOString(),before:a,after:b,checked:336,changed,files,success:!changed.length,scope:'Exact captured native PNG bytes. The first execution failed only its internal texture-suffix assertion; its14 diagnostic sheets were opened and reviewed, and this comparison makes that review attributable to the fresh successful run where bytes match.'};fs.writeFileSync(out,JSON.stringify(result,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify({...result,files:files.length}));if(!result.success)process.exitCode=1;

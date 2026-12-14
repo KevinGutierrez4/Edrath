@@ -1,0 +1,6 @@
+{
+  "name": "Edrath.TripoStudio.Editor",
+  "references": [],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

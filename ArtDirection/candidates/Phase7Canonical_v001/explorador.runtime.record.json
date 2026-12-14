@@ -1,0 +1,48 @@
+{
+    "source":  "generated",
+    "gates":  [
+                  {
+                      "pass":  true,
+                      "name":  "generation.complete",
+                      "limit":  1,
+                      "value":  1
+                  }
+              ],
+    "id":  "phase7/canonical/explorador-v001",
+    "kind":  "sheet",
+    "params":  {
+                   "prompt_file":  "ArtDirection/candidates/Phase7Canonical_v001/explorador.prompt.txt"
+               },
+    "tool":  {
+                 "skill":  "imagegen",
+                 "script":  "builtin + CanonicalContentAuthor"
+             },
+    "verdict":  "green",
+    "files":  [
+                  {
+                      "path":  "ArtDirection/candidates/Phase7Canonical_v001/explorador-source.png",
+                      "role":  "source"
+                  },
+                  {
+                      "path":  "Assets/Game/Art/Phase7Canonical_v001/explorador.png",
+                      "role":  "shipped"
+                  },
+                  {
+                      "path":  "Assets/Game/Art/Phase7Canonical_v001/explorador.asset",
+                      "role":  "derived"
+                  },
+                  {
+                      "path":  "Docs/Architecture/Evidence/Phase7CanonicalCompletion_20261117_01/explorador-slices.json",
+                      "role":  "ref"
+                  }
+              ],
+    "links":  [
+                  {
+                      "to":  "art:direction",
+                      "rev":  2,
+                      "rel":  "made-under"
+                  }
+              ],
+    "status":  "candidate",
+    "note":  "64 Sprite subassets registered in Unity; human artistic acceptance pending."
+}

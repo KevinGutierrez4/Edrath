@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-25T22:53:45.504494+00:00",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "veldrath-studio-v001-BridgeMainTimberSpan_v003-generation-01",
+  "arguments": {
+    "family": "hd",
+    "model_version": "v3.1-20260211",
+    "texture": true,
+    "texture_quality": "detailed",
+    "pbr": true,
+    "quad": false,
+    "face_limit": 28000,
+    "idempotency_key": "veldrath-studio-v001-BridgeMainTimberSpan_v003-generation-01",
+    "image_key": "creation/up/img/2251799817877039/261125/01a214ea-3720-74a0-ade3-6a05477b753a/in.png",
+    "delight": true
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T22:53:46.826Z",
+    "finish_time": "2026-11-25T22:55:11.315Z",
+    "model_family": "hd",
+    "model_ids": [
+      "01a214eb-8dd4-7404-9ea4-6f7869e9f71f"
+    ],
+    "model_version": "v3.1-20260211",
+    "status": "success",
+    "task_id": "01a214ea-43b8-7e4c-bbbc-a04fb72d9e08",
+    "task_type": "image_to_model",
+    "update_time": "2026-11-25T22:55:11.315Z"
+  },
+  "lastReadUtc": "2026-11-25T22:55:18.515709+00:00"
+}

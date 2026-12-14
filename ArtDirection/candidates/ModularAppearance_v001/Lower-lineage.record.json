@@ -1,0 +1,41 @@
+{
+  "status": "candidate",
+  "kind": "sheet",
+  "source": "generated",
+  "tool": {
+    "skill": "imagegen",
+    "script": "image_gen.imagegen"
+  },
+  "params": {
+    "prompt_file": "ArtDirection/candidates/ModularAppearance_v001/Lower_prompt.txt",
+    "prompt_sha256": "ef58c01f00eff93982226243f1815d02784cd49e2676bb8671c05fdf58c69275"
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "art:direction",
+      "rev": 2
+    }
+  ],
+  "note": "Modular directional clothing, candidate for prototype review. Lineage made explicit from the recorded generation reference and user request; metadata-only append, source image unchanged.",
+  "id": "artdirection/candidates/modularappearance-v001/lower-source",
+  "files": [
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Lower_source.png",
+      "role": "source"
+    }
+  ],
+  "parent": [
+    "artdirection/anchors/protagonist-v001-pixel-anchor"
+  ],
+  "inputs": [
+    {
+      "path": "ArtDirection/anchors/Protagonist_v001_pixel_anchor.png",
+      "sha256": "895636a57a09cf621d7ed603e3b8d71538673125caaf6558f069ced84b7e59db"
+    },
+    {
+      "path": "Docs/Phase3/ModularAppearanceRequest_20261104.txt",
+      "sha256": "43feba6fc2a4f6c9b2a2b6d56c2a78daab9c9b4b87e7e15d7d13e62e861eb117"
+    }
+  ]
+}

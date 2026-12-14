@@ -1,0 +1,14 @@
+{
+  "width": 2172,
+  "height": 724,
+  "cornerRGBA": [
+    253,
+    253,
+    252,
+    204
+  ],
+  "transparentPixels": 0,
+  "opaquePixels": 1572528,
+  "passed": false,
+  "scope": "PNG alpha decode only; not imported. Transparent gutters are required for isolated sprite registration."
+}

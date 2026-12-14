@@ -1,0 +1,41 @@
+        [UnityTest,Timeout(360000)]public IEnumerator FamiliesSupportCoordinationAndUniqueRewards()
+        {
+            var knight=frontier.FamilyEnemy(0);var priest=frontier.FamilyEnemy(4);Assert.NotNull(knight);Assert.NotNull(priest);
+            foreach(var enemy in frontier.RegionalEnemies){enemy.Brain.enabled=false;enemy.Attack.Cancel();enemy.Mover.Stop();}
+            world.Host.Arena.Player.Teleport(NivoriaFrontier.Origin+Vector3.forward*5,Quaternion.identity);
+            knight.Vitals.ApplyInternalDamage(40,Time.time);float hp=knight.Vitals.Health.Current;
+            yield return Wait(()=>priest.GetComponent<NivoriaRegionalPose>().SupportPreparing,"Priest announces healing");
+            Time.timeScale=0;yield return new WaitForSecondsRealtime(.3f);Assert.AreEqual(hp,knight.Vitals.Health.Current,"Paused support cannot heal");Time.timeScale=1;
+            yield return Wait(()=>knight.Vitals.Health.Current>hp,"Support actually heals");Assert.AreEqual(hp+8,knight.Vitals.Health.Current);
+            int xp=world.Host.Actor.Session.Capture().experience;knight.Vitals.ApplyInternalDamage(999,Time.time);yield return null;
+            Assert.AreEqual(1,frontier.CaptureState().familyDefeatedMask&1);Assert.True(world.Host.Actor.Session.HasClaimed("campaign:f10:family:0"));
+            int after=world.Host.Actor.Session.Capture().experience;Assert.AreEqual(xp+160,after);yield return null;Assert.AreEqual(after,world.Host.Actor.Session.Capture().experience);
+            yield return Capture("Finish-regional-knight-and-priest");
+        }
+        [UnityTest,Timeout(360000)]public IEnumerator MutuallyExclusiveCacheAndSecondaryCheckpointSurviveContinue()
+        {
+            Interact(NivoriaFrontier.SecondaryHearth(2));Assert.AreEqual(2,frontier.CaptureState().checkpoint);
+            Interact(NivoriaFrontier.RouteMarker(0));Assert.NotNull(frontier.FamilyEnemy(1));
+            Interact(NivoriaFrontier.CachePoint(0));Assert.Zero(frontier.CaptureState().cacheChoices,"Protected loot cannot be stolen");
+            Interact(NivoriaFrontier.CachePoint(0)+Vector3.forward*4);Assert.AreEqual(2,NivoriaFinishRules.Choice(frontier.CaptureState().cacheChoices,0));
+            Assert.True(world.Host.Actor.Session.HasClaimed("campaign:f10:cache:0"));
+            Interact(NivoriaFrontier.GalleryEntry);Interact(NivoriaFrontier.SecondaryHearth(2));
+            Assert.True(Bootstrap.Instance.Scenes.TryLoadMenu());yield return Wait(()=>!Bootstrap.Instance.Scenes.IsLoading,"Menu");Assert.True(Bootstrap.Instance.ContinueCampaign());yield return Ready();
+            Assert.AreEqual(2,frontier.CaptureState().checkpoint);Assert.AreEqual(2,NivoriaFinishRules.Choice(frontier.CaptureState().cacheChoices,0));Assert.Less(Vector3.Distance(world.Host.Arena.Player.transform.position,NivoriaFrontier.SecondaryHearth(2)),2);
+        }
+        [UnityTest,Timeout(360000)]public IEnumerator CurvedRoomsKeepMechanismsGroundedAndShortcutsOpen()
+        {
+            Interact(NivoriaFrontier.RouteMarker(1));var start=NivoriaFrontier.RegionalOrigin(1);
+            foreach(var local in new[]{new Vector3(0,0,12),new Vector3(6,0,25),new Vector3(6,0,34),new Vector3(0,0,35),new Vector3(-6,0,50)})yield return Walk(start+local);
+            for(int i=0;i<3;i++)Assert.True(Physics.Raycast(NivoriaFrontier.Mechanism(1,i)+Vector3.up*2,Vector3.down,4),"Mechanism floor "+i);
+            foreach(int i in new[]{0,1,1,2})Interact(NivoriaFrontier.Mechanism(1,i));
+            world.Host.Arena.Player.Teleport(start+new Vector3(12,.05f,20),Quaternion.identity);yield return Walk(start+new Vector3(12,0,30));
+            yield return Capture("Finish-observatory-curved-room");
+        }
+        [UnityTest,Timeout(360000)]public IEnumerator ConsolidatedChunksRetainInteractiveGeometryAndExteriorWarmth()
+        {
+            var landscape=Object.FindAnyObjectByType<NivoriaLandscape>();Assert.Greater(landscape.CombinedSources,100);Assert.Greater(landscape.CombinedGroups,10);
+            var cache=landscape.GetComponentsInChildren<NivoriaCacheView>(true);Assert.AreEqual(4,cache.Length);foreach(var item in cache)Assert.NotNull(item.Lid.GetComponentInChildren<MeshRenderer>());
+            world.Host.Arena.Player.Teleport(NivoriaFrontier.SecondaryHearth(3),Quaternion.identity);yield return null;Assert.True(frontier.AtShelter);Interact(NivoriaFrontier.SecondaryHearth(3));Assert.AreEqual(3,frontier.CaptureState().checkpoint);
+            yield return Capture("Finish-northern-refuge");
+        }

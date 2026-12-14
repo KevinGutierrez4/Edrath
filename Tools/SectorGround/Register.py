@@ -1,0 +1,7 @@
+import sys,json,subprocess,hashlib
+from pathlib import Path
+root=Path(__file__).resolve().parents[2];doc=root/'Docs/Phase9/SectorGround_20261130_01';(doc/'Registry').mkdir(exist_ok=True)
+stage=sys.argv[1];folder=root/'Assets/Game/Art/Phase9SectorGround_v001'
+data=dict(id='phase9/sector-ground/surfaces-v001',kind='mesh',status='candidate',source='authored',parent=['phase9/landscape-finish/authored-environment-v001'],files=[{'path':p.relative_to(root).as_posix(),'role':'shipped'} for p in sorted(folder.rglob('*')) if p.is_file()],tool={'skill':'unity-3d-level','script':'Assets/Tools/StudioMapIntegration/Editor/SectorGroundAuthor.cs','version':stage},note='User requested distinct sector ground and actual First Lament entrance alignment. Own geometry/materials/masked textures, original shaders/Tripo sources and 2D trees preserved. Stage '+stage+'. Human visual approval pending. No API generations or credits.',inputs=[{'path':p,'sha256':hashlib.sha256((root/p).read_bytes()).hexdigest()} for p in ['Assets/Game/Art/Phase9FirstLamentExterior_v001/FirstLamentExteriorEntrance.prefab','Assets/Game/Resources/F9RegionalRoads.asset']])
+file=doc/'Registry'/('Surfaces-'+stage+'.json');file.write_text(json.dumps(data,indent=2),encoding='utf-8')
+subprocess.run([sys.executable,'C:/Users/Kevin/.agents/skills/art-asset-registry/scripts/registry.py','record','--root',str(root),'--json',str(file)],check=True)

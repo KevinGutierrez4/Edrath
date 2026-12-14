@@ -1,0 +1,694 @@
+{
+  "utc": "2026-11-07T05:43:49.747Z",
+  "status": "candidate not promoted",
+  "kind": "Boots",
+  "raw": "ArtDirection/candidates/VisualAuditEnhancement_v002/Boots_source_01.png",
+  "rawSha256": "a10c5956d8e68b4ce9849c972298a9f578c8ab4cc807705f65f887822adcbe11",
+  "rawSize": [
+    2048,
+    768
+  ],
+  "method": "Connected garment silhouette; Boots/Shoulders retain up to two substantial vertically overlapping pieces. Registered bounds/canvas preserved; coverage-aware binary alpha and existing 20 cloth/leather/ink palette colors. No skin colors. Left/right review cells show current/candidate.",
+  "entries": [
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/1_Front.png",
+      "kind": "Boots",
+      "variant": 1,
+      "direction": 0,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        55,
+        566,
+        149,
+        125
+      ],
+      "rawComponents": [
+        7447,
+        7343
+      ],
+      "retainedComponents": [
+        7447,
+        7343
+      ],
+      "before": "32af6ecde7b83304b540c1bb90c513e7603be14b7ffe94eb096a3639c3775d80",
+      "after": "70271b6c7ffeb42250f4fdcbd9847f708f13d2ba962271e8ff59699b66873350",
+      "changedPixels": 587
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/1_FrontLeft.png",
+      "kind": "Boots",
+      "variant": 1,
+      "direction": 1,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        295,
+        557,
+        164,
+        135
+      ],
+      "rawComponents": [
+        16476
+      ],
+      "retainedComponents": [
+        16476
+      ],
+      "before": "f801032d7b18c28a6fe66ad2af26ca64d5dd9bca7fe6b1fa81ef2a0a28cd87ba",
+      "after": "cc56589e7cd81c32291d7ffd61edc9c9283a9ace3d9fa437d6cfab1026207530",
+      "changedPixels": 537
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/1_Left.png",
+      "kind": "Boots",
+      "variant": 1,
+      "direction": 2,
+      "bounds": {
+        "x": 22,
+        "y": 59,
+        "w": 20,
+        "h": 30
+      },
+      "sourceBounds": [
+        566,
+        561,
+        145,
+        133
+      ],
+      "rawComponents": [
+        13573
+      ],
+      "retainedComponents": [
+        13573
+      ],
+      "before": "6e4b6bbd385d67d671329ab2ceffce0d148c3e0effb0ed85820d0bd2652aaece",
+      "after": "7b7229b45404b9be724be2f1272c99ac02981e014654825eaf0a26ff4c130388",
+      "changedPixels": 294
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/1_BackLeft.png",
+      "kind": "Boots",
+      "variant": 1,
+      "direction": 3,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        803,
+        561,
+        173,
+        133
+      ],
+      "rawComponents": [
+        17094
+      ],
+      "retainedComponents": [
+        17094
+      ],
+      "before": "54feb6d14513d36e759f47d54060a029e2232d3ddca8b2db35a77748d97bdad2",
+      "after": "3f0a87ca94dd293170d79a7aa9dd4af44d251a8b1b483cfd6ab34f447929ef76",
+      "changedPixels": 517
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/1_Back.png",
+      "kind": "Boots",
+      "variant": 1,
+      "direction": 4,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        1078,
+        566,
+        152,
+        125
+      ],
+      "rawComponents": [
+        7908,
+        7784
+      ],
+      "retainedComponents": [
+        7908,
+        7784
+      ],
+      "before": "879f2e66fc18b10c125fe8369e18dd969d75f99c9affacefbcd62e340158b93a",
+      "after": "29c8dabae2c74746f0ebfe22108ffb8807ccf0b193a159fef8e3d9ea8c2e370c",
+      "changedPixels": 596
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/1_BackRight.png",
+      "kind": "Boots",
+      "variant": 1,
+      "direction": 5,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        1329,
+        561,
+        169,
+        133
+      ],
+      "rawComponents": [
+        16970
+      ],
+      "retainedComponents": [
+        16970
+      ],
+      "before": "188ca27b39095198836839f4a2d37b570ad1896fd1954fb640b648583ee62211",
+      "after": "ed09f21f88f9d016c3ef546b46d88690cf3a5bb69dc38189e5125b4c7c2dce36",
+      "changedPixels": 560
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/1_Right.png",
+      "kind": "Boots",
+      "variant": 1,
+      "direction": 6,
+      "bounds": {
+        "x": 22,
+        "y": 59,
+        "w": 20,
+        "h": 30
+      },
+      "sourceBounds": [
+        1592,
+        562,
+        145,
+        132
+      ],
+      "rawComponents": [
+        13406
+      ],
+      "retainedComponents": [
+        13406
+      ],
+      "before": "2f66c874dc9a442038e9762f60bde7014cde6407cd4dc2f08a4a01c33fd11275",
+      "after": "54bb56d05abcd604bf6d0fc7f13c62540d803bef184da9b5f86e8d79d34a2be9",
+      "changedPixels": 275
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/1_FrontRight.png",
+      "kind": "Boots",
+      "variant": 1,
+      "direction": 7,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        1846,
+        557,
+        164,
+        134
+      ],
+      "rawComponents": [
+        16478
+      ],
+      "retainedComponents": [
+        16478
+      ],
+      "before": "97c403e0faafb4b2a0b51b538a89e9c5310e58fe3b75af34dfaedb5f0da00fb0",
+      "after": "ce9a9b711d42a34ee2042f2e17b8406ad48d20c6c398fcc0d9991017c7e51507",
+      "changedPixels": 530
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/2_Front.png",
+      "kind": "Boots",
+      "variant": 2,
+      "direction": 0,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        48,
+        280,
+        162,
+        198
+      ],
+      "rawComponents": [
+        25678
+      ],
+      "retainedComponents": [
+        25678
+      ],
+      "before": "9b36a02aa5c9879c792cc2c0a3e68c22c50983e9315a316558e9c5f4dd1e40bd",
+      "after": "f6f32ea2c5e1f15e7c617f3804b134815199c1daa6a237a6d5ca18ed79a3c811",
+      "changedPixels": 617
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/2_FrontLeft.png",
+      "kind": "Boots",
+      "variant": 2,
+      "direction": 1,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        288,
+        273,
+        177,
+        206
+      ],
+      "rawComponents": [
+        26485
+      ],
+      "retainedComponents": [
+        26485
+      ],
+      "before": "41cc546ed547e39b4a69e33b43f71bb85cd73b9e51e3a2748e6197a00528d38e",
+      "after": "ff70bafead5d81dbaed1fd27cc31102828e88f3ce1891ba8ff9a66fbbe8240d7",
+      "changedPixels": 513
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/2_Left.png",
+      "kind": "Boots",
+      "variant": 2,
+      "direction": 2,
+      "bounds": {
+        "x": 22,
+        "y": 59,
+        "w": 20,
+        "h": 30
+      },
+      "sourceBounds": [
+        562,
+        276,
+        146,
+        203
+      ],
+      "rawComponents": [
+        19340
+      ],
+      "retainedComponents": [
+        19340
+      ],
+      "before": "361afde721e4b229a00bc4edf5f539ba676db29286b69ff7f2954bcb71b3f8b0",
+      "after": "06d670e80703a19d45f4a48d36b810e937138ed9050124994ca7e484c52ef41f",
+      "changedPixels": 292
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/2_BackLeft.png",
+      "kind": "Boots",
+      "variant": 2,
+      "direction": 3,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        794,
+        274,
+        186,
+        205
+      ],
+      "rawComponents": [
+        28627
+      ],
+      "retainedComponents": [
+        28627
+      ],
+      "before": "071861ac2748af0d5b5de4eb38321e34e5d466e0cc44d3ea064a62fbc0288bb3",
+      "after": "aaa8b1e1431be3e3756c69e429f2d6ffde54e8a97ae4090fd49657a27de6b101",
+      "changedPixels": 540
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/2_Back.png",
+      "kind": "Boots",
+      "variant": 2,
+      "direction": 4,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        1070,
+        279,
+        166,
+        199
+      ],
+      "rawComponents": [
+        25745
+      ],
+      "retainedComponents": [
+        25745
+      ],
+      "before": "f1edc65de484534b16ed8ea85c9b838da85f1b168d19c18f4349401bb8a35636",
+      "after": "6f3d5b6c4c97e4d43baecf3676f73824e34ee82e0c1392afcef72313ab417e6d",
+      "changedPixels": 601
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/2_BackRight.png",
+      "kind": "Boots",
+      "variant": 2,
+      "direction": 5,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        1325,
+        276,
+        183,
+        202
+      ],
+      "rawComponents": [
+        27696
+      ],
+      "retainedComponents": [
+        27696
+      ],
+      "before": "8e6e76e9d04c3810bce4dd8ceaadc580f339620a8eafcb83e0aa56283cfee68c",
+      "after": "31c2e9e0a1e02bab56d60cc6b693f71ee4b8dade3e1f01f3076c97e578477b6e",
+      "changedPixels": 538
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/2_Right.png",
+      "kind": "Boots",
+      "variant": 2,
+      "direction": 6,
+      "bounds": {
+        "x": 22,
+        "y": 59,
+        "w": 20,
+        "h": 30
+      },
+      "sourceBounds": [
+        1595,
+        276,
+        151,
+        203
+      ],
+      "rawComponents": [
+        19498
+      ],
+      "retainedComponents": [
+        19498
+      ],
+      "before": "006e2181656f52558ca42a8f402bb5c019fb233dcc95c38b4c4b4c6383772fe5",
+      "after": "23a5c19826918c344299e2287408e1fc9e6a46f6d053c7e2b98ead7c3a62d191",
+      "changedPixels": 276
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/2_FrontRight.png",
+      "kind": "Boots",
+      "variant": 2,
+      "direction": 7,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        1837,
+        273,
+        179,
+        205
+      ],
+      "rawComponents": [
+        26747
+      ],
+      "retainedComponents": [
+        26747
+      ],
+      "before": "2d13dbf53a071c5a184cece301b5f4d55d02222df21b595f30500311ef1428cf",
+      "after": "9f7e3259e56674a4bb584587167dd0184b2376beb08bf7fa2c90849685ee6644",
+      "changedPixels": 520
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/3_Front.png",
+      "kind": "Boots",
+      "variant": 3,
+      "direction": 0,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        55,
+        42,
+        149,
+        127
+      ],
+      "rawComponents": [
+        7141,
+        7016
+      ],
+      "retainedComponents": [
+        7141,
+        7016
+      ],
+      "before": "1701330bd4864c7ce6e7e6a49964977cfb3b57738ded0ce5ff4c89220581b8a8",
+      "after": "2065401a2581ff43284efc4839ce0d50f16131bd86b682041876b5e1789c9a69",
+      "changedPixels": 576
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/3_FrontLeft.png",
+      "kind": "Boots",
+      "variant": 3,
+      "direction": 1,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        292,
+        44,
+        173,
+        128
+      ],
+      "rawComponents": [
+        15954
+      ],
+      "retainedComponents": [
+        15954
+      ],
+      "before": "7c97940bd5d5adf8a189801a2e749ae310a506bad8fd08f1f130a345091dfb9a",
+      "after": "3deb6ccf586295a1fd5259d7e79ba958f720ae4a52aee82d7846646042a28f6b",
+      "changedPixels": 538
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/3_Left.png",
+      "kind": "Boots",
+      "variant": 3,
+      "direction": 2,
+      "bounds": {
+        "x": 22,
+        "y": 59,
+        "w": 20,
+        "h": 30
+      },
+      "sourceBounds": [
+        560,
+        52,
+        154,
+        120
+      ],
+      "rawComponents": [
+        11866
+      ],
+      "retainedComponents": [
+        11866
+      ],
+      "before": "fe1bdb8a4b8ae9d11fbd38854c4c2f5329ee0663603ca1ff98eb70698901937f",
+      "after": "4faad55b4bf1a7f899360a64b03ae4bb6b8b383f35a1e22fba5b603b33bc3997",
+      "changedPixels": 225
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/3_BackLeft.png",
+      "kind": "Boots",
+      "variant": 3,
+      "direction": 3,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        800,
+        44,
+        175,
+        128
+      ],
+      "rawComponents": [
+        15910
+      ],
+      "retainedComponents": [
+        15910
+      ],
+      "before": "2b6d87242ab5eaf848ae63ac4808cf4277d16c9521d7855631e6d5d124e2222f",
+      "after": "458d072ada955d0b8a9c85d4b217f83acf7fbf631e3c795f45d26d58a4fa2226",
+      "changedPixels": 498
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/3_Back.png",
+      "kind": "Boots",
+      "variant": 3,
+      "direction": 4,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        1077,
+        47,
+        154,
+        117
+      ],
+      "rawComponents": [
+        7429,
+        7414
+      ],
+      "retainedComponents": [
+        7429,
+        7414
+      ],
+      "before": "6aee2d0a6f0d78db53ae6966a710f198c5b9245e9d46611d17e089be855700c4",
+      "after": "96b57c01fafd5dd974c0e425b21e03b2940136079928ec222613c3433ed26c08",
+      "changedPixels": 616
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/3_BackRight.png",
+      "kind": "Boots",
+      "variant": 3,
+      "direction": 5,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        1330,
+        44,
+        172,
+        127
+      ],
+      "rawComponents": [
+        15626
+      ],
+      "retainedComponents": [
+        15626
+      ],
+      "before": "86bee31dab451dd3aa694fa3cec3b0d2943740d656066077cc9994e0ac53d878",
+      "after": "669109dfc0da3fb6d7a250c681a11e9741bc9eed19edadcb3fafd922f57d2259",
+      "changedPixels": 495
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/3_Right.png",
+      "kind": "Boots",
+      "variant": 3,
+      "direction": 6,
+      "bounds": {
+        "x": 22,
+        "y": 59,
+        "w": 20,
+        "h": 30
+      },
+      "sourceBounds": [
+        1591,
+        52,
+        150,
+        119
+      ],
+      "rawComponents": [
+        11614
+      ],
+      "retainedComponents": [
+        11614
+      ],
+      "before": "575668847bbee93f3e4d8de38397480ba7a618f05c74ab6271b9be4aaf4b82fb",
+      "after": "0b5a8b8d9c991b752837ba4e93fd8363f5eb5d5d880f717305d5a02fb5bd0a83",
+      "changedPixels": 226
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/3_FrontRight.png",
+      "kind": "Boots",
+      "variant": 3,
+      "direction": 7,
+      "bounds": {
+        "x": 16,
+        "y": 59,
+        "w": 32,
+        "h": 30
+      },
+      "sourceBounds": [
+        1845,
+        44,
+        168,
+        128
+      ],
+      "rawComponents": [
+        15472
+      ],
+      "retainedComponents": [
+        15472
+      ],
+      "before": "b1140474330f209f72c2317eb968f98784f08bf21d11b8d236ddaeeb2f339fa9",
+      "after": "4e43612c62539897595c9f79b6ec4560ad2d7fef4802667d8b0fe8cb35ceabbe",
+      "changedPixels": 527
+    }
+  ]
+}

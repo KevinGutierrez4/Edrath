@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ea982e9858494075aabc71b04c1116a4, type: 3}
+  m_Name: VeldrathApproachCurves
+  m_EditorClassIdentifier: 
+  Source:
+  - {fileID: 4300000, guid: 935fa058a2534ba46a3d6eb6689b64e7, type: 2}
+  - {fileID: 4300000, guid: c7e53cd2814a61f498e2098181cb6162, type: 2}
+  - {fileID: 4300000, guid: 946c590a29b9cd84e81f380603cde515, type: 2}
+  - {fileID: 4300000, guid: 05adca83f522cd54d966134fea66b039, type: 2}
+  - {fileID: 4300000, guid: 119c6921c105f9c418ae8a761e148f61, type: 2}
+  - {fileID: 4300000, guid: f02f15ec9d6246e409bff80d0572de26, type: 2}
+  - {fileID: 4300000, guid: 2f7294a865f2ad741b86e72afff7ec91, type: 2}
+  - {fileID: 4300000, guid: d29c247f420e4dd4e9fecf2fda9e8f3e, type: 2}
+  - {fileID: 4300000, guid: 1d0ad92ec80c2b147aa3c5353f097075, type: 2}
+  - {fileID: 4300000, guid: bbe55057b1412534cbc0932bf321d0c2, type: 2}
+  - {fileID: 4300000, guid: 5bd6f0d3d122e2a4695dd503cef4e3d5, type: 2}
+  - {fileID: 4300000, guid: 8a054e68188e76041a19808d9f76dbc6, type: 2}
+  - {fileID: 4300000, guid: 4a599f84410b93a4e8606c87943fbe5d, type: 2}
+  - {fileID: 4300000, guid: 73affdf33806ac34882960bbd598aeaa, type: 2}
+  - {fileID: 4300000, guid: 6ca96fa2d73367349aca0da496d06e3b, type: 2}
+  - {fileID: 4300000, guid: 727261b5463aaad41a98f0987e3512e8, type: 2}
+  WheelMarks:
+  - {fileID: 4300000, guid: 5921918ec6936ce4eb2b988d5c78e91d, type: 2}
+  - {fileID: 4300000, guid: 8da7145755dc0464d9654f35dd0572cf, type: 2}
+  - {fileID: 4300000, guid: 5cbf787b97917b847bedff45fac323b7, type: 2}
+  - {fileID: 4300000, guid: 3ab4371852be71743a0df5293b04cd23, type: 2}
+  - {fileID: 4300000, guid: 0b9b19a5b7ef6b84e95e9654014aa62f, type: 2}
+  - {fileID: 4300000, guid: c9342a4701e30124684432bb8bee5375, type: 2}
+  - {fileID: 4300000, guid: 53419e724f06b1149a717ecd5d153367, type: 2}
+  - {fileID: 4300000, guid: 7ac66661bcf76a048b89a401432ffe10, type: 2}

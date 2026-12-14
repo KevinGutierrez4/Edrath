@@ -1,0 +1,39 @@
+{
+  "id": "phase9/tripo-studio/v001/monumentruinedarch/export",
+  "kind": "mesh",
+  "class": "hero-prop",
+  "status": "candidate",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/MonumentRuinedArch/MonumentRuinedArch.fbx",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/MonumentRuinedArch/export-result.json",
+      "role": "derived"
+    }
+  ],
+  "tool": {
+    "script": "Tools/TripoStudio/Production.py",
+    "version": "1"
+  },
+  "params": {
+    "model": "v3.1-20260211",
+    "prompt_file": "ArtDirection/raw/3d/VeldrathStudio_v001/MonumentRuinedArch/prompt-v002.txt",
+    "prompt_sha256": "0ebdc0736c782b740af6fa4bf875a326d7994156efbe56c6cbceac9fd86f0bb8",
+    "server_label": "tripo-studio",
+    "target_triangles": 28000
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "spec:veldrath-studio-production-01",
+      "rev": 3
+    }
+  ],
+  "note": "Raw Studio candidate. No human artistic approval; no campaign replacement.",
+  "parent": [
+    "phase9/tripo-studio/v001/monumentruinedarch/generation"
+  ]
+}

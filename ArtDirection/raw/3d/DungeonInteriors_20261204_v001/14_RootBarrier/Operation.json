@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T22:58:25.934Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-14_RootBarrier-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-08-01.png",
+  "referenceSha256": "4fd884098ad555b883eb211daf28f5541582d05a873f97de7381cd380837ba21",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 18000
+  },
+  "task": {
+    "create_time": "2026-12-04T22:58:25.656Z",
+    "finish_time": "2026-12-04T22:59:11.129Z",
+    "model_family": "smart_mesh",
+    "model_ids": [
+      "01a24348-7297-7e0e-982e-7ee94a8d8ec1"
+    ],
+    "model_version": "Nexus-v1.0-20260214",
+    "status": "success",
+    "task_id": "01a24347-c0e8-73eb-b4c0-0f9199c541d6",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T22:59:11.129Z"
+  },
+  "updatedUtc": "2026-12-04T22:59:21.690Z"
+}

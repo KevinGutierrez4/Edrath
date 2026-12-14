@@ -1,0 +1,11 @@
+// Restore existing fingertip pixels lost where the generated face and fist shared a skin component.
+const fs=require('fs'),crypto=require('crypto'),{decode,encode,pixel,put}=require('./BuildPixelMotionAssets.cjs');
+const out=process.argv[2];if(!out||fs.existsSync(out))throw Error('Fresh candidate folder required.');fs.mkdirSync(out,{recursive:true});
+const path='Assets/Game/Art/Phase2Actions_v003/Frames/Attack_Left_3.png',original='.phase-backups/VisualAuditActionHeads_20261105_01/'+path,im=decode(path),old=decode(original),source=JSON.parse(fs.readFileSync('Assets/Game/Art/ModularAppearance_v001/parts.json')).sources.find(s=>s.path===path),pose=source.headPose,reference=decode(pose.reference),restored=[];
+for(let y=80;y<=92;y++)for(let x=45;x<=60;x++){
+ const a=pixel(old,x,y),b=pixel(im,x,y);if(!a||b&&a.equals(b))continue;if(b)throw Error('Existing opaque pixel must not be repainted.');
+ const dx=x-pose.pivot[0],dy=y-pose.pivot[1],sx=Math.floor((pose.cosMicros*dx+pose.sinMicros*dy)/1e6+pose.referencePivot[0]+.5),sy=Math.floor((-pose.sinMicros*dx+pose.cosMicros*dy)/1e6+pose.referencePivot[1]+.5);
+ if(sy>=pose.referenceCut&&pixel(reference,sx,sy))throw Error('A palm restoration cannot overwrite the approved head.');restored.push({x,y,rgba:a.toString('hex')});put(im,x,y,a);
+}
+if(restored.length!==51)throw Error('Expected exactly51 measured missing fingertip/outline pixels.');const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex'),candidate=out+'/Attack_Left_3.png';fs.writeFileSync(candidate,encode(im),{flag:'wx'});
+fs.writeFileSync(out+'/registration.json',JSON.stringify({utc:new Date().toISOString(),status:'candidate, not promoted',name:'Attack_Left_3',path,original,originalSha256:sha(original),before:sha(path),candidate,after:sha(candidate),metaSha256:sha(path+'.meta'),roi:[45,80,16,13],canonicalHeadPixelsOverwritten:0,restored,method:'Copy only original opaque pixels currently transparent in the measured raised fist. Original head flecks above y92 remain excluded. All51 restored pixels are outside the exact approved posed head.'},null,2)+'\n',{flag:'wx'});console.log(JSON.stringify({out,restored:restored.length,canonicalOverwritten:0}));

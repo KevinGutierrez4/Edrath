@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T23:14:40.983Z",
+  "id": "17_18_MissingPair",
+  "name": "Lote conjunto: relieve vegetal y raíces colgantes",
+  "task_id": "01a24355-7456-70cc-a9b8-543e0a44ab49",
+  "model_id": "01a24356-5ca2-7e25-a7f7-c2bfbc22a3b0",
+  "model_version": "v3.5-20261108",
+  "file": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/17_18_MissingPair/17_18_MissingPair.glb",
+  "bytes": 5486400,
+  "sha256": "ae07c780cceb439d2d1411e0d5a9ac3d9bad1a34102a255c7d3af4bd7006ba00",
+  "stats": {
+    "triangles": 29790,
+    "primitives": 1,
+    "uv": true,
+    "materials": 1,
+    "images": 3,
+    "textures": 3,
+    "extensionsRequired": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "extensionsUsed": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ]
+  },
+  "requestedFaces": 30000,
+  "withinRequestedBudget": true,
+  "within30000": true,
+  "unityIntegrated": false,
+  "humanModelApproved": false
+}

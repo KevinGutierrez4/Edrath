@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:23:50.876Z",
+  "id": "08_OpenSarcophagus",
+  "model_id": "01a24342-956d-7dad-aaaa-8f44c45140e0",
+  "task_id": "01a2435e-d3d2-7d0b-96d8-9fdb4b186c41",
+  "export_id": "01a2435e-ed70-7250-81de-5a4b38b3026b",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/08_OpenSarcophagus/08_OpenSarcophagus.fbx",
+  "bytes": 2691084,
+  "sha256": "639b4160543a33c2536eca8e8adf353412d652f23a6d5c3b422789d4993998dc",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

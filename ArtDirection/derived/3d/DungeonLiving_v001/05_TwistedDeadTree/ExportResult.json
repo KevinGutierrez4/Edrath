@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:23:13.366Z",
+  "id": "05_TwistedDeadTree",
+  "model_id": "01a2433f-ecdc-7285-8a27-22743397197b",
+  "task_id": "01a2435e-3cf5-759f-a238-8c540b13279f",
+  "export_id": "01a2435e-554d-713f-8db8-18cf491b1332",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/05_TwistedDeadTree/05_TwistedDeadTree.fbx",
+  "bytes": 3478348,
+  "sha256": "6cc19a4c4a40e2f06500be414fe01eee84696ac284e156121f31ae8e3bb70551",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

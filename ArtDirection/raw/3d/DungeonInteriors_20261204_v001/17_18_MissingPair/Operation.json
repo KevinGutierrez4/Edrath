@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T23:13:23.934Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-17_18_MissingPair-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/SplitReferences/Split-09.png",
+  "referenceSha256": "086d764d37e766ca728d84b3c2df9f4b979913f12c4c00eaa85b50b51876b893",
+  "parameters": {
+    "family": "hd",
+    "model_version": "v3.5-20261108",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 30000
+  },
+  "task": {
+    "create_time": "2026-12-04T23:13:23.558Z",
+    "finish_time": "2026-12-04T23:14:23.012Z",
+    "model_family": "hd",
+    "model_ids": [
+      "01a24356-5ca2-7e25-a7f7-c2bfbc22a3b0"
+    ],
+    "model_version": "v3.5-20261108",
+    "status": "success",
+    "task_id": "01a24355-7456-70cc-a9b8-543e0a44ab49",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T23:14:23.012Z"
+  },
+  "updatedUtc": "2026-12-04T23:14:37.743Z"
+}

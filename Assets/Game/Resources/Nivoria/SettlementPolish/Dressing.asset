@@ -1,0 +1,17 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5424b10e97ad8af418b8941473629fd3, type: 3}
+  m_Name: Dressing
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Nivoria.NivoriaSettlementDressing
+  Cauldron: {fileID: 1967625494331259247, guid: f4b937c578a566a438aaa67e42a66e76, type: 3}
+  Fence: {fileID: 1828137249404456, guid: eb736a11e2ad7564eb316234731e2539, type: 3}
+  Basket: {fileID: 2649376119844739699, guid: 1de5083244ecdb64995ead4f839d08f8, type: 3}

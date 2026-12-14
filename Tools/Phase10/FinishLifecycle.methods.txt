@@ -1,0 +1,6 @@
+        [UnityTest,Timeout(360000)]public IEnumerator ConversationCancelsAnEnemyPreparationAndCheckpointReloadDoesNotAccumulateProfiles()
+        {
+            var enemy=frontier.FamilyEnemy(0);var player=world.Host.Arena.Player;player.Teleport(enemy.transform.position+Vector3.back*1.6f,Quaternion.identity);Physics.SyncTransforms();Assert.True(enemy.Attack.TryBegin(enemy.Definition.Attacks[0],player.transform.position));Interact(NivoriaFrontier.NpcPoint(0));Assert.True(world.Host.Panel.IsOpen);yield return null;Assert.AreEqual(EnemyAttackStage.Idle,enemy.Attack.Stage,"Opening dialogue releases preparations");world.Host.Panel.Close();yield return null;
+            int Count(){int n=0;foreach(var profile in Resources.FindObjectsOfTypeAll<EnemyDefinition>())if(profile.Id!=null&&profile.Id.StartsWith("nivoria:",StringComparison.Ordinal))n++;return n;}
+            int before=Count();for(int i=0;i<3;i++){frontier.RestoreFrom(world.Host.CaptureSnapshot());yield return null;yield return null;yield return null;Assert.LessOrEqual(Count(),before,"Restored regional profiles are released, cycle "+i);}
+        }

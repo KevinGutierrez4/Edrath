@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:22:21.756Z",
+  "id": "01_RootBankStraight",
+  "model_id": "01a2433a-bac3-7462-98df-cde3700c38d5",
+  "task_id": "01a2435d-6d9a-7027-9be7-6b1b7c253388",
+  "export_id": "01a2435d-8fe0-78c2-8914-18ab9a0f7039",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/01_RootBankStraight/01_RootBankStraight.fbx",
+  "bytes": 2819180,
+  "sha256": "dee0e16ca23ceb614aeb65e1d8573996abd8b037f7ced97e7ff6226e6be0954a",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

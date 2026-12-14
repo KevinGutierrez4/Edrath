@@ -1,0 +1,6 @@
+Built-in image_gen, single combined reference image. 4 by 4 grid of sixteen isolated richly textured freestanding three-dimensional props, pure black gaps, orthographic three-quarter view. Dark fantasy cold slate/bronze/aged wood and glacial ice; no characters, trees, labels or common ground.
+Row1: broken frozen ship cabin/hull cross-section; salvage hoist/winch; bilge pump/sluice; captain helm/anchor.
+Row2: orrery; glacial mirror; astronomical archive; tower spiral stair/landing.
+Row3: glacier arch/platform; chain anchor pylon; wind shrine/bridge abutment; fossil worm skull/ice alcove.
+Row4: marked bearer sarcophagus; funerary colonnade arch; frozen queen empty throne; frost core altar.
+One Studio HD3.5 image-to-model generation, target1000000 faces, standard geometry and standard2K PBR. Original980066 triangles retained; connected-component separation into16 FBX parts, no decimation or reroll.

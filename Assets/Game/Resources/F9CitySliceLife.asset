@@ -1,0 +1,237 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21e48e60047f4e44f9fad3f53a5ec415, type: 3}
+  m_Name: F9CitySliceLife
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Veldrath.UrbanLifeDefinition
+  Residents:
+  - Id: city-slice:resident:0
+    Label: Habitante del mercado
+    Idle: {fileID: 11400000, guid: 21709832e5fb15b4fa754d3fdf04d165, type: 2}
+    Walk: {fileID: 11400000, guid: 2ed4f277b8d58f74cae96b93bf02f3e7, type: 2}
+    Route:
+    - {x: 247.6, y: 4.8714695, z: 13.6}
+    - {x: 253.6, y: 4.8500004, z: 13.6}
+    - {x: 255.6, y: 4.492291, z: 1.6000004}
+    - {x: 255.6, y: 4.24872, z: -8.4}
+    - {x: 255.6, y: 4.5901933, z: 4.6000004}
+    - {x: 251.6, y: 4.854783, z: 13.6}
+    ConversationFocus: {x: 239.6, y: 4.8312263, z: 7.6000004}
+    Scale: 1.1672276
+    Speed: 1.12
+    WaitSeconds: 3.5
+    Conversing: 0
+  - Id: city-slice:resident:1
+    Label: Vecina del barrio
+    Idle: {fileID: 11400000, guid: 35a391971c5a1d64292a5eaf58cc5787, type: 2}
+    Walk: {fileID: 11400000, guid: fe5ecf612b8e124498dfe3580672ec12, type: 2}
+    Route:
+    - {x: 251.6, y: 4.85, z: 23.6}
+    - {x: 264.4, y: 5.0166664, z: 26.6}
+    - {x: 273.6, y: 5.0667505, z: 28.6}
+    - {x: 279.6, y: 5.1242785, z: 31.6}
+    - {x: 265.6, y: 4.9601336, z: 29.6}
+    ConversationFocus: {x: 239.6, y: 4.8312263, z: 7.6000004}
+    Scale: 1.0993656
+    Speed: 0.97
+    WaitSeconds: 3.5
+    Conversing: 0
+  - Id: city-slice:resident:2
+    Label: Vecino del patio
+    Idle: {fileID: 11400000, guid: a3145ecbf9f4fe54692ea8cd4b0df82f, type: 2}
+    Walk: {fileID: 11400000, guid: 4bd7f6887192822439253032fcd9d227, type: 2}
+    Route:
+    - {x: 239.6, y: 4.861905, z: 7.6000004}
+    ConversationFocus: {x: 238.3, y: 4.8526993, z: 8.900001}
+    Scale: 1.1672276
+    Speed: 0.97
+    WaitSeconds: 3.5
+    Conversing: 1
+  - Id: city-slice:resident:3
+    Label: Habitante del patio
+    Idle: {fileID: 11400000, guid: ce5424aeddca745468d1960548f667ae, type: 2}
+    Walk: {fileID: 11400000, guid: 503677491afa423458612ad4508fc4ed, type: 2}
+    Route:
+    - {x: 238.3, y: 4.889764, z: 8.900001}
+    ConversationFocus: {x: 239.6, y: 4.8312263, z: 7.6000004}
+    Scale: 1.1186526
+    Speed: 0.97
+    WaitSeconds: 3.5
+    Conversing: 1
+  - Id: settlement-polish:walker:0
+    Label: Vecino de las huertas
+    Idle: {fileID: 11400000, guid: 21709832e5fb15b4fa754d3fdf04d165, type: 2}
+    Walk: {fileID: 11400000, guid: 2ed4f277b8d58f74cae96b93bf02f3e7, type: 2}
+    Route:
+    - {x: 230.6, y: 4.5916653, z: 34.6}
+    - {x: 221.40001, y: 4.5729504, z: 34.601154}
+    - {x: 220.6, y: 4.798718, z: 25.6}
+    - {x: 230.6, y: 4.7642856, z: 25.6}
+    ConversationFocus: {x: 0, y: 0, z: 0}
+    Scale: 1.1672276
+    Speed: 0.82
+    WaitSeconds: 4.5
+    Conversing: 0
+  - Id: settlement-polish:walker:1
+    Label: Repartidora del mercado
+    Idle: {fileID: 11400000, guid: 35a391971c5a1d64292a5eaf58cc5787, type: 2}
+    Walk: {fileID: 11400000, guid: fe5ecf612b8e124498dfe3580672ec12, type: 2}
+    Route:
+    - {x: 259.6, y: 4.4978075, z: 46.6}
+    - {x: 264.6, y: 4.565522, z: 48.6}
+    - {x: 271.6, y: 4.6873083, z: 50.6}
+    ConversationFocus: {x: 0, y: 0, z: 0}
+    Scale: 1.0993656
+    Speed: 0.89
+    WaitSeconds: 5.5
+    Conversing: 0
+  - Id: settlement-polish:walker:2
+    Label: "Habitante de la le\xF1era"
+    Idle: {fileID: 11400000, guid: 21709832e5fb15b4fa754d3fdf04d165, type: 2}
+    Walk: {fileID: 11400000, guid: 2ed4f277b8d58f74cae96b93bf02f3e7, type: 2}
+    Route:
+    - {x: 244.6, y: 4.5974154, z: -5.3999996}
+    - {x: 234.83334, y: 4.766667, z: -1.5}
+    - {x: 235.6, y: 4.9333334, z: 8.6}
+    ConversationFocus: {x: 0, y: 0, z: 0}
+    Scale: 1.1672276
+    Speed: 0.96
+    WaitSeconds: 6.5
+    Conversing: 0
+  - Id: settlement-polish:walker:3
+    Label: Vecina del barrio oriental
+    Idle: {fileID: 11400000, guid: 35a391971c5a1d64292a5eaf58cc5787, type: 2}
+    Walk: {fileID: 11400000, guid: fe5ecf612b8e124498dfe3580672ec12, type: 2}
+    Route:
+    - {x: 280.6, y: 4.8064394, z: 9.6}
+    - {x: 284.66666, y: 5.1833334, z: 20.333334}
+    - {x: 283.6, y: 5.2691975, z: 33.6}
+    ConversationFocus: {x: 0, y: 0, z: 0}
+    Scale: 1.0993656
+    Speed: 1.03
+    WaitSeconds: 7.5
+    Conversing: 0
+  - Id: settlement-polish:neighbour:0
+    Label: Vecina del descanso
+    Idle: {fileID: 11400000, guid: a3145ecbf9f4fe54692ea8cd4b0df82f, type: 2}
+    Walk: {fileID: 11400000, guid: 4bd7f6887192822439253032fcd9d227, type: 2}
+    Route:
+    - {x: 226.6, y: 4.426259, z: 39.6}
+    ConversationFocus: {x: 228.1, y: 4.376982, z: 39.6}
+    Scale: 1.1672276
+    Speed: 1
+    WaitSeconds: 4
+    Conversing: 1
+  - Id: settlement-polish:neighbour:1
+    Label: Vecino del descanso
+    Idle: {fileID: 11400000, guid: ce5424aeddca745468d1960548f667ae, type: 2}
+    Walk: {fileID: 11400000, guid: 503677491afa423458612ad4508fc4ed, type: 2}
+    Route:
+    - {x: 228.1, y: 4.4154677, z: 39.6}
+    ConversationFocus: {x: 226.6, y: 4.3639884, z: 39.6}
+    Scale: 1.1186526
+    Speed: 1
+    WaitSeconds: 4
+    Conversing: 1
+  Plaza: {x: 249.6, y: 4.7774353, z: 21.6}
+  Streets:
+  - Label: MarketLane
+    Points:
+    - {x: 257.6, y: 4.792407, z: 22.6}
+    - {x: 257.98657, y: 4.7956457, z: 22.799652}
+    - {x: 258.47037, y: 4.799719, z: 23.058334}
+    - {x: 259.0375, y: 4.8045025, z: 23.365625}
+    - {x: 259.67407, y: 4.809873, z: 23.711111}
+    - {x: 260.3662, y: 4.816772, z: 24.084375}
+    - {x: 261.1, y: 4.8254185, z: 24.475}
+    - {x: 261.86157, y: 4.8343625, z: 24.87257}
+    - {x: 262.63705, y: 4.8434305, z: 25.266666}
+    - {x: 263.4125, y: 4.8524466, z: 25.646875}
+    - {x: 264.17407, y: 4.862167, z: 26.002777}
+    - {x: 264.90787, y: 4.874479, z: 26.32396}
+    - {x: 265.6, y: 4.885992, z: 26.6}
+    - {x: 266.26987, y: 4.8970094, z: 26.833508}
+    - {x: 266.94492, y: 4.907996, z: 27.0375}
+    - {x: 267.62344, y: 4.917704, z: 27.217188}
+    - {x: 268.3037, y: 4.9281545, z: 27.377777}
+    - {x: 268.98398, y: 4.9399166, z: 27.524479}
+    - {x: 269.6625, y: 4.951593, z: 27.6625}
+    - {x: 270.33755, y: 4.96319, z: 27.797049}
+    - {x: 271.00742, y: 4.974717, z: 27.933334}
+    - {x: 271.67032, y: 4.9857206, z: 28.076563}
+    - {x: 272.32455, y: 4.996288, z: 28.231945}
+    - {x: 272.96835, y: 5.0066767, z: 28.404688}
+    - {x: 273.6, y: 5.0168996, z: 28.6}
+    - {x: 274.24063, y: 5.027299, z: 28.824537}
+    - {x: 274.90555, y: 5.038115, z: 29.076853}
+    - {x: 275.58438, y: 5.0491757, z: 29.35}
+    - {x: 276.26666, y: 5.0599384, z: 29.63704}
+    - {x: 276.94202, y: 5.0700336, z: 29.931019}
+    - {x: 277.6, y: 5.079878, z: 30.225}
+    - {x: 278.23022, y: 5.0893135, z: 30.512037}
+    - {x: 278.82224, y: 5.0982122, z: 30.785187}
+    - {x: 279.36563, y: 5.1066, z: 31.0375}
+    - {x: 279.85, y: 5.1140757, z: 31.262037}
+    - {x: 280.26492, y: 5.119788, z: 31.451853}
+    - {x: 280.6, y: 5.124085, z: 31.6}
+    Width: 3.1
+  - Label: WorkshopLane
+    Points:
+    - {x: 249.6, y: 4.7520833, z: 12.6}
+    - {x: 249.88684, y: 4.7458396, z: 12.306887}
+    - {x: 250.2683, y: 4.7376347, z: 11.935649}
+    - {x: 250.72578, y: 4.727367, z: 11.498438}
+    - {x: 251.24075, y: 4.7149167, z: 11.007408}
+    - {x: 251.7946, y: 4.698232, z: 10.47471}
+    - {x: 252.36876, y: 4.6828876, z: 9.9125}
+    - {x: 252.94466, y: 4.6684294, z: 9.332929}
+    - {x: 253.50371, y: 4.651014, z: 8.748148}
+    - {x: 254.02734, y: 4.632653, z: 8.170313}
+    - {x: 254.497, y: 4.615351, z: 7.611574}
+    - {x: 254.89407, y: 4.5996246, z: 7.0840864}
+    - {x: 255.20001, y: 4.583969, z: 6.6000004}
+    - {x: 255.42213, y: 4.569981, z: 6.154689}
+    - {x: 255.58542, y: 4.5575027, z: 5.731944}
+    - {x: 255.69766, y: 4.5462856, z: 5.326563}
+    - {x: 255.76668, y: 4.5360756, z: 4.9333324}
+    - {x: 255.80026, y: 4.526623, z: 4.5470486}
+    - {x: 255.80626, y: 4.517675, z: 4.1625004}
+    - {x: 255.79245, y: 4.509059, z: 3.774479}
+    - {x: 255.76668, y: 4.4996343, z: 3.377779}
+    - {x: 255.73672, y: 4.489943, z: 2.967188}
+    - {x: 255.71042, y: 4.4797034, z: 2.5375023}
+    - {x: 255.69557, y: 4.4686327, z: 2.0835056}
+    - {x: 255.70001, y: 4.4564495, z: 1.6000004}
+    - {x: 255.71332, y: 4.4433484, z: 1.086689}
+    - {x: 255.72038, y: 4.4297595, z: 0.5490742}
+    - {x: 255.72188, y: 4.415769, z: -0.0093746185}
+    - {x: 255.71852, y: 4.401529, z: -0.5851841}
+    - {x: 255.711, y: 4.3865557, z: -1.1748829}
+    - {x: 255.70001, y: 4.37139, z: -1.7749996}
+    - {x: 255.68623, y: 4.356105, z: -2.382059}
+    - {x: 255.67038, y: 4.3407736, z: -2.9925919}
+    - {x: 255.65314, y: 4.3254724, z: -3.6031246}
+    - {x: 255.6352, y: 4.310564, z: -4.210186}
+    - {x: 255.61725, y: 4.2959704, z: -4.810301}
+    - {x: 255.6, y: 4.2814803, z: -5.3999996}
+    - {x: 255.58105, y: 4.266626, z: -6.0056133}
+    - {x: 255.5581, y: 4.250941, z: -6.647684}
+    - {x: 255.53204, y: 4.234711, z: -7.314062}
+    - {x: 255.50371, y: 4.218225, z: -7.992594}
+    - {x: 255.474, y: 4.202593, z: -8.671122}
+    - {x: 255.44376, y: 4.187116, z: -9.3375}
+    - {x: 255.41386, y: 4.1722207, z: -9.9795685}
+    - {x: 255.3852, y: 4.1581817, z: -10.585188}
+    - {x: 255.3586, y: 4.145275, z: -11.142187}
+    - {x: 255.33496, y: 4.1337743, z: -11.638422}
+    - {x: 255.31514, y: 4.1239996, z: -12.061747}
+    - {x: 255.3, y: 4.1163726, z: -12.4}
+    Width: 2.6

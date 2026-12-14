@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:10:02.638658+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-CliffShoreUndercut-fbx-01",
+  "arguments": {
+    "source_model_id": "01a214f8-f718-7c33-829c-05db972c69ca",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "CliffShoreUndercut",
+    "idempotency_key": "veldrath-studio-v001-CliffShoreUndercut-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:10:05.627Z",
+    "export_id": "01a214f9-5066-7e16-83c0-c730d1fc2038",
+    "finish_time": "2026-11-25T23:10:13.095Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a214f9-332d-7924-8025-3d4a9a3f64cc",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:10:13.095Z"
+  },
+  "lastReadUtc": "2026-11-25T23:10:21.978509+00:00"
+}

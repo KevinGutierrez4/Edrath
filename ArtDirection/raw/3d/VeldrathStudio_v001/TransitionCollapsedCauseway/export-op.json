@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:25:24.361166+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-TransitionCollapsedCauseway-fbx-01",
+  "arguments": {
+    "source_model_id": "01a21506-ebea-75b2-b76c-1e56f44d5bba",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "TransitionCollapsedCauseway",
+    "idempotency_key": "veldrath-studio-v001-TransitionCollapsedCauseway-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:25:28.075Z",
+    "export_id": "01a21507-632a-791f-926d-627a3adef2f2",
+    "finish_time": "2026-11-25T23:25:35.403Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a21507-467b-7ccb-a9a1-f0ca9d61886f",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:25:35.403Z"
+  },
+  "lastReadUtc": "2026-11-25T23:25:43.502474+00:00"
+}

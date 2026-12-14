@@ -1,0 +1,28 @@
+{
+  "id": "animation-redesign/axerunidentity-v002",
+  "kind": "sheet",
+  "source": "generated",
+  "status": "candidate",
+  "tool": {
+    "skill": "imagegen",
+    "mode": "built-in"
+  },
+  "params": {
+    "prompt_file": "ArtDirection/candidates/AnimationRedesign_v001/AxeRunIdentity_v002_prompt_actual.txt",
+    "transparent_background": true
+  },
+  "parent": [
+    "animation-redesign/axecarryidentity-v003"
+  ],
+  "files": [
+    {
+      "path": "ArtDirection/candidates/AnimationRedesign_v001/AxeRunIdentity_v002_source.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/AnimationRedesign_v001/AxeRunIdentity_v002_prompt_actual.txt",
+      "role": "metadata"
+    }
+  ],
+  "note": "Conservative rolled-sleeve two-hand axe locomotion; actual visual gates pending."
+}

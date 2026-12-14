@@ -1,0 +1,39 @@
+{
+  "id": "phase9/tripo-studio/v001/monumentterracedruin/export",
+  "kind": "mesh",
+  "class": "hero-prop",
+  "status": "candidate",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/MonumentTerracedRuin/MonumentTerracedRuin.fbx",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/MonumentTerracedRuin/export-result.json",
+      "role": "derived"
+    }
+  ],
+  "tool": {
+    "script": "Tools/TripoStudio/Production.py",
+    "version": "1"
+  },
+  "params": {
+    "model": "v3.1-20260211",
+    "prompt_file": "ArtDirection/raw/3d/VeldrathStudio_v001/MonumentTerracedRuin/prompt-v002.txt",
+    "prompt_sha256": "f4e525ace2480e928aaa093ba2f0e0606ce947610c39145fd7a9b7d04e3c1324",
+    "server_label": "tripo-studio",
+    "target_triangles": 28000
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "spec:veldrath-studio-production-01",
+      "rev": 3
+    }
+  ],
+  "note": "Raw Studio candidate. No human artistic approval; no campaign replacement.",
+  "parent": [
+    "phase9/tripo-studio/v001/monumentterracedruin/generation"
+  ]
+}

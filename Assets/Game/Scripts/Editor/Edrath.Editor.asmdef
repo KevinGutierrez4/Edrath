@@ -1,0 +1,7 @@
+{
+  "name": "Edrath.Editor",
+  "rootNamespace": "Edrath.Editor",
+  "references": ["Edrath.Runtime", "Unity.InputSystem", "UnityEngine.UI", "Unity.Cinemachine", "Unity.RenderPipelines.Core.Runtime", "UnityEditor.TestRunner", "UnityEngine.TestRunner", "Unity.TextMeshPro"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

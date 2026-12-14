@@ -1,0 +1,40 @@
+r.trail|Alguien giró la piedra. Mira debajo del musgo.
+r.mural|Esa mano en la piedra… ¿qué crees que entregó?
+r.saved|Te pedí que siguieras. Y aun así volviste por él.
+r.abandoned|No mires atrás. Todavía puede verte.
+g.edgevoice|Esa voz toma aire siempre en el mismo sitio.
+g.firstTruth|Ya distingues la mentira. Ten cuidado con la mía.
+g.silk|Mira la seda. Solo una de ellas la mueve.
+g.last|¿También oyes su voz cuando cierras los ojos?
+p.resin|Aparta la mano.
+p.aircheck|Respira despacio.
+p.origin|Ya sabes de qué se alimentaba el vivero.
+p.evidence|Guarda esa prueba. Quizá mañana no lo recuerdes.
+s.memory|Intenta recordar la voz de alguien que amabas.
+s.resisted|Todavía encuentras formas de decirme que no.
+s.copyOffered|Qué fácil es entregar un recuerdo ajeno.
+s.core|El Núcleo es tuyo. ¿Recuerdas para qué lo querías?
+r.brief|Alda busca a Teren. Tú buscas la entrada.
+r.cup|¿Ves el cuenco? Antes tenías que dar algo.
+r.treeKept|Copiaste un nombre. ¿Quién copiará el tuyo?
+r.treeLost|Arrancaste el brote. Escucha el silencio.
+r.warning|A ellos tampoco les dije que podrían volver.
+r.tablet|No le cuentes a Alda lo que sentiste.
+g.footprints|Las pisadas van en una sola dirección.
+g.saved|Lo guiaste bien. Casi como yo te guío a ti.
+g.lost|Lo dejaste ir. No finjas que fue la niebla.
+g.sisterFreed|Ya terminó la canción. ¿Por qué sigues oyéndola?
+g.sisterKept|Ahora puedes hacerla cantar cuando quieras.
+g.hideout|Aquí se escondieron de las voces. ¿Y tú?
+p.nursery|Cierra la boca. El polen se pega a la lengua.
+p.duct|Escucha el aire detrás de la piedra.
+p.evacuated|Los sacaste. Cuenta cuántos llegan.
+p.isolated|Cerraste la puerta. Te oyeron hacerlo.
+p.namesRestored|Devuélveles sus nombres. Los necesitarás.
+p.namesCarried|Ahora llevas a los muertos contigo.
+s.fourth|Ese sello se rompió desde dentro.
+s.original|Bastó cambiar una palabra para que obedecieran.
+s.childReleased|Soltaste la cinta. Ella ya puede irse. Tú no.
+s.childPreserved|¿También guardarás mi voz cuando me vaya?
+s.bearer|Buscas un nombre. ¿Y si encuentras el tuyo?
+s.central|Ya sabes lo que cuesta. Acércate.

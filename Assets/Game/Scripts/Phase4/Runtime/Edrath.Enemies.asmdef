@@ -1,0 +1,6 @@
+{
+  "name": "Edrath.Enemies",
+  "rootNamespace": "Edrath.Enemies",
+  "references": ["Edrath.Runtime", "Unity.AI.Navigation", "UnityEngine.UI"],
+  "autoReferenced": true
+}

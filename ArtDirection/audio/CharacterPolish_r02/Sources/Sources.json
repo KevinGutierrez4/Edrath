@@ -1,0 +1,24 @@
+[
+  {
+    "source": "kenney-impact.zip",
+    "page": "https://kenney.nl/assets/impact-sounds",
+    "error": "File is not a zip file",
+    "downloadSucceeded": false
+  },
+  {
+    "source": "kenney-fighter.zip",
+    "page": "https://kenney.nl/assets/voiceover-pack-fighter",
+    "error": "File is not a zip file",
+    "downloadSucceeded": false
+  },
+  {
+    "file": "ArtDirection/audio/CharacterPolish_r02/Sources/littlegrunts.ogg",
+    "download": "https://opengameart.org/sites/default/files/littlegrunts.ogg",
+    "page": "https://opengameart.org/content/little-grunts",
+    "author": "crueltyinc",
+    "license": "CC0-1.0",
+    "bytes": 26232,
+    "sha256": "313337a015b31a9c8a85cd56d9143fb8591589fad55e82b63542bc9f46c93df2",
+    "candidateOnly": true
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "id": "artdirection/candidates/visualauditenhancement-v002/upper-source-01",
+  "kind": "sheet",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/Upper_source_01.png",
+      "role": "source"
+    }
+  ],
+  "parent": [
+    "artdirection/anchors/protagonist-v001-pixel-anchor"
+  ],
+  "tool": {
+    "skill": "imagegen",
+    "builtin": true
+  },
+  "params": {
+    "prompt_file": "ArtDirection/candidates/VisualAuditEnhancement_v002/Upper_prompt_01.txt",
+    "promptNormalization": "trim before invocation",
+    "transparent_background": true
+  },
+  "inputs": [
+    {
+      "path": "ArtDirection/anchors/Protagonist_v001_pixel_anchor.png"
+    },
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Upper_source.png"
+    }
+  ],
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "art:direction",
+      "rev": 2
+    }
+  ],
+  "verdict": "amber",
+  "note": "Built-in Imagegen raw candidate; exact prompt retained. Forty upper garments, five existing categories and eight directions. No promotion, no human approval; normalization and gameplay review required."
+}

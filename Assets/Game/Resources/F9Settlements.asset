@@ -1,0 +1,308 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8b874ef91f3ab14286b66112fb6a1ef, type: 3}
+  m_Name: F9Settlements
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Veldrath.VeldrathSettlementContent
+  Buildings:
+  - Id: F9Town1Building1
+    Settlement: 0
+    Position: {x: 261.6, y: 4.381587, z: 9.6}
+    Yaw: 180
+    Size: {x: 8.4, y: 8.4}
+  - Id: F9Town1Building2
+    Settlement: 0
+    Position: {x: 248, y: 4.238135, z: -2.3999996}
+    Yaw: 180
+    Size: {x: 8.849999, y: 8.849999}
+  - Id: F9Town1Building3
+    Settlement: 0
+    Position: {x: 273.6, y: 4.559208, z: 21.6}
+    Yaw: 90
+    Size: {x: 9.299999, y: 9.299999}
+  - Id: F9Town1Building4
+    Settlement: 0
+    Position: {x: 225.6, y: 4.1443415, z: 33.6}
+    Yaw: 270
+    Size: {x: 8.4, y: 8.4}
+  - Id: F9Town1Building5
+    Settlement: 0
+    Position: {x: 236, y: 4.488449, z: -2.3999996}
+    Yaw: 180
+    Size: {x: 8.849999, y: 8.849999}
+  - Id: F9Town1Building6
+    Settlement: 0
+    Position: {x: 264, y: 4.1026344, z: -2.3999996}
+    Yaw: 180
+    Size: {x: 9.299999, y: 9.299999}
+  - Id: F9Town1Building7
+    Settlement: 0
+    Position: {x: 273.6, y: 4.379596, z: 9.6}
+    Yaw: 90
+    Size: {x: 8.4, y: 8.4}
+  - Id: F9Town1Building8
+    Settlement: 0
+    Position: {x: 225.6, y: 4.3184404, z: -2.3999996}
+    Yaw: 180
+    Size: {x: 8.849999, y: 8.849999}
+  - Id: F9Town1Building9
+    Settlement: 0
+    Position: {x: 225.6, y: 3.8863993, z: 45.6}
+    Yaw: 270
+    Size: {x: 9.299999, y: 9.299999}
+  - Id: F9Town1Building10
+    Settlement: 0
+    Position: {x: 273.6, y: 4.018996, z: -2.3999996}
+    Yaw: 180
+    Size: {x: 8.4, y: 8.4}
+  - Id: F9Town1Building11
+    Settlement: 0
+    Position: {x: 273.6, y: 4.5796733, z: 45.6}
+    Yaw: 90
+    Size: {x: 8.849999, y: 8.849999}
+  - Id: F9Town1Building12
+    Settlement: 0
+    Position: {x: 249.6, y: 3.8876178, z: -14.4}
+    Yaw: 180
+    Size: {x: 9.299999, y: 9.299999}
+  - Id: F9Town1Building13
+    Settlement: 0
+    Position: {x: 249.6, y: 3.60151, z: 57.6}
+    Yaw: 0
+    Size: {x: 8.4, y: 8.4}
+  - Id: F9Town1Building14
+    Settlement: 0
+    Position: {x: 285.6, y: 4.7842126, z: 21.6}
+    Yaw: 90
+    Size: {x: 8.849999, y: 8.849999}
+  - Id: F9Town1Building15
+    Settlement: 0
+    Position: {x: 237.6, y: 4.15853, z: -14.4}
+    Yaw: 180
+    Size: {x: 9.299999, y: 9.299999}
+  - Id: F9Town1Building16
+    Settlement: 0
+    Position: {x: 263.7, y: 3.6502488, z: -14.4}
+    Yaw: 180
+    Size: {x: 8.4, y: 8.4}
+  - Id: F9Town1Building17
+    Settlement: 0
+    Position: {x: 285.6, y: 4.6413207, z: 9.6}
+    Yaw: 90
+    Size: {x: 8.849999, y: 8.849999}
+  - Id: F9Town1Building18
+    Settlement: 0
+    Position: {x: 213.6, y: 4.0558424, z: 45.6}
+    Yaw: 270
+    Size: {x: 9.299999, y: 9.299999}
+  - Id: F9Town1Building19
+    Settlement: 0
+    Position: {x: 213.6, y: 4.1140494, z: -2.3999996}
+    Yaw: 270
+    Size: {x: 8.4, y: 8.4}
+  - Id: F9Town1Building20
+    Settlement: 0
+    Position: {x: 225.6, y: 4.172983, z: -14.4}
+    Yaw: 180
+    Size: {x: 8.849999, y: 8.849999}
+  - Id: F9Town2Building1
+    Settlement: 1
+    Position: {x: 285.6, y: 10.57707, z: 369.6}
+    Yaw: 0
+    Size: {x: 8.4, y: 8.4}
+  - Id: F9Town2Building2
+    Settlement: 1
+    Position: {x: 309.6, y: 11.877026, z: 369.6}
+    Yaw: 0
+    Size: {x: 8.849999, y: 8.849999}
+  - Id: F9Town2Building3
+    Settlement: 1
+    Position: {x: 273.6, y: 9.363475, z: 357.6}
+    Yaw: 270
+    Size: {x: 9.299999, y: 9.299999}
+  - Id: F9Town2Building4
+    Settlement: 1
+    Position: {x: 297.6, y: 11.914704, z: 381.6}
+    Yaw: 0
+    Size: {x: 8.4, y: 8.4}
+  - Id: F9Town2Building5
+    Settlement: 1
+    Position: {x: 321.6, y: 11.638654, z: 357.6}
+    Yaw: 90
+    Size: {x: 8.849999, y: 8.849999}
+  - Id: F9Town2Building6
+    Settlement: 1
+    Position: {x: 273.6, y: 8.723086, z: 345.6}
+    Yaw: 270
+    Size: {x: 9.299999, y: 9.299999}
+  - Id: F9Town2Building7
+    Settlement: 1
+    Position: {x: 273.6, y: 9.990559, z: 369.6}
+    Yaw: 270
+    Size: {x: 8.4, y: 8.4}
+  - Id: F9Town2Building8
+    Settlement: 1
+    Position: {x: 285.6, y: 11.165507, z: 381.6}
+    Yaw: 0
+    Size: {x: 8.849999, y: 8.849999}
+  - Id: F9Town2Building9
+    Settlement: 1
+    Position: {x: 309.6, y: 12.737242, z: 381.6}
+    Yaw: 0
+    Size: {x: 9.299999, y: 9.299999}
+  - Id: F9Town2Building10
+    Settlement: 1
+    Position: {x: 321.6, y: 12.642698, z: 369.6}
+    Yaw: 90
+    Size: {x: 8.4, y: 8.4}
+  - Id: F9Town2Building11
+    Settlement: 1
+    Position: {x: 273.6, y: 10.481497, z: 381.6}
+    Yaw: 0
+    Size: {x: 8.849999, y: 8.849999}
+  - Id: F9Town2Building12
+    Settlement: 1
+    Position: {x: 321.6, y: 13.54066, z: 381.6}
+    Yaw: 0
+    Size: {x: 9.299999, y: 9.299999}
+  - Id: F9Town2Building13
+    Settlement: 1
+    Position: {x: 261.6, y: 8.683809, z: 357.6}
+    Yaw: 270
+    Size: {x: 8.4, y: 8.4}
+  - Id: F9Town2Building14
+    Settlement: 1
+    Position: {x: 297.6, y: 12.409287, z: 393.6}
+    Yaw: 0
+    Size: {x: 8.849999, y: 8.849999}
+  - Id: F9Town2Building15
+    Settlement: 1
+    Position: {x: 333.6, y: 12.462429, z: 357.6}
+    Yaw: 90
+    Size: {x: 9.299999, y: 9.299999}
+  - Id: F9Town2Building16
+    Settlement: 1
+    Position: {x: 261.6, y: 8.122537, z: 345.6}
+    Yaw: 270
+    Size: {x: 8.4, y: 8.4}
+  - Id: F9Town2Building17
+    Settlement: 1
+    Position: {x: 261.6, y: 9.281353, z: 369.6}
+    Yaw: 270
+    Size: {x: 8.849999, y: 8.849999}
+  - Id: F9Town2Building18
+    Settlement: 1
+    Position: {x: 285.6, y: 11.530841, z: 393.6}
+    Yaw: 0
+    Size: {x: 9.299999, y: 9.299999}
+  - Id: F9Town2Building19
+    Settlement: 1
+    Position: {x: 309.6, y: 13.370881, z: 393.6}
+    Yaw: 0
+    Size: {x: 8.4, y: 8.4}
+  - Id: F9Town2Building20
+    Settlement: 1
+    Position: {x: 333.6, y: 13.387104, z: 369.6}
+    Yaw: 90
+    Size: {x: 8.849999, y: 8.849999}
+  - Id: F9Town1Building21
+    Settlement: 0
+    Position: {x: 308.0829, y: 4.918486, z: 21.6}
+    Yaw: 450
+    Size: {x: 7.8, y: 7.8}
+  - Id: F9Town1Building22
+    Settlement: 0
+    Position: {x: 207.5894, y: 4.154645, z: 60.085182}
+    Yaw: 312.49225
+    Size: {x: 7.8, y: 7.8}
+  - Id: F9Town1Building23
+    Settlement: 0
+    Position: {x: 254.31134, y: 3.278489, z: -32.08358}
+    Yaw: 534.9845
+    Size: {x: 7.8, y: 7.8}
+  - Id: F9Town1Building24
+    Settlement: 0
+    Position: {x: 295.1789, y: 4.3419056, z: -7.393627}
+    Yaw: 482.46124
+    Size: {x: 7.8, y: 7.8}
+  - Id: F9Town1Building25
+    Settlement: 0
+    Position: {x: 235.57903, y: 3.4070687, z: 73.75778}
+    Yaw: 344.95355
+    Size: {x: 7.8, y: 7.8}
+  - Id: F9Town1Building26
+    Settlement: 0
+    Position: {x: 222.14601, y: 3.7318962, z: -31.260653}
+    Yaw: 207.4458
+    Size: {x: 7.8, y: 7.8}
+  - Id: F9Town1Building27
+    Settlement: 0
+    Position: {x: 194.83102, y: 4.4698915, z: 44.208}
+    Yaw: 292.43027
+    Size: {x: 7.8, y: 7.8}
+  - Id: F9Town1Building28
+    Settlement: 0
+    Position: {x: 274.27625, y: 3.2362416, z: -31.132044}
+    Yaw: 514.9225
+    Size: {x: 7.8, y: 7.8}
+  - Id: F9Town1Building29
+    Settlement: 0
+    Position: {x: 199.02078, y: 3.806276, z: -7.7114334}
+    Yaw: 239.90704
+    Size: {x: 7.8, y: 7.8}
+  - Id: F9Town1Building30
+    Settlement: 0
+    Position: {x: 305.2881, y: 4.904298, z: 9.356911}
+    Yaw: 462.3993
+    Size: {x: 7.8, y: 7.8}
+  - Id: F9Town1Building31
+    Settlement: 0
+    Position: {x: 242.03258, y: 3.382829, z: -36.794846}
+    Yaw: 187.38385
+    Size: {x: 7.8, y: 7.8}
+  - Id: F9Town1Building32
+    Settlement: 0
+    Position: {x: 292.9841, y: 4.3001423, z: 58.163773}
+    Yaw: 409.87607
+    Size: {x: 7.8, y: 7.8}
+  Services:
+  - Id: campaign:f9:town0:service0
+    Label: Suministros
+    Kind: 4
+    Position: {x: 243.1, y: 4.8230963, z: 16.6}
+    Visual: {fileID: 3985185487494995480, guid: a7c679f01f4d58440b227bbbca0e4caf, type: 3}
+  - Id: campaign:f9:town0:service1
+    Label: Mesa de trabajo
+    Kind: 5
+    Position: {x: 255.6, y: 4.7541976, z: 28.6}
+    Visual: {fileID: 1644906761551301586, guid: 9ddcb4bd38b32954283922eac523468b, type: 3}
+  - Id: campaign:f9:town0:service2
+    Label: "Herrer\xEDa"
+    Kind: 6
+    Position: {x: 257.6, y: 4.7668905, z: 18.6}
+    Visual: {fileID: 439646573354053985, guid: 680d5d747b544724f818dad224b23bb2, type: 3}
+  - Id: campaign:f9:town1:service0
+    Label: Suministros
+    Kind: 4
+    Position: {x: 292.6, y: 9.611054, z: 350.6}
+    Visual: {fileID: 457695126494778591, guid: 48791ac4563c93c4880df85d777d8713, type: 3}
+  - Id: campaign:f9:town1:service1
+    Label: Mesa de trabajo
+    Kind: 5
+    Position: {x: 297.6, y: 9.786094, z: 350.6}
+    Visual: {fileID: 896903253126005930, guid: 4e74ea61fd813074f8700f0217c4433e, type: 3}
+  - Id: campaign:f9:town1:service2
+    Label: "Herrer\xEDa"
+    Kind: 6
+    Position: {x: 302.6, y: 9.985148, z: 350.6}
+    Visual: {fileID: 1209602527876821189, guid: 406ea4ef4d73cdb4abe7bd990ff383d6, type: 3}
+  FirstBoundaryRadius: 68
+  SecondBoundaryRadius: 54

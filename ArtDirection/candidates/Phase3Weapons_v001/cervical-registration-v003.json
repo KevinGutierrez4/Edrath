@@ -1,0 +1,62 @@
+{
+  "utc": "2026-11-09T00:33:38.961Z",
+  "status": "integrated-candidate-human-review-pending",
+  "entries": [
+    {
+      "name": "Rapier_Front_0",
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Poses/Rapier_Front_0.png",
+      "candidate": "Docs/DevelopmentRoadmap/Phase2Review/AnatomyMotion/WeaponJawFinal/Rapier_Front_0.png",
+      "before": "c6a74c9016ff5a8c8f500ce0ccf2b30ade1ea609ceba527e5c75e2ac1951af17",
+      "after": "32cf66db3a8e05a732b886fbe639d5a91c6e74540724f33efae346a4543c2e67",
+      "beforeRgba": "98fa101afde29a2aade4be372e8c62bcce24abc5c5abb7d0f01ba69bf8262d58",
+      "afterRgba": "1ff4f2b4db592f2eee063c8d180b51d99f8a5f984988b5019ce173a46d9fd541",
+      "reference": "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Idle_Front_0.png",
+      "referenceSha256": "1b65bc401b303fc6b0fd441aa16dd5aa1e70b51f9d7f35700e1b957be9535ac3",
+      "changes": [
+        {
+          "x": 126,
+          "y": 99,
+          "before": "704b43ff",
+          "after": "674b38ff"
+        },
+        {
+          "x": 127,
+          "y": 99,
+          "before": "a8755fff",
+          "after": "45352dff"
+        },
+        {
+          "x": 130,
+          "y": 99,
+          "before": "a8755fff",
+          "after": "c78dabff"
+        },
+        {
+          "x": 131,
+          "y": 99,
+          "before": "a8755fff",
+          "after": "c78dabff"
+        },
+        {
+          "x": 132,
+          "y": 99,
+          "before": "a8755fff",
+          "after": "674b38ff"
+        },
+        {
+          "x": 133,
+          "y": 99,
+          "before": "a8755fff",
+          "after": "916c49ff"
+        },
+        {
+          "x": 134,
+          "y": 99,
+          "before": "cea184ff",
+          "after": "916c49ff"
+        }
+      ],
+      "evidence": "Central neck x126..134/y99, between shoulders117/141. Preserve the lateral upper-arm skin at x136/137. No alpha, arm, head-position or weapon change."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+Detailed, deliberately authored-looking 2D pixel art for a dark-fantasy action RPG, rendered as directional sprites in a three-dimensional world. Muted forest greens, cool slate greys and earthy browns; readable silhouettes and restrained contrast, with highlights reserved for expression and visual readability. Crisp square pixel clusters, selective dark outlines, compact material shading and no photorealism, no smooth painted gradients, no glossy 3D rendering. Characters remain expressive and distinct from the background. The current behind-the-character perspective camera is retained.
+
+Create a modular character HAND-GRIP VARIANT sheet, matching the hands and wristwraps of the supplied character kit, freshly drawn individual assets.
+EXACTLY 4 columns x4 rows of equal cells,16 separate hands. Genuine transparent RGBA throughout. ONE hand per cell. Each hand centred, fills60% of its cell height, with large transparent margins. NO text, labels, frames, checkerboard, scenery, body parts other than the one hand, or weapons.
+Each hand is a natural closed gripping fist around an invisible narrow sword/staff handle. Complete fingers and thumb, correct anatomy, a tiny clean central handle opening, no actual stick/blade or fragments of objects. Short wrist stump for joint overlap, same narrow dark brown leather wristwrap as reference.
+Left/Right means CHARACTER anatomical left/right, not screen side.
+Cells left-to-right then top-to-bottom:
+row1 FRONT left-hand grip, FRONT right-hand grip, FRONT-LEFT three-quarter left-hand grip, FRONT-LEFT right-hand grip.
+row2 LEFT PROFILE left-hand grip, LEFT PROFILE right-hand grip, BACK-LEFT three-quarter left-hand grip, BACK-LEFT right-hand grip.
+row3 STRAIGHT BACK left-hand grip, STRAIGHT BACK right-hand grip, BACK-RIGHT three-quarter left-hand grip, BACK-RIGHT right-hand grip.
+row4 RIGHT PROFILE left-hand grip, RIGHT PROFILE right-hand grip, FRONT-RIGHT three-quarter left-hand grip, FRONT-RIGHT right-hand grip.
+Directional facing refers to the character facing that way, so the dorsal/palmar surface and thumb location change coherently in each view. Mirrored left/right anatomical pairs, not duplicate hands. All directions at identical scale and lighting. Pixel clusters readable at8x11 logical pixels on a116px-tall assembled hero. Restrained skin colors #704B43 #A8755F #CEA184 #EDC8A0, dark outline #11151D #1E242B #303940, brown wristwrap #2A2324 #45352D #674B38 #916C49. No glossy gradients. No anatomy diagram labels.

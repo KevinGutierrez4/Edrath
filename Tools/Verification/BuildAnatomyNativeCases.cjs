@@ -1,0 +1,12 @@
+'use strict';
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),{decode}=require('../Art/BuildPixelMotionAssets.cjs');process.chdir(path.resolve(__dirname,'../..'));
+const revise=process.argv.includes('--revise');
+const registrations=['ArtDirection/candidates/Phase3Weapons_v001/cervical-registration-v001.json','ArtDirection/candidates/Phase2Motion_v002/anatomical-foreground-v001.json','ArtDirection/candidates/Phase3Weapons_v001/cervical-registration-v002.json','ArtDirection/candidates/Phase3Weapons_v001/cervical-registration-v003.json'];
+const cases=[...new Map(registrations.flatMap(p=>JSON.parse(fs.readFileSync(p)).entries).map(e=>[e.name,e])).values()],names=new Set(),sha=b=>crypto.createHash('sha256').update(b).digest('hex');
+const rows=cases.map(e=>{if(names.has(e.name)||sha(fs.readFileSync(e.path))!==e.after)throw Error('Duplicate/stale native case '+e.name);names.add(e.name);const im=decode(e.path);for(let i=0;i<im.rgba.length;i+=4)if(!im.rgba[i+3])im.rgba.fill(0,i,i+4);return{name:e.name,path:e.path,pngSha256:e.after,opaqueRgbaSha256:sha(im.rgba)};});
+// Unity GetPixels32 is lower-left origin, unlike the PNG raw buffer above.
+for(const r of rows){const im=decode(r.path),bottom=Buffer.alloc(im.rgba.length);for(let y=0;y<im.h;y++)for(let x=0;x<im.w;x++){const from=((im.h-1-y)*im.w+x)*4,to=(y*im.w+x)*4;if(im.rgba[from+3])im.rgba.copy(bottom,to,from,from+4);}r.opaqueRgbaSha256=sha(bottom);}
+if(rows.length!==185)throw Error('Expected185 reviewed source corrections.');
+const file='Assets/Game/Scripts/Runtime/Verification/AnatomyNativeCases.cs';if(revise&&!fs.readFileSync(file).equals(fs.readFileSync('.phase-backups/AnatomyRapierNeckBefore_20261108_01/'+file)))throw Error('Generated fixture changed since its verified backup.');
+fs.writeFileSync(file,'// Generated verification fixtures, not gameplay configuration. See BuildAnatomyNativeCases.cjs.\nnamespace Edrath.Verification\n{\n    internal static class AnatomyNativeCases\n    {\n        internal const string Rows = @"'+rows.map(r=>r.name+' '+r.opaqueRgbaSha256).join('\n')+'";\n    }\n}\n',{flag:revise?'w':'wx'});
+fs.writeFileSync('Docs/DevelopmentRoadmap/Phase2Review/AnatomyMotion/Evidence/NativeSourceCases'+(revise?'-02':'')+'.json',JSON.stringify({utc:new Date().toISOString(),alphaZeroRgbNormalized:true,coordinateOrigin:'lower-left; Unity GetPixels32',rows},null,2)+'\n',{flag:'wx'});console.log(JSON.stringify({cases:rows.length,file}));

@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-04T23:23:51.091Z",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "edrath-living-fbx-20261204-09_ossuarywall",
+  "arguments": {
+    "source_model_id": "01a24343-7a40-709b-b896-1a579c1403a0",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "pack_uv": false,
+    "name": "09_OssuaryWall",
+    "idempotency_key": "edrath-living-fbx-20261204-09_ossuarywall"
+  },
+  "task": {
+    "create_time": "2026-12-04T23:23:50.143Z",
+    "export_id": "01a2435f-1ae0-73a5-ac00-9a1b83527e0b",
+    "finish_time": "2026-12-04T23:23:56.002Z",
+    "model_family": "smart_mesh",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a2435f-03f0-7cc5-9162-503d00cd4c8d",
+    "task_type": "export_model",
+    "update_time": "2026-12-04T23:23:56.002Z"
+  }
+}

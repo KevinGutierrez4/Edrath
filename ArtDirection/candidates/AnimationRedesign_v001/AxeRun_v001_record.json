@@ -1,0 +1,28 @@
+{
+  "id": "animation-redesign/axerun-v001",
+  "kind": "sheet",
+  "source": "generated",
+  "status": "candidate",
+  "tool": {
+    "skill": "imagegen",
+    "mode": "built-in"
+  },
+  "params": {
+    "prompt_file": "ArtDirection/candidates/AnimationRedesign_v001/AxeRun_v001_prompt_actual.txt",
+    "transparent_background": true
+  },
+  "parent": [
+    "assets/game/art/phase3weapons-v001/poses"
+  ],
+  "files": [
+    {
+      "path": "ArtDirection/candidates/AnimationRedesign_v001/AxeRun_v001_source.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/AnimationRedesign_v001/AxeRun_v001_prompt_actual.txt",
+      "role": "metadata"
+    }
+  ],
+  "note": "64 run drawings generated, candidate only; canonical identity, direction, limb and loop gates pending."
+}

@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:17:32.461223+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-MountainRidge-fbx-01",
+  "arguments": {
+    "source_model_id": "01a214ff-e700-7510-9f18-4ec7adff33af",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "MountainRidge",
+    "idempotency_key": "veldrath-studio-v001-MountainRidge-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:17:36.266Z",
+    "export_id": "01a21500-3177-7aa6-80c5-240a5d5877b3",
+    "finish_time": "2026-11-25T23:17:43.928Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a21500-137c-7efb-8452-7133553f32c5",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:17:43.928Z"
+  },
+  "lastReadUtc": "2026-11-25T23:17:51.764558+00:00"
+}

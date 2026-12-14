@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-03T23:26:10.456Z",
+  "passed": true,
+  "backupFilesVerified": 260,
+  "changed": [
+    "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_BackRight_2.png",
+    "Assets/Game/Art/Phase2PixelMotion/MotionFrames/Walk_FrontRight_5.png",
+    "Assets/Game/Resources/ModularAppearanceLibrary.asset",
+    "Assets/Game/Art/ModularAppearance_v001/parts.json",
+    "Assets/Game/Scripts/Phase7/Tests/PlayMode/CharacterLocomotionV3Journey.cs"
+  ],
+  "unchangedTextures": 126,
+  "unchangedMetas": 128,
+  "unchangedAppearanceSources": 576,
+  "updatedWaists": 128,
+  "gripLibraryUnchanged": true,
+  "previousBuildPreserved": true,
+  "registryFilesChecked": 258,
+  "videoEvidenceFiles": 36,
+  "globalHistoricalLedgerNotCertified": true
+}

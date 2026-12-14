@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0eccc8161a5afba4ead412f085ab5a37, type: 3}
+  m_Name: F9Dungeon3
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Veldrath.VeldrathDungeonDefinition
+  Index: 2
+  DisplayName: Catacumbas del Polen Negro
+  MechanismClue: "Los conductos I y III extraen el polen. El II introduce aire limpio.\n\nE
+    alterna extracci\xF3n/entrada; calibra los tres. Las c\xE1maras con borde \xE1mbar
+    exponen al polen; los refugios y pasos laterales son seguros. Al salir puede
+    persistir brevemente el veneno. Despeja las criptas antes de manipular sus v\xE1lvulas."
+  Profiles:
+  - {fileID: 11400000, guid: 5459ece016c67fa48856d56f04aba57f, type: 2}
+  - {fileID: 11400000, guid: 682321cd13eb1944293345b0058f25a0, type: 2}
+  - {fileID: 11400000, guid: 479f8678bc7d7f348a98f94a488f3707, type: 2}
+  - {fileID: 11400000, guid: ee45d50da59e0644b85e92ebbdf81e66, type: 2}
+  - {fileID: 11400000, guid: 09f799aff00f00743a267a87aac6ec49, type: 2}
+  - {fileID: 11400000, guid: 4220530a03260af4cba861254d2fe52c, type: 2}
+  - {fileID: 11400000, guid: bfb69619d2c58dd4e968bfcb9cf3de65, type: 2}
+  Encounters:
+  - Label: Primera cripta
+    Enemies:
+    - Role: 6
+      DefinitionId: veldrath:guardian-corteza
+      Position: {x: -5, y: 0, z: 29}
+      Yaw: 180
+    - Role: 4
+      DefinitionId: veldrath:espora-saltarina
+      Position: {x: 4, y: 0, z: 31}
+      Yaw: 180
+  - Label: "C\xE1mara central del vivero"
+    Enemies:
+    - Role: 1
+      DefinitionId: veldrath:bestia-savia
+      Position: {x: 0, y: 0, z: 60}
+      Yaw: 180
+  - Label: Sepulturero Micelar
+    Enemies:
+    - Role: 7
+      DefinitionId: veldrath:sepulturero-micelar
+      Position: {x: 0, y: 0, z: 124}
+      Yaw: 180
+  EncounterTriggers:
+  - {x: 0, y: 0, z: 19}
+  - {x: 0, y: 0, z: 51}
+  - {x: 0, y: 0, z: 112}
+  MechanismPositions:
+  - {x: -16, y: 0, z: 32}
+  - {x: 16, y: 0, z: 60}
+  - {x: -16, y: 0, z: 88}
+  MuralPosition: {x: -12, y: 0, z: 28}
+  SecretPosition: {x: 8, y: 0, z: 92}
+  GatePosition: {x: 0, y: 0, z: 104}
+  GateWidth: 12
+  SecretExperience: 120
+  RequiredMechanismForEncounter: 000000000000000003000000
+  Pollen: {fileID: 11400000, guid: 1a32097c3d4cdf142b93705731bccf2d, type: 2}
+  SecretReward:
+  - id: material.coins
+    count: 70
+  - id: material.biome
+    count: 3

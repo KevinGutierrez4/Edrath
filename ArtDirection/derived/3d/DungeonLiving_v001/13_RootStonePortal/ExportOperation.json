@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-04T23:24:40.677Z",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "edrath-living-fbx-20261204-13_rootstoneportal",
+  "arguments": {
+    "source_model_id": "01a24347-a90f-76a0-b4eb-a7a25a740e3b",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "pack_uv": false,
+    "name": "13_RootStonePortal",
+    "idempotency_key": "edrath-living-fbx-20261204-13_rootstoneportal"
+  },
+  "task": {
+    "create_time": "2026-12-04T23:24:39.73Z",
+    "export_id": "01a2435f-da79-7627-b19c-8b726ee28221",
+    "finish_time": "2026-12-04T23:24:45.051Z",
+    "model_family": "smart_mesh",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a2435f-c5a0-7e1b-b3c0-d38b2897d134",
+    "task_type": "export_model",
+    "update_time": "2026-12-04T23:24:45.051Z"
+  }
+}

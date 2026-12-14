@@ -1,0 +1,9 @@
+'use strict';
+const fs=require('fs'),path=require('path'),crypto=require('crypto');process.chdir(path.resolve(__dirname,'../..'));
+const source='Docs/DevelopmentRoadmap/Phase2Review/AnatomyMotion/WeaponJawMasks07/registration.json',r=JSON.parse(fs.readFileSync(source)),permanent='ArtDirection/candidates/Phase3Weapons_v001/cervical-registration-v002.json',partsFile='Assets/Game/Art/ModularAppearance_v001/parts.json',posesFile='Assets/Game/Art/Phase3Weapons_v001/poses.json',parts=JSON.parse(fs.readFileSync(partsFile)),poses=JSON.parse(fs.readFileSync(posesFile)),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const negative=JSON.parse(fs.readFileSync('Docs/Verification/Phase2Billboard/runs/anatomy-weapon-jaw-before-edit-20261108-02.json'));
+if(negative.passed!==1||negative.failed!==5||negative.skipped||negative.inconclusive||r.entries.length!==163||fs.existsSync(permanent))throw Error('Executed negative controls and fresh163-pose promotion required.');
+for(const e of r.entries)if(hash(e.path)!==e.before||hash(e.candidate)!==e.after||hash('.phase-backups/AnatomyMotionBefore_20261108_01/'+e.path)!==e.before)throw Error('Source/candidate/backup divergence '+e.name);
+fs.writeFileSync(permanent,JSON.stringify({...r,status:'integrated-candidate-human-review-pending',source},null,2)+'\n',{flag:'wx'});
+for(const e of r.entries){const a=parts.sources.find(s=>s.path===e.path),b=poses.frames.find(s=>s.path===e.path);if(!a||!b)throw Error('Missing source metadata');fs.writeFileSync(e.path,fs.readFileSync(e.candidate));a.sha256=b.sha256=e.after;a.cervicalJawRegistration=b.cervicalJawRegistration={registration:permanent,changedPixels:e.changes.length};}
+fs.writeFileSync(partsFile,JSON.stringify(parts,null,2)+'\n');fs.writeFileSync(posesFile,JSON.stringify(poses,null,2)+'\n');console.log('Promoted163 source-specific jaw masks. Every head position, hand, material colour, clip and import setting retained.');

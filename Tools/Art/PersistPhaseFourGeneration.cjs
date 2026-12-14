@@ -1,0 +1,8 @@
+'use strict';
+const fs=require('fs'),cp=require('child_process'),crypto=require('crypto');
+const name=process.argv[2],raw=process.argv[3];if(!/^[A-Za-z0-9_]+$/.test(name||'')||!raw?.startsWith('C:/Users/Kevin/.codex/generated_images/')||!raw.endsWith('.png'))throw Error('Captured built-in generation path required');
+const job=JSON.parse(fs.readFileSync('Docs/Phase4/Evidence/Generation-'+name+'.json','utf8')),base='ArtDirection/candidates/Phase4Enemies_v001/'+name;
+fs.mkdirSync('ArtDirection/candidates/Phase4Enemies_v001',{recursive:true});fs.copyFileSync(raw,base+'_source.png',fs.constants.COPYFILE_EXCL);fs.writeFileSync(base+'_prompt.txt',job.prompt+'\n',{flag:'wx'});
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');if(sha(raw)!==sha(base+'_source.png'))throw Error('Copy mismatch');
+const record={id:'phase4/'+name.toLowerCase().replaceAll('_','-'),kind:'sheet',source:'generated',status:'candidate',tool:{skill:'imagegen',mode:'built-in'},params:{prompt_file:base+'_prompt.txt',art_direction_file:'ART_DIRECTION.md',art_direction_sha256:sha('ART_DIRECTION.md'),transparent_background:true},files:[{path:base+'_source.png',role:'source'},{path:base+'_prompt.txt',role:'metadata'}],note:'Non-canonical combat-demo prototype, not a named GDD creature. Actual alpha, grid, directional order, limbs/palette/registration still require validation; no human approval.'};
+fs.writeFileSync(base+'_record.json',JSON.stringify(record,null,2)+'\n',{flag:'wx'});cp.execFileSync(process.execPath,['Tools/Art/RegisterModularArtwork.cjs',base+'_record.json'],{stdio:'inherit'});

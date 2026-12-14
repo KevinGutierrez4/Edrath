@@ -1,0 +1,49 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0fd8c641bc1b3f349a821c9ac025aa02, type: 3}
+  m_Name: CinematicMenuLibrary
+  m_EditorClassIdentifier: Edrath.Runtime::Edrath.UI.CinematicMenuLibrary
+  Regions:
+  - Id: veldrath
+    Title: Veldrath
+    Subtitle: Bosque Marchito
+    NormalResource: UIIdentity/VeldrathGate
+    RuinResource: UICinematic/VeldrathRuin_v001
+    Atmosphere: {r: 0.48, g: 0.43, b: 0.32, a: 1}
+    WaterBounds: {x: 0.15, y: 0, z: 0.92, w: 0.25}
+    VisionAt: 12.4
+  - Id: nivoria
+    Title: Nivoria
+    Subtitle: "Ant\xE1rtida Eterna"
+    NormalResource: UICinematic/NivoriaNormal_v001
+    RuinResource: UICinematic/NivoriaRuin_v001
+    Atmosphere: {r: 0.32, g: 0.42, b: 0.55, a: 1}
+    WaterBounds: {x: 0.1, y: 0, z: 0.6, w: 0.3}
+    VisionAt: 14.1
+  - Id: xalkora
+    Title: "Xal\u2019Kora"
+    Subtitle: Jungla Devoradora
+    NormalResource: UICinematic/XalKoraNormal_v001
+    RuinResource: UICinematic/XalKoraRuin_v001
+    Atmosphere: {r: 0.34, g: 0.26, b: 0.43, a: 1}
+    WaterBounds: {x: 0.2, y: 0, z: 0.95, w: 0.4}
+    VisionAt: 10.8
+  - Id: ignaroth
+    Title: Ignaroth
+    Subtitle: Reino de las Cenizas
+    NormalResource: UICinematic/IgnarothNormal_v001
+    RuinResource: UICinematic/IgnarothRuin_v001
+    Atmosphere: {r: 0.45, g: 0.24, b: 0.2, a: 1}
+    WaterBounds: {x: 0.4, y: 0, z: 1, w: 0.36}
+    VisionAt: 15.5
+  SecondsPerRegion: 28
+  TransitionSeconds: 1.4

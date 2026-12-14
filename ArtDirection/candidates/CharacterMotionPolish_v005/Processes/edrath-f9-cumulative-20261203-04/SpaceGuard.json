@@ -1,0 +1,7 @@
+{
+  "startedUtc": "2026-12-04T01:52:27.819Z",
+  "freeBytes": 90698842112,
+  "minimumFreeBytes": 2147483648,
+  "compression": "LZ4HC",
+  "scope": "New output only; no cleanup or previous-build modification"
+}

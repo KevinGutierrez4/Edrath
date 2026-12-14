@@ -1,0 +1,631 @@
+{
+  "utc": "2026-11-06T03:08:05.041Z",
+  "pass": true,
+  "rows": [
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/1_Front.png",
+      "components": [
+        457
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/1_FrontLeft.png",
+      "components": [
+        473
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/1_Left.png",
+      "components": [
+        429
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/1_BackLeft.png",
+      "components": [
+        526
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/1_Back.png",
+      "components": [
+        542
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/1_BackRight.png",
+      "components": [
+        543
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/1_Right.png",
+      "components": [
+        418
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/1_FrontRight.png",
+      "components": [
+        485
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/2_Front.png",
+      "components": [
+        451
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/2_FrontLeft.png",
+      "components": [
+        452
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/2_Left.png",
+      "components": [
+        410
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/2_BackLeft.png",
+      "components": [
+        486
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/2_Back.png",
+      "components": [
+        503
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/2_BackRight.png",
+      "components": [
+        500
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/2_Right.png",
+      "components": [
+        404
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/2_FrontRight.png",
+      "components": [
+        456
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/3_Front.png",
+      "components": [
+        605
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/3_FrontLeft.png",
+      "components": [
+        634
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/3_Left.png",
+      "components": [
+        550
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/3_BackLeft.png",
+      "components": [
+        685
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/3_Back.png",
+      "components": [
+        715
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/3_BackRight.png",
+      "components": [
+        718
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/3_Right.png",
+      "components": [
+        548
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/3_FrontRight.png",
+      "components": [
+        626
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/4_Front.png",
+      "components": [
+        683
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/4_FrontLeft.png",
+      "components": [
+        693
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/4_Left.png",
+      "components": [
+        636
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/4_BackLeft.png",
+      "components": [
+        766
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/4_Back.png",
+      "components": [
+        794
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/4_BackRight.png",
+      "components": [
+        778
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/4_Right.png",
+      "components": [
+        621
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/4_FrontRight.png",
+      "components": [
+        690
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/5_Front.png",
+      "components": [
+        973
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/5_FrontLeft.png",
+      "components": [
+        950
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/5_Left.png",
+      "components": [
+        882
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/5_BackLeft.png",
+      "components": [
+        1109
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/5_Back.png",
+      "components": [
+        1281
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/5_BackRight.png",
+      "components": [
+        1150
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/5_Right.png",
+      "components": [
+        868
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/5_FrontRight.png",
+      "components": [
+        1000
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/6_Front.png",
+      "components": [
+        779
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/6_FrontLeft.png",
+      "components": [
+        798
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/6_Left.png",
+      "components": [
+        736
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/6_BackLeft.png",
+      "components": [
+        897
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/6_Back.png",
+      "components": [
+        946
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/6_BackRight.png",
+      "components": [
+        899
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/6_Right.png",
+      "components": [
+        711
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/6_FrontRight.png",
+      "components": [
+        812
+      ],
+      "alphaErrors": 0,
+      "colorErrors": 0,
+      "canvas": [
+        64,
+        96
+      ],
+      "pass": true
+    }
+  ],
+  "note": "Technical candidate gates only; game appearance and art judgement still required."
+}

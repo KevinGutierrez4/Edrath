@@ -1,0 +1,44 @@
+{
+  "files": [
+    {
+      "path": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/06_RootStump/06_RootStump.glb",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/06_RootStump/preview.png",
+      "role": "preview"
+    }
+  ],
+  "inputs": [
+    "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-02-01.png"
+  ],
+  "parent": [
+    "phase9/dungeon-assets-20261204/reference18"
+  ],
+  "tool": {
+    "skill": "tripo-studio-mcp",
+    "script": "Tools/DungeonInteriorPolish/StudioBatch.cjs"
+  },
+  "links": [
+    {
+      "rel": "made-by",
+      "to": "job:01a24340-1450-7b32-8104-f7addbf28f8e"
+    }
+  ],
+  "gates": [
+    {
+      "name": "triangles<=30000",
+      "value": 11927,
+      "limit": 30000,
+      "pass": true
+    },
+    {
+      "name": "UV-present",
+      "value": true,
+      "limit": true,
+      "pass": true
+    }
+  ],
+  "verdict": "green",
+  "note": "Studio generated original downloaded. Local GLB structure/material counts verified; visual/model/Unity acceptance pending. No automatic rerolls."
+}

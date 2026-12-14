@@ -1,0 +1,215 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 011cbd42a40188743b3582d846054620, type: 3}
+  m_Name: F9ExteriorEncounters
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Veldrath.VeldrathExteriorContent
+  Profiles:
+  - {fileID: 11400000, guid: 3a331c527ecdb2f4b9cf11f755872a38, type: 2}
+  - {fileID: 11400000, guid: 7f4e8a49883576b4781e67a532ae1ecf, type: 2}
+  - {fileID: 11400000, guid: 50e4b29babc3704468e5f3aaf21a103b, type: 2}
+  - {fileID: 11400000, guid: 7c7419bf59dba134b82dbc8b436ebce7, type: 2}
+  - {fileID: 11400000, guid: a0c25414918af0e4a9ca0d61c67faa5b, type: 2}
+  - {fileID: 11400000, guid: b5dfc1ea5a3a8fa46a337b7e11dbc71d, type: 2}
+  Zones:
+  - Id: campaign:f9:exterior:0
+    Label: "Sendero al Primer Lamento \xB7 lobo"
+    Centre: {x: 143.71324, y: 4.392598, z: -6.7622514}
+    SuggestedLevel: 1
+    CompletionExperience: 16
+    Enemies:
+    - Role: 0
+      DefinitionId: veldrath:lobo-corrupto
+      Position: {x: 134.92212, y: 4.149766, z: -8.849353}
+      Yaw: 71.56507
+  - Id: campaign:f9:exterior:1
+    Label: "Sendero al Primer Lamento \xB7 lobo y espora"
+    Centre: {x: 24.664892, y: 3.9314194, z: -41.77815}
+    SuggestedLevel: 2
+    CompletionExperience: 24
+    Enemies:
+    - Role: 0
+      DefinitionId: veldrath:lobo-corrupto
+      Position: {x: 16.465935, y: 3.72223, z: -46.550682}
+      Yaw: 78.23168
+    - Role: 4
+      DefinitionId: veldrath:espora-saltarina
+      Position: {x: 7.4103622, y: 3.7658653, z: -42.30844}
+      Yaw: 78.23168
+  - Id: campaign:f9:exterior:2
+    Label: "Susurros \xB7 aproximaci\xF3n dividida"
+    Centre: {x: 178.10568, y: 4.764172, z: 137.11865}
+    SuggestedLevel: 3
+    CompletionExperience: 32
+    Enemies:
+    - Role: 0
+      DefinitionId: veldrath:acechador-raices
+      Position: {x: 170.48892, y: 4.362828, z: 140.0555}
+      Yaw: 142.04918
+    - Role: 0
+      DefinitionId: veldrath:lobo-corrupto
+      Position: {x: 175.66502, y: 4.384527, z: 146.12141}
+      Yaw: 142.04918
+  - Id: campaign:f9:exterior:3
+    Label: "Susurros \xB7 espora y apoyo"
+    Centre: {x: 71.14973, y: 4.892555, z: 248.03458}
+    SuggestedLevel: 4
+    CompletionExperience: 40
+    Enemies:
+    - Role: 4
+      DefinitionId: veldrath:espora-saltarina
+      Position: {x: 65.414345, y: 4.776031, z: 250.70016}
+      Yaw: 133.36221
+    - Role: 5
+      DefinitionId: veldrath:druida-marchito
+      Position: {x: 62.425396, y: 4.9060245, z: 256.27386}
+      Yaw: 133.36221
+  - Id: campaign:f9:exterior:4
+    Label: "Polen Negro \xB7 guardi\xE1n y espora"
+    Centre: {x: 353.03918, y: 4.4037604, z: 76.83185}
+    SuggestedLevel: 5
+    CompletionExperience: 48
+    Enemies:
+    - Role: 6
+      DefinitionId: veldrath:guardian-corteza
+      Position: {x: 359.9907, y: 4.4535556, z: 80.79122}
+      Yaw: 240.33539
+    - Role: 4
+      DefinitionId: veldrath:espora-saltarina
+      Position: {x: 368.05292, y: 4.438683, z: 80.77993}
+      Yaw: 240.33539
+  - Id: campaign:f9:exterior:5
+    Label: "Polen Negro \xB7 grupo con apoyo"
+    Centre: {x: 469.42627, y: 3.2666667, z: 140.7612}
+    SuggestedLevel: 6
+    CompletionExperience: 56
+    Enemies:
+    - Role: 0
+      DefinitionId: veldrath:acechador-raices
+      Position: {x: 474.35236, y: 3.1391215, z: 147.1435}
+      Yaw: 247.40704
+    - Role: 5
+      DefinitionId: veldrath:druida-marchito
+      Position: {x: 480.50537, y: 3.21241, z: 145.37138}
+      Yaw: 247.40704
+    - Role: 0
+      DefinitionId: veldrath:lobo-corrupto
+      Position: {x: 476.46533, y: 3.1419473, z: 142.06558}
+      Yaw: 247.40704
+  - Id: campaign:f9:exterior:6
+    Label: "Santuario \xB7 bestia de savia"
+    Centre: {x: 336.55197, y: 4.5652637, z: 188.72975}
+    SuggestedLevel: 8
+    CompletionExperience: 64
+    Enemies:
+    - Role: 1
+      DefinitionId: veldrath:bestia-savia
+      Position: {x: 339.82443, y: 4.780203, z: 196.02983}
+      Yaw: 204.14558
+  - Id: campaign:f9:exterior:7
+    Label: "Santuario \xB7 guardia mixta"
+    Centre: {x: 414.2175, y: 15.783425, z: 387.27774}
+    SuggestedLevel: 10
+    CompletionExperience: 72
+    Enemies:
+    - Role: 6
+      DefinitionId: veldrath:guardian-corteza
+      Position: {x: 413.4941, y: 16.298716, z: 395.64954}
+      Yaw: 202.76083
+    - Role: 5
+      DefinitionId: veldrath:druida-marchito
+      Position: {x: 419.247, y: 16.288488, z: 399.2654}
+      Yaw: 202.76083
+    - Role: 1
+      DefinitionId: veldrath:bestia-savia
+      Position: {x: 418.30887, y: 15.953036, z: 393.1523}
+      Yaw: 202.76083
+  Resources:
+  - Id: campaign:f9:resource:0
+    Label: Hierbas del bosque
+    Position: {x: 122.90546, y: 3.5998418, z: -7.584443}
+    Kind: 2
+    Grants:
+    - id: material.plant
+      count: 3
+    - id: material.region.1
+      count: 2
+    Experience: 70
+  - Id: campaign:f9:resource:1
+    Label: Veta expuesta
+    Position: {x: 3.9023495, y: 3.47328, z: -40.179146}
+    Kind: 1
+    Grants:
+    - id: material.ore
+      count: 3
+    - id: material.basic
+      count: 2
+    Experience: 70
+  - Id: campaign:f9:resource:2
+    Label: Hierbas del bosque
+    Position: {x: 183.12164, y: 4.850789, z: 134.75218}
+    Kind: 2
+    Grants:
+    - id: material.plant
+      count: 3
+    - id: material.region.1
+      count: 2
+    Experience: 70
+  - Id: campaign:f9:resource:3
+    Label: Veta expuesta
+    Position: {x: 76.42863, y: 4.9459887, z: 246.33362}
+    Kind: 1
+    Grants:
+    - id: material.ore
+      count: 3
+    - id: material.basic
+      count: 2
+    Experience: 70
+  - Id: campaign:f9:resource:4
+    Label: Hierbas del bosque
+    Position: {x: 349.90384, y: 4.2285886, z: 72.25694}
+    Kind: 2
+    Grants:
+    - id: material.plant
+      count: 3
+    - id: material.region.1
+      count: 2
+    Experience: 70
+  - Id: campaign:f9:resource:5
+    Label: Veta expuesta
+    Position: {x: 465.65628, y: 3.2213907, z: 136.69336}
+    Kind: 1
+    Grants:
+    - id: material.ore
+      count: 3
+    - id: material.basic
+      count: 2
+    Experience: 70
+  - Id: campaign:f9:resource:6
+    Label: Hierbas del bosque
+    Position: {x: 336.75342, y: 4.2867684, z: 183.18724}
+    Kind: 2
+    Grants:
+    - id: material.plant
+      count: 3
+    - id: material.region.1
+      count: 2
+    Experience: 70
+  - Id: campaign:f9:resource:7
+    Label: Veta expuesta
+    Position: {x: 414.4252, y: 15.14125, z: 381.73547}
+    Kind: 1
+    Grants:
+    - id: material.ore
+      count: 3
+    - id: material.basic
+      count: 2
+    Experience: 70

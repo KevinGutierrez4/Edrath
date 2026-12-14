@@ -1,0 +1,7 @@
+const fs=require('fs'),{spawn,execFileSync}=require('child_process');const base='.phase-evidence/XalkoraTempleTripoBatch_20261207',wait=ms=>new Promise(r=>setTimeout(r,ms));
+function busy(){return execFileSync('powershell',['-NoProfile','-Command',"@(Get-CimInstance Win32_Process -Filter \"name='Unity.exe'\").Count"],{encoding:'utf8',windowsHide:true}).trim()!=='0';}
+async function free(){while(busy())await wait(10000);}
+function run(args,env){return new Promise((resolve,reject)=>{const c=spawn(process.execPath,args,{env,stdio:'inherit',windowsHide:true});c.on('exit',code=>code===0?resolve():reject(Error('Exit '+code+' '+args.join(' '))));});}
+async function main(){await free();await run(['Tools/Phase11/TempleCollection/Apply.cjs'],process.env);const env={...process.env,EDRATH_F11_ARCHIPELAGO:'1',EDRATH_F11_ITERATE_UNPUBLISHED:'1',EDRATH_F11_RUN_ROOT:base+'/Runs',EDRATH_F11_BUILD_RESULT:base+'/BuildResult.json',EDRATH_F11_NATIVE_ROOT:base+'/Native',EDRATH_F11_PREPARE_METHOD:'Edrath.Xalkora.Editor.XalkoraTempleCollectionAuthor.Prepare'};
+await run(['Tools/Phase11/Run.cjs','prepare','f11-temple-import-01'],env);await free();await run(['Tools/Phase11/Run.cjs','build','f11-temple-build-01'],env);await run(['Tools/Phase11/VerifyNativeArchipelago.cjs','archipelago-native-templekit-01','Builds/Windows/edrath-f11-archipelago-cumulative-20261207-09/Edrath.exe'],env);}
+main().catch(e=>{console.error(e);process.exitCode=2;});

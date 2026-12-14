@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T22:55:05.918Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-11_VentGrille-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-07-02.png",
+  "referenceSha256": "4425aebf6f53650cdd676111d89f9a9a75207b4a9713e10b0cff57bb01e8490b",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 10000
+  },
+  "task": {
+    "create_time": "2026-12-04T22:55:05.405Z",
+    "finish_time": "2026-12-04T22:56:03.707Z",
+    "model_family": "smart_mesh",
+    "model_ids": [
+      "01a24345-9679-7ce3-9465-f87f2404b92e"
+    ],
+    "model_version": "Nexus-v1.0-20260214",
+    "status": "success",
+    "task_id": "01a24344-b2ab-74ef-9091-9d844ddbf931",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T22:56:03.707Z"
+  },
+  "updatedUtc": "2026-12-04T22:56:19.741Z"
+}

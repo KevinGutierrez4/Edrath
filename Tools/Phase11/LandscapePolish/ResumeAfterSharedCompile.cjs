@@ -1,0 +1,7 @@
+const fs=require('fs'),{spawn,execFileSync}=require('child_process');const base='.phase-work/Phase11/ExteriorIdentity/LandscapePolish',wait=ms=>new Promise(r=>setTimeout(r,ms));
+function run(file,args,env){return new Promise((resolve,reject)=>{const c=spawn(file,args,{env,stdio:'inherit',windowsHide:true});c.on('exit',code=>code===0?resolve():reject(Error('Exit '+code)));});}
+async function main(){const f='Assets/Game/Scripts/Phase10/Runtime/NivoriaExpansion.cs';const initial=fs.readFileSync(f,'utf8');let changed=false;for(let n=0;n<30;n++){if(fs.readFileSync(f,'utf8')!==initial){changed=true;break;}await wait(10000);}if(!changed)throw Error('Shared F10 compile error still awaits its owning account; no F10 edits performed');
+while(execFileSync('powershell',['-NoProfile','-Command',"@(Get-CimInstance Win32_Process -Filter \"name='Unity.exe'\").Count"],{encoding:'utf8',windowsHide:true}).trim()!=='0')await wait(10000);
+const env={...process.env,EDRATH_F11_ARCHIPELAGO:'1',EDRATH_F11_ITERATE_UNPUBLISHED:'1',EDRATH_F11_RUN_ROOT:base+'/Runs',EDRATH_F11_BUILD_RESULT:base+'/BuildResult.json',EDRATH_F11_NATIVE_ROOT:base+'/Native'};
+await run(process.execPath,['Tools/Phase11/Run.cjs','build','f11-landscape-build-03'],env);await run(process.execPath,['Tools/Phase11/VerifyNativeArchipelago.cjs','archipelago-native-landscape-02','Builds/Windows/edrath-f11-archipelago-cumulative-20261207-09/Edrath.exe'],env);}
+main().catch(e=>{console.error(e);process.exitCode=2;});

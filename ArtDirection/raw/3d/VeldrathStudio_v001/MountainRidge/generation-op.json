@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-25T23:16:06.829547+00:00",
+  "creation_tool": "tripo_text_to_model",
+  "idempotency_key": "veldrath-studio-v001-MountainRidge-generation-01",
+  "arguments": {
+    "family": "hd",
+    "model_version": "v3.1-20260211",
+    "texture": true,
+    "texture_quality": "standard",
+    "pbr": true,
+    "quad": false,
+    "face_limit": 28000,
+    "idempotency_key": "veldrath-studio-v001-MountainRidge-generation-01",
+    "prompt_text": "One long low mountain ridge with an asymmetric serrated skyline, several connected warm grey rocky shoulders and a broad continuous base, layered erosion, muted moss on lower ledges, no isolated repeated cones, no snow and no buildings. Coherent professional fantasy game environment art for Veldrath, an old green withered forest with ancient ruins. High geometric detail and complete three-dimensional volume, carefully bevelled edges, nuanced weathering, restrained sculpted detail and clean topology. Natural dark weathered oak, warm desaturated grey stone and subtle dark olive moss only in sheltered crevices. Stylized realism suitable beside detailed pixel-art characters, not a chunky toy, not blocky low-poly, not flat-shaded large facets, not bright lime-green moss. Physically plausible construction, readable silhouette, high-quality PBR surfaces. Isolated asset only, no background geometry, no floor plane, no people, no lettering or logos."
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:16:10.181Z",
+    "finish_time": "2026-11-25T23:17:24.864Z",
+    "model_family": "hd",
+    "model_ids": [
+      "01a214ff-e700-7510-9f18-4ec7adff33af"
+    ],
+    "model_version": "v3.1-20260211",
+    "status": "success",
+    "task_id": "01a214fe-c333-7658-8a9d-ec1acfcd4d8b",
+    "task_type": "text_to_model",
+    "update_time": "2026-11-25T23:17:24.864Z"
+  },
+  "lastReadUtc": "2026-11-25T23:17:26.517304+00:00"
+}

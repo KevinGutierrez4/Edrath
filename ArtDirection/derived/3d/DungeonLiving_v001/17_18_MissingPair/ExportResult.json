@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:25:51.432Z",
+  "id": "17_18_MissingPair",
+  "model_id": "01a24356-5ca2-7e25-a7f7-c2bfbc22a3b0",
+  "task_id": "01a24360-8317-7693-b8cc-9936b5565031",
+  "export_id": "01a24360-ac2f-722a-a46c-dc8138b0e1a7",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/17_18_MissingPair/17_18_MissingPair.fbx",
+  "bytes": 3670540,
+  "sha256": "e0e779080939d6c78e9d354838c4a7499e5f49adca271ef523a49221153da53c",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

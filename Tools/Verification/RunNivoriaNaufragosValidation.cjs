@@ -1,0 +1,7 @@
+const fs=require('node:fs'),path=require('node:path'),{spawn}=require('node:child_process');
+const root='C:/Users/Kevin/EDRARH',work=path.join(root,'.phase-work/NivoriaAtlasExpansion_20261207'),[edit,focused,full]=process.argv.slice(2);
+if(![edit,focused,full].every(x=>/^\d\d$/.test(x||'')))throw Error('Fresh IDs required');
+const file=path.join(work,'NaufragosValidation-'+edit+'-'+focused+'-'+full+'.json');if(fs.existsSync(file))throw Error('Preserve previous evidence');const state={success:false,startedUtc:new Date().toISOString()};
+const save=()=>fs.writeFileSync(file,JSON.stringify(state,null,2));
+async function run(mode,id,filter){state.stage=id;save();await new Promise((yes,no)=>{const p=spawn(process.execPath,['Tools/Verification/QueueNivoriaAtlasExpansion.cjs',mode,id,filter],{cwd:root,windowsHide:true,stdio:'inherit'});p.on('error',no);p.on('exit',c=>c===0?yes():no(Error(id+' exit '+c)));});}
+(async()=>{await run('edit','atlas-expanded-edit-'+edit,'Edrath.Veldrath.Tests.Nivoria|Edrath.Atlas.Tests');await run('play','atlas-expanded-play-'+focused,'Edrath.Veldrath.Tests.NivoriaNaufragosJourney');await run('play','atlas-expanded-play-'+full,'Edrath.Veldrath.Tests.Nivoria(AtlasExpansionJourney|EntranceJourney|ApproachGeometryTests|SettlementJourney|NaufragosJourney)|Edrath.Atlas.Tests.AtlasJourneys.(AtlasModal|PanZoom|Reopening)');state.success=true;state.finishedUtc=new Date().toISOString();save();})().catch(e=>{state.error=e.stack;state.finishedUtc=new Date().toISOString();save();console.error(e.stack);process.exitCode=2;});

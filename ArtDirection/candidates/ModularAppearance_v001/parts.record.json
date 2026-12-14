@@ -1,0 +1,1228 @@
+{
+  "kind": "frames",
+  "source": "authored",
+  "files": [
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_Front.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_FrontLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_Left.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_BackLeft.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_Back.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_BackRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_Right.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_FrontRight.png",
+      "role": "derived"
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/parts.json",
+      "role": "derived"
+    }
+  ],
+  "parent": [
+    "artdirection/candidates/modularappearance-v001/hair-source",
+    "artdirection/candidates/modularappearance-v001/upper-source",
+    "artdirection/candidates/modularappearance-v001/lower-source",
+    "artdirection/candidates/modularappearance-v001/capes-source",
+    "artdirection/candidates/modularappearance-v001/boots-source",
+    "artdirection/candidates/modularappearance-v001/accessories-source",
+    "artdirection/candidates/modularappearance-v001/shoulders-source"
+  ],
+  "tool": {
+    "skill": "art-asset-registry",
+    "script": "Tools/Art/BuildModularAppearance.cjs + SplitModularAccessories.cjs"
+  },
+  "inputs": [
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Hair_source.png",
+      "sha256": "3fb586c35037e4bcf99a268de2424a68dd4fe321bffcf67ad5cc624e3c027ff3"
+    },
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Upper_source.png",
+      "sha256": "d100bd395d6daa033bf55f38ab3fdcec4b6f1f2f8079f1ae819c3dd172d7c402"
+    },
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Lower_source.png",
+      "sha256": "fc6615cb4228e2d9d7b6022ae1cded4be3a93d7cb08bcc1945bb05ff1a7497a5"
+    },
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Capes_source.png",
+      "sha256": "53a1967dcc4089e12006ca2ff3c4ee49a99ecff1e772a00cd8e1c7f82da3b8b7"
+    },
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Boots_source.png",
+      "sha256": "74222af3629a9eff4997e9f6c38f67ca35f9370fe5450ce10c510161de81819f"
+    },
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Accessories_source.png",
+      "sha256": "ca818ab03084d8d4507a42bbd56b5d08d2c56ceff9dd5f424d12cb959370eefa"
+    },
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Shoulders_source.png",
+      "sha256": "9a0afb3ee4ed241b6919488fef3f1f24d7c106b515de8ba251831cedb5a3234b"
+    }
+  ],
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "art:direction",
+      "rev": 2
+    }
+  ],
+  "gates": [
+    {
+      "name": "part-count",
+      "value": 288,
+      "limit": 288,
+      "pass": true
+    },
+    {
+      "name": "source-registrations",
+      "value": 704,
+      "limit": 704,
+      "pass": true
+    }
+  ],
+  "verdict": "green",
+  "note": "Reusable normalized parts. Candidate; integration authorized by user, no human artistic approval claimed. Node schema-compatible writer used because Python is unavailable."
+}

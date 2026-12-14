@@ -1,0 +1,8 @@
+const fs=require('fs'),assert=require('assert/strict');
+const root='ArtDirection/candidates/CharacterMotionPolish_v005',statePath='Docs/DevelopmentRoadmap/CurrentTaskState.json',doc='Docs/CharacterPolish/CharacterMotionPolish_v005_20261203/Progress.md';
+const original=fs.readFileSync(statePath),state=JSON.parse(original.toString('utf8')),task=state.phase9CharacterMotionPolishTask;assert(task&&task.currentRevisionTested===false);
+task.updatedUtc=new Date().toISOString();task.status='Latest profile/action continuity implementation awaits fresh tests and cumulative build; another instance is authoring dungeon sources/scenes in the same Unity project';
+task.blocker='Other instance corrected the RestPoint namespace error and is still running DungeonInteriorPolishAuthor.RunBatch on EDRARH. Awaiting its source edits and Unity runs to finish; no modification to its dungeon authoring files.';
+const temp=statePath+'.motion-polish-blocker.tmp';fs.writeFileSync(temp,JSON.stringify(state,null,2)+'\n',{flag:'wx'});assert(fs.readFileSync(statePath).equals(original));fs.renameSync(temp,statePath);fs.writeFileSync(root+'/Progress.json',JSON.stringify(task,null,2)+'\n');
+fs.appendFileSync(doc,'\n\nActualización: la otra instancia ya corrigió la referencia RestPoint a Edrath.Persistence.RestPoint. Continúa ejecutando DungeonInteriorPolishAuthor.RunBatch sobre el proyecto y modificando la autoría de mazmorras. El bloqueo vigente es la coordinación de fuentes/Unity, no afirmar que aquel error siga presente. La revisión actual aún requiere focused-08 y play-04; las ejecuciones intermedias previas no la certifican.\n');
+console.log({updated:true,currentRevisionTested:false});

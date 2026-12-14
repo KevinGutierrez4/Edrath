@@ -1,0 +1,12 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');
+const root=path.resolve(__dirname,'../..'),doc='Docs/Phase9/GroveFinish_20261205_01',art='Assets/Game/Art/Phase9GroveFinish_v001';
+const read=p=>fs.readFileSync(path.join(root,p),'utf8'),hash=p=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex');
+const walk=p=>fs.readdirSync(path.join(root,p),{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(p+'/'+e.name):[p+'/'+e.name]);
+const source=['Assets/Game/Scripts/Phase7/Runtime/GroveFinishPresentation.cs','Assets/Game/Scripts/Phase7/Runtime/GroveFinishPlayerProbe.cs','Assets/Game/Scripts/Phase7/Runtime/GroveFinishSurface.shader','Assets/Tools/StudioMapIntegration/Editor/GroveFinishAuthor.cs','Assets/Tools/StudioMapIntegration/Editor/GroveFinishBuild.cs','Assets/Tools/StudioMapIntegration/Editor/GroveFinishOrganic.cs','Assets/Tools/StudioMapIntegration/Editor/GroveFinishTextured.cs'];
+const protectedFiles=JSON.parse(read(doc+'/Protected.json')).map(r=>({...r,actual:hash(r.path),unchanged:hash(r.path)===r.sha256}));
+const files=walk(art).filter(p=>!p.endsWith('.meta')).map(p=>({path:p,role:'shipped',bytes:fs.statSync(path.join(root,p)).size,sha256:hash(p)}));
+const tests=['Assets/Game/Scripts/Phase7/Tests/PlayMode/GroveFinishJourney.cs','Assets/Tools/StudioMapIntegration/Tests/EditMode/GroveFinishEditTests.cs'];
+const inventory={utc:new Date().toISOString(),protectedFiles,files,artBytes:files.reduce((n,r)=>n+r.bytes,0),source:source.concat(tests,['Assets/Scenes/VeldrathWhisperGrove.unity']).map(p=>({path:p,sha256:hash(p)}))};
+fs.writeFileSync(path.join(root,doc,'EvidenceInventory.json'),JSON.stringify(inventory,null,2));
+fs.writeFileSync(path.join(root,doc,'Registry.json'),JSON.stringify({files:files.map(({path,role})=>({path,role})).concat(source.map(path=>({path,role:'source'}))),kind:'other',source:'authored',status:'candidate',parent:['phase9/grove-ground-20261205/integrated','phase9/dungeon-composition-20261205/integrated'],tool:{skill:'unity-3d-level',script:'Assets/Tools/StudioMapIntegration/Editor/GroveFinishAuthor.cs'},note:'Four Grove zone compositions, floor shader, physical owners preserved. Reused textures/audio; candidate pending human art acceptance.'},null,2));
+console.log(JSON.stringify({protected:protectedFiles.filter(r=>r.unchanged).length,total:protectedFiles.length,newArtMiB:inventory.artBytes/1048576,newFiles:files.length}));

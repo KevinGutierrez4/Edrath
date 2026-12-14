@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6465a924de553a43b5aca263e65ddaf, type: 3}
+  m_Name: Kit
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Nivoria.NivoriaSettlementKit
+  Buildings:
+  - {fileID: 4887493935998703964, guid: b64dce72beb9b06418d011a3ca1f6112, type: 3}
+  - {fileID: 2232043983552614012, guid: 3abebedc67d86ed458358af5f55842b5, type: 3}
+  - {fileID: 7271415765828956288, guid: 2490195a5baa3e141a6a5b15b009fec9, type: 3}
+  Table: {fileID: 1022674069076841157, guid: 2fdd1d614449519469825a89f3300fd0, type: 3}
+  Barrel: {fileID: 8291008367879609403, guid: befc95f2046ca4d46abc54faafd97b4c, type: 3}
+  Crate: {fileID: 8703631968787481269, guid: 4acf3e307ad454e47b4a30fa5bcb50c9, type: 3}

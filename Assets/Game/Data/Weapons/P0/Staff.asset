@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6f1898a2b5879f4e92b8c9563cd2d4e, type: 3}
+  m_Name: Staff
+  m_EditorClassIdentifier: Edrath.Runtime::Edrath.Weapons.WeaponDefinition
+  Kind: 0
+  DisplayName: "Bast\xF3n de mago"
+  Basic:
+    Damage: 18
+    DefenseDamage: 4
+    Duration: 0.6
+    Stamina: 0
+    Mana: 5
+    Arrows: 0
+    Range: 14
+    ArcDegrees: 0
+    ProjectileSpeed: 20
+    Radius: 0.08
+    BurstRadius: 0
+    StaggerSeconds: 0
+    Cooldown: 0
+    Windup: 0.25
+    ActiveEnd: 0.55
+    MoveMultiplier: 0
+    ChargeMinimum: 0.15
+    ChargeMaximum: 1.2
+    MinimumChargeDamage: 0.5
+    ExtraPiercingTargets: 0
+  Strong:
+    Damage: 50
+    DefenseDamage: 12
+    Duration: 0.9
+    Stamina: 0
+    Mana: 18
+    Arrows: 0
+    Range: 14
+    ArcDegrees: 0
+    ProjectileSpeed: 26
+    Radius: 0.08
+    BurstRadius: 1.2
+    StaggerSeconds: 0
+    Cooldown: 0
+    Windup: 0.25
+    ActiveEnd: 0.55
+    MoveMultiplier: 0
+    ChargeMinimum: 0.15
+    ChargeMaximum: 1.2
+    MinimumChargeDamage: 0.5
+    ExtraPiercingTargets: 0
+  Special:
+    Damage: 40
+    DefenseDamage: 20
+    Duration: 1.1
+    Stamina: 0
+    Mana: 35
+    Arrows: 0
+    Range: 10
+    ArcDegrees: 0
+    ProjectileSpeed: 6
+    Radius: 0.25
+    BurstRadius: 2
+    StaggerSeconds: 0.5
+    Cooldown: 7
+    Windup: 0.25
+    ActiveEnd: 0.55
+    MoveMultiplier: 0
+    ChargeMinimum: 0.15
+    ChargeMaximum: 1.2
+    MinimumChargeDamage: 0.5
+    ExtraPiercingTargets: 0
+  Trap:
+    Damage: 1
+    DefenseDamage: 0
+    Duration: 0.5
+    Stamina: 0
+    Mana: 0
+    Arrows: 0
+    Range: 2
+    ArcDegrees: 60
+    ProjectileSpeed: 20
+    Radius: 0.08
+    BurstRadius: 0
+    StaggerSeconds: 0
+    Cooldown: 0
+    Windup: 0.25
+    ActiveEnd: 0.55
+    MoveMultiplier: 0
+    ChargeMinimum: 0.15
+    ChargeMaximum: 1.2
+    MinimumChargeDamage: 0.5
+    ExtraPiercingTargets: 0
+  OffensiveBranch: Proyectiles elementales
+  TechnicalBranch: "Control m\xE1gico"
+  SpecialBranch: Magia prohibida
+  BasicComboMultipliers:
+  - 1

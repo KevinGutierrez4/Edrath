@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T22:57:25.981Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-13_RootStonePortal-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-08-02.png",
+  "referenceSha256": "9e093a0e1015e41aa06c9babd1d47b4532ed7a590bdfdabfc57997ae4eaf8708",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 20000
+  },
+  "task": {
+    "create_time": "2026-12-04T22:57:25.852Z",
+    "finish_time": "2026-12-04T22:58:19.536Z",
+    "model_family": "smart_mesh",
+    "model_ids": [
+      "01a24347-a90f-76a0-b4eb-a7a25a740e3b"
+    ],
+    "model_version": "Nexus-v1.0-20260214",
+    "status": "success",
+    "task_id": "01a24346-d74e-7499-89d0-4f4937fadc70",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T22:58:19.536Z"
+  },
+  "updatedUtc": "2026-12-04T22:58:21.984Z"
+}

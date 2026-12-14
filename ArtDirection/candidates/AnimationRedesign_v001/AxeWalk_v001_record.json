@@ -1,0 +1,28 @@
+{
+  "id": "animation-redesign/axewalk-v001",
+  "kind": "sheet",
+  "source": "generated",
+  "status": "candidate",
+  "tool": {
+    "skill": "imagegen",
+    "mode": "built-in"
+  },
+  "params": {
+    "prompt_file": "ArtDirection/candidates/AnimationRedesign_v001/AxeWalk_v001_prompt_actual.txt",
+    "transparent_background": true
+  },
+  "parent": [
+    "animation-redesign/axetwohandedidle-v002"
+  ],
+  "files": [
+    {
+      "path": "ArtDirection/candidates/AnimationRedesign_v001/AxeWalk_v001_source.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/AnimationRedesign_v001/AxeWalk_v001_prompt_actual.txt",
+      "role": "metadata"
+    }
+  ],
+  "note": "64 newly generated walk drawings, not promoted. Right/profile perspective and canonical identity/neck registration require correction and loop review. No Unity verification of this candidate."
+}

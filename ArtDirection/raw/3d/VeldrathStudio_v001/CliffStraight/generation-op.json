@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-25T22:44:49.779697+00:00",
+  "creation_tool": "tripo_text_to_model",
+  "idempotency_key": "veldrath-studio-v001-CliffStraight-generation-01",
+  "arguments": {
+    "prompt_text": "One large irregular natural cliff segment, broad vertical stratified warm grey rock face twelve meters wide, ten meters high and four meters deep, broken upper edge, substantial thick volume and a flat buried base. Moss on sheltered ledges, no thin plane. Coherent professional fantasy game environment art for Veldrath, an old green withered forest with ancient ruins. High geometric detail and complete three-dimensional volume, carefully bevelled edges, nuanced weathering, restrained sculpted detail and clean topology. Natural dark weathered oak, warm desaturated grey stone and subtle dark olive moss only in sheltered crevices. Stylized realism suitable beside detailed pixel-art characters, not a chunky toy, not blocky low-poly, not flat-shaded large facets, not bright lime-green moss. Physically plausible construction, readable silhouette, high-quality PBR surfaces. Isolated asset only, no background geometry, no floor plane, no people, no lettering or logos.",
+    "family": "hd",
+    "model_version": "v3.1-20260211",
+    "texture": true,
+    "texture_quality": "standard",
+    "pbr": true,
+    "quad": false,
+    "face_limit": 60000,
+    "idempotency_key": "veldrath-studio-v001-CliffStraight-generation-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T22:44:52.966Z",
+    "finish_time": "2026-11-25T22:47:00.445Z",
+    "model_family": "hd",
+    "model_ids": [
+      "01a214e4-105d-7789-afe1-502cbb7b58e0"
+    ],
+    "model_version": "v3.1-20260211",
+    "status": "success",
+    "task_id": "01a214e2-1e54-7205-9667-b1e6db295043",
+    "task_type": "text_to_model",
+    "update_time": "2026-11-25T22:47:00.445Z"
+  },
+  "lastReadUtc": "2026-11-25T22:47:10.042571+00:00"
+}

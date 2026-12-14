@@ -1,0 +1,28 @@
+{
+  "id": "phase9/families/druida-death-image-v002",
+  "kind": "sheet",
+  "source": "generated",
+  "status": "candidate",
+  "parent": [
+    "phase9/families/druida-image-v001"
+  ],
+  "files": [
+    {
+      "path": "ArtDirection/candidates/Phase9Veldrath/druida-death-v002/source.png",
+      "role": "source"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "ArtDirection/candidates/Phase9Veldrath/DruidaDeathCorrectionPrompt-v002.txt"
+    }
+  ],
+  "tool": {
+    "skill": "imagegen",
+    "script": "Built-in image_gen edit, transparent background"
+  },
+  "params": {
+    "prompt_file": "ArtDirection/candidates/Phase9Veldrath/DruidaDeathCorrectionPrompt-v002.txt"
+  },
+  "note": "Bottom8 death poses corrected to prone. Other56 generated cells are not imported; preserve original sprite references. Candidate, no human approval."
+}

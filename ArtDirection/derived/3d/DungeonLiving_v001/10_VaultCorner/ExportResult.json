@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:24:15.222Z",
+  "id": "10_VaultCorner",
+  "model_id": "01a24344-8742-788e-b65c-4851ffea11ae",
+  "task_id": "01a2435f-33db-7622-b353-926866b1edf0",
+  "export_id": "01a2435f-5131-7a79-bff7-99bf79a3b3af",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/10_VaultCorner/10_VaultCorner.fbx",
+  "bytes": 2744892,
+  "sha256": "67c1efdae70156a8efd01f773d1ad1ae5938a57d0d55d7630f454dd732bb480f",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

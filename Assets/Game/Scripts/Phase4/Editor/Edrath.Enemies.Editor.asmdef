@@ -1,0 +1,7 @@
+{
+  "name": "Edrath.Enemies.Editor",
+  "rootNamespace": "Edrath.Enemies.Editor",
+  "references": ["Edrath.Enemies", "Edrath.Runtime", "Unity.AI.Navigation", "UnityEngine.UI", "UnityEditor.TestRunner", "UnityEngine.TestRunner"],
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}

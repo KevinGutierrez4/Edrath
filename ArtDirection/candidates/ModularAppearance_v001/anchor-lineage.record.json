@@ -1,0 +1,19 @@
+{
+  "id": "artdirection/anchors/protagonist-v001-pixel-anchor",
+  "kind": "ref",
+  "source": "authored",
+  "files": [
+    {
+      "path": "ArtDirection/anchors/Protagonist_v001_pixel_anchor.png",
+      "role": "source"
+    }
+  ],
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "art:direction",
+      "rev": 2
+    }
+  ],
+  "note": "Existing approved identity reference reused unchanged. Historical approval is documented in the original project, not automatically recreated as a new ledger approval."
+}

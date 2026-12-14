@@ -1,0 +1,9 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto');const root=path.resolve(__dirname,'../..'),doc='Docs/Phase9/ScaleReview_20261126_01',backup='.phase-backups/Phase9ScaleClosed_20261127_01';
+const hash=p=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex'),p=path.join(root,doc,'DeliveryManifest.json');const m=JSON.parse(fs.readFileSync(p,'utf8'));
+if(!m.verified)throw Error('Verified delivery required');for(const f of m.modified){const h=hash(f.path);if(h!==f.sha256&&f.path!=='Docs/DevelopmentRoadmap/CurrentTaskState.json')throw Error('Unexpected post-delivery drift '+f.path);f.sha256=h;}
+fs.writeFileSync(p,JSON.stringify(m,null,2));
+const files=[...new Set([...m.modified.map(f=>f.path),...m.newFiles.map(f=>f.path),doc+'/DeliveryManifest.json','Tools/TripoStudio/CloseScaleCheckpoint.cjs'])];
+const out=path.join(root,backup);if(fs.existsSync(out))throw Error('Preserve prior checkpoint');fs.mkdirSync(out,{recursive:true});
+const rows=files.map(f=>{const dest=path.join(out,f);fs.mkdirSync(path.dirname(dest),{recursive:true});fs.copyFileSync(path.join(root,f),dest);const sha256=hash(f);if(crypto.createHash('sha256').update(fs.readFileSync(dest)).digest('hex')!==sha256)throw Error('Backup mismatch '+f);return {path:f,sha256,bytes:fs.statSync(dest).size};});
+fs.writeFileSync(path.join(out,'Manifest.json'),JSON.stringify({utc:new Date().toISOString(),scope:'Focused scale correction checkpoint; not a full project clone. Prior backups retained.',files:rows},null,2));
+fs.writeFileSync(path.join(root,doc,'ClosureReceipt.json'),JSON.stringify({utc:new Date().toISOString(),verified:true,checkpoint:backup+'/Manifest.json',files:rows.length,checkpointHash:hash(backup+'/Manifest.json'),deliveryHash:hash(doc+'/DeliveryManifest.json'),phaseClosed:false,humanArtApproved:false},null,2));console.log(JSON.stringify({verified:true,files:rows.length,checkpoint:backup}));

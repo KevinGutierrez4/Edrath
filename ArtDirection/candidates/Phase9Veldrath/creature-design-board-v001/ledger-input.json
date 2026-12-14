@@ -1,0 +1,29 @@
+{
+    "source":  "generated",
+    "id":  "phase9/design/creatures-board-v001",
+    "kind":  "ref",
+    "inputs":  [
+                   {
+                       "path":  "ArtDirection/candidates/Phase9Veldrath/CreatureDesignBoardPrompt.txt"
+                   }
+               ],
+    "tool":  {
+                 "skill":  "imagegen",
+                 "script":  "builtin image_gen; no CLI/API key"
+             },
+    "files":  [
+                  {
+                      "path":  "ArtDirection/candidates/Phase9Veldrath/creature-design-board-v001/board.png",
+                      "role":  "ref"
+                  }
+              ],
+    "links":  [
+                  {
+                      "to":  "art:direction",
+                      "rev":  2,
+                      "rel":  "made-under"
+                  }
+              ],
+    "status":  "candidate",
+    "note":  "D2 visual design proposal. A/B are alternative bodies for the same Viuda Musgosa; no new canonical species approved or runtime assets imported."
+}

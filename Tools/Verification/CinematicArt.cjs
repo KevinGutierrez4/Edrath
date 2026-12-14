@@ -1,0 +1,15 @@
+const fs=require('node:fs'),path=require('node:path'),crypto=require('node:crypto'),{spawnSync}=require('node:child_process');
+const root=path.resolve(__dirname,'../..'),doc='Docs/UI/CinematicVeldrath_20261202_01';
+const [label,source,promptFile,parent='']=process.argv.slice(2);
+if(!/^(Veldrath|Nivoria|XalKora|Ignaroth)(Normal|Ruin)$/.test(label)||!source||!promptFile)throw Error('Explicit label, generated image path and exact prompt file required');
+const file='Assets/Game/Resources/UICinematic/'+label+'_v001.png';fs.mkdirSync(path.dirname(path.join(root,file)),{recursive:true});
+fs.copyFileSync(source,path.join(root,file),fs.constants.COPYFILE_EXCL);
+const hash=p=>crypto.createHash('sha256').update(fs.readFileSync(path.join(root,p))).digest('hex');
+const inputs=parent?[{path:parent,sha256:hash(parent)}]:[];
+const record={id:'ui/cinematic-20261202/'+label.toLowerCase(),kind:'texture',source:'generated',status:'candidate',files:[{path:file,role:'shipped'}],inputs,tool:{skill:'imagegen',version:'built-in'},params:{prompt_file:promptFile,prompt_sha256:hash(promptFile)},note:label.startsWith('Veldrath')?'Same registered scene and framing; no human artistic approval.':'GDD regional menu concept only; does not represent an implemented playable region. No human artistic approval.'};
+if(parent==='Assets/Game/Resources/UIIdentity/VeldrathGate.png')record.parent=['ui/identity-20261202/veldrath-gate'];
+else if(parent)record.parent=['ui/cinematic-20261202/'+label.replace('Ruin','Normal').toLowerCase()];
+const p=doc+'/Registry-'+label+'.json';fs.writeFileSync(path.join(root,p),JSON.stringify(record,null,2),{flag:'wx'});
+const r=spawnSync(path.join(root,'.phase-tools/blender-4.5.15-windows-x64/4.5/python/bin/python.exe'),['C:/Users/Kevin/.agents/skills/art-asset-registry/scripts/registry.py','record','--root',root,'--json',path.join(root,p)],{cwd:root,encoding:'utf8',windowsHide:true});
+fs.writeFileSync(path.join(root,doc,'Registry-'+label+'-result.json'),JSON.stringify({exit:r.status,stdout:r.stdout,stderr:r.stderr},null,2));if(r.status!==0)throw Error(r.stderr||r.stdout);
+console.log(JSON.stringify({file,sha256:hash(file),registeredCandidate:true}));

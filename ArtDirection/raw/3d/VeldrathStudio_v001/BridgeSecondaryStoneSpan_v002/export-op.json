@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:02:29.565999+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-BridgeSecondaryStoneSpan_v002-fbx-01",
+  "arguments": {
+    "source_model_id": "01a214f2-11be-7289-8805-81143f367d9d",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "BridgeSecondaryStoneSpan_v002",
+    "idempotency_key": "veldrath-studio-v001-BridgeSecondaryStoneSpan_v002-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:02:33.297Z",
+    "export_id": "01a214f2-7838-7a70-b25c-225678f286ff",
+    "finish_time": "2026-11-25T23:02:44.536Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a214f2-4c43-7779-a06f-e46434eacd0f",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:02:44.536Z"
+  },
+  "lastReadUtc": "2026-11-25T23:02:48.791712+00:00"
+}

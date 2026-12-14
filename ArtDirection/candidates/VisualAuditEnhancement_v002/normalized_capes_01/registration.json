@@ -1,0 +1,702 @@
+{
+  "utc": "2026-11-07T06:00:09.142Z",
+  "status": "candidate not promoted",
+  "kind": "Capes",
+  "raw": "ArtDirection/candidates/VisualAuditEnhancement_v002/Capes_source_01.png",
+  "rawSha256": "cceb017546f7d3d782a3bff672db8a5169f88a048ea31619a575aeb1f4fd4b7e",
+  "rawSize": [
+    2048,
+    768
+  ],
+  "method": "Connected garment silhouette; Boots/Shoulders retain up to two substantial vertically overlapping pieces. Registered bounds/canvas preserved; coverage-aware binary alpha and existing 20 cloth/leather/ink palette colors. No skin colors. Left/right review cells show current/candidate.",
+  "entries": [
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/1_Front.png",
+      "kind": "Capes",
+      "variant": 1,
+      "direction": 0,
+      "bounds": {
+        "x": 8,
+        "y": 54,
+        "w": 48,
+        "h": 35
+      },
+      "sourceBounds": [
+        47,
+        560,
+        196,
+        168
+      ],
+      "rawComponents": [
+        15504,
+        133
+      ],
+      "retainedComponents": [
+        15504
+      ],
+      "before": "67fa839d913a2eeaf691e5e76c96b09ae2c3ae970988caedd239ae162c1fc35d",
+      "after": "21d1acea9e3a75fc59b7c3e930e19c1cab8496b91722e19505a40690cbb67276",
+      "changedPixels": 859
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/1_FrontLeft.png",
+      "kind": "Capes",
+      "variant": 1,
+      "direction": 1,
+      "bounds": {
+        "x": 8,
+        "y": 54,
+        "w": 48,
+        "h": 35
+      },
+      "sourceBounds": [
+        312,
+        559,
+        178,
+        169
+      ],
+      "rawComponents": [
+        15196,
+        130
+      ],
+      "retainedComponents": [
+        15196
+      ],
+      "before": "de709d410a6c2ebdd26d7f4ca5bf5b5fdc26eb16c8aceca693b24cab635cf1e5",
+      "after": "6d36517e05b165df1a7e06107fa448c0010bfb66e182bd391f289ad8924b7fc6",
+      "changedPixels": 945
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/1_Left.png",
+      "kind": "Capes",
+      "variant": 1,
+      "direction": 2,
+      "bounds": {
+        "x": 17,
+        "y": 54,
+        "w": 30,
+        "h": 35
+      },
+      "sourceBounds": [
+        604,
+        554,
+        107,
+        174
+      ],
+      "rawComponents": [
+        11067,
+        64
+      ],
+      "retainedComponents": [
+        11067
+      ],
+      "before": "9b0f202d4e8521d3e7a2533c9ebfca432a6078c31972bb302d10ff359dcf5319",
+      "after": "e6329329a370eddad5166f65cf8361583122d2d0b3f696a1f73dce328269c2d8",
+      "changedPixels": 628
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/1_BackLeft.png",
+      "kind": "Capes",
+      "variant": 1,
+      "direction": 3,
+      "bounds": {
+        "x": 8,
+        "y": 54,
+        "w": 48,
+        "h": 35
+      },
+      "sourceBounds": [
+        812,
+        560,
+        169,
+        168
+      ],
+      "rawComponents": [
+        17161,
+        137
+      ],
+      "retainedComponents": [
+        17161
+      ],
+      "before": "d97673d67b35418eca9fe13126edca513376a92fb60aa3b80e2ce368487cd4c7",
+      "after": "d823c1c5e0ed77319ef116d7a0b9788f4394b7d4f1faa359d2a5e071bc79d39b",
+      "changedPixels": 1055
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/1_Back.png",
+      "kind": "Capes",
+      "variant": 1,
+      "direction": 4,
+      "bounds": {
+        "x": 8,
+        "y": 54,
+        "w": 48,
+        "h": 35
+      },
+      "sourceBounds": [
+        1057,
+        560,
+        190,
+        168
+      ],
+      "rawComponents": [
+        20313,
+        163
+      ],
+      "retainedComponents": [
+        20313
+      ],
+      "before": "abc8f33868fa23984ed8ebe07d125d051e47e1d038da0011e8c6d040e7a7e12a",
+      "after": "330d120d2b8167b2809a08edea7ead89217b6a1dc0a062829fe15f634f9dc4ec",
+      "changedPixels": 1068
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/1_BackRight.png",
+      "kind": "Capes",
+      "variant": 1,
+      "direction": 5,
+      "bounds": {
+        "x": 8,
+        "y": 54,
+        "w": 48,
+        "h": 35
+      },
+      "sourceBounds": [
+        1323,
+        559,
+        174,
+        169
+      ],
+      "rawComponents": [
+        17429,
+        127
+      ],
+      "retainedComponents": [
+        17429
+      ],
+      "before": "31ff08b5a6949cb12b8a09d1fe62bebe4f4c792f01c71eb51fa83192765dc142",
+      "after": "ae201070855ade3e8d89bebfbb31c019c7a603b2072aeb7ff2fe137236305125",
+      "changedPixels": 1045
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/1_Right.png",
+      "kind": "Capes",
+      "variant": 1,
+      "direction": 6,
+      "bounds": {
+        "x": 17,
+        "y": 54,
+        "w": 30,
+        "h": 35
+      },
+      "sourceBounds": [
+        1594,
+        558,
+        110,
+        170
+      ],
+      "rawComponents": [
+        10437,
+        62
+      ],
+      "retainedComponents": [
+        10437
+      ],
+      "before": "2d9807ff71053eb0d0c6f48f8fb8c40a6fb5cd5705eabe5b9f6b0b83bb616c78",
+      "after": "5ba260b1c6c05ee9b87afd4257d1ba3380aef6d0133eae0e01fdf365ce72b788",
+      "changedPixels": 625
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/1_FrontRight.png",
+      "kind": "Capes",
+      "variant": 1,
+      "direction": 7,
+      "bounds": {
+        "x": 8,
+        "y": 54,
+        "w": 48,
+        "h": 35
+      },
+      "sourceBounds": [
+        1815,
+        562,
+        182,
+        166
+      ],
+      "rawComponents": [
+        15752,
+        120
+      ],
+      "retainedComponents": [
+        15752
+      ],
+      "before": "47daa14a98bbebaf51a6398529008e8fbc7bb4ea545ddd0186c2fc19602a7993",
+      "after": "8058b1a012ae670d87f0304d1b5e9dc52bd0e11589b396f7bce4073ea04d59cf",
+      "changedPixels": 932
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/2_Front.png",
+      "kind": "Capes",
+      "variant": 2,
+      "direction": 0,
+      "bounds": {
+        "x": 8,
+        "y": 14,
+        "w": 48,
+        "h": 75
+      },
+      "sourceBounds": [
+        46,
+        259,
+        205,
+        253
+      ],
+      "rawComponents": [
+        28835
+      ],
+      "retainedComponents": [
+        28835
+      ],
+      "before": "2668db6bd9f322bd6f933607c4d8d0b5d58f30330d7f96b4678302e9a1c05ee4",
+      "after": "507bfde3875fd0c3869e90401eccfdb432c4deb85fe5747e6e2f224feb169d5a",
+      "changedPixels": 1886
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/2_FrontLeft.png",
+      "kind": "Capes",
+      "variant": 2,
+      "direction": 1,
+      "bounds": {
+        "x": 8,
+        "y": 14,
+        "w": 48,
+        "h": 75
+      },
+      "sourceBounds": [
+        306,
+        256,
+        188,
+        256
+      ],
+      "rawComponents": [
+        32884
+      ],
+      "retainedComponents": [
+        32884
+      ],
+      "before": "2ed8d13fedfc69744bb5f9fb4589b5cbd4163c9591ca77b8de6070c592b7e329",
+      "after": "946a0ea9c7af82cba8bf8935ca60599fb45aad5f0a639f4876626edf74902263",
+      "changedPixels": 2274
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/2_Left.png",
+      "kind": "Capes",
+      "variant": 2,
+      "direction": 2,
+      "bounds": {
+        "x": 17,
+        "y": 14,
+        "w": 30,
+        "h": 75
+      },
+      "sourceBounds": [
+        597,
+        256,
+        127,
+        256
+      ],
+      "rawComponents": [
+        23281
+      ],
+      "retainedComponents": [
+        23281
+      ],
+      "before": "1766ee611acd3c905cae2d13ba1d39ce6bfe1bd3696a52f625085a4bf3aa8358",
+      "after": "2f5ce0e1fb0013e19574a31f3608f929c28b621b5df1836bbd44151818ed2296",
+      "changedPixels": 1380
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/2_BackLeft.png",
+      "kind": "Capes",
+      "variant": 2,
+      "direction": 3,
+      "bounds": {
+        "x": 8,
+        "y": 14,
+        "w": 48,
+        "h": 75
+      },
+      "sourceBounds": [
+        802,
+        256,
+        183,
+        256
+      ],
+      "rawComponents": [
+        33000
+      ],
+      "retainedComponents": [
+        33000
+      ],
+      "before": "b4090ab0c12bb9f57b7cadb9218ea97b7d436c443cbafc279dec493e3ed7d24e",
+      "after": "3e3284330f0536f3d6bd9644eb2d710c6083078ab44d34586fbb1a6516d3b0e5",
+      "changedPixels": 2199
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/2_Back.png",
+      "kind": "Capes",
+      "variant": 2,
+      "direction": 4,
+      "bounds": {
+        "x": 8,
+        "y": 14,
+        "w": 48,
+        "h": 75
+      },
+      "sourceBounds": [
+        1049,
+        256,
+        207,
+        256
+      ],
+      "rawComponents": [
+        37634
+      ],
+      "retainedComponents": [
+        37634
+      ],
+      "before": "0017a59568f0937fb55b856ea1eb560a1d0c1336198f3b9a6b1361cf738e1a9d",
+      "after": "fa0c4a73be08d66892e13733f52b1f4b98cc4803073a4446bf06483b05e0001f",
+      "changedPixels": 2303
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/2_BackRight.png",
+      "kind": "Capes",
+      "variant": 2,
+      "direction": 5,
+      "bounds": {
+        "x": 8,
+        "y": 14,
+        "w": 48,
+        "h": 75
+      },
+      "sourceBounds": [
+        1315,
+        256,
+        186,
+        256
+      ],
+      "rawComponents": [
+        32924
+      ],
+      "retainedComponents": [
+        32924
+      ],
+      "before": "5ea3a42e057056a628c4bab4aeb08a653dda378737392d83ae3366daf39965e6",
+      "after": "69d34d4bbb58fb00b69a0f68e73d0dff1e52be9d53ae4d2780d0d4bcb7350c1d",
+      "changedPixels": 2230
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/2_Right.png",
+      "kind": "Capes",
+      "variant": 2,
+      "direction": 6,
+      "bounds": {
+        "x": 17,
+        "y": 14,
+        "w": 30,
+        "h": 75
+      },
+      "sourceBounds": [
+        1579,
+        256,
+        129,
+        256
+      ],
+      "rawComponents": [
+        23490
+      ],
+      "retainedComponents": [
+        23490
+      ],
+      "before": "70c47ed3e6438e2e6cfd63fabd7ab4992b979ebbd07b901113104eefba47b1f0",
+      "after": "7b6e16d15b585003d06abb112761f0a849da776ecc2f0c620f09af8bf21b7a50",
+      "changedPixels": 1449
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/2_FrontRight.png",
+      "kind": "Capes",
+      "variant": 2,
+      "direction": 7,
+      "bounds": {
+        "x": 8,
+        "y": 14,
+        "w": 48,
+        "h": 75
+      },
+      "sourceBounds": [
+        1807,
+        256,
+        194,
+        256
+      ],
+      "rawComponents": [
+        33954
+      ],
+      "retainedComponents": [
+        33954
+      ],
+      "before": "6440ec7b69599f55ce208220d8cd55b499bb8afbd471e57b18f1ac60a1be4d1f",
+      "after": "99a44428ad3cced224f4f9f46c3edfee95612b2c961c7d3189249c6591aa144c",
+      "changedPixels": 2114
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_Front.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/3_Front.png",
+      "kind": "Capes",
+      "variant": 3,
+      "direction": 0,
+      "bounds": {
+        "x": 8,
+        "y": 40,
+        "w": 48,
+        "h": 49
+      },
+      "sourceBounds": [
+        51,
+        42,
+        193,
+        171
+      ],
+      "rawComponents": [
+        17046
+      ],
+      "retainedComponents": [
+        17046
+      ],
+      "before": "7e8d0431021696323608757c56af698e3a9f06e899560f9885d9cf51bfe0d58f",
+      "after": "55f127a873df6f9a3ae36b4eba15e7c171d85b73d487d6e8349133d1ad560cdc",
+      "changedPixels": 1083
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_FrontLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/3_FrontLeft.png",
+      "kind": "Capes",
+      "variant": 3,
+      "direction": 1,
+      "bounds": {
+        "x": 8,
+        "y": 40,
+        "w": 48,
+        "h": 49
+      },
+      "sourceBounds": [
+        319,
+        38,
+        168,
+        175
+      ],
+      "rawComponents": [
+        16879
+      ],
+      "retainedComponents": [
+        16879
+      ],
+      "before": "e5930d47e1e9e2abaa21fc270a7b32dad83fe32faedaf9dda5050049dfaeb505",
+      "after": "db58ab34cea677103c030526027a1516a6d38ad88a841a8226f7cc80de22c514",
+      "changedPixels": 1188
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_Left.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/3_Left.png",
+      "kind": "Capes",
+      "variant": 3,
+      "direction": 2,
+      "bounds": {
+        "x": 17,
+        "y": 40,
+        "w": 30,
+        "h": 49
+      },
+      "sourceBounds": [
+        604,
+        38,
+        104,
+        175
+      ],
+      "rawComponents": [
+        11539,
+        6,
+        3
+      ],
+      "retainedComponents": [
+        11539
+      ],
+      "before": "a96c7a558ec8cf0a5711bbf7d5a162a65902e56ffd5c374ed9b8025c6fccea7d",
+      "after": "7c5600b6e6bce6cdfba1a33525966be1eb3d0a65b81877aff964fbb788268784",
+      "changedPixels": 839
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_BackLeft.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/3_BackLeft.png",
+      "kind": "Capes",
+      "variant": 3,
+      "direction": 3,
+      "bounds": {
+        "x": 8,
+        "y": 40,
+        "w": 48,
+        "h": 49
+      },
+      "sourceBounds": [
+        816,
+        30,
+        162,
+        183
+      ],
+      "rawComponents": [
+        17876,
+        4
+      ],
+      "retainedComponents": [
+        17876
+      ],
+      "before": "f69d99312619a62feb40289fcb45b9aaa6caa39df5bae4a2b4da541527c56d98",
+      "after": "a5afc120425705d89013bea7da254586be3adfcde6c0500205208a088df86509",
+      "changedPixels": 1158
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_Back.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/3_Back.png",
+      "kind": "Capes",
+      "variant": 3,
+      "direction": 4,
+      "bounds": {
+        "x": 8,
+        "y": 40,
+        "w": 48,
+        "h": 49
+      },
+      "sourceBounds": [
+        1061,
+        29,
+        185,
+        184
+      ],
+      "rawComponents": [
+        20735,
+        4
+      ],
+      "retainedComponents": [
+        20735
+      ],
+      "before": "a91bddd0360d54b55870a1b7eb24a2a48ef55da29bb89616051ece846d85b77a",
+      "after": "9120f1c15131b16924d74195a5a1753421d38d89cd429049f9ef311f60db8c84",
+      "changedPixels": 1195
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_BackRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/3_BackRight.png",
+      "kind": "Capes",
+      "variant": 3,
+      "direction": 5,
+      "bounds": {
+        "x": 8,
+        "y": 40,
+        "w": 48,
+        "h": 49
+      },
+      "sourceBounds": [
+        1327,
+        30,
+        167,
+        183
+      ],
+      "rawComponents": [
+        18031,
+        4,
+        4
+      ],
+      "retainedComponents": [
+        18031
+      ],
+      "before": "705e4283aeaca77dd4dd432be4123026a9195b2101ed6d433415f4b4e3a646cc",
+      "after": "5e265d021d62e96a86fa7d155435d0e0002cf8a9718b0f9c6807032a6e48fbf2",
+      "changedPixels": 1159
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_Right.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/3_Right.png",
+      "kind": "Capes",
+      "variant": 3,
+      "direction": 6,
+      "bounds": {
+        "x": 17,
+        "y": 40,
+        "w": 30,
+        "h": 49
+      },
+      "sourceBounds": [
+        1599,
+        35,
+        105,
+        178
+      ],
+      "rawComponents": [
+        11338,
+        6
+      ],
+      "retainedComponents": [
+        11338
+      ],
+      "before": "34df4132415492e0be365acde7a29951fe2fc43f01d878fd20d794ba713c28c0",
+      "after": "2157db38fdf2a602eefbc1d00854cd29b0cfffd6135fc9c762c23b5f12d5f460",
+      "changedPixels": 878
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_FrontRight.png",
+      "candidate": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/3_FrontRight.png",
+      "kind": "Capes",
+      "variant": 3,
+      "direction": 7,
+      "bounds": {
+        "x": 8,
+        "y": 40,
+        "w": 48,
+        "h": 49
+      },
+      "sourceBounds": [
+        1818,
+        35,
+        177,
+        178
+      ],
+      "rawComponents": [
+        17972,
+        2
+      ],
+      "retainedComponents": [
+        17972
+      ],
+      "before": "3a577f816b0df42aa6dc9ddeeb382ca00543ebab5469911560b7aebd86bda70c",
+      "after": "892ee9c945bd052741a3fa7beb4cd19e81f9c1ee6c3c1c7634d7ac52c278976e",
+      "changedPixels": 1231
+    }
+  ]
+}

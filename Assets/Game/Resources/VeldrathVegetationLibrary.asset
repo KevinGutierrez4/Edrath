@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32c1cbe3ddfd0eb448431195a6f33081, type: 3}
+  m_Name: VeldrathVegetationLibrary
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Veldrath.VeldrathVegetationLibrary
+  Entries:
+  - Id: DryTree
+    Sprite: {fileID: 21300000, guid: ac460755ae3814043aea432b2b69b559, type: 3}
+    Prefab: {fileID: 7685964864509945906, guid: 5eb6b7dbb23455e4586d1575c8648539, type: 3}
+    Ground: 0
+    Height: 6.6
+  - Id: TwistedTree
+    Sprite: {fileID: 21300000, guid: e0efbb73e3019484d874c30368ac28f4, type: 3}
+    Prefab: {fileID: 1798179459334324543, guid: 0c115953fabfa9542b54a0c10d45721b, type: 3}
+    Ground: 0
+    Height: 5.8
+  - Id: WitheredTree
+    Sprite: {fileID: 21300000, guid: e530c101dabb63048a5ddeff6d7d2e1e, type: 3}
+    Prefab: {fileID: 6221720575788820200, guid: ddc65df148ef6c54e85f91cfb3afcd7e, type: 3}
+    Ground: 0
+    Height: 7.2
+  - Id: FallenLog
+    Sprite: {fileID: 21300000, guid: 952b2a38450f8794b88068ab10335354, type: 3}
+    Prefab: {fileID: 8174611181687846338, guid: 24b985e34ab5dc6419aa1e61027c1c1a, type: 3}
+    Ground: 0
+    Height: 1.1
+  - Id: ExposedRoots
+    Sprite: {fileID: 21300000, guid: b14eac8d58279e94484ba2b2a2db50f1, type: 3}
+    Prefab: {fileID: 6749132902189012999, guid: 12715562da3d175499adb974b71b5709, type: 3}
+    Ground: 1
+    Height: 0.7
+  - Id: DarkShrub
+    Sprite: {fileID: 21300000, guid: 8cf8a9fa90d92504eb33996fd96454e4, type: 3}
+    Prefab: {fileID: 7637989581317084604, guid: 5f857a73e6c45dc41ac4c4b08d8a4198, type: 3}
+    Ground: 0
+    Height: 1.15
+  - Id: WitheredFern
+    Sprite: {fileID: 21300000, guid: 70165c31e48703448b6abb6b7e555f11, type: 3}
+    Prefab: {fileID: 8296985417892624762, guid: 7d311f056ca7675468304d9efee7cd44, type: 3}
+    Ground: 0
+    Height: 0.8
+  - Id: Broadleaf
+    Sprite: {fileID: 21300000, guid: 8657d4a68092010488f71dada98b3cc4, type: 3}
+    Prefab: {fileID: 7113836473264461425, guid: fcb564ac9ba242a4a9b5f3f247ebf4c4, type: 3}
+    Ground: 0
+    Height: 0.75
+  - Id: VioletBuds
+    Sprite: {fileID: 21300000, guid: 34c1d82da2fc320409842a162815a6bb, type: 3}
+    Prefab: {fileID: 4146937162965061513, guid: 8a04d94e3b3582b408f7f843505caed0, type: 3}
+    Ground: 0
+    Height: 0.65
+  - Id: ForestThicket
+    Sprite: {fileID: 21300000, guid: 03e5015055351224ebd7109f9081db16, type: 3}
+    Prefab: {fileID: 4955730352140634659, guid: a362622f7951d934c95c01aec2aa2466, type: 3}
+    Ground: 0
+    Height: 1.25
+  - Id: DryGrass
+    Sprite: {fileID: 21300000, guid: d96c4a760c82bc14594afe9a7c52aa81, type: 3}
+    Prefab: {fileID: 8904700165714046357, guid: fb3046578d32c6b4c8686aa3d65ae404, type: 3}
+    Ground: 0
+    Height: 0.45
+  - Id: DarkGrass
+    Sprite: {fileID: 21300000, guid: e1a2050a2e2f3804792fbf2baad16f11, type: 3}
+    Prefab: {fileID: 2432871837369158526, guid: 86c414101f8b00341a2a999b4a01fd2f, type: 3}
+    Ground: 0
+    Height: 0.38
+  - Id: TallGrass
+    Sprite: {fileID: 21300000, guid: f0c530c19d7cbd34ea53bf953a7c4e06, type: 3}
+    Prefab: {fileID: 1287998137385014412, guid: bdc4f6716699e11418b344fdbea243f4, type: 3}
+    Ground: 0
+    Height: 0.85
+  - Id: SmallFlowers
+    Sprite: {fileID: 21300000, guid: d8bc9b20103241d4eae0c8688c87a85a, type: 3}
+    Prefab: {fileID: 111271291656276991, guid: 1dfcaa3426537f74b9c87246514ccbf7, type: 3}
+    Ground: 0
+    Height: 0.35
+  - Id: Mushrooms
+    Sprite: {fileID: 21300000, guid: 19467fa5a61140241980b4610bb1cd16, type: 3}
+    Prefab: {fileID: 8715775371856423842, guid: 061d34029c924284880625be051ea8c4, type: 3}
+    Ground: 0
+    Height: 0.28
+  - Id: HarvestPlant
+    Sprite: {fileID: 21300000, guid: cf6ab2c2a767a0947b28c1623f9ed587, type: 3}
+    Prefab: {fileID: 7544068251507932703, guid: 4d6e7d306dbf9554c936869ac4be5f6c, type: 3}
+    Ground: 0
+    Height: 0.5
+  - Id: Vines
+    Sprite: {fileID: 21300000, guid: bd9e0b275de9a6a46b6632813dde9e9a, type: 3}
+    Prefab: {fileID: 465275933287675948, guid: c399b290985f1b242bf42c39ad581161, type: 3}
+    Ground: 0
+    Height: 1.8
+  - Id: SmallRoots
+    Sprite: {fileID: 21300000, guid: fd55c414cc1ca014b89bffb034708aec, type: 3}
+    Prefab: {fileID: 398877582484646250, guid: 287a0a12ec09be84a838de66571811b3, type: 3}
+    Ground: 1
+    Height: 0.23
+  - Id: DryLeaves
+    Sprite: {fileID: 21300000, guid: 10222c09187bfdf43bf2854c0bb8d95b, type: 3}
+    Prefab: {fileID: 6619849394826141399, guid: f0bd393c399203b45bdc5b81e0cdbf0c, type: 3}
+    Ground: 1
+    Height: 0.2
+  - Id: CorruptedPlant
+    Sprite: {fileID: 21300000, guid: 3307ff97e3b3f074a9610e5e27f2081a, type: 3}
+    Prefab: {fileID: 1648533424074545693, guid: 25b4ceb81b7693c4fbd1fdde9eb69cc6, type: 3}
+    Ground: 0
+    Height: 0.65
+  - Id: FlowerGroup
+    Sprite: {fileID: 21300000, guid: 7157765e90b6ca142b6f6772cf334f5b, type: 3}
+    Prefab: {fileID: 561111080740499448, guid: 88f2cfd0b5b6b834b92580199addbb1f, type: 3}
+    Ground: 0
+    Height: 0.42
+  - Id: DryTreeB
+    Sprite: {fileID: 21300000, guid: 8e24b45834e040746818d1d8c1f86caa, type: 3}
+    Prefab: {fileID: 2800907862219792214, guid: 3d82ca279863b6440914d72e3f09d2a1, type: 3}
+    Ground: 0
+    Height: 5.9
+  - Id: TwistedTreeB
+    Sprite: {fileID: 21300000, guid: be50c718f835a14459e280d7f9791036, type: 3}
+    Prefab: {fileID: 1162518905696165476, guid: 7adae667cc60cdc49a5f3274945c51e2, type: 3}
+    Ground: 0
+    Height: 5.5
+  - Id: DarkShrubB
+    Sprite: {fileID: 21300000, guid: bf6a33536cac61440b2f4a1612df88d9, type: 3}
+    Prefab: {fileID: 7445886201570272286, guid: b38446c96d9a5214cb2aaf74f58e93e8, type: 3}
+    Ground: 0
+    Height: 0.8
+  - Id: DarkGrassB
+    Sprite: {fileID: 21300000, guid: 2d93232360516a542a1494bdf1b8b528, type: 3}
+    Prefab: {fileID: 8676835009271500228, guid: 1b631d21048846748871e4a14f322bcd, type: 3}
+    Ground: 0
+    Height: 0.3

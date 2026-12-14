@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:15:39.976168+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-RockSplitCluster-fbx-01",
+  "arguments": {
+    "source_model_id": "01a214fd-e83e-72d1-8c85-d2eb6b4e4a01",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "RockSplitCluster",
+    "idempotency_key": "veldrath-studio-v001-RockSplitCluster-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:15:43.743Z",
+    "export_id": "01a214fe-8f1e-75ed-a25b-cdd16aa7c964",
+    "finish_time": "2026-11-25T23:15:56.83Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a214fe-5bf0-7ef2-befa-9f72620fadbc",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:15:56.83Z"
+  },
+  "lastReadUtc": "2026-11-25T23:15:59.225298+00:00"
+}

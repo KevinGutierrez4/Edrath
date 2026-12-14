@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:19:55.189881+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-MountainSaddle-fbx-01",
+  "arguments": {
+    "source_model_id": "01a21501-ef69-75ef-acd6-cceb08fc778e",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "MountainSaddle",
+    "idempotency_key": "veldrath-studio-v001-MountainSaddle-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:19:58.766Z",
+    "export_id": "01a21502-69e4-7edb-9f0d-fb04ff35b809",
+    "finish_time": "2026-11-25T23:20:09.445Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a21502-4020-775a-8b6e-8436fce0ad7d",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:20:09.445Z"
+  },
+  "lastReadUtc": "2026-11-25T23:20:14.346373+00:00"
+}

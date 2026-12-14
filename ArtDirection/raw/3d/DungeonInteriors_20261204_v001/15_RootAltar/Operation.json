@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T22:59:25.698Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-15_RootAltar-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-10-01.png",
+  "referenceSha256": "f44fddf7c1face52332ffd8a92b9500eb8c89a4cbab33cdaabd02b50d4835770",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 18000
+  },
+  "task": {
+    "create_time": "2026-12-04T22:59:25.133Z",
+    "finish_time": "2026-12-04T23:00:12.768Z",
+    "model_family": "smart_mesh",
+    "model_ids": [
+      "01a24349-635f-7780-99c7-461c36fffff5"
+    ],
+    "model_version": "Nexus-v1.0-20260214",
+    "status": "success",
+    "task_id": "01a24348-a93b-7a61-aca3-45cf1751f057",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T23:00:12.768Z"
+  },
+  "updatedUtc": "2026-12-04T23:00:21.217Z"
+}

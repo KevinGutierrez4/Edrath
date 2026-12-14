@@ -1,0 +1,140 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 49c4423a293913d49a63854cbd76b176, type: 3}
+  m_Name: InventoryScenario
+  m_EditorClassIdentifier: Edrath.InventoryDemo::Edrath.Phase6.InventoryScenario
+  Id: veldrath-reference-v001
+  PersistenceFolder: Phase7Reference
+  IntroMessage: "Veldrath \xB7 primer tramo de referencia"
+  ShowTrialControls: 0
+  Starter:
+  - id: potion.health
+    count: 2
+  - id: potion.stamina
+    count: 1
+  - id: potion.mana
+    count: 1
+  - id: armor.travel
+    count: 1
+  Sources:
+  - Id: veldrath-ref:chest-01
+    Label: Cofre
+    Kind: 0
+    Position: {x: -23, y: 2.5147147, z: 17}
+    Prefab: {fileID: 0}
+    Grants:
+    - id: material.coins
+      count: 20
+    - id: material.basic
+      count: 3
+    - id: potion.health
+      count: 1
+  - Id: veldrath-ref:ore-01
+    Label: Mineral
+    Kind: 1
+    Position: {x: -29, y: 2.9204488, z: 36}
+    Prefab: {fileID: 0}
+    Grants:
+    - id: material.ore
+      count: 3
+    - id: material.basic
+      count: 1
+  - Id: veldrath-ref:ore-02
+    Label: Mineral
+    Kind: 1
+    Position: {x: 32, y: 3.4132943, z: 51}
+    Prefab: {fileID: 0}
+    Grants:
+    - id: material.ore
+      count: 3
+    - id: material.basic
+      count: 1
+  - Id: veldrath-ref:herb-0
+    Label: Planta recolectable
+    Kind: 2
+    Position: {x: 3, y: 2.2435975, z: 8}
+    Prefab: {fileID: 3529331038872028931, guid: 7e04818984e47684392fd1a506611d9e, type: 3}
+    Grants:
+    - id: material.plant
+      count: 3
+    - id: material.region.1
+      count: 2
+  - Id: veldrath-ref:herb-1
+    Label: Planta recolectable
+    Kind: 2
+    Position: {x: 13, y: 2.740576, z: 27}
+    Prefab: {fileID: 3529331038872028931, guid: 7e04818984e47684392fd1a506611d9e, type: 3}
+    Grants:
+    - id: material.plant
+      count: 3
+    - id: material.region.1
+      count: 2
+  - Id: veldrath-ref:herb-2
+    Label: Planta recolectable
+    Kind: 2
+    Position: {x: -19, y: 2.568237, z: 19}
+    Prefab: {fileID: 3529331038872028931, guid: 7e04818984e47684392fd1a506611d9e, type: 3}
+    Grants:
+    - id: material.plant
+      count: 3
+    - id: material.region.1
+      count: 2
+  - Id: veldrath-ref:herb-3
+    Label: Planta recolectable
+    Kind: 2
+    Position: {x: -25, y: 2.9686346, z: 38}
+    Prefab: {fileID: 3529331038872028931, guid: 7e04818984e47684392fd1a506611d9e, type: 3}
+    Grants:
+    - id: material.plant
+      count: 3
+    - id: material.region.1
+      count: 2
+  - Id: veldrath-ref:herb-4
+    Label: Planta recolectable
+    Kind: 2
+    Position: {x: 24, y: 2.8762918, z: 34}
+    Prefab: {fileID: 3529331038872028931, guid: 7e04818984e47684392fd1a506611d9e, type: 3}
+    Grants:
+    - id: material.plant
+      count: 3
+    - id: material.region.1
+      count: 2
+  - Id: veldrath-ref:herb-5
+    Label: Planta recolectable
+    Kind: 2
+    Position: {x: 31, y: 3.8024783, z: 58}
+    Prefab: {fileID: 3529331038872028931, guid: 7e04818984e47684392fd1a506611d9e, type: 3}
+    Grants:
+    - id: material.plant
+      count: 3
+    - id: material.region.1
+      count: 2
+  - Id: veldrath-ref:herb-6
+    Label: Planta recolectable
+    Kind: 2
+    Position: {x: 9, y: 4.0274673, z: 65}
+    Prefab: {fileID: 3529331038872028931, guid: 7e04818984e47684392fd1a506611d9e, type: 3}
+    Grants:
+    - id: material.plant
+      count: 3
+    - id: material.region.1
+      count: 2
+  - Id: veldrath-ref:herb-7
+    Label: Planta recolectable
+    Kind: 2
+    Position: {x: -5, y: 4.5558553, z: 78}
+    Prefab: {fileID: 3529331038872028931, guid: 7e04818984e47684392fd1a506611d9e, type: 3}
+    Grants:
+    - id: material.plant
+      count: 3
+    - id: material.region.1
+      count: 2

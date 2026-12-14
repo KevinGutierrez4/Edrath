@@ -1,0 +1,14 @@
+const fs=require('fs'),b='.phase-evidence/XalkoraInteriorOverhaul_20261208';
+for(const name of ['XalkoraInteriorArt','XalkoraArchipelagoArt'])fs.copyFileSync('Assets/Game/Scripts/Phase11/Runtime/'+name+'.cs',b+'/Before/'+name+'.Visual02.cs');
+const p='Assets/Game/Scripts/Phase11/Runtime/XalkoraInteriorArt.cs';let s=fs.readFileSync(p,'utf8');
+s=s.replace('var c=Vector3.Lerp(a,b,(bay+.5f)/bays);float heading=', 'var c=Vector3.Lerp(a,b,(bay+.5f)/bays);if(Vector3.Distance(c,XalkoraRoutes.Guardian(id)-XalkoraRoutes.Origin)<19)continue;float heading=');
+s=s.replace('var q=c+side*(sign*7.1f);','var q=c+side*(sign*(7.6f+(float)random.NextDouble()*1.1f))+f*((float)random.NextDouble()-.5f)*1.2f;if(Clearance(q-origin,id)<5.8f)continue;');
+s=s.replace('for(int cell=0;cell<3;cell++)','for(int cell=0;cell<2;cell++)');
+s=s.replace('RootStrand("CrystalHiveCell",hex,.19f,glow);','RootStrand("CrystalHiveCell",hex,.22f,stone);');
+s=s.replace('heading);if(bay%2==0','heading-22);if(bay%2==0');
+s=s.replace('if(n==0)continue;float angle=', 'if(n==0||n==1||n==9)continue;float angle=');
+fs.writeFileSync(p,s);
+const q='Assets/Game/Scripts/Phase11/Runtime/XalkoraArchipelagoArt.cs';s=fs.readFileSync(q,'utf8');
+s=s.replace('if(id==2){if(k%2==0)Fit("StumpCluster"','if(Vector3.Distance(p,XalkoraRoutes.Guardian(id)-XalkoraRoutes.Origin)<19||Clearance(p-origin,id)<5.8f)continue;if(id==2){if(k%2==0)Fit("StumpCluster"');
+fs.writeFileSync(q,s);
+fs.appendFileSync(b+'/Plan.md','\nVisual02: corridor decorations repeated across chamber sightlines, and some temple columns overlapped alternate branches. Exclude decoration inside 19m chamber radius and within 5.8m of any route centre; stagger bays, lower emissive hive cells, clear focal forward sector. Preserve colliders and all mechanics.\n');

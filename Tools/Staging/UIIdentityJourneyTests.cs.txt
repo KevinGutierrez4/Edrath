@@ -1,0 +1,82 @@
+using System;
+using System.Collections;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Reflection;
+using Edrath.Character;
+using Edrath.Core;
+using Edrath.Player;
+using Edrath.SceneFlow;
+using Edrath.UI;
+using NUnit.Framework;
+using UnityEditor;
+using UnityEngine;
+using UnityEngine.EventSystems;
+using UnityEngine.SceneManagement;
+using UnityEngine.TestTools;
+using UnityEngine.UI;
+using Object=UnityEngine.Object;
+
+namespace Edrath.Tests
+{
+    public sealed class UIIdentityJourneyTests
+    {
+        string folder,priorRoot,priorAppearance;bool oldMotion;float oldScale;EditorWindow window;object group;Type groupType;PropertyInfo selection;int previous,first,added;
+        readonly List<string> shots=new List<string>();
+        IEnumerator Wait(Func<bool> ready,string message,float seconds=60){float end=Time.realtimeSinceStartup+seconds;while(!ready()){Assert.That(Time.realtimeSinceStartup,Is.LessThan(end),message);yield return null;}}
+        void GameView()
+        {
+            var asm=typeof(UnityEditor.Editor).Assembly;var type=asm.GetType("UnityEditor.GameViewSizes");var catalog=type.BaseType.GetProperty("instance",BindingFlags.Public|BindingFlags.Static).GetValue(null);group=type.GetProperty("currentGroup").GetValue(catalog);groupType=group.GetType();first=(int)groupType.GetMethod("GetTotalCount").Invoke(group,null);
+            var viewType=asm.GetType("UnityEditor.GameView");window=EditorWindow.GetWindow(viewType);selection=viewType.GetProperty("selectedSizeIndex",BindingFlags.Public|BindingFlags.NonPublic|BindingFlags.Instance);previous=(int)selection.GetValue(window);
+        }
+        IEnumerator Resize(int w,int h)
+        {
+            var asm=typeof(UnityEditor.Editor).Assembly;var t=asm.GetType("UnityEditor.GameViewSize");var mode=asm.GetType("UnityEditor.GameViewSizeType");var entry=Activator.CreateInstance(t,new object[]{Enum.Parse(mode,"FixedResolution"),w,h,"Edrath UI identity temporary"});groupType.GetMethod("AddCustomSize").Invoke(group,new[]{entry});selection.SetValue(window,first+added++);window.Focus();window.Repaint();
+            yield return Wait(()=>Screen.width==w&&Screen.height==h&&!ShaderUtil.anythingCompiling,"Real GameView size/shader readiness "+w+"x"+h,90);yield return null;yield return null;
+        }
+        IEnumerator Capture(string state)
+        {
+            yield return new WaitForEndOfFrame();var t=ScreenCapture.CaptureScreenshotAsTexture();Assert.That(t.width,Is.EqualTo(Screen.width));Assert.That(t.height,Is.EqualTo(Screen.height));string name=state+"-"+t.width+"x"+t.height+".png";File.WriteAllBytes(folder+"/"+name,t.EncodeToPNG());Object.Destroy(t);shots.Add(name);Debug.Log("[UI-IDENTITY SHOT] "+state+" "+Screen.width+"x"+Screen.height);
+        }
+        static void Click(Button button)
+        {
+            Canvas.ForceUpdateCanvases();var corners=new Vector3[4];((RectTransform)button.transform).GetWorldCorners(corners);var position=RectTransformUtility.WorldToScreenPoint(null,(corners[0]+corners[2])*.5f);var e=new PointerEventData(EventSystem.current){position=position,button=PointerEventData.InputButton.Left};
+            var hits=new List<RaycastResult>();EventSystem.current.RaycastAll(e,hits);Assert.That(hits.Count,Is.GreaterThan(0));Assert.That(hits[0].gameObject.GetComponentInParent<Button>(),Is.EqualTo(button),"Decorative art must not intercept this click");ExecuteEvents.Execute(button.gameObject,e,ExecuteEvents.pointerClickHandler);
+        }
+        static void AssertInside(RectTransform rect)
+        {
+            var corners=new Vector3[4];rect.GetWorldCorners(corners);foreach(var p in corners){var s=RectTransformUtility.WorldToScreenPoint(null,p);Assert.That(s.x,Is.InRange(-1,Screen.width+1));Assert.That(s.y,Is.InRange(-1,Screen.height+1));}
+        }
+        [UnityTest,Timeout(480000)]public IEnumerator MenuCreatorCampaignPauseAndFourResolutionPresentation()
+        {
+            folder="Docs/UI/Identity_20261202_01/Captures/"+DateTime.UtcNow.ToString("yyyyMMddTHHmmssfff");Directory.CreateDirectory(folder);oldScale=Time.timeScale;oldMotion=EdrathUiTheme.ReducedMotion;EdrathUiTheme.ReducedMotion=false;priorRoot=Bootstrap.TestPersistenceRoot;priorAppearance=AppearanceProfileStore.TestRoot;Bootstrap.TestPersistenceRoot=Path.GetFullPath(folder+"/IsolatedSave");AppearanceProfileStore.TestRoot=Bootstrap.TestPersistenceRoot;GameView();
+            yield return EditorSceneManagerLoadBoot();
+            yield return Wait(()=>Object.FindAnyObjectByType<MainMenuPresentation>()?.Ready==true&&!Bootstrap.Instance.Scenes.IsLoading,"Main menu ready");
+            var menu=Object.FindAnyObjectByType<MainMenuView>();var presentation=Object.FindAnyObjectByType<MainMenuPresentation>();yield return new WaitForSecondsRealtime(.8f);
+            Assert.That(Object.FindObjectsByType<EventSystem>().Length,Is.EqualTo(1));Assert.That(menu.ContinueButton.interactable,Is.False,"Isolated new account has no fabricated save");
+            foreach(var size in new[]{new Vector2Int(1280,960),new Vector2Int(1920,1080),new Vector2Int(2560,1080),new Vector2Int(900,1600)})
+            {
+                yield return Resize(size.x,size.y);presentation.ApplyLayout(true);yield return null;AssertInside(presentation.MenuRect);AssertInside(menu.BeginButton.GetComponent<RectTransform>());Assert.That(menu.BeginButton.GetComponent<EdrathFrame>(),Is.Not.Null);yield return Capture("MainMenu");
+            }
+            yield return Resize(1920,1080);var preferences=Object.FindObjectsByType<Button>().Single(b=>b.name=="OpenPresentationSettings");Click(preferences);yield return null;Assert.That(presentation.PreferencesOpen,Is.True);yield return Capture("Preferences");
+            var reduced=Object.FindObjectsByType<Button>().Single(b=>b.name=="ReducedMotion");Time.timeScale=0;Click(reduced);Assert.That(EdrathUiTheme.ReducedMotion,Is.True);yield return new WaitForSecondsRealtime(.3f);var pausedPosition=presentation.BackgroundRect.anchoredPosition;yield return new WaitForSecondsRealtime(.3f);Assert.That(presentation.BackgroundRect.anchoredPosition.magnitude,Is.LessThanOrEqualTo(pausedPosition.magnitude+.01f));Click(Object.FindObjectsByType<Button>().Single(b=>b.name=="ClosePreferences"));yield return null;Assert.That(presentation.PreferencesOpen,Is.False);Time.timeScale=1;
+            Click(menu.BeginButton);yield return Wait(()=>Object.FindAnyObjectByType<CharacterCreatorView>()!=null,"Existing creator callback");var creator=Object.FindAnyObjectByType<CharacterCreatorView>();Assert.That(creator.LaunchCampaign,Is.True);Assert.That(creator.PreviewSprite,Is.Not.Null);yield return null;yield return Capture("CharacterCreator");
+            foreach(var button in creator.GetComponentsInChildren<Button>())Assert.That(button.GetComponent<EdrathFrame>(),Is.Not.Null,"Shared visual button kit "+button.name);
+            Click(creator.ConfirmButton);yield return Wait(()=>Bootstrap.Instance.Scenes.CurrentContentPath==PhaseSevenScenes.Reference&&!Bootstrap.Instance.Scenes.IsLoading,"Existing cumulative campaign",120);
+            yield return Wait(()=>Object.FindAnyObjectByType<ProtagonistSceneBinding>()?.Player!=null,"Actor ready",60);yield return new WaitForSecondsRealtime(1);yield return Capture("CampaignHUD");
+            var binding=Object.FindAnyObjectByType<ProtagonistSceneBinding>();Assert.That(binding.Player.GetComponent<CharacterVitals>().Alive,Is.True);var control=binding.OrbitControl;control.ApplyApplicationFocus(true);control.PauseWorld();yield return null;Assert.That(Object.FindAnyObjectByType<CameraPauseView>(),Is.Not.Null);Assert.That(Time.timeScale,Is.EqualTo(0));yield return Capture("Pause");
+            var resume=Object.FindObjectsByType<Button>().Single(b=>b.name=="ResumeWorld");Click(resume);yield return null;Assert.That(control.IsPaused,Is.False);Assert.That(Time.timeScale,Is.EqualTo(1));
+            File.WriteAllText("Docs/UI/Identity_20261202_01/LatestJourney.json",JsonUtility.ToJson(new Evidence{folder=folder,shots=shots.ToArray(),menuResolutions=4,eventSystems=1,isolatedSave=true,realCampaign=true},true));
+        }
+        IEnumerator EditorSceneManagerLoadBoot(){yield return UnityEditor.SceneManagement.EditorSceneManager.LoadSceneAsyncInPlayMode(PhaseOneScenes.Boot,new LoadSceneParameters(LoadSceneMode.Single));}
+        [Serializable]sealed class Evidence{public string folder;public string[] shots;public int menuResolutions,eventSystems;public bool isolatedSave,realCampaign;}
+        [UnityTearDown]public IEnumerator Cleanup()
+        {
+            Time.timeScale=1;EdrathUiTheme.ReducedMotion=oldMotion;
+            if(window!=null){selection.SetValue(window,previous);for(int i=added-1;i>=0;i--)groupType.GetMethod("RemoveCustomSize").Invoke(group,new object[]{first+i});window.Repaint();}
+            if(Bootstrap.Instance!=null&&!Bootstrap.Instance.Scenes.IsLoading){Bootstrap.Instance.Scenes.TryLoadMenu();float end=Time.realtimeSinceStartup+60;while(Bootstrap.Instance.Scenes.IsLoading&&Time.realtimeSinceStartup<end)yield return null;}
+            Bootstrap.TestPersistenceRoot=priorRoot;AppearanceProfileStore.TestRoot=priorAppearance;Time.timeScale=oldScale;
+        }
+    }
+}

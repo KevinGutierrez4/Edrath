@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76e22710ce312304bbe8a670ba57abe5, type: 3}
+  m_Name: F7CanonicalContent
+  m_EditorClassIdentifier: Edrath.Veldrath::Edrath.Veldrath.CanonicalVeldrathContent
+  Explorer: {fileID: 11400000, guid: 5496bf982480bf44994868508cb608bf, type: 2}
+  ExplorerVisualScale: 0.9111111
+  Wolf: {fileID: 11400000, guid: 5459ece016c67fa48856d56f04aba57f, type: 2}
+  BarkGuardian: {fileID: 11400000, guid: 682321cd13eb1944293345b0058f25a0, type: 2}
+  Deer: {fileID: 11400000, guid: 8f40aaadabb2cb249877fc0f5b937914, type: 2}
+  Stone: {fileID: 2100000, guid: 5bea14984eb242c488c2f6b44e50debe, type: 2}
+  Bark: {fileID: 2100000, guid: da2771214494dfa48a95f0021122df5b, type: 2}
+  Sap: {fileID: 2100000, guid: cafb45b7d8d158346ac1c5907afe03d9, type: 2}

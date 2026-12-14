@@ -1,0 +1,9 @@
+from pathlib import Path
+import shutil,json,hashlib
+r=Path('C:/Users/Kevin/EDRARH');doc=r/'Docs/Phase10/EntrancesImplementation_20261207';runtime=r/'Assets/Game/Scripts/Phase10/Runtime';target=runtime/'NivoriaAscentBackdrop.cs';assert not target.exists()
+shutil.copy2(doc/'Stage/NivoriaAscentBackdrop.cs',target);shutil.copy2(doc/'Stage/AscentHorizon.shader',r/'Assets/Game/Resources/Nivoria/Entrances/AscentHorizon.shader')
+p=runtime/'NivoriaPermafrostAscent.cs';s=p.read_text(encoding='utf-8');before=hashlib.sha256(p.read_bytes()).hexdigest();assert 'PresentAscentExterior(here)' not in s;s=s.replace('ascentRoot.SetActive(here);','ascentRoot.SetActive(here);PresentAscentExterior(here);',1).replace('j%6==0?Snow:Wood,false','Wood,false',1)
+needle='plank.transform.localRotation=Quaternion.LookRotation(tangent.sqrMagnitude>.00001f?tangent:dir);'
+s=s.replace(needle,needle+'if(j%9==0)foreach(int sign in new[]{-1,1}){var drift=Bevel("MountainWindblownEdgeSnow",p+side*sign*2.65f+Vector3.up*.035f,new Vector3(.45f,.04f,1.2f),Snow,false);drift.transform.localRotation=plank.transform.localRotation;}',1)
+needle='            for(int i=firstPiece;i<transform.childCount;i++)EApplyTexture(transform.GetChild(i));';assert needle in s;s=s.replace(needle,needle+'\n            MountainBackdrop(offset);',1);p.write_text(s,encoding='utf-8')
+(doc/'VisualFinishChanges.json').write_text(json.dumps({'source':p.relative_to(r).as_posix(),'before':before,'after':hashlib.sha256(p.read_bytes()).hexdigest(),'scope':'Local render-only backdrop, horizon mesh, exterior renderer visibility and windblown edge snow. Existing ramp/rail colliders, motor, combat, interactions, save and enemy logic unchanged.','newFiles':[target.relative_to(r).as_posix(),'Assets/Game/Resources/Nivoria/Entrances/AscentHorizon.shader']},indent=2),encoding='utf-8');print('Installed local mountain backdrop and render-only finish; traversal collider definitions unchanged')

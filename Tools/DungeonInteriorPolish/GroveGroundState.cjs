@@ -1,0 +1,4 @@
+const fs=require('node:fs'),path=require('node:path');const root=path.resolve(__dirname,'../..'),doc='Docs/Phase9/GroveGround_20261205_01';
+const p=path.join(root,'Docs/DevelopmentRoadmap/CurrentTaskState.json'),state=JSON.parse(fs.readFileSync(p,'utf8'));
+state.veldRathGroveGround20261205={authority:'Kevin: implement all six Grove ground/support improvements',dateLocal:'2026-12-05',updatedUtc:new Date().toISOString(),scope:'Arboleda only; preserve F9/F10 closures, other scenes, motor, camera and mechanics',status:'Terrain/support/root composition implemented; EditMode16/16, runtime and visual verification in progress',phaseClosureChanged:false,newBuildCreated:false,humanArtApproved:false,progress:doc+'/Progress.md',plan:doc+'/Plan.md',backup:'.phase-backups/GroveGround_20261205_01/Manifest.json'};
+fs.writeFileSync(p,JSON.stringify(state,null,2)+'\n');console.log('Grove task checkpoint saved; no phase status changed');

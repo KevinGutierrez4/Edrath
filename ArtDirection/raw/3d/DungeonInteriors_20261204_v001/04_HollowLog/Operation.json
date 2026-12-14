@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T22:48:01.594Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-04_HollowLog-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-01-01.png",
+  "referenceSha256": "1e1033978ad0b96c18e7cf72a5244312b32e10aeed824c4d96340c2ccd51ae05",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 12000
+  },
+  "task": {
+    "create_time": "2026-12-04T22:48:01.483Z",
+    "finish_time": "2026-12-04T22:48:46.065Z",
+    "model_family": "smart_mesh",
+    "model_ids": [
+      "01a2433e-e8f0-78e3-a495-eb55f167606a"
+    ],
+    "model_version": "Nexus-v1.0-20260214",
+    "status": "success",
+    "task_id": "01a2433e-3abc-76af-ac90-0b74bd67b84c",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T22:48:46.065Z"
+  },
+  "updatedUtc": "2026-12-04T22:48:57.635Z"
+}

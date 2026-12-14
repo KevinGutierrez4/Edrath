@@ -1,0 +1,27 @@
+{
+  "dateLocal": "2026-12-03",
+  "updatedUtc": "2026-12-03T13:10:07.785Z",
+  "authority": "User: lo que tenias que hacer eran las animaciones del personaje; segui",
+  "phase": 9,
+  "phaseClosed": false,
+  "phase2StatusUnchanged": true,
+  "humanArtApproved": false,
+  "status": "128 new walk/run poses integrated; 7 EditMode and 14 PlayMode final cases passed; cumulative build succeeded; native attempt02 running after turn interruption of attempt01",
+  "scene": "Assets/Scenes/VeldrathReference.unity",
+  "evidence": "ArtDirection/candidates/CharacterLocomotion_v003",
+  "gallery": "ArtDirection/candidates/CharacterLocomotion_v003/Gallery.html",
+  "build": "Builds/Windows/edrath-f9-cumulative-20261203-02/Edrath.exe",
+  "tests": {
+    "edit": 7,
+    "play": 14,
+    "combinations": 1024,
+    "captures": 256
+  },
+  "nativePending": "ArtDirection/candidates/CharacterLocomotion_v003/Processes/player-motion-v3-native-02/NativeResult.json",
+  "backup": ".phase-backups/CharacterLocomotionBefore_20261202_01/Manifest.json",
+  "pending": [
+    "Finish native regression and write final report with actual result",
+    "Human review of naturalness; no automatic artistic approval"
+  ],
+  "finalizationTool": "Tools/CharacterPolish/RecordMotionV3.cjs"
+}

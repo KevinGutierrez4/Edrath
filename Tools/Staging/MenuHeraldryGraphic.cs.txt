@@ -1,0 +1,61 @@
+    // Hand-drawn line work under the title; the four inlays echo the GDD's four
+    // regions, without suggesting an unlocked destination or adding narrative canon.
+    [RequireComponent(typeof(CanvasRenderer))]
+    public sealed class MenuHeraldryGraphic : UnityEngine.UI.MaskableGraphic
+    {
+        int region=-1,tick;float vision,clock;bool reduced;Color atmosphere;
+        public void SetFrame(int index,float influence,Color tint,bool reduce,float seconds)
+        {
+            bool changed=region!=index||Mathf.Abs(vision-influence)>.004f||reduced!=reduce;
+            region=index;vision=influence;atmosphere=tint;reduced=reduce;clock=reduce?0:seconds;
+            if(changed||!reduce&&++tick%3==0)SetVerticesDirty();
+        }
+        protected override void OnPopulateMesh(UnityEngine.UI.VertexHelper vh)
+        {
+            vh.Clear();var r=GetPixelAdjustedRect();if(r.width<80||r.height<8)return;
+            float s=Mathf.Min(1,r.height/40),y=r.center.y;
+            var metal=Color.Lerp(EdrathUiTheme.Brass,EdrathUiTheme.Curse,vision*.45f);metal.a=.72f;
+            var faint=metal;faint.a=.25f;
+            var seal=new Vector2(r.xMin+23*s,y);float radius=13*s;
+            for(int i=0;i<48;i++)
+            {
+                if(i%16<3)continue;
+                float a=i*Mathf.PI/24,b=(i+1)*Mathf.PI/24;
+                EdrathFrame.Line(vh,seal+new Vector2(Mathf.Cos(a),Mathf.Sin(a))*radius,seal+new Vector2(Mathf.Cos(b),Mathf.Sin(b))*radius,.7f*s,metal);
+            }
+            EdrathFrame.Line(vh,seal+new Vector2(-6,-7)*s,seal+new Vector2(2,8)*s,s,metal);
+            EdrathFrame.Line(vh,seal+new Vector2(2,8)*s,seal+new Vector2(7,-3)*s,s,metal);
+            EdrathFrame.Line(vh,seal+new Vector2(-3,-1)*s,seal+new Vector2(7,-3)*s,.7f*s,metal);
+            float start=r.xMin+45*s,end=r.xMax-98*s;
+            EdrathFrame.Line(vh,new Vector2(start,y),new Vector2(end,y),.65f*s,faint);
+            for(int side=-1;side<=1;side+=2)
+            {
+                Vector2 previous=new Vector2(start,y);
+                for(int j=1;j<=18;j++)
+                {
+                    float t=j/18f,x=Mathf.Lerp(start,end,t),bend=Mathf.Sin(t*Mathf.PI)*side*9*s;
+                    var p=new Vector2(x,y+bend);EdrathFrame.Line(vh,previous,p,.6f*s,faint);
+                    if(j%4==0)
+                    {
+                        var tip=p+new Vector2(9,side*6)*s;
+                        EdrathFrame.Line(vh,p,tip,.8f*s,metal);
+                        EdrathFrame.Line(vh,tip,p+new Vector2(4,side*1.5f)*s,.6f*s,metal);
+                    }
+                    previous=p;
+                }
+            }
+            for(int j=0;j<4;j++)
+            {
+                var c=new Vector2(r.xMax-(76-j*20)*s,y);float d=(j==region?3.4f:2.2f)*s;
+                var ink=metal;ink.a=j==region?.95f:.25f;
+                EdrathFrame.Line(vh,c+Vector2.left*d,c+Vector2.up*d,.8f*s,ink);EdrathFrame.Line(vh,c+Vector2.up*d,c+Vector2.right*d,.8f*s,ink);
+                EdrathFrame.Line(vh,c+Vector2.right*d,c+Vector2.down*d,.8f*s,ink);EdrathFrame.Line(vh,c+Vector2.down*d,c+Vector2.left*d,.8f*s,ink);
+            }
+            if(!reduced)
+            {
+                float t=Mathf.Repeat(clock*.045f,1);var p=new Vector2(Mathf.Lerp(start,end,t),y);
+                var light=Color.Lerp(atmosphere,EdrathUiTheme.Ivory,.75f);light.a=Mathf.Sin(t*Mathf.PI)*.38f;
+                EdrathFrame.Line(vh,p-Vector2.right*5*s,p+Vector2.right*5*s,.9f*s,light);
+            }
+        }
+    }

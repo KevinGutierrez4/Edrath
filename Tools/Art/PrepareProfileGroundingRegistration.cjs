@@ -1,0 +1,23 @@
+// Candidate registration only. Project existing hand/body landmarks through the measured raw-sheet transform.
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),{decode,encode,blank,pixel,put}=require('./BuildPixelMotionAssets.cjs');
+const folder='Docs/VisualAuditAndCamera/Evidence/profile-grounding-candidate-01',out=process.argv[2];if(!out||fs.existsSync(out))throw Error('Fresh registration review required.');fs.mkdirSync(out,{recursive:true});
+const candidate=JSON.parse(fs.readFileSync(folder+'/motion_frames.json')),motion=JSON.parse(fs.readFileSync('ArtDirection/candidates/Phase2Motion_v002/motion_frames.json')),parts=JSON.parse(fs.readFileSync('Assets/Game/Art/ModularAppearance_v001/parts.json'));
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex'),skin=new Set(['704b43','a8755f','cea184','edc8a0']),entries=[],review=blank(1280,640);
+const bindings=JSON.parse(fs.readFileSync('Docs/Verification/WeaponGrips/authoring-v3.json')).bindings;
+for(const f of candidate.frames.filter(f=>f.profileGrounding)){
+ const name=path.basename(f.path,'.png'),source=parts.sources.find(s=>s.name===name),old=motion.frames.find(e=>path.basename(e.path,'.png')===name),g=f.profileGrounding;
+ if(!source||!old)throw Error('Missing frame registration '+name);
+ const map=p=>[Math.round((80+(((p[0]+.5-80)/old.rowScale+old.hipSourceX)-f.hipSourceX)*f.rowScale-.5)*2)/2,Math.round((20+((g.originalBounds.minY+(p[1]+.5-20)/old.rowScale)-g.bodyBounds.minY)*f.rowScale-.5)*2)/2];
+ const next=JSON.parse(JSON.stringify(source)),im=decode(f.path),ref=decode(candidate.sourceSprites[f.direction].path);let l=ref.w,r=-1,top=-1;
+ for(let y=84;y<ref.h;y++)for(let x=0;x<ref.w;x++)if(pixel(ref,x,y)){l=Math.min(l,x);r=Math.max(r,x);top=Math.max(top,y);}
+ for(const key of ['left','right','waist','neck','shoulderLeft','shoulderRight'])next[key]=map(source[key]);
+ next.head=[(l+r)/2+f.headShiftX,top+f.headShiftY];next.cut=84+f.headShiftY;next.neck[1]=Math.max(next.cut,next.neck[1]);
+ const a=map([source.torso.x,source.torso.y]),b=map([source.torso.x+source.torso.w,source.torso.y+source.torso.h]);next.torso={x:Math.floor(a[0]),y:Math.floor(a[1]),w:Math.ceil(b[0])-Math.floor(a[0]),h:Math.ceil(b[1])-Math.floor(a[1])};
+ const handChecks=['left','right'].map(key=>{const p=next[key];let skinPixels=0;for(let y=Math.floor(p[1])-3;y<=Math.floor(p[1])+3;y++)for(let x=Math.floor(p[0])-3;x<=Math.floor(p[0])+3;x++){const c=pixel(im,x,y);if(c&&skin.has(c.subarray(0,3).toString('hex')))skinPixels++;}const activeWeapons=bindings.filter(b=>b.direction===f.direction&&b.hand.toLowerCase()===key).map(b=>b.kind);return{hand:key,point:p,skinPixels,activeWeapons,pass:activeWeapons.length?skinPixels>=8:skinPixels>0};});
+ let bottom=160;for(let y=0;y<im.h;y++)for(let x=0;x<im.w;x++)if(pixel(im,x,y))bottom=Math.min(bottom,y);
+ const row=f.direction===2?1:0,col=f.frame;for(let y=0;y<160;y++)for(let x=0;x<160;x++){const p=pixel(im,x,y);if(p)put(review,col*160+x,row*320+y,p);}
+ for(const [hand,color]of [['left',[199,141,171,255]],['right',[113,181,174,255]]]){const p=next[hand];for(let n=-4;n<=4;n++){put(review,col*160+Math.round(p[0])+n,row*320+Math.round(p[1]),Buffer.from(color));put(review,col*160+Math.round(p[0]),row*320+Math.round(p[1])+n,Buffer.from(color));}}
+ entries.push({path:source.path,candidate:f.path,before:sha(source.path),after:sha(f.path),metadata:f,old:source,next,handChecks,bottom,pass:bottom===20&&handChecks.every(h=>h.pass)});
+}
+const unchanged=candidate.frames.filter(f=>!f.profileGrounding).every(f=>sha('Assets/Game/Art/Phase2PixelMotion/MotionFrames/'+path.basename(f.path))===f.sha256),pass=entries.length===16&&entries.every(e=>e.pass)&&unchanged;
+fs.writeFileSync(out+'/registration.json',JSON.stringify({utc:new Date().toISOString(),status:'candidate not promoted',pass,unchangedOther176:unchanged,method:'Inverse old normalization to raw sheet coordinates, then new body-only transform; half-pixel hand/body landmarks. Exact approved head registration unchanged in pixel identity. Active grip palms require >=8 skin pixels; unused partially occluded landmarks require nonzero skin. This distinction follows the measured 48-pair Bow calibration, not a reduced active-palm threshold. Crosses are diagnostic overlays only.',entries},null,2)+'\n',{flag:'wx'});fs.writeFileSync(out+'/hand-landmarks.png',encode(review),{flag:'wx'});console.log(JSON.stringify({out,pass,frames:entries.length,unchangedOther176:unchanged,failures:entries.filter(e=>!e.pass).map(e=>({path:e.path,handChecks:e.handChecks,bottom:e.bottom}))}));if(!pass)process.exitCode=2;

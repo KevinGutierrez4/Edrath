@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T22:46:00.835Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-02_RootBankCorner-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-03-02.png",
+  "referenceSha256": "a27fb137456923d83e55bb2635f2ed4be93df0e205d423e6869ceab40faad88e",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 10000
+  },
+  "task": {
+    "create_time": "2026-12-04T22:46:00.456Z",
+    "finish_time": "2026-12-04T22:46:42.587Z",
+    "model_family": "smart_mesh",
+    "model_ids": [
+      "01a2433d-069b-724c-adc7-a095668b7502"
+    ],
+    "model_version": "Nexus-v1.0-20260214",
+    "status": "success",
+    "task_id": "01a2433c-61f9-7c23-833c-9343072c2b4a",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T22:46:42.587Z"
+  },
+  "updatedUtc": "2026-12-04T22:46:56.559Z"
+}

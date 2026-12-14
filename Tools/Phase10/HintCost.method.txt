@@ -1,0 +1,9 @@
+        [UnityTest,Timeout(360000)]public IEnumerator MeasureRuntimeControlHintFormattingCost()
+        {
+            string last=Edrath.InputSystem.EdrathControlPreferences.ControlsSummary;
+            long allocated=GC.GetAllocatedBytesForCurrentThread(),ticks=System.Diagnostics.Stopwatch.GetTimestamp();
+            for(int i=0;i<10;i++)last=Edrath.InputSystem.EdrathControlPreferences.ControlsSummary;
+            double ms=(System.Diagnostics.Stopwatch.GetTimestamp()-ticks)*1000d/System.Diagnostics.Stopwatch.Frequency;allocated=GC.GetAllocatedBytesForCurrentThread()-allocated;
+            File.WriteAllText(folder+"/ControlHintFormatting.json","{\"calls\":10,\"bytes\":"+allocated+",\"milliseconds\":"+ms.ToString("R",System.Globalization.CultureInfo.InvariantCulture)+"}");
+            Assert.IsTrue(last.Contains("CONTROLES"));Debug.Log("[NIVORIA_HINT_COST] bytes/call="+(allocated/10)+" ms/10="+ms);yield return null;
+        }

@@ -1,0 +1,39 @@
+{
+  "id": "phase9/tripo-studio/v001/mountainwide/export",
+  "kind": "mesh",
+  "class": "env-prop",
+  "status": "candidate",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/MountainWide/MountainWide.fbx",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/MountainWide/export-result.json",
+      "role": "derived"
+    }
+  ],
+  "tool": {
+    "script": "Tools/TripoStudio/Production.py",
+    "version": "1"
+  },
+  "params": {
+    "model": "v3.1-20260211",
+    "prompt_file": "ArtDirection/raw/3d/VeldrathStudio_v001/MountainWide/prompt-v002.txt",
+    "prompt_sha256": "acea719ab52b8428b36368392c19fa00f9e0a8064ae819c700c6c50597a87a32",
+    "server_label": "tripo-studio",
+    "target_triangles": 28000
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "spec:veldrath-studio-production-01",
+      "rev": 3
+    }
+  ],
+  "note": "Raw Studio candidate. No human artistic approval; no campaign replacement.",
+  "parent": [
+    "phase9/tripo-studio/v001/mountainwide/generation"
+  ]
+}

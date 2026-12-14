@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:25:04.778Z",
+  "id": "14_RootBarrier",
+  "model_id": "01a24348-7297-7e0e-982e-7ee94a8d8ec1",
+  "task_id": "01a2435f-f5cf-719b-9e97-0fcd34556c7b",
+  "export_id": "01a24360-10c8-73e8-b8ce-c77c9cd0f5a4",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/14_RootBarrier/14_RootBarrier.fbx",
+  "bytes": 2821724,
+  "sha256": "b8a6bc13f8df022619ab74e36bd21a55ce65fd026bd6a0d08c924b9fc7481f76",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

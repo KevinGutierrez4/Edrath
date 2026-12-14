@@ -1,0 +1,125 @@
+{
+  "id": "artdirection/candidates/protagonistparts-v001/sources",
+  "kind": "sheet",
+  "status": "candidate",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/Back-parts-source-v001.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/BackLeft-parts-source-v001.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/BackLeftPrompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/BackPrompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/BackRight-parts-source-v001.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/BackRightPrompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/Boots-views-source-v002.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/BootsPrompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/Brief.md",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/ClassicHair-views-source-v001.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/ClassicHairPrompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/Front-parts-source-v001.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/FrontLeft-parts-source-v001.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/FrontLeftPrompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/FrontPrompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/FrontRight-parts-source-v001.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/FrontRightPrompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/Grip-parts-source-v001.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/GripPrompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/Left-parts-source-v001.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/LeftPrompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/Pelvis-views-source-v002.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/PelvisPrompt.txt",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/Right-parts-source-v001.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/ProtagonistParts_v001/RightPrompt.txt",
+      "role": "source"
+    }
+  ],
+  "tool": {
+    "skill": "imagegen",
+    "script": "Built-in image_gen"
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "art:direction",
+      "rev": 2
+    }
+  ],
+  "params": {
+    "prompt_file": "ArtDirection/candidates/ProtagonistParts_v001/FrontPrompt.txt",
+    "identity": "Existing protagonist Idle_Front_0, all eight directional idle references, ART_DIRECTION v2",
+    "method": "Twelve source sheets: eight anatomical views plus grip hands, corrected boots and pelvis, and classic hair; original character not cut"
+  },
+  "note": "User explicitly authorized fresh modular character artwork to avoid bad anatomical cutouts, and delegated animation choice. 160 isolated sprite derivatives:128 anatomical bases,16 grips,16 classic hair variants. Candidate sheets inspected before palette normalization/import. No human artistic approval claimed."
+}

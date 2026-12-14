@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T22:46:59.293Z",
+  "id": "02_RootBankCorner",
+  "name": "Esquina curva de raíces",
+  "task_id": "01a2433c-61f9-7c23-833c-9343072c2b4a",
+  "model_id": "01a2433d-069b-724c-adc7-a095668b7502",
+  "model_version": "Nexus-v1.0-20260214",
+  "file": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/02_RootBankCorner/02_RootBankCorner.glb",
+  "bytes": 3556112,
+  "sha256": "70d84481b48dae86cbf650bda577c280891b6797994e5197aada478fd7768edb",
+  "stats": {
+    "triangles": 9973,
+    "primitives": 1,
+    "uv": true,
+    "materials": 1,
+    "images": 3,
+    "textures": 3,
+    "extensionsRequired": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "extensionsUsed": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ]
+  },
+  "requestedFaces": 10000,
+  "withinRequestedBudget": true,
+  "within30000": true,
+  "unityIntegrated": false,
+  "humanModelApproved": false
+}

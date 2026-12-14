@@ -1,0 +1,1 @@
+{"name":"Edrath.VFXQualityTest.Editor","references":["Edrath.VFXQualityTest","Unity.RenderPipelines.Core.Runtime","Unity.RenderPipelines.Universal.Runtime"],"includePlatforms":["Editor"],"autoReferenced":false}

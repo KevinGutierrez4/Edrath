@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-04T23:22:21.965Z",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "edrath-living-fbx-20261204-02_rootbankcorner",
+  "arguments": {
+    "source_model_id": "01a2433d-069b-724c-adc7-a095668b7502",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "pack_uv": false,
+    "name": "02_RootBankCorner",
+    "idempotency_key": "edrath-living-fbx-20261204-02_rootbankcorner"
+  },
+  "task": {
+    "create_time": "2026-12-04T23:22:21.015Z",
+    "export_id": "01a2435d-b83a-7701-ab1f-7a1fab5f6f74",
+    "finish_time": "2026-12-04T23:22:25.212Z",
+    "model_family": "smart_mesh",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a2435d-a7c8-73a6-8fca-1a2aabe7daa4",
+    "task_type": "export_model",
+    "update_time": "2026-12-04T23:22:25.212Z"
+  }
+}

@@ -1,0 +1,177 @@
+[
+  {
+    "name": "DryTree",
+    "subject": "one tall dead deciduous tree, thick tapering trunk, bare angular branches, exposed base roots",
+    "height": 6.6,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/DryTree.prompt.txt"
+  },
+  {
+    "name": "TwistedTree",
+    "subject": "one ancient twisted tree, contorted asymmetrical trunk and sparse dead branches, hollow knot, no face",
+    "height": 5.8,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/TwistedTree.prompt.txt"
+  },
+  {
+    "name": "WitheredTree",
+    "subject": "one tall partially withered tree, broken ragged canopy of muted olive leaves, many bare branches",
+    "height": 7.2,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/WitheredTree.prompt.txt"
+  },
+  {
+    "name": "FallenLog",
+    "subject": "one fallen decaying log lying horizontally, cracked broken end, restrained dark moss, broad readable silhouette",
+    "height": 1.1,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/FallenLog.prompt.txt"
+  },
+  {
+    "name": "ExposedRoots",
+    "subject": "one broad tangled set of exposed old tree roots, bark brown, spreading low, no tree crown",
+    "height": 0.7,
+    "ground": true,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/ExposedRoots.prompt.txt"
+  },
+  {
+    "name": "DarkShrub",
+    "subject": "one dark forest shrub, irregular rounded silhouette, clustered muted leaves and dry twigs",
+    "height": 1.15,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/DarkShrub.prompt.txt"
+  },
+  {
+    "name": "WitheredFern",
+    "subject": "one withered fern with drooping segmented fronds, olive brown and dark green, recognizable fronds",
+    "height": 0.8,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/WitheredFern.prompt.txt"
+  },
+  {
+    "name": "Broadleaf",
+    "subject": "one broadleaf woodland plant with five broad ragged leaves, low stem, muted blue green",
+    "height": 0.75,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/Broadleaf.prompt.txt"
+  },
+  {
+    "name": "VioletBuds",
+    "subject": "one withered woodland plant with several small dusky violet buds, dark stems, sparse small leaves",
+    "height": 0.65,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/VioletBuds.prompt.txt"
+  },
+  {
+    "name": "ForestThicket",
+    "subject": "one tangled forest thicket, thin interlaced woody stems, sparse dark foliage, irregular top",
+    "height": 1.25,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/ForestThicket.prompt.txt"
+  },
+  {
+    "name": "DryGrass",
+    "subject": "one clump of dry brown grass, irregular pointed blades, sparse bending stems",
+    "height": 0.45,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/DryGrass.prompt.txt"
+  },
+  {
+    "name": "DarkGrass",
+    "subject": "one clump of dark muted green grass, many angular blades, readable silhouette",
+    "height": 0.38,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/DarkGrass.prompt.txt"
+  },
+  {
+    "name": "TallGrass",
+    "subject": "one tuft of tall withered grass, long bent dark blades and a few dry seed heads",
+    "height": 0.85,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/TallGrass.prompt.txt"
+  },
+  {
+    "name": "SmallFlowers",
+    "subject": "one small woodland plant with a few tiny pale desaturated flowers, dark leaves, low asymmetric silhouette",
+    "height": 0.35,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/SmallFlowers.prompt.txt"
+  },
+  {
+    "name": "Mushrooms",
+    "subject": "one small cluster of woodland mushrooms, three uneven grey brown caps, short stems, no glow",
+    "height": 0.28,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/Mushrooms.prompt.txt"
+  },
+  {
+    "name": "HarvestPlant",
+    "subject": "one recognizable low harvestable herb, three pairs of serrated muted green leaves, a small seed head",
+    "height": 0.5,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/HarvestPlant.prompt.txt"
+  },
+  {
+    "name": "Vines",
+    "subject": "one hanging tangle of sparse forest vines, thin dark brown ropes with occasional muted olive leaves, separated trailing strands",
+    "height": 1.8,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/Vines.prompt.txt"
+  },
+  {
+    "name": "SmallRoots",
+    "subject": "one small tangled patch of thin exposed brown roots, low spreading horizontal shape",
+    "height": 0.23,
+    "ground": true,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/SmallRoots.prompt.txt"
+  },
+  {
+    "name": "DryLeaves",
+    "subject": "one small scattered group of dry brown leaves, distinct irregular leaf shapes, top down oblique view",
+    "height": 0.2,
+    "ground": true,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/DryLeaves.prompt.txt"
+  },
+  {
+    "name": "CorruptedPlant",
+    "subject": "one withered twisted thorn plant with tiny dark purple lesions, restrained violet accent, no magic aura or face",
+    "height": 0.65,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/CorruptedPlant.prompt.txt"
+  },
+  {
+    "name": "FlowerGroup",
+    "subject": "one small irregular group of five woodland flowers, tiny dusty cream and muted violet petals, dark stems and leaves",
+    "height": 0.42,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/FlowerGroup.prompt.txt"
+  },
+  {
+    "name": "DryTreeB",
+    "subject": "one tall dead tree with a leaning trunk and split crown, asymmetrical broken branches, distinct from a straight tree",
+    "height": 5.9,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/DryTreeB.prompt.txt"
+  },
+  {
+    "name": "TwistedTreeB",
+    "subject": "one old low twisted tree leaning opposite with hooked bare branches and a few dying olive leaves",
+    "height": 5.5,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/TwistedTreeB.prompt.txt"
+  },
+  {
+    "name": "DarkShrubB",
+    "subject": "one wide low forest shrub with a gap in its irregular dark olive foliage and some protruding dry stems",
+    "height": 0.8,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/DarkShrubB.prompt.txt"
+  },
+  {
+    "name": "DarkGrassB",
+    "subject": "one sparse low clump of dark grass, bent angular blades swept to one side",
+    "height": 0.3,
+    "ground": false,
+    "prompt": "ArtDirection/candidates/Phase7Vegetation_v001/DarkGrassB.prompt.txt"
+  }
+]

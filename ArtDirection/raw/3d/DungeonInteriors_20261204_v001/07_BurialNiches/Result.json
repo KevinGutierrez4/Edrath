@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T22:52:01.873Z",
+  "id": "07_BurialNiches",
+  "name": "Nichos funerarios",
+  "task_id": "01a24341-0051-7ac3-811c-e6ec45d6112b",
+  "model_id": "01a24341-bb9a-7e43-b2ec-c350d1727b95",
+  "model_version": "Nexus-v1.0-20260214",
+  "file": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/07_BurialNiches/07_BurialNiches.glb",
+  "bytes": 4931636,
+  "sha256": "7483cc973f6b452d4b9ee29ff8b15bc8186b1082806a4df8bb90f0aeca7e69f8",
+  "stats": {
+    "triangles": 10806,
+    "primitives": 1,
+    "uv": true,
+    "materials": 1,
+    "images": 3,
+    "textures": 3,
+    "extensionsRequired": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "extensionsUsed": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ]
+  },
+  "requestedFaces": 12000,
+  "withinRequestedBudget": true,
+  "within30000": true,
+  "unityIntegrated": false,
+  "humanModelApproved": false
+}

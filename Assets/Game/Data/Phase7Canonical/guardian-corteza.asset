@@ -1,0 +1,130 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b52b6eaf640b8b44ab16c8658a25025c, type: 3}
+  m_Name: guardian-corteza
+  m_EditorClassIdentifier: Edrath.Enemies::Edrath.Enemies.EnemyDefinition
+  Id: veldrath:guardian-corteza
+  DisplayName: "Guardi\xE1n de Corteza"
+  Role: 6
+  PrototypeOnly: 0
+  CanonicalDesignReference: "GDD v3 \xA78.1, \xA78.5; F7 scope A 2026-11-17"
+  DirectionalArt: {fileID: 11400000, guid: 7a77b24573781214b8b6f88c765c9259, type: 2}
+  Vitals: {fileID: 11400000, guid: f8eb66fb543b0aa42adf5078e2ba2802, type: 2}
+  MaximumDefense: 25
+  ArmoredDamageMultiplier: 0.25
+  PhysicalMultiplier: 1
+  MagicMultiplier: 1
+  ControlDurationMultiplier: 1
+  MagicArmorMultiplier: 0.25
+  RecoveryArmorMultiplier: 0.25
+  PreciseRecoveryMultiplier: 1
+  Radius: 0.6
+  Height: 2.4
+  HoverHeight: 0
+  PatrolSpeed: 1.3
+  ChaseSpeed: 2.7
+  SightRange: 9
+  KeepSightRange: 12
+  SightAngle: 220
+  KeepSightAngle: 260
+  ReactionSeconds: 0.3
+  MemorySeconds: 2.5
+  LeashRadius: 16
+  DecisionInterval: 0.1
+  RepathInterval: 0.25
+  PatrolWait: 0.8
+  PreferredDistance: 0
+  PatrolOffsets:
+  - {x: -1.3, y: 0, z: 0}
+  - {x: 1.3, y: 0, z: 0}
+  PatrolWaits: []
+  Acceleration: 8
+  TurnSpeed: 360
+  ArrivalDistance: 0.2
+  SearchSeconds: 3
+  SearchAngle: 65
+  InvestigationTravelSeconds: 8
+  ReturnTravelSeconds: 12
+  ReacquireDelay: 1
+  StuckSeconds: 2
+  ProgressDistance: 0.08
+  NavigationRetrySeconds: 0.8
+  NavigationRetryCount: 2
+  PhaseTwoFraction: 0.5
+  PhaseChangeSeconds: 1
+  Coins: 14
+  BasicMaterials: 1
+  EliteMaterials: 1
+  BossMaterials: 0
+  Accent: {r: 0.3764706, g: 0.47843137, b: 0.52156866, a: 1}
+  Views:
+  - {fileID: 8830940070863543067, guid: 7a77b24573781214b8b6f88c765c9259, type: 2}
+  - {fileID: -5837782354545127581, guid: 7a77b24573781214b8b6f88c765c9259, type: 2}
+  - {fileID: -7124540954129665406, guid: 7a77b24573781214b8b6f88c765c9259, type: 2}
+  - {fileID: 6021823981228030941, guid: 7a77b24573781214b8b6f88c765c9259, type: 2}
+  - {fileID: -1245158224908732655, guid: 7a77b24573781214b8b6f88c765c9259, type: 2}
+  - {fileID: -8982829093291789557, guid: 7a77b24573781214b8b6f88c765c9259, type: 2}
+  - {fileID: -6095627714164913228, guid: 7a77b24573781214b8b6f88c765c9259, type: 2}
+  - {fileID: 2076199281752415611, guid: 7a77b24573781214b8b6f88c765c9259, type: 2}
+  Attacks:
+  - Label: Barrido de corteza
+    Delivery: 0
+    Damage: 15
+    DefenseDamage: 0
+    Range: 2.9
+    ArcDegrees: 120
+    Windup: 0.85
+    ActiveSeconds: 0.32
+    Recovery: 1.05
+    Cooldown: 0.55
+    ProjectileSpeed: 8
+    ProjectileRadius: 0.12
+    ProjectileRange: 14
+    BurstRadius: 3
+    RadialOriginHeight: 1
+    ProjectileCount: 1
+    MinimumPhase: 1
+    MinimumRange: 0
+    MaximumPhase: 2
+    Critical: 0
+    CriticalMultiplier: 1.5
+    Kind: 1
+    Affliction: 0
+    StatusDuration: 3
+    StatusDamage: 2
+    Telegraph: {r: 0.7490196, g: 0.47058824, b: 0.29411766, a: 1}
+  - Label: "Golpe de ra\xEDces"
+    Delivery: 0
+    Damage: 18
+    DefenseDamage: 0
+    Range: 3.5
+    ArcDegrees: 360
+    Windup: 1.25
+    ActiveSeconds: 0.35
+    Recovery: 1.25
+    Cooldown: 0.55
+    ProjectileSpeed: 8
+    ProjectileRadius: 0.12
+    ProjectileRange: 14
+    BurstRadius: 3
+    RadialOriginHeight: 1
+    ProjectileCount: 1
+    MinimumPhase: 1
+    MinimumRange: 0
+    MaximumPhase: 2
+    Critical: 0
+    CriticalMultiplier: 1.5
+    Kind: 1
+    Affliction: 0
+    StatusDuration: 3
+    StatusDamage: 2
+    Telegraph: {r: 0.7490196, g: 0.47058824, b: 0.29411766, a: 1}

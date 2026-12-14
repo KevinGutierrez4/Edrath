@@ -1,0 +1,19 @@
+// Integrate the reviewed 48-piece candidate without changing GUIDs, bounds or default identity.
+const fs=require('fs'),path=require('path'),crypto=require('crypto'),cp=require('child_process');
+const sha=p=>crypto.createHash('sha256').update(fs.readFileSync(p)).digest('hex');
+const adaptive=process.argv.includes('--adaptive-04'),folder='ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_'+(adaptive?'04':'03'),report=JSON.parse(fs.readFileSync(folder+'/registration.json')),gate=JSON.parse(fs.readFileSync(folder+'/audit.json'));
+const backup=adaptive?'.phase-backups/VisualAuditHair_20261106_02':'.phase-backups/VisualAuditHair_20261105_01',partsPath='Assets/Game/Art/ModularAppearance_v001/parts.json',ledger='ArtDirection/assets.jsonl';
+if(fs.existsSync(backup)||!gate.pass||report.entries.length!==48)throw Error('Fresh backup and 48 passed candidates required.');
+for(const e of report.entries)if(sha(e.path)!==e.before||sha(e.candidate)!==e.after)throw Error('Changed hair source/candidate '+e.path);
+const data=JSON.parse(fs.readFileSync(partsPath)),beforeDefault=data.sources.filter(s=>s.name.startsWith('Idle_')).map(s=>({path:s.path,sha256:sha(s.path)}));
+const files=[...report.entries.flatMap(e=>[e.path,e.path+'.meta']),partsPath,ledger,'Assets/Game/Resources/ModularAppearanceLibrary.asset'];const changes=[];
+for(const p of files){const q=backup+'/'+p,b=fs.readFileSync(p);fs.mkdirSync(path.dirname(q),{recursive:true});fs.writeFileSync(q,b,{flag:'wx'});if(!b.equals(fs.readFileSync(q)))throw Error('Backup mismatch '+p);changes.push({path:p,before:sha(p),backup:q});}
+for(const e of report.entries){const piece=data.pieces.find(p=>p.path===e.path);if(!piece||JSON.stringify(piece.bounds)!==JSON.stringify(e.bounds))throw Error('Unexpected piece bounds');fs.writeFileSync(e.path,fs.readFileSync(e.candidate));piece.sha256=e.after;piece.source=report.raw;piece.sourceBounds={x:e.sourceBounds[0],y:e.sourceBounds[1],w:e.sourceBounds[2],h:e.sourceBounds[3]};piece.visualRefinement={report:folder+'/registration.json',method:report.method};}
+if(!data.sheets.some(s=>s.path===report.raw))data.sheets.push({path:report.raw,sha256:sha(report.raw)});
+fs.writeFileSync(partsPath,JSON.stringify(data,null,2)+'\n');
+for(const e of beforeDefault)if(sha(e.path)!==e.sha256)throw Error('Default source changed.');
+fs.writeFileSync(backup+'/Manifest.json',JSON.stringify({utc:new Date().toISOString(),reason:'48 reviewed modular hair silhouettes; original default identity, GUIDs, canvas, PPU, pivots and registered bounds preserved. Post-import gameplay review still required.',changes,protectedDefault:beforeDefault},null,2)+'\n',{flag:'wx'});
+const prior=fs.readFileSync(ledger,'utf8').trim().split('\n').map(JSON.parse).filter(r=>r.files.some(f=>f.path===partsPath)).at(-1);for(const key of ['schema','rev','ts','status'])delete prior[key];
+prior.parent=[...new Set([...(prior.parent||[]),'artdirection/candidates/visualauditenhancement-v002/hair-source-02'])];prior.inputs=[...(prior.inputs||[]),{path:folder+'/registration.json'}];prior.note+=' Reviewed hair silhouettes 48/48 promoted with unchanged default identity and sprite registration; native art review pending. No human approval granted.';
+const record=folder+'/integration.record.json';if(fs.existsSync(record))throw Error('Integration already recorded');fs.writeFileSync(record,JSON.stringify(prior,null,2)+'\n',{flag:'wx'});cp.execFileSync(process.execPath,['Tools/Art/RegisterModularArtwork.cjs',record],{stdio:'inherit'});
+console.log(JSON.stringify({backup,promoted:report.entries.length,libraryChanged:sha('Assets/Game/Resources/ModularAppearanceLibrary.asset')!==changes.find(c=>c.path.endsWith('ModularAppearanceLibrary.asset')).before,remaining:'Unity import, EditMode/PlayMode and visual before/after.'}));

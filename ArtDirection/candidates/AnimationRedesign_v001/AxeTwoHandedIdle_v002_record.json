@@ -1,0 +1,28 @@
+{
+  "id": "animation-redesign/axetwohandedidle-v002",
+  "kind": "sheet",
+  "source": "generated",
+  "status": "candidate",
+  "tool": {
+    "skill": "imagegen",
+    "mode": "built-in"
+  },
+  "params": {
+    "prompt_file": "ArtDirection/candidates/AnimationRedesign_v001/AxeTwoHandedIdle_v002_prompt_actual.txt",
+    "transparent_background": true
+  },
+  "parent": [
+    "animation-redesign/axe-twohand-idle-v001"
+  ],
+  "files": [
+    {
+      "path": "ArtDirection/candidates/AnimationRedesign_v001/AxeTwoHandedIdle_v002_source.png",
+      "role": "source"
+    },
+    {
+      "path": "ArtDirection/candidates/AnimationRedesign_v001/AxeTwoHandedIdle_v002_prompt_actual.txt",
+      "role": "metadata"
+    }
+  ],
+  "note": "Diagonal corrected; remains a neutral pose candidate, not a completed cycle. Other cells will be compared before any promotion."
+}

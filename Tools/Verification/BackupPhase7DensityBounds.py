@@ -1,0 +1,2 @@
+import pathlib,shutil,json,hashlib
+root=pathlib.Path(__file__).resolve().parents[2];p=root/'Assets/Scenes/VeldrathReference.unity';folder=root/'.phase-backups/Phase7DensityBoundsBefore_20261116_01';assert not folder.exists();folder.mkdir();q=folder/p.name;shutil.copy2(p,q);h=hashlib.sha256(p.read_bytes()).hexdigest();assert hashlib.sha256(q.read_bytes()).hexdigest()==h;(folder/'Manifest.json').write_text(json.dumps(dict(path=p.relative_to(root).as_posix(),sha256=h)),encoding='utf-8');print('Current scene preserved before bounds-only repair.')

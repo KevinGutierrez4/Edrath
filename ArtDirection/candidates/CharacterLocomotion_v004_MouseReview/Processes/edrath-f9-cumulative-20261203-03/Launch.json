@@ -1,0 +1,21 @@
+{
+  "action": "build",
+  "id": "edrath-f9-cumulative-20261203-03",
+  "args": [
+    "-batchmode",
+    "-projectPath",
+    "C:\\Users\\Kevin\\EDRARH",
+    "-nographics",
+    "-logFile",
+    "C:\\Users\\Kevin\\EDRARH\\ArtDirection\\candidates\\CharacterLocomotion_v004_MouseReview\\Processes\\edrath-f9-cumulative-20261203-03\\Editor.log",
+    "-executeMethod",
+    "Edrath.StudioMap.Editor.CharacterMouseReviewBuild.Batch",
+    "-sector-action",
+    "build",
+    "-sector-id",
+    "edrath-f9-cumulative-20261203-03"
+  ],
+  "startedUtc": "2026-12-03T14:42:47.039Z",
+  "pid": 7904,
+  "background": true
+}

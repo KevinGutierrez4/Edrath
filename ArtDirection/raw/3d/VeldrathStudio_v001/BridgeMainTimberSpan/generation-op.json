@@ -1,0 +1,31 @@
+{
+  "utc": "2026-11-25T22:29:18.391075+00:00",
+  "creation_tool": "tripo_text_to_model",
+  "idempotency_key": "veldrath-studio-v001-BridgeMainTimberSpan-generation-01",
+  "arguments": {
+    "prompt_text": "A broad flat timber bridge span, 8 meters long and 6 meters clear walkway width, thick worn brown oak planks, low timber side rails, massive stone supports underneath, open unobstructed entrances at both ends. Straight level walkable deck, strong horizontal silhouette. Same coherent stylized fantasy environment kit for Veldrath, a withered green forest with ancient ruins. Warm charcoal grey stone, weathered dark brown oak, muted olive and sage moss. Painterly restrained 2K textures, chunky readable forms for a 2.5D pixel-art character world, clean substantial geometry, no photorealism, no tiny noisy details, no floating disconnected pieces, no characters, no logos or lettering, isolated single asset, no ground or background geometry.",
+    "family": "hd",
+    "model_version": "v3.1-20260211",
+    "texture": true,
+    "texture_quality": "standard",
+    "pbr": true,
+    "quad": false,
+    "face_limit": 16000,
+    "idempotency_key": "veldrath-studio-v001-BridgeMainTimberSpan-generation-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T22:29:21.635Z",
+    "finish_time": "2026-11-25T22:30:29.899Z",
+    "model_family": "hd",
+    "model_ids": [
+      "01a214d4-f30b-7e7e-ad1f-ceea71ab9741"
+    ],
+    "model_version": "v3.1-20260211",
+    "status": "success",
+    "task_id": "01a214d3-e851-7532-8cf4-c85753072c92",
+    "task_type": "text_to_model",
+    "update_time": "2026-11-25T22:30:29.899Z"
+  },
+  "lastReadUtc": "2026-11-25T22:30:38.007149+00:00"
+}

@@ -1,0 +1,5 @@
+const fs=require('fs');const {decode,pixel}=require('./BuildPixelMotionAssets.cjs');
+const file='Assets/Game/Art/ModularAppearance_v001/parts.json',backup='ArtDirection/candidates/ModularAppearance_v001/parts_pass2.json';if(fs.existsSync(backup))throw Error('Already corrected');fs.copyFileSync(file,backup);
+const data=JSON.parse(fs.readFileSync(file)),motion=JSON.parse(fs.readFileSync('ArtDirection/candidates/Phase2Motion_v002/motion_frames.json')),map=new Map(motion.frames.map(f=>[f.path,f]));
+let changed=0;for(const source of data.sources){const m=map.get(source.path);if(!m)continue;const im=decode(motion.sourceSprites[m.direction].path);let l=im.w,r=-1,top=-1;for(let y=84;y<im.h;y++)for(let x=0;x<im.w;x++)if(pixel(im,x,y)){l=Math.min(l,x);r=Math.max(r,x);top=Math.max(top,y);}const head=[(l+r)/2+m.headShiftX,top+m.headShiftY];if(JSON.stringify(source.head)!==JSON.stringify(head))changed++;source.head=head;source.cut=84+m.headShiftY;}
+fs.writeFileSync(file,JSON.stringify(data,null,2)+'\n');console.log(JSON.stringify({correctedMotionRegistrations:changed,sources:data.sources.length,backup}));

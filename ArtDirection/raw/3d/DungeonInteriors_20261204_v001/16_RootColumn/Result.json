@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T23:01:31.788Z",
+  "id": "16_RootColumn",
+  "name": "Columna con raíces",
+  "task_id": "01a24349-a5a6-7de9-8e8f-4d286ec55916",
+  "model_id": "01a2434a-4ae6-789e-8c0b-e72940bae308",
+  "model_version": "Nexus-v1.0-20260214",
+  "file": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/16_RootColumn/16_RootColumn.glb",
+  "bytes": 4425516,
+  "sha256": "5e69c1a8e494370e41d8e72a7b9092ae705a27832d0beec367b5caa1949afa16",
+  "stats": {
+    "triangles": 11703,
+    "primitives": 1,
+    "uv": true,
+    "materials": 1,
+    "images": 3,
+    "textures": 3,
+    "extensionsRequired": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "extensionsUsed": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ]
+  },
+  "requestedFaces": 12000,
+  "withinRequestedBudget": true,
+  "within30000": true,
+  "unityIntegrated": false,
+  "humanModelApproved": false
+}

@@ -1,0 +1,1480 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9700bf883b48bd4488369b3433123d13, type: 3}
+  m_Name: Selection
+  m_EditorClassIdentifier: Edrath.CartoonFXGallery::Edrath.CartoonFXGallery.CartoonFXCatalogue
+  edition: Cartoon FX Remaster Free R 1.5.1
+  humanArtisticApproval: PENDIENTE
+  entries:
+  - id: 0c2509361b13505428ce788b7f846686
+    title: "Defensa \xB7 cruce de acero"
+    category: Bloqueos
+    use: "Bloqueo / se\xF1al fr\xEDa contenida"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Sword Trails/Ice/CFXR4
+      Sword Hit ICE (Cross).prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 888444077320411739, guid: 0c2509361b13505428ce788b7f846686, type: 3}
+    adaptation: {fileID: 2582257382453386203, guid: 29f22c2713784f64ab581e5d55a01ebc, type: 3}
+    tint: {r: 0.6509804, g: 0.70980394, b: 0.7254902, a: 1}
+    scale: 0.6
+    duration: 0.32
+    opacity: 0.9
+    selected: 1
+    decision: CONSERVAR
+    weapon: Defensa
+    artisticReason: "Destello angular compacto a 80 ms; fragmentos fr\xEDos breves
+      a 200 ms, sin halo persistente a 850 ms. Comunica contacto met\xE1lico."
+    changes: Sin cambios de variante; contacto presentado a altura de torso.
+    recommended: 1
+    adjustmentApplied: 0
+    previewHeight: 0.95
+  - id: 6718dc24203da53468af9ada8fef7d6d
+    title: "Parada \xB7 filo de plata"
+    category: Bloqueos
+    use: "Parada / confirmaci\xF3n puntual"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Electric/CFXR3
+      Hit Electric C (Air).prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 1141330259687333427, guid: 6718dc24203da53468af9ada8fef7d6d, type: 3}
+    adaptation: {fileID: 3555791977840643602, guid: 5f273af3d0e91a94f8618203de7f92d6, type: 3}
+    tint: {r: 0.827451, g: 0.8627451, b: 0.8784314, a: 1}
+    scale: 0.62
+    duration: 0.25
+    opacity: 0.95
+    selected: 1
+    decision: AJUSTAR
+    weapon: Defensa
+    artisticReason: "A 80 ms domina una c\xFApula blanca y aparecen arcos; la se\xF1al
+      se confunde con electricidad y se dispersa a 200 ms."
+    changes: "Retirar c\xFApula y arcos el\xE9ctricos; dos r\xE1fagas de destellos
+      rectos de plata, cortos y concentrados."
+    recommended: 1
+    adjustmentApplied: 1
+    previewHeight: 1
+  - id: 798157bad7358b04499c9d71cd3c0d9b
+    title: "Hacha \xB7 chispas de forja"
+    category: Chispas
+    use: "Hacha / colisi\xF3n met\xE1lica"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Electric/CFXR2
+      Sparks Rain.prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 763799897560185588, guid: 798157bad7358b04499c9d71cd3c0d9b, type: 3}
+    adaptation: {fileID: 2290670379398777219, guid: dc0646ebd5bbd1c4b9305d98179fae31, type: 3}
+    tint: {r: 0.81960785, g: 0.6666667, b: 0.45490196, a: 1}
+    scale: 0.65
+    duration: 0.35
+    opacity: 0.95
+    selected: 1
+    decision: AJUSTAR
+    weapon: Hacha
+    artisticReason: "Los pocos puntos descendentes de 80/200 ms son d\xE9biles; la
+      lluvia tard\xEDa no expresa una colisi\xF3n contundente."
+    changes: "Sustituir emisi\xF3n continua por una r\xE1faga de diez chispas, gravedad
+      y arco corto."
+    recommended: 1
+    adjustmentApplied: 1
+    previewHeight: 0.95
+  - id: 2b987d41506d172419fa18578f6ac380
+    title: "Estoque \xB7 arco fino"
+    category: Cortes
+    use: "Estoque / trayectoria, no animaci\xF3n nueva"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Sword Trails/Plain/CFXR4
+      Sword Trail PLAIN (360 Thin Spiral).prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 6703250321131892297, guid: 2b987d41506d172419fa18578f6ac380, type: 3}
+    adaptation: {fileID: 5801508351674293098, guid: 27e83df4f009b804a9cda1c873ba74c1, type: 3}
+    tint: {r: 0.7137255, g: 0.6627451, b: 0.5921569, a: 1}
+    scale: 0.52
+    duration: 0.32
+    opacity: 0.9
+    selected: 1
+    decision: DESCARTAR
+    weapon: Estoque
+    artisticReason: 'El arco gira de un lado al otro entre 80 y 200 ms: es un barrido
+      circular, incompatible con una estocada dirigida.'
+    changes: "Conservar como referencia; no recomendar para integraci\xF3n. No deformar
+      la malla circular para simular una estocada."
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: b85d21f3b8fed714bacf0c4fd50fa512
+    title: "Estoque \xB7 cruce preciso"
+    category: Cortes
+    use: Estoque / corte breve
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Sword Trails/Plain/CFXR4
+      Sword Hit PLAIN (Cross).prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 8525990746615576120, guid: b85d21f3b8fed714bacf0c4fd50fa512, type: 3}
+    adaptation: {fileID: 4705983507741158656, guid: c089c536f3938634382444aba84b73dc, type: 3}
+    tint: {r: 0.80784315, g: 0.7764706, b: 0.6666667, a: 1}
+    scale: 0.7
+    duration: 0.28
+    opacity: 0.9
+    selected: 1
+    decision: CONSERVAR
+    weapon: Estoque
+    artisticReason: Cruz fina y puntual a 80 ms; solo dos acentos diagonales a 200
+      ms. Se extingue sin cubrir la silueta.
+    changes: Variante intacta; referencia de contacto a la altura del torso.
+    recommended: 1
+    adjustmentApplied: 0
+    previewHeight: 1
+  - id: bbeeb0ddc21369746aaaae5c5c1c09cf
+    title: "Estado \xB7 niebla venenosa"
+    category: Estados
+    use: Veneno / volumen, legibilidad pendiente
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Misc/CFXR2 Poison
+      Cloud.prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 4425129568585013132, guid: bbeeb0ddc21369746aaaae5c5c1c09cf, type: 3}
+    adaptation: {fileID: 100838274652603994, guid: abd35e7dcd2249843a9b5abba35bda0d, type: 3}
+    tint: {r: 0.6392157, g: 0.69411767, b: 0.54509807, a: 1}
+    scale: 0.55
+    duration: 1
+    opacity: 0.55
+    selected: 1
+    decision: AJUSTAR
+    weapon: Estados
+    artisticReason: "A 850 ms aparecen nubes lobuladas delante de las piernas; su
+      volumen y brillo pueden ocultar avisos pr\xF3ximos al suelo."
+    changes: Niebla baja y menos opaca, flujo y velocidad reducidos, brillo secundario
+      contenido.
+    recommended: 1
+    adjustmentApplied: 1
+    previewHeight: 0.12
+  - id: effb650189dc5714e9e9801b1cfb3991
+    title: "Estado \xB7 residuo arcano"
+    category: Estados
+    use: Estados / carga residual
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Electric/CFXR
+      Electrified 3.prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 9027514048236820045, guid: effb650189dc5714e9e9801b1cfb3991, type: 3}
+    adaptation: {fileID: 8733737839032584635, guid: 2868c42041ab7b84c9e08fb8c8b79005, type: 3}
+    tint: {r: 0.6431373, g: 0.5803922, b: 0.7137255, a: 1}
+    scale: 0.4
+    duration: 1.1
+    opacity: 0.9
+    selected: 1
+    decision: CONSERVAR
+    weapon: Estados
+    artisticReason: "Aura violeta tenue con acentos peque\xF1os; el personaje sigue
+      visible en los tres momentos. Se distingue de un contacto f\xEDsico."
+    changes: "Sin cambios relevantes; reservado a estado m\xE1gico, no a parada."
+    recommended: 1
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 3ef3ae421f71c5c4e97fe12dc2fc6312
+    title: "Arco \xB7 estallido peque\xF1o"
+    category: Explosiones
+    use: "Arco / explosi\xF3n especial peque\xF1a"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Explosions/CFXR
+      Explosion 1.prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 2433282508537954060, guid: 3ef3ae421f71c5c4e97fe12dc2fc6312, type: 3}
+    adaptation: {fileID: 3938125157106886066, guid: 9dc1619721cef0f419ae32666364acc7, type: 3}
+    tint: {r: 0.7764706, g: 0.64705884, b: 0.44313726, a: 1}
+    scale: 0.34
+    duration: 0.55
+    opacity: 0.8
+    selected: 1
+    decision: AJUSTAR
+    weapon: Arco
+    artisticReason: "El pico adaptado de 80 ms se parece a un impacto com\xFAn y
+      a 200 ms es peque\xF1o; desaparece sin una expansi\xF3n clara."
+    changes: "Anillo corto y humo escaso para lectura de estallido; retirar trazos
+      largos de c\xF3mic y contener el n\xFAcleo."
+    recommended: 1
+    adjustmentApplied: 1
+    previewHeight: 1
+  - id: c4f829cb7dd4b864caf8832ec5b1ee55
+    title: "Bast\xF3n \xB7 ruptura arcana"
+    category: Explosiones
+    use: "Bast\xF3n / explosi\xF3n de energ\xEDa"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Misc/CFXR Magic
+      Poof.prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 9157105887711914197, guid: c4f829cb7dd4b864caf8832ec5b1ee55, type: 3}
+    adaptation: {fileID: 7867827246200423676, guid: c55c64b42dfdc4f4db40160783409639, type: 3}
+    tint: {r: 0.6117647, g: 0.6, b: 0.76862746, a: 1}
+    scale: 0.4
+    duration: 0.65
+    opacity: 0.9
+    selected: 1
+    decision: DESCARTAR
+    weapon: "Bast\xF3n"
+    artisticReason: La forma de estrellas/confeti y los globos de humo siguen presentes
+      a 200 ms pese al tinte violeta.
+    changes: "Conservar como referencia. El motivo festivo est\xE1 en mallas/texturas;
+      se prefieren sello, runas y motas."
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 87ee7299dd44ed747af24dbb91bcd33b
+    title: "Hacha \xB7 polvo de ceniza"
+    category: Humo y polvo
+    use: "Hacha / polvo y onda peque\xF1a"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Impacts/CFXR2
+      Ground Hit.prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 3432958286849152088, guid: 87ee7299dd44ed747af24dbb91bcd33b, type: 3}
+    adaptation: {fileID: 5706696391077609648, guid: c5d9275e9c4bba94ba642ed078887c7d, type: 3}
+    tint: {r: 0.5254902, g: 0.54901963, b: 0.5686275, a: 1}
+    scale: 0.38
+    duration: 0.65
+    opacity: 0.9
+    selected: 1
+    decision: DESCARTAR
+    weapon: Hacha
+    artisticReason: "La imagen no contiene polvo de ceniza: muestra un agujero/anillo
+      serrado y un punto peque\xF1o. No cumple el uso anunciado."
+    changes: Retirar de recomendados y conservar la referencia. El polvo breve compartido
+      cubre el contacto terroso.
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 9fe8f8b3288e45a44af36ff8aa04486e
+    title: "Impacto \xB7 polvo breve"
+    category: Humo y polvo
+    use: Enemigos / golpe contra suelo
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Misc/CFXR3 Hit
+      Misc F Smoke.prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 141433446842962269, guid: 9fe8f8b3288e45a44af36ff8aa04486e, type: 3}
+    adaptation: {fileID: 6125952838491538489, guid: 24f59ea051c8b444fa452c44e3d270f7, type: 3}
+    tint: {r: 0.627451, g: 0.60784316, b: 0.5647059, a: 1}
+    scale: 0.55
+    duration: 0.55
+    opacity: 0.65
+    selected: 1
+    decision: AJUSTAR
+    weapon: Compartido
+    artisticReason: "Los puntos de humo son d\xE9biles y las estelas dibujan arcos
+      decorativos; el anillo sugiere un efecto m\xE1gico."
+    changes: "Polvo cercano al suelo, ocho part\xEDculas lentas, sin estelas ni anillo
+      decorativo."
+    recommended: 1
+    adjustmentApplied: 1
+    previewHeight: 0.12
+  - id: 59a35ab9f68edff40b6e5332bed330f5
+    title: "Cr\xEDtico \xB7 destello breve"
+    category: "Impactos f\xEDsicos"
+    use: "Cr\xEDtico / destello localizado"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Misc/CFXR Flash.prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 7177991128484655659, guid: 59a35ab9f68edff40b6e5332bed330f5, type: 3}
+    adaptation: {fileID: 7567573079239894046, guid: 1049052fdb5baa04f8c71cc7cc9316d7, type: 3}
+    tint: {r: 0.8666667, g: 0.7882353, b: 0.6156863, a: 1}
+    scale: 0.28
+    duration: 0.18
+    opacity: 0.95
+    selected: 1
+    decision: AJUSTAR
+    weapon: Compartido
+    artisticReason: "El n\xFAcleo es perceptible a 80 ms, pero los radios crecen
+      a 200 ms y el tono se confunde con impactos normales."
+    changes: "Oro p\xE1lido localizado, radios m\xE1s cortos y disipaci\xF3n de 180
+      ms como m\xE1ximo."
+    recommended: 1
+    adjustmentApplied: 1
+    previewHeight: 1.05
+  - id: 5c755f9bc5253ea418e919994537dcc7
+    title: "Estoque \xB7 impacto breve"
+    category: "Impactos f\xEDsicos"
+    use: Estoque / contacto puntual
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Impacts/CFXR Hit
+      A (Red).prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 4021103657954561961, guid: 5c755f9bc5253ea418e919994537dcc7, type: 3}
+    adaptation: {fileID: 4625753414943642020, guid: 43ad934301f14ee409fdcedb06cfbcc8, type: 3}
+    tint: {r: 0.84705883, g: 0.7764706, b: 0.627451, a: 1}
+    scale: 0.32
+    duration: 0.24
+    opacity: 0.9
+    selected: 1
+    decision: CONSERVAR
+    weapon: Estoque
+    artisticReason: "Punci\xF3n de marfil breve a 80 ms y fragmentos m\xEDnimos a
+      200 ms; deja libre la silueta y no prolonga la se\xF1al."
+    changes: Variante intacta; punto de contacto de vista previa a la altura del
+      torso.
+    recommended: 1
+    adjustmentApplied: 0
+    previewHeight: 1
+  - id: 265d3a5ba69981a4698ceabcedf368b0
+    title: "Hacha \xB7 impacto de hierro"
+    category: "Impactos f\xEDsicos"
+    use: Hacha / impacto contundente
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Impacts/CFXR Hit
+      D 3D (Yellow).prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 5880797563127281583, guid: 265d3a5ba69981a4698ceabcedf368b0, type: 3}
+    adaptation: {fileID: 3997700562356692681, guid: ce0609852b26cd144aa38e2b9d62acc4, type: 3}
+    tint: {r: 0.7490196, g: 0.6431373, b: 0.45882353, a: 1}
+    scale: 0.48
+    duration: 0.48
+    opacity: 0.9
+    selected: 1
+    decision: CONSERVAR
+    weapon: Hacha
+    artisticReason: "Arco de fuerza y rayos pesados de bronce distinguen el hacha
+      del punto del estoque; disipaci\xF3n completa a 850 ms."
+    changes: "Sin cambios de variante. Mantener para golpe pesado, sin convertirlo
+      en un ataque m\xE1gico gen\xE9rico."
+    recommended: 1
+    adjustmentApplied: 0
+    previewHeight: 0.8
+  - id: 4bda94453d2ca7444a0fff05b2d425f5
+    title: "Custodio \xB7 ceniza ritual"
+    category: Jefe
+    use: Custodio / ataque fuerte, sin integrar
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Explosions/CFXR
+      Explosion Smoke 2 Solo (HDR).prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 725748389856807714, guid: 4bda94453d2ca7444a0fff05b2d425f5, type: 3}
+    adaptation: {fileID: 5530277126398391535, guid: c1c3b936253f09d4cbdb1a0af24b42f4, type: 3}
+    tint: {r: 0.5411765, g: 0.5137255, b: 0.5921569, a: 1}
+    scale: 1
+    duration: 1.15
+    opacity: 0.75
+    selected: 1
+    decision: AJUSTAR
+    weapon: Custodio
+    artisticReason: "A 80/200 ms el centro parece una peque\xF1a explosi\xF3n de
+      fuego; a 850 ms la variante ya pierde presencia."
+    changes: "Retirar bola/c\xFApula; ceniza violeta gris y ascuas cortas, con humo
+      legible sin pared opaca."
+    recommended: 1
+    adjustmentApplied: 1
+    previewHeight: 0.15
+  - id: 463cf9f7af4680240898f6aeba3fe3e6
+    title: "Custodio \xB7 presagio"
+    category: Jefe
+    use: "Custodio / candidato de se\xF1al especial"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Eerie/CFXR2 Skull
+      Head Alt.prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 5985634496115995773, guid: 463cf9f7af4680240898f6aeba3fe3e6, type: 3}
+    adaptation: {fileID: 4203667268502424540, guid: 253e33cd5f531c6459ce44f5c2803663, type: 3}
+    tint: {r: 0.7294118, g: 0.6901961, b: 0.7764706, a: 1}
+    scale: 0.75
+    duration: 1.5
+    opacity: 0.9
+    selected: 1
+    decision: DESCARTAR
+    weapon: Custodio
+    artisticReason: "La cabeza redondeada y los ojos grandes siguen siendo caricaturescos
+      a 850 ms. El tinte no modifica su expresi\xF3n."
+    changes: "Conservar como referencia, sin recomendar para el Custodio. No presentar
+      una calavera reducida como soluci\xF3n art\xEDstica."
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: a71be3e7990efb040a07565c43cbb198
+    title: "Bast\xF3n \xB7 c\xEDrculo r\xFAnico"
+    category: Magia
+    use: "Bast\xF3n / preparaci\xF3n, radio a revisar"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Magic Misc/CFXR3
+      Magic Aura A (Runic).prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 3280519133390621005, guid: a71be3e7990efb040a07565c43cbb198, type: 3}
+    adaptation: {fileID: 8715108837419208762, guid: ac41fc9f9a549c24f829cb6fcd282b9c, type: 3}
+    tint: {r: 0.72156864, g: 0.67058825, b: 0.7882353, a: 1}
+    scale: 0.68
+    duration: 1.5
+    opacity: 0.9
+    selected: 1
+    decision: AJUSTAR
+    weapon: "Bast\xF3n"
+    artisticReason: "A 200/850 ms el c\xEDrculo adaptado queda reducido a los pies
+      y los pilares dominan respecto a las runas."
+    changes: "Runas de di\xE1metro legible, sin estrellas decorativas y con menos
+      rayos verticales y menor opacidad en ellos."
+    recommended: 1
+    adjustmentApplied: 1
+    previewHeight: 0.05
+  - id: 3801a320e9ae1bf44a14efa194c86c3f
+    title: "Bast\xF3n \xB7 motas del umbral"
+    category: Magia
+    use: "Bast\xF3n / part\xEDculas ambientales"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Misc/CFXR3 Ambient
+      Glows.prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 4364354964670000192, guid: 3801a320e9ae1bf44a14efa194c86c3f, type: 3}
+    adaptation: {fileID: 2954092188496170871, guid: afa2439311683cf43b5b76f58c2ed167, type: 3}
+    tint: {r: 0.6313726, g: 0.7254902, b: 0.69411767, a: 1}
+    scale: 0.8
+    duration: 1.4
+    opacity: 0.95
+    selected: 1
+    decision: AJUSTAR
+    weapon: "Bast\xF3n"
+    artisticReason: "Las motas adaptadas casi no se perciben ni a 850 ms; la distribuci\xF3n
+      es demasiado dispersa para evaluar energ\xEDa alrededor del bast\xF3n."
+    changes: "Distribuci\xF3n compacta de seis motas por segundo, peque\xF1as y suaves,
+      con un m\xE1ximo de doce."
+    recommended: 1
+    adjustmentApplied: 1
+    previewHeight: 0.6
+  - id: 6398d43fe79ea0140913dc5530c646af
+    title: "Bast\xF3n \xB7 sello arcano"
+    category: Magia
+    use: "Bast\xF3n / contacto m\xE1gico"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Impacts/CFXR Impact
+      Glowing HDR (Blue).prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 2708598583397607911, guid: 6398d43fe79ea0140913dc5530c646af, type: 3}
+    adaptation: {fileID: 7073608144453155946, guid: bb7dae0d2b4cf484aa01a01498911285, type: 3}
+    tint: {r: 0.65882355, g: 0.60784316, b: 0.76862746, a: 1}
+    scale: 0.48
+    duration: 0.5
+    opacity: 0.85
+    selected: 1
+    decision: AJUSTAR
+    weapon: "Bast\xF3n"
+    artisticReason: "El destello tiene identidad arcana, pero el flare cruza casi
+      toda la vista y la c\xFApula tapa el torso a 200 ms."
+    changes: "Eliminar el flare horizontal, reducir halo y n\xFAcleo; mantener el
+      anillo y contacto violeta antiguo."
+    recommended: 1
+    adjustmentApplied: 1
+    previewHeight: 1
+  - id: 3ed0d324122d7b24eaec75c55c74aafc
+    title: "Enemigo \xB7 ascua oscura"
+    category: Magia
+    use: Enemigos / fuego
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Fire/CFXR3 Hit
+      Fire B (Air).prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 2504214343621411470, guid: 3ed0d324122d7b24eaec75c55c74aafc, type: 3}
+    adaptation: {fileID: 6505733509763753093, guid: a2dc28f447403b14f971ff2d2bb9c1ee, type: 3}
+    tint: {r: 0.827451, g: 0.6039216, b: 0.3882353, a: 1}
+    scale: 0.5
+    duration: 0.55
+    opacity: 0.95
+    selected: 1
+    decision: AJUSTAR
+    weapon: Enemigos
+    artisticReason: "La llama adaptada es una mancha marr\xF3n peque\xF1a a 80/200
+      ms; se pierde la lectura del fuego respecto a la escarcha."
+    changes: "N\xFAcleo de brasa m\xE1s claro con acentos c\xE1lidos, tama\xF1o contenido
+      y ascuas menos veloces."
+    recommended: 1
+    adjustmentApplied: 1
+    previewHeight: 1
+  - id: 6f34ef0d986e9db4199cf75805f79753
+    title: "Enemigo \xB7 escarcha gris"
+    category: Magia
+    use: Enemigos / hielo
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Ice/CFXR3 Hit
+      Ice B (Air).prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 5112403345868107898, guid: 6f34ef0d986e9db4199cf75805f79753, type: 3}
+    adaptation: {fileID: 1509667443659921673, guid: 1b1c6c3604ecb7447a74f13bc67790fd, type: 3}
+    tint: {r: 0.60784316, g: 0.7254902, b: 0.7764706, a: 1}
+    scale: 0.4
+    duration: 0.6
+    opacity: 0.9
+    selected: 1
+    decision: CONSERVAR
+    weapon: Enemigos
+    artisticReason: Fragmentos de hielo azul gris y acento blanco claro a 80/200
+      ms; no persiste una nube ni una esfera saturada.
+    changes: Variante intacta, con referencia del impacto a altura de torso.
+    recommended: 1
+    adjustmentApplied: 0
+    previewHeight: 1
+  - id: b5c8ca7ed10b61e499cce8ec3b6e2e4c
+    title: "Muerte \xB7 almas del umbral"
+    category: Muerte
+    use: "Muerte / disipaci\xF3n"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Eerie/CFXR2 Souls
+      Escape.prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 5642766282230003982, guid: b5c8ca7ed10b61e499cce8ec3b6e2e4c, type: 3}
+    adaptation: {fileID: 6833469464175719935, guid: 3fdee5459f5958643927a7cf3b070176, type: 3}
+    tint: {r: 0.6666667, g: 0.7411765, b: 0.7294118, a: 1}
+    scale: 0.65
+    duration: 1.1
+    opacity: 0.9
+    selected: 1
+    decision: AJUSTAR
+    weapon: Compartido
+    artisticReason: "La disipaci\xF3n se lee tarde y las caras del material ghost
+      trail conservan un motivo de fantasma caricaturesco."
+    changes: Cambiar solo la textura derivada de estela por una cola sin rostro;
+      retirar rayos amplios y reforzar cinco volutas.
+    recommended: 1
+    adjustmentApplied: 1
+    previewHeight: 0.35
+  - id: bbf9e36a48d6c5648a13889afab076fd
+    title: "Arco \xB7 descarga velada"
+    category: Proyectiles
+    use: Arco / impacto especial
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Light/CFXR3 Hit
+      Light B (Air).prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 8771972552311404799, guid: bbf9e36a48d6c5648a13889afab076fd, type: 3}
+    adaptation: {fileID: 678966593812876210, guid: 2a33704954e9948489663d0b71fde1cd, type: 3}
+    tint: {r: 0.7764706, g: 0.70980394, b: 0.54509807, a: 1}
+    scale: 0.62
+    duration: 0.4
+    opacity: 0.98
+    selected: 1
+    decision: AJUSTAR
+    weapon: Arco
+    artisticReason: La descarga adaptada es casi un punto a 80/200 ms; los anillos
+      del original se pierden y quedan estrellas decorativas.
+    changes: "Conservar dos anillos de energ\xEDa dorada, retirar estrellas y darles
+      un radio reconocible."
+    recommended: 1
+    adjustmentApplied: 1
+    previewHeight: 1
+  - id: 83036083a4ebcd34f98131bd3cf6f4d2
+    title: "Arco \xB7 impacto de flecha"
+    category: Proyectiles
+    use: Arco / impacto, no proyectil jugable
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Misc/CFXR3 Hit
+      Misc A.prefab
+    reason: "Candidato adaptado: menor escala, brillo y densidad. Pendiente de revisi\xF3n
+      humana."
+    original: {fileID: 1429954232896169633, guid: 83036083a4ebcd34f98131bd3cf6f4d2, type: 3}
+    adaptation: {fileID: 1411159998159443505, guid: 39ae92223b43e494a83c779d2805f6c7, type: 3}
+    tint: {r: 0.7490196, g: 0.654902, b: 0.49411765, a: 1}
+    scale: 0.5
+    duration: 0.26
+    opacity: 1
+    selected: 1
+    decision: AJUSTAR
+    weapon: Arco
+    artisticReason: El impacto adaptado apenas se lee a 80 ms; el anillo del original
+      sugiere magia incluso para una flecha normal.
+    changes: "Seis astillas cortas y m\xE1s visibles, sin anillo, con tono de madera/hueso
+      distinto de la descarga especial."
+    recommended: 1
+    adjustmentApplied: 1
+    previewHeight: 1
+  - id: 1fd2749f2a4056446881dce86ed70c39
+    title: CFXR4 Sword Hit FIRE (Cross)
+    category: Cortes
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Sword Trails/Fire/CFXR4
+      Sword Hit FIRE (Cross).prefab
+    reason: "Redundante, gran volumen o sin uso prioritario frente a los candidatos.
+      Conservado para revisi\xF3n; descarte provisional."
+    original: {fileID: 6263782476919498309, guid: 1fd2749f2a4056446881dce86ed70c39, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 57a776ff377f3c44e8403e2067a4d41f
+    title: CFXR4 Sword Trail FIRE (360 Spiral)
+    category: Cortes
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Sword Trails/Fire/CFXR4
+      Sword Trail FIRE (360 Spiral).prefab
+    reason: Trayectoria ancha o muy intensa; se prefiere la variante de corte fino
+      para legibilidad.
+    original: {fileID: 2360655870356088562, guid: 57a776ff377f3c44e8403e2067a4d41f, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: b3416c8b2e3c7804b8c061dc4a36fc43
+    title: CFXR4 Sword Trail FIRE (360 Thin Spiral)
+    category: Cortes
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Sword Trails/Fire/CFXR4
+      Sword Trail FIRE (360 Thin Spiral).prefab
+    reason: "Redundante, gran volumen o sin uso prioritario frente a los candidatos.
+      Conservado para revisi\xF3n; descarte provisional."
+    original: {fileID: 3802302459956397560, guid: b3416c8b2e3c7804b8c061dc4a36fc43, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 69d8f05fda8421849a84b27b8c0d773d
+    title: CFXR4 Sword Trail ICE (360 Spiral)
+    category: Cortes
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Sword Trails/Ice/CFXR4
+      Sword Trail ICE (360 Spiral).prefab
+    reason: Trayectoria ancha o muy intensa; se prefiere la variante de corte fino
+      para legibilidad.
+    original: {fileID: 5318118474938795680, guid: 69d8f05fda8421849a84b27b8c0d773d, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: d552e90926df03a4596ccf40851b2dce
+    title: CFXR4 Sword Trail ICE (360 Thin Spiral)
+    category: Cortes
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Sword Trails/Ice/CFXR4
+      Sword Trail ICE (360 Thin Spiral).prefab
+    reason: "Redundante, gran volumen o sin uso prioritario frente a los candidatos.
+      Conservado para revisi\xF3n; descarte provisional."
+    original: {fileID: 4425544509863617631, guid: d552e90926df03a4596ccf40851b2dce, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 95b8d3d65b5d7f1409c4ed1723887826
+    title: CFXR4 Sword Trail PLAIN (360 Spiral)
+    category: Cortes
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Sword Trails/Plain/CFXR4
+      Sword Trail PLAIN (360 Spiral).prefab
+    reason: Trayectoria ancha o muy intensa; se prefiere la variante de corte fino
+      para legibilidad.
+    original: {fileID: 6710139492206580332, guid: 95b8d3d65b5d7f1409c4ed1723887826, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 2e1e9506f5904a64b81744324fb7cd50
+    title: CFXR2 WW Explosion
+    category: Explosiones
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Explosions/CFXR2
+      WW Explosion.prefab
+    reason: "Redundante, gran volumen o sin uso prioritario frente a los candidatos.
+      Conservado para revisi\xF3n; descarte provisional."
+    original: {fileID: 4593184484909914552, guid: 2e1e9506f5904a64b81744324fb7cd50, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 99bc28c0d45f51c4fbac01080b73edc7
+    title: CFXR3 Fire Explosion B
+    category: Explosiones
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Explosions/CFXR3
+      Fire Explosion B.prefab
+    reason: "Redundante, gran volumen o sin uso prioritario frente a los candidatos.
+      Conservado para revisi\xF3n; descarte provisional."
+    original: {fileID: 8194992990867289339, guid: 99bc28c0d45f51c4fbac01080b73edc7, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: ae07f2a45f14a82428409cfe410e6002
+    title: CFXR4 Firework 1 Cyan-Purple (HDR)
+    category: Explosiones
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Explosions/CFXR4
+      Firework 1 Cyan-Purple (HDR).prefab
+    reason: "Motivo festivo o caricaturesco incompatible con esta selecci\xF3n Dark
+      Fantasy."
+    original: {fileID: 8791802859087666345, guid: ae07f2a45f14a82428409cfe410e6002, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: afa54037ffe627545886e2741abb365d
+    title: CFXR4 Firework HDR Shoot Single (Random Color)
+    category: Explosiones
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Explosions/CFXR4
+      Firework HDR Shoot Single (Random Color).prefab
+    reason: "Motivo festivo o caricaturesco incompatible con esta selecci\xF3n Dark
+      Fantasy."
+    original: {fileID: 1978689737715041617, guid: afa54037ffe627545886e2741abb365d, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: e509867be4f82f246a95eca1ee5a2d61
+    title: CFXR Smoke Source 3D
+    category: Humo y polvo
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Misc/CFXR Smoke
+      Source 3D.prefab
+    reason: "Redundante, gran volumen o sin uso prioritario frente a los candidatos.
+      Conservado para revisi\xF3n; descarte provisional."
+    original: {fileID: 8656522925564163052, guid: e509867be4f82f246a95eca1ee5a2d61, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 5a8d99fb95262ea458a7b580f2a1611c
+    title: CFXR Water Ripples
+    category: "L\xEDquidos"
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Liquids/CFXR Water
+      Ripples.prefab
+    reason: "Efecto ambiental o l\xEDquido; sin necesidad de combate en esta etapa.
+      Se conserva en el cat\xE1logo."
+    original: {fileID: 5137123306192418792, guid: 5a8d99fb95262ea458a7b580f2a1611c, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 326e86d5729c54e479798cacab220bb2
+    title: CFXR Water Splash (Smaller)
+    category: "L\xEDquidos"
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Liquids/CFXR Water
+      Splash (Smaller).prefab
+    reason: "Efecto ambiental o l\xEDquido; sin necesidad de combate en esta etapa.
+      Se conserva en el cat\xE1logo."
+    original: {fileID: 8205706795460263314, guid: 326e86d5729c54e479798cacab220bb2, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 8f8fe12323625f5499b2853dd2ad3e58
+    title: CFXR2 Blood (Directional)
+    category: "L\xEDquidos"
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Liquids/CFXR2
+      Blood (Directional).prefab
+    reason: "Efecto ambiental o l\xEDquido; sin necesidad de combate en esta etapa.
+      Se conserva en el cat\xE1logo."
+    original: {fileID: 6823200998282874702, guid: 8f8fe12323625f5499b2853dd2ad3e58, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 15483e51212e3d74886ea57291f4639a
+    title: CFXR2 Blood Shape Splash
+    category: "L\xEDquidos"
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Liquids/CFXR2
+      Blood Shape Splash.prefab
+    reason: "Efecto ambiental o l\xEDquido; sin necesidad de combate en esta etapa.
+      Se conserva en el cat\xE1logo."
+    original: {fileID: 4553287630450876385, guid: 15483e51212e3d74886ea57291f4639a, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 7f906c77905876d488e88e99d13c3d7d
+    title: CFXR4 Bubbles Breath Underwater Loop
+    category: "L\xEDquidos"
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Liquids/CFXR4
+      Bubbles Breath Underwater Loop.prefab
+    reason: "Efecto ambiental o l\xEDquido; sin necesidad de combate en esta etapa.
+      Se conserva en el cat\xE1logo."
+    original: {fileID: 8620588918006998808, guid: 7f906c77905876d488e88e99d13c3d7d, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 043176b6a68be2b43b073aaaa4782c7d
+    title: CFXR Fire
+    category: Magia
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Fire/CFXR Fire.prefab
+    reason: "Redundante, gran volumen o sin uso prioritario frente a los candidatos.
+      Conservado para revisi\xF3n; descarte provisional."
+    original: {fileID: 6294508013172393196, guid: 043176b6a68be2b43b073aaaa4782c7d, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: c4ed38c72957f2241ad144a1614956d9
+    title: CFXR Fire Breath
+    category: Magia
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Fire/CFXR Fire
+      Breath.prefab
+    reason: "Redundante, gran volumen o sin uso prioritario frente a los candidatos.
+      Conservado para revisi\xF3n; descarte provisional."
+    original: {fileID: 8764043878647920493, guid: c4ed38c72957f2241ad144a1614956d9, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 7c2a9b83b809a0848915fabd9596b68b
+    title: CFXR2 Broken Heart
+    category: Magia
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Misc/CFXR2 Broken
+      Heart.prefab
+    reason: "Motivo festivo o caricaturesco incompatible con esta selecci\xF3n Dark
+      Fantasy."
+    original: {fileID: 6855314210357232287, guid: 7c2a9b83b809a0848915fabd9596b68b, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 90375796f996bff4cabed66da5e558cb
+    title: CFXR2 Cartoon Fight (Loop)
+    category: Magia
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Misc/CFXR2 Cartoon
+      Fight (Loop).prefab
+    reason: "Motivo festivo o caricaturesco incompatible con esta selecci\xF3n Dark
+      Fantasy."
+    original: {fileID: 8487402871801164198, guid: 90375796f996bff4cabed66da5e558cb, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 2af5562ce69fc2d448481a1587a352a5
+    title: CFXR2 Firewall A
+    category: Magia
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Fire/CFXR2 Firewall
+      A.prefab
+    reason: "Redundante, gran volumen o sin uso prioritario frente a los candidatos.
+      Conservado para revisi\xF3n; descarte provisional."
+    original: {fileID: 8172849020266659018, guid: 2af5562ce69fc2d448481a1587a352a5, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: e2c1ac940434a5242b54d72b66654687
+    title: CFXR2 Shiny Item (Loop)
+    category: Magia
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Misc/CFXR2 Shiny
+      Item (Loop).prefab
+    reason: "Redundante, gran volumen o sin uso prioritario frente a los candidatos.
+      Conservado para revisi\xF3n; descarte provisional."
+    original: {fileID: 1652143759095011289, guid: e2c1ac940434a5242b54d72b66654687, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: acdb90624a404aa438447006f1026065
+    title: CFXR3 LightGlow A (Loop)
+    category: Magia
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Light/CFXR3 LightGlow
+      A (Loop).prefab
+    reason: "Redundante, gran volumen o sin uso prioritario frente a los candidatos.
+      Conservado para revisi\xF3n; descarte provisional."
+    original: {fileID: 1590415177872986601, guid: acdb90624a404aa438447006f1026065, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: f6fd568b816c64943a44efc3add3a881
+    title: CFXR4 Bouncing Glows Bubble (Blue Purple)
+    category: Magia
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Magic Misc/CFXR4
+      Bouncing Glows Bubble (Blue Purple).prefab
+    reason: "Redundante, gran volumen o sin uso prioritario frente a los candidatos.
+      Conservado para revisi\xF3n; descarte provisional."
+    original: {fileID: 5824670795371433373, guid: f6fd568b816c64943a44efc3add3a881, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 85b062a5517cf8345bb6784ffbed4877
+    title: CFXR4 Falling Stars
+    category: Magia
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Magic Misc/CFXR4
+      Falling Stars.prefab
+    reason: "Redundante, gran volumen o sin uso prioritario frente a los candidatos.
+      Conservado para revisi\xF3n; descarte provisional."
+    original: {fileID: 7305185502956871417, guid: 85b062a5517cf8345bb6784ffbed4877, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: af6c1e3f046eecd4d81330aeb285600f
+    title: CFXR4 Sun
+    category: Magia
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Fire/CFXR4 Sun.prefab
+    reason: "Redundante, gran volumen o sin uso prioritario frente a los candidatos.
+      Conservado para revisi\xF3n; descarte provisional."
+    original: {fileID: 1206498299807332555, guid: af6c1e3f046eecd4d81330aeb285600f, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 7ec363c8df426644ea85f8d6d570561c
+    title: CFXR2 WW Enemy Explosion
+    category: Muerte
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Eerie/CFXR2 WW
+      Enemy Explosion.prefab
+    reason: "Redundante, gran volumen o sin uso prioritario frente a los candidatos.
+      Conservado para revisi\xF3n; descarte provisional."
+    original: {fileID: 7226888052703040409, guid: 7ec363c8df426644ea85f8d6d570561c, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: ceec7516237b4104b94300043ca39784
+    title: CFXR3 Hit Leaves A (Lit)
+    category: Naturaleza
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Nature/CFXR3 Hit
+      Leaves A (Lit).prefab
+    reason: "Efecto ambiental o l\xEDquido; sin necesidad de combate en esta etapa.
+      Se conserva en el cat\xE1logo."
+    original: {fileID: 2353600328335836179, guid: ceec7516237b4104b94300043ca39784, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: e1385af346f4e624eb313ec1ea4fcd7e
+    title: CFXR3 Shield Leaves A (Lit)
+    category: Naturaleza
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Nature/CFXR3 Shield
+      Leaves A (Lit).prefab
+    reason: "Efecto ambiental o l\xEDquido; sin necesidad de combate en esta etapa.
+      Se conserva en el cat\xE1logo."
+    original: {fileID: 4772634663576830964, guid: e1385af346f4e624eb313ec1ea4fcd7e, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: f514474ff8e94554d8477de1f2f601b0
+    title: CFXR4 Rain Falling
+    category: Naturaleza
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Nature/CFXR4 Rain
+      Falling.prefab
+    reason: "Efecto ambiental o l\xEDquido; sin necesidad de combate en esta etapa.
+      Se conserva en el cat\xE1logo."
+    original: {fileID: 6077168872989578693, guid: f514474ff8e94554d8477de1f2f601b0, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: ac009bb7498fcfb4b96614c4fd1f735c
+    title: CFXR4 Rain Splashes
+    category: Naturaleza
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Nature/CFXR4 Rain
+      Splashes.prefab
+    reason: "Efecto ambiental o l\xEDquido; sin necesidad de combate en esta etapa.
+      Se conserva en el cat\xE1logo."
+    original: {fileID: 1172081452124834319, guid: ac009bb7498fcfb4b96614c4fd1f735c, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: c248f95ffea8b8543bc7ad0fffe0216d
+    title: CFXR4 Wind Trails
+    category: Naturaleza
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Nature/CFXR4 Wind
+      Trails.prefab
+    reason: "Efecto ambiental o l\xEDquido; sin necesidad de combate en esta etapa.
+      Se conserva en el cat\xE1logo."
+    original: {fileID: 3696007233179127096, guid: c248f95ffea8b8543bc7ad0fffe0216d, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: cf378989e15716e40a61692dcd97e628
+    title: CFXR _BOING_
+    category: Textos descartados
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Texts/CFXR _BOING_.prefab
+    reason: "Onomatopeya o texto prefabricado: est\xE9tica de c\xF3mic y tipograf\xEDa
+      ajenas al juego."
+    original: {fileID: 8547867254204328264, guid: cf378989e15716e40a61692dcd97e628, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 26e1cb216e3635e4a820f58a1118d6b9
+    title: CFXR _BOOM_
+    category: Textos descartados
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Texts/CFXR _BOOM_.prefab
+    reason: "Onomatopeya o texto prefabricado: est\xE9tica de c\xF3mic y tipograf\xEDa
+      ajenas al juego."
+    original: {fileID: 5339739117810204693, guid: 26e1cb216e3635e4a820f58a1118d6b9, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 141e1779869c79845bd243610f187f47
+    title: CFXR _POW_
+    category: Textos descartados
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Texts/CFXR _POW_.prefab
+    reason: "Onomatopeya o texto prefabricado: est\xE9tica de c\xF3mic y tipograf\xEDa
+      ajenas al juego."
+    original: {fileID: 119183615461286708, guid: 141e1779869c79845bd243610f187f47, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 019faff12646bd8438ea56e8e7861fd8
+    title: CFXR _SLASH_
+    category: Textos descartados
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Texts/CFXR _SLASH_.prefab
+    reason: "Onomatopeya o texto prefabricado: est\xE9tica de c\xF3mic y tipograf\xEDa
+      ajenas al juego."
+    original: {fileID: 904662820145583817, guid: 019faff12646bd8438ea56e8e7861fd8, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: ab8802a00020db74c81635f3c5db9bcf
+    title: CFXR2 _CURSED_
+    category: Textos descartados
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Texts/CFXR2 _CURSED_.prefab
+    reason: "Onomatopeya o texto prefabricado: est\xE9tica de c\xF3mic y tipograf\xEDa
+      ajenas al juego."
+    original: {fileID: 3187647067869052980, guid: ab8802a00020db74c81635f3c5db9bcf, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 1244a9e4f6193654989497ad418a287b
+    title: CFXR2 _WHAM_ 3
+    category: Textos descartados
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Texts/CFXR2 _WHAM_
+      3.prefab
+    reason: "Onomatopeya o texto prefabricado: est\xE9tica de c\xF3mic y tipograf\xEDa
+      ajenas al juego."
+    original: {fileID: 6889676053574524597, guid: 1244a9e4f6193654989497ad418a287b, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 1e54877675f6e4a46ad7ca7c4d7a5bf6
+    title: CFXR3 _WOW_
+    category: Textos descartados
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Texts/CFXR3 _WOW_.prefab
+    reason: "Onomatopeya o texto prefabricado: est\xE9tica de c\xF3mic y tipograf\xEDa
+      ajenas al juego."
+    original: {fileID: 2883797502249945402, guid: 1e54877675f6e4a46ad7ca7c4d7a5bf6, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 3b7e489cc13dac144b93495cf5b38349
+    title: CFXR4 _FROZEN_
+    category: Textos descartados
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Texts/CFXR4 _FROZEN_.prefab
+    reason: "Onomatopeya o texto prefabricado: est\xE9tica de c\xF3mic y tipograf\xEDa
+      ajenas al juego."
+    original: {fileID: 8433079331162208932, guid: 3b7e489cc13dac144b93495cf5b38349, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25
+  - id: 1133dff0b5fda2e4295d301899b1582d
+    title: CFXR4 _POISONED_
+    category: Textos descartados
+    use: "Cat\xE1logo completo / sin candidato"
+    sourcePath: Assets/JMO Assets/Cartoon FX Remaster/CFXR Prefabs/Texts/CFXR4 _POISONED_.prefab
+    reason: "Onomatopeya o texto prefabricado: est\xE9tica de c\xF3mic y tipograf\xEDa
+      ajenas al juego."
+    original: {fileID: 1524533970525000399, guid: 1133dff0b5fda2e4295d301899b1582d, type: 3}
+    adaptation: {fileID: 0}
+    tint: {r: 1, g: 1, b: 1, a: 1}
+    scale: 1
+    duration: 2
+    opacity: 0.78
+    selected: 0
+    decision: REFERENCIA
+    weapon: Referencia
+    artisticReason: 
+    changes: 
+    recommended: 0
+    adjustmentApplied: 0
+    previewHeight: 0.25

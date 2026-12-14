@@ -1,0 +1,12 @@
+const fs=require('node:fs'),path=require('node:path'),{spawn}=require('node:child_process');
+const root=path.resolve(__dirname,'../..'),doc=path.join(root,'Docs/Phase9/EnvironmentPolish_20261130_01');
+const[build,id]=process.argv.slice(2);if(!/^edrath-f9-cumulative-\d{8}-\d{2}$/.test(build||'')||!/^[\w-]+$/.test(id||''))throw Error('Explicit fresh build and evidence id required');
+const folder=path.join(doc,'Processes','player-'+id),evidence=path.join(doc,'Players',id);if(fs.existsSync(folder)||fs.existsSync(evidence))throw Error('Preserve earlier evidence');fs.mkdirSync(folder,{recursive:true});
+const exe=path.join(root,'Builds/Windows',build,'Edrath.exe');if(!fs.existsSync(exe))throw Error('Built campaign required');
+// Offscreen graphics verification, not a claim about native window presentation. No foreground calls.
+// WorldScaleAudit contains a reviewed 1280x720 reference. Preserve that fixture resolution;
+// it must not be interpreted as certification of invariant world scale at all resolutions.
+const args=['-batchmode','-screen-width','1280','-screen-height','720','-screen-fullscreen','0','-force-d3d11','-logFile',path.join(folder,'Player.log'),'-edrath-studio-map-verify',evidence,'-edrath-first-lament-verify','-edrath-scale-verify','-edrath-npc-neck-verify'];
+const startedUtc=new Date().toISOString(),child=spawn(exe,args,{cwd:root,windowsHide:true,stdio:'ignore'});fs.writeFileSync(path.join(folder,'Launch.json'),JSON.stringify({build,id,pid:child.pid,args,startedUtc,background:true,scope:'Standalone Windows x64 with offscreen camera rendering; not a visible window or human acceptance'},null,2));console.log(JSON.stringify({id,pid:child.pid}));
+const timer=setTimeout(()=>{fs.writeFileSync(path.join(folder,'Timeout.json'),JSON.stringify({utc:new Date().toISOString(),seconds:900}));child.kill();},900000);
+child.on('exit',(code,signal)=>{clearTimeout(timer);const file=path.join(evidence,'result.json');let result=null;if(fs.existsSync(file))result=JSON.parse(fs.readFileSync(file));const fresh=result&&fs.statSync(file).mtimeMs>=Date.parse(startedUtc);const receipt={id,build,nativeExitCode:code,signal,startedUtc,finishedUtc:new Date().toISOString(),fresh:!!fresh,success:code===0&&!!fresh&&result.completed&&result.failed===0&&result.runtimeErrors===0&&result.passed>0,result};fs.writeFileSync(path.join(folder,'NativeResult.json'),JSON.stringify(receipt,null,2));console.log(JSON.stringify(receipt));process.exitCode=receipt.success?0:2;});

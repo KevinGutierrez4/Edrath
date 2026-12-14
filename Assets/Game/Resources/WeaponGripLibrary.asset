@@ -1,0 +1,3056 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8d15a4f98adc86847a0e35b8c3153e2d, type: 3}
+  m_Name: WeaponGripLibrary
+  m_EditorClassIdentifier: Edrath.Runtime::Edrath.Weapons.WeaponGripLibrary
+  Frames:
+  - Sprite: {fileID: 21300000, guid: 0796683d6fda3a04694b600f8f82e7e4, type: 3}
+    Left: {x: 63.5, y: 63.5}
+    Right: {x: 95.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b426d1fefb4946c468f9fd1e05e20725, type: 3}
+    Left: {x: 63.5, y: 63.5}
+    Right: {x: 95.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 174fa871783805a4bad84e71fd5ea003, type: 3}
+    Left: {x: 63.5, y: 63.5}
+    Right: {x: 95.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 1f411b093ceec6047acb1eb759ce74ad, type: 3}
+    Left: {x: 63.5, y: 63.5}
+    Right: {x: 95.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b07368a9b8f150c4c9b160aca51661f7, type: 3}
+    Left: {x: 63.5, y: 63.5}
+    Right: {x: 95.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ec849fe1ca4be7a44a1123bc2cd76b80, type: 3}
+    Left: {x: 63.5, y: 63.5}
+    Right: {x: 95.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: f047bdcbc7d96424283e4590f3f4a4b8, type: 3}
+    Left: {x: 63.5, y: 63.5}
+    Right: {x: 95.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b8624afadac8e134f987b814d84c2407, type: 3}
+    Left: {x: 63.5, y: 63.5}
+    Right: {x: 95.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: f4d9cfdfcc0528d479a24d92a6471f32, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 96.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e5f96b0e02e714d41abd3f96cc5b59fb, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 96.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 19718b10d1e93064590ed063c61d728b, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 96.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 98e29a8fb0198984a8268b3b37b28a57, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 96.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: f77aeaa55cfab8b4aa195229ded23ae9, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 96.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 128b94b8a61cb8b4bab2023bfdec7974, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 96.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0f3090f8e916d5f4cbe0e4ef1faad3e7, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 96.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c511c70d46438df43b8dfb0b6e52de30, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 96.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: cb17bb661d1fc3d488509a1c4cca3b86, type: 3}
+    Left: {x: 60.5, y: 63.5}
+    Right: {x: 99.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0d081bfcebccdd54187c9559e994d150, type: 3}
+    Left: {x: 60.5, y: 63.5}
+    Right: {x: 99.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 30ef0499ff20cf14b903d839637585e6, type: 3}
+    Left: {x: 60.5, y: 63.5}
+    Right: {x: 99.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 40b9d7ca53133164e8954aeb041e9370, type: 3}
+    Left: {x: 60.5, y: 63.5}
+    Right: {x: 99.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 346fd798da5b1574fab70b1ac1c06555, type: 3}
+    Left: {x: 60.5, y: 63.5}
+    Right: {x: 99.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b1c970afb172528469c0f89b91ee147c, type: 3}
+    Left: {x: 60.5, y: 63.5}
+    Right: {x: 99.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: a190c3b9e4c631f41b104abf78c1f4b5, type: 3}
+    Left: {x: 60.5, y: 63.5}
+    Right: {x: 99.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7d4b7d02220c9964dadf67e2a0ab2547, type: 3}
+    Left: {x: 60.5, y: 63.5}
+    Right: {x: 99.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 376c0412a7c12af4cb9f66be5285282f, type: 3}
+    Left: {x: 93.5, y: 64.5}
+    Right: {x: 63.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 2ee7e6a8177f8084aaf4e97b97359888, type: 3}
+    Left: {x: 93.5, y: 64.5}
+    Right: {x: 63.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0da5f1ba40303c54190fdff9ad5e4eab, type: 3}
+    Left: {x: 93.5, y: 64.5}
+    Right: {x: 63.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b0fdba04d998a0c419a436d83c8212b9, type: 3}
+    Left: {x: 93.5, y: 64.5}
+    Right: {x: 63.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: fa407f510041166438f3b045126765c5, type: 3}
+    Left: {x: 93.5, y: 64.5}
+    Right: {x: 63.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: bfbec387128f6d645804ab8097e34cc2, type: 3}
+    Left: {x: 93.5, y: 64.5}
+    Right: {x: 63.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0871d84680e59b54191e3c1139478396, type: 3}
+    Left: {x: 93.5, y: 64.5}
+    Right: {x: 63.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: f1118e95594316e49bb734cb74de5bfc, type: 3}
+    Left: {x: 93.5, y: 64.5}
+    Right: {x: 63.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 814df436a899df4459922bbd868ec891, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 65.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 1d6d43650fc2d2c42b4b5f3f306c6e55, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 65.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8ac496d8a41ac244c99e8288fc9b74f9, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 65.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 3bf2ef8119c6f864cbb2cdf04f9586d4, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 65.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: afbafb5789d65704a8aeb9df93a85360, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 65.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b8a926c05836dd84189a08ed59e93f46, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 65.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7c060962eb952b940ad24eabbd4fe344, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 65.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 87bce3c1ae79af445a1be8188dd96ec0, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 65.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 43fff882c0449684e82123a3b5f9faac, type: 3}
+    Left: {x: 98.5, y: 63.5}
+    Right: {x: 61.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 9905a57f453409c4eb89ddc188d3f133, type: 3}
+    Left: {x: 98.5, y: 63.5}
+    Right: {x: 61.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7e15581db1d02504a8ba3973ee3850e6, type: 3}
+    Left: {x: 98.5, y: 63.5}
+    Right: {x: 61.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 319ef7e6ff676014e903d644f5f0a941, type: 3}
+    Left: {x: 98.5, y: 63.5}
+    Right: {x: 61.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8e71ab0a59a676a4da642fa0b0698176, type: 3}
+    Left: {x: 98.5, y: 63.5}
+    Right: {x: 61.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 2796993255fb8c946804adc9e1d41f24, type: 3}
+    Left: {x: 98.5, y: 63.5}
+    Right: {x: 61.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: a859ad5d30b842145956f7d0ac4bd296, type: 3}
+    Left: {x: 98.5, y: 63.5}
+    Right: {x: 61.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6765b6a27616c544b83e534747a8ea9c, type: 3}
+    Left: {x: 98.5, y: 63.5}
+    Right: {x: 61.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7dda23e223f0625409e746f0f3e6bc27, type: 3}
+    Left: {x: 81.5, y: 63.5}
+    Right: {x: 81.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d82dc32ff6abeb941812fb141f83c85b, type: 3}
+    Left: {x: 81.5, y: 63.5}
+    Right: {x: 81.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 2e3fbce6b91367d4ab1746f2b67866af, type: 3}
+    Left: {x: 81.5, y: 63.5}
+    Right: {x: 81.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0743523a5c4321c4891e069f51bf66c8, type: 3}
+    Left: {x: 81.5, y: 63.5}
+    Right: {x: 81.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: be5a6c581c7beea48b5a405347ded839, type: 3}
+    Left: {x: 81.5, y: 63.5}
+    Right: {x: 81.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 26505191c2cb8f544a4e6e3fe3fd0dea, type: 3}
+    Left: {x: 81.5, y: 63.5}
+    Right: {x: 81.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 85421b790498b4f4b99480e7a4e31abd, type: 3}
+    Left: {x: 81.5, y: 63.5}
+    Right: {x: 81.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: add82300893d3824e9f143eb61b3e96c, type: 3}
+    Left: {x: 81.5, y: 63.5}
+    Right: {x: 81.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 11645e596f816c4469118c55fd86f76a, type: 3}
+    Left: {x: 79.5, y: 64.5}
+    Right: {x: 79.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c27e599406097a341b363f63019cd369, type: 3}
+    Left: {x: 79.5, y: 64.5}
+    Right: {x: 79.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: db5c6f573bfe2564189d5e5f0ecb1c8f, type: 3}
+    Left: {x: 79.5, y: 64.5}
+    Right: {x: 79.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: aeb8f9b6b4bd49f448853821cb615ab9, type: 3}
+    Left: {x: 79.5, y: 64.5}
+    Right: {x: 79.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b8729986c834ad0439b5a22c5126011b, type: 3}
+    Left: {x: 79.5, y: 64.5}
+    Right: {x: 79.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d0c382b0b76c1194592cce7dae62e8d6, type: 3}
+    Left: {x: 79.5, y: 64.5}
+    Right: {x: 79.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b402743c658c6694ca4556732d19b6f2, type: 3}
+    Left: {x: 79.5, y: 64.5}
+    Right: {x: 79.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 1bf9ff5ca336b864f89c950e99033f2d, type: 3}
+    Left: {x: 79.5, y: 64.5}
+    Right: {x: 79.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6ba90192bc2df754d91cec1dd15500eb, type: 3}
+    Left: {x: 50.5, y: 83.5}
+    Right: {x: 89.5, y: 84.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 338e2967150d38e4290f16e8f20b1d28, type: 3}
+    Left: {x: 50.5, y: 85.5}
+    Right: {x: 94.5, y: 79.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d11873a8bb0a16f42b80aa56e79293b3, type: 3}
+    Left: {x: 62.5, y: 84.5}
+    Right: {x: 92.5, y: 87.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: cec8b246ff2a3514691b11059ebf03ef, type: 3}
+    Left: {x: 64.5, y: 87.5}
+    Right: {x: 103.5, y: 82.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 79c0b981b4306bb4d9ae4713509c4c68, type: 3}
+    Left: {x: 55.5, y: 82.5}
+    Right: {x: 98.5, y: 91.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: dbfc13ea128174244ba84777e97ad15b, type: 3}
+    Left: {x: 57.5, y: 76.5}
+    Right: {x: 95.5, y: 89.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 180c02f9e989f6746b105466bfe7d0fa, type: 3}
+    Left: {x: 60.5, y: 81.5}
+    Right: {x: 97.5, y: 90.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7e89298dc0eee2e448ca371b5f0356d7, type: 3}
+    Left: {x: 58.5, y: 88.5}
+    Right: {x: 96.5, y: 87.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d81ae92bc28a8344bb7be5ecaceca694, type: 3}
+    Left: {x: 63.5, y: 76.5}
+    Right: {x: 101.5, y: 81.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 2a2d6cd44a1610c40b43e369e45bf4bc, type: 3}
+    Left: {x: 70.5, y: 84.5}
+    Right: {x: 101.5, y: 84.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d1612e9c01704cf48ae4a3b48cf1a8e7, type: 3}
+    Left: {x: 66.5, y: 95.5}
+    Right: {x: 93.5, y: 86.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 36c6f540f849ee64ea12259b8f6c97cf, type: 3}
+    Left: {x: 57.5, y: 80.5}
+    Right: {x: 101.5, y: 90.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: a66b3907155b86647a06745f33d88a2f, type: 3}
+    Left: {x: 54.5, y: 85.5}
+    Right: {x: 97.5, y: 88.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 5469d34e02dd8ad40ac2c0779ef1395f, type: 3}
+    Left: {x: 68.5, y: 91.5}
+    Right: {x: 98.5, y: 83.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 021e37625352507439adeba0d57b4069, type: 3}
+    Left: {x: 70.5, y: 94.5}
+    Right: {x: 99.5, y: 82.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c5194ff931123ab418aa43de00f5582a, type: 3}
+    Left: {x: 64.5, y: 95.5}
+    Right: {x: 95.5, y: 85.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0e24dfedfb189de4993ba59f61648c96, type: 3}
+    Left: {x: 59.5, y: 77.5}
+    Right: {x: 100.5, y: 81.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 206f7d272a8cba340ab5fb6a6c2c413b, type: 3}
+    Left: {x: 59.5, y: 77.5}
+    Right: {x: 100.5, y: 86.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: bc9eda29091f6514da400027b9bc760a, type: 3}
+    Left: {x: 61.5, y: 89.5}
+    Right: {x: 101.5, y: 87.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 5f5c62764400cc54d9665ff4c2eb155b, type: 3}
+    Left: {x: 59.5, y: 93.5}
+    Right: {x: 101.5, y: 89.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 43d05fdf8176df54eaf3c32987ef6a1d, type: 3}
+    Left: {x: 56.5, y: 87.5}
+    Right: {x: 101.5, y: 87.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 1115f8564a9091b46bdf5f375ed61a0f, type: 3}
+    Left: {x: 58.5, y: 79.5}
+    Right: {x: 99.5, y: 89.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 88327280873b3614c9b768b414cc9eb4, type: 3}
+    Left: {x: 58.5, y: 80.5}
+    Right: {x: 100.5, y: 85.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b6fb5e1618c0e9c48b65cf7ecf26ca10, type: 3}
+    Left: {x: 60.5, y: 84.5}
+    Right: {x: 100.5, y: 93.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: bee94acb634139745a1a8ee86120606d, type: 3}
+    Left: {x: 102.5, y: 79.5}
+    Right: {x: 57.5, y: 80.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8c1b39b42c561b94fb003fb2f7080508, type: 3}
+    Left: {x: 96.5, y: 77.5}
+    Right: {x: 56.5, y: 83.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 16254d6f21131a843b8f68c536acd54b, type: 3}
+    Left: {x: 95.5, y: 82.5}
+    Right: {x: 60.5, y: 85.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 2d4ceafdbca9d8940a196d0eb6ed660d, type: 3}
+    Left: {x: 99.5, y: 89.5}
+    Right: {x: 58.5, y: 95.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 964b3ba5db3c33b4f9d9825a7df80abd, type: 3}
+    Left: {x: 96.5, y: 90.5}
+    Right: {x: 54.5, y: 96.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 2ed5d606e01a40e49aade1732fcd3c8a, type: 3}
+    Left: {x: 100.5, y: 86.5}
+    Right: {x: 55.5, y: 82.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 975f5d164818ffc4492cf34b5c9036dc, type: 3}
+    Left: {x: 86.5, y: 76.5}
+    Right: {x: 60.5, y: 81.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c380a33d9ae7a284ebe353a328cae8f5, type: 3}
+    Left: {x: 87.5, y: 79.5}
+    Right: {x: 63.5, y: 91.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7634e8e887cb39f42b4c7d2355f0f2ec, type: 3}
+    Left: {x: 103.5, y: 86.5}
+    Right: {x: 61.5, y: 75.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d755959daf2ee484e8893f98ef241341, type: 3}
+    Left: {x: 102.5, y: 84.5}
+    Right: {x: 72.5, y: 75.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e3aadaa04452d5b4f8c63a9b00e4a201, type: 3}
+    Left: {x: 97.5, y: 86.5}
+    Right: {x: 69.5, y: 77.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 1a74af966baae4646a9bcde2a75c56a7, type: 3}
+    Left: {x: 109.5, y: 94.5}
+    Right: {x: 70.5, y: 84.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e900b3b19a8038943be3f796dbce3414, type: 3}
+    Left: {x: 104.5, y: 85.5}
+    Right: {x: 63.5, y: 79.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 38c8f079b2619174581b9559272bdc60, type: 3}
+    Left: {x: 103.5, y: 82.5}
+    Right: {x: 76.5, y: 76.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 5c5562040415fc34690ea06f2458f140, type: 3}
+    Left: {x: 97.5, y: 85.5}
+    Right: {x: 79.5, y: 81.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: fe9196784cd2c3b4ca9318b1a359341c, type: 3}
+    Left: {x: 105.5, y: 91.5}
+    Right: {x: 78.5, y: 89.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 5be5e828ecc61d74e9a705d75a8701b5, type: 3}
+    Left: {x: 93.5, y: 85.5}
+    Right: {x: 59.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: de461cd0bacfffa418fbb06904313e2e, type: 3}
+    Left: {x: 98.5, y: 77.5}
+    Right: {x: 65.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7f9fafc17840bd84ea505adb6f7e5a3d, type: 3}
+    Left: {x: 99.5, y: 81.5}
+    Right: {x: 66.5, y: 86.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 4bab25e951eaf3e4c9d47577bbc8218b, type: 3}
+    Left: {x: 101.5, y: 87.5}
+    Right: {x: 63.5, y: 90.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: db059fb5a13b84b43b52035d1f05dff8, type: 3}
+    Left: {x: 102.5, y: 93.5}
+    Right: {x: 64.5, y: 86.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 3cd7f8b8d3adf2946a4623d44acf4008, type: 3}
+    Left: {x: 92.5, y: 82.5}
+    Right: {x: 59.5, y: 78.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8cc1f1d44bf04db4b88cfc3aa3cc8db6, type: 3}
+    Left: {x: 96.5, y: 76.5}
+    Right: {x: 66.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 990ce57a3c8d78147929a2be8a8feff6, type: 3}
+    Left: {x: 95.5, y: 85.5}
+    Right: {x: 59.5, y: 81.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ad5a198490e38d54e9636574c07884e6, type: 3}
+    Left: {x: 67.5, y: 78.5}
+    Right: {x: 67.5, y: 78.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7b4ae720b1391db47a9a2a9a621f972f, type: 3}
+    Left: {x: 78.5, y: 70.5}
+    Right: {x: 61.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 572cbc0cdb20294409e6849f258b0c7a, type: 3}
+    Left: {x: 72.5, y: 82.5}
+    Right: {x: 72.5, y: 82.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 00aff1ae57cd5a640837137ddbdc8d84, type: 3}
+    Left: {x: 70.5, y: 88.5}
+    Right: {x: 95.5, y: 85.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e67b0b41b2116c14ab01a7873ea9995b, type: 3}
+    Left: {x: 72.5, y: 72.5}
+    Right: {x: 82.5, y: 90.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ff1b6c9063c01124fa014ae6441913b2, type: 3}
+    Left: {x: 78.5, y: 69.5}
+    Right: {x: 62.5, y: 72.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 534b6244fa00c2a4b85e1f17a3952063, type: 3}
+    Left: {x: 67.5, y: 82.5}
+    Right: {x: 67.5, y: 82.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ddee361c976437a4980e6800a399308d, type: 3}
+    Left: {x: 74.5, y: 87.5}
+    Right: {x: 96.5, y: 85.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: fe5e9c6ada58b7241ac658c24c7e4049, type: 3}
+    Left: {x: 107.5, y: 82.5}
+    Right: {x: 69.5, y: 77.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 95e78f2070b752441991ef37eb78a3dc, type: 3}
+    Left: {x: 107.5, y: 87.5}
+    Right: {x: 71.5, y: 76.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: f5b3a90aaff78f0478e3f8d093a65d74, type: 3}
+    Left: {x: 101.5, y: 88.5}
+    Right: {x: 64.5, y: 82.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ccb15b7e31e8c3d4ea554fa0c855f12f, type: 3}
+    Left: {x: 95.5, y: 91.5}
+    Right: {x: 101.5, y: 95.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 778a0f42f909082419fc9f162cb84e59, type: 3}
+    Left: {x: 60.5, y: 85.5}
+    Right: {x: 98.5, y: 78.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: aeb276ec65a725743a2a27ed54e63012, type: 3}
+    Left: {x: 89.5, y: 85.5}
+    Right: {x: 102.5, y: 84.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: f207479402ef5a1479b06ea8155fc431, type: 3}
+    Left: {x: 87.5, y: 87.5}
+    Right: {x: 98.5, y: 84.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: eb872ed509dfc214aa600fe049519c86, type: 3}
+    Left: {x: 58.5, y: 95.5}
+    Right: {x: 95.5, y: 92.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 9de1335bf370eec4abebead5e23f8490, type: 3}
+    Left: {x: 63.5, y: 64.5}
+    Right: {x: 97.5, y: 69.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 43e2e4df6a462144bbeef5968fae4ffd, type: 3}
+    Left: {x: 60.5, y: 70.5}
+    Right: {x: 98.5, y: 65.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e82ddd2d2e91c464daa7756e5e68156a, type: 3}
+    Left: {x: 55.5, y: 73.5}
+    Right: {x: 92.5, y: 68.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 1abb3c15c15c7ff408891f58e0f95303, type: 3}
+    Left: {x: 59.5, y: 70.5}
+    Right: {x: 96.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8cdb455f408c0534d8eba6eace5fb3c8, type: 3}
+    Left: {x: 65.5, y: 68.5}
+    Right: {x: 98.5, y: 71.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: a2bcee7fbd24cf443b00d6d36218e289, type: 3}
+    Left: {x: 65.5, y: 65.5}
+    Right: {x: 97.5, y: 69.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c835be0a07ab5af4b92f3bbb20a7f0d4, type: 3}
+    Left: {x: 66.5, y: 68.5}
+    Right: {x: 99.5, y: 82.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 1ebf237379f71f745bfe3b7db41f14d2, type: 3}
+    Left: {x: 59.5, y: 74.5}
+    Right: {x: 96.5, y: 85.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 57e92844dca2a1049b78da7c09f8a51d, type: 3}
+    Left: {x: 62.5, y: 71.5}
+    Right: {x: 102.5, y: 73.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d8ee720138392474f9be1c6aa2886a89, type: 3}
+    Left: {x: 61.5, y: 71.5}
+    Right: {x: 94.5, y: 69.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 55b70b197b0fa114999458ddf725bc02, type: 3}
+    Left: {x: 65.5, y: 88.5}
+    Right: {x: 98.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 209926c0c0fbaec41b25e412072dcf59, type: 3}
+    Left: {x: 61.5, y: 72.5}
+    Right: {x: 97.5, y: 83.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d8d2323eb4b4fe64da1cb94350e7448f, type: 3}
+    Left: {x: 65.5, y: 71.5}
+    Right: {x: 104.5, y: 77.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e962af9d07b3f164fac4dbb7eea8dc46, type: 3}
+    Left: {x: 59.5, y: 72.5}
+    Right: {x: 92.5, y: 68.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 9bf79dd1f074c8749bb3391eec5631f5, type: 3}
+    Left: {x: 59.5, y: 72.5}
+    Right: {x: 98.5, y: 76.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: a41c87cd04003684986fa63af20426a4, type: 3}
+    Left: {x: 57.5, y: 72.5}
+    Right: {x: 93.5, y: 84.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 711e512130658ff4ca90b5fb391b2316, type: 3}
+    Left: {x: 63.5, y: 67.5}
+    Right: {x: 100.5, y: 71.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7f912a8a794f63643be97f590bce4b04, type: 3}
+    Left: {x: 64.5, y: 64.5}
+    Right: {x: 103.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 43ec36c5243921b48b34a1f340c005e5, type: 3}
+    Left: {x: 65.5, y: 63.5}
+    Right: {x: 100.5, y: 73.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 00cfe94aec546d44795787877799fdb3, type: 3}
+    Left: {x: 64.5, y: 69.5}
+    Right: {x: 101.5, y: 86.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 32e161e4dc16bb6499644d210dc0e497, type: 3}
+    Left: {x: 58.5, y: 73.5}
+    Right: {x: 94.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8c2c08f1e0241ae4982755f304410854, type: 3}
+    Left: {x: 64.5, y: 65.5}
+    Right: {x: 103.5, y: 77.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 17165cc8342597045a64cceaa0b179f3, type: 3}
+    Left: {x: 64.5, y: 70.5}
+    Right: {x: 99.5, y: 79.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: dee0a120c7f975241a2ac75316a26170, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 102.5, y: 80.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 148c2b36351a5534188a43e065fba9a1, type: 3}
+    Left: {x: 84.5, y: 67.5}
+    Right: {x: 84.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 5fa6542ecf39abe428bd94495a602242, type: 3}
+    Left: {x: 82.5, y: 67.5}
+    Right: {x: 76.5, y: 95.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: bb77f82d09ee2634aafcb3403636fe6a, type: 3}
+    Left: {x: 87.5, y: 68.5}
+    Right: {x: 87.5, y: 68.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6dc2cfdba1d834f4eb1edbc840ae4c9c, type: 3}
+    Left: {x: 89.5, y: 65.5}
+    Right: {x: 89.5, y: 65.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d47d8410add15a34f9b101b7756e6c31, type: 3}
+    Left: {x: 100.5, y: 68.5}
+    Right: {x: 57.5, y: 69.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e7480def0fe59db419f4e17e7d9713eb, type: 3}
+    Left: {x: 98.5, y: 67.5}
+    Right: {x: 62.5, y: 69.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 157b3c14a08ce4746b64a8f19fc722c6, type: 3}
+    Left: {x: 87.5, y: 67.5}
+    Right: {x: 87.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 350b6bda004f13541a773778f66560d0, type: 3}
+    Left: {x: 90.5, y: 62.5}
+    Right: {x: 66.5, y: 65.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8f365ea718f2a7246813409ce7da6b02, type: 3}
+    Left: {x: 107.5, y: 73.5}
+    Right: {x: 65.5, y: 66.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0287c6317177c7043b7a55b68a73348b, type: 3}
+    Left: {x: 102.5, y: 74.5}
+    Right: {x: 66.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 4788d1aff0d308748a7f350505b1e0bc, type: 3}
+    Left: {x: 95.5, y: 75.5}
+    Right: {x: 70.5, y: 66.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: bc083335ef3f8d740b6ef2948b2cc2fd, type: 3}
+    Left: {x: 99.5, y: 73.5}
+    Right: {x: 69.5, y: 66.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b8330b773af069c4db9fce5e19d5c0e1, type: 3}
+    Left: {x: 105.5, y: 74.5}
+    Right: {x: 64.5, y: 71.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 2b61092d99d0de24684f1a247a4e58d1, type: 3}
+    Left: {x: 102.5, y: 71.5}
+    Right: {x: 64.5, y: 83.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 52af4a36114fc294ab6f9fbf5cf60643, type: 3}
+    Left: {x: 95.5, y: 73.5}
+    Right: {x: 77.5, y: 69.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 24057a87ae9e6c44ca818823ba4687c4, type: 3}
+    Left: {x: 95.5, y: 78.5}
+    Right: {x: 76.5, y: 72.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: aad3fc81104d47b4e8148456711b4c8b, type: 3}
+    Left: {x: 98.5, y: 68.5}
+    Right: {x: 62.5, y: 68.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 5fdb84dd0889d0549b5b0e765756fe2e, type: 3}
+    Left: {x: 97.5, y: 69.5}
+    Right: {x: 63.5, y: 68.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 887cd936187d6494c8a39e932b58faea, type: 3}
+    Left: {x: 95.5, y: 70.5}
+    Right: {x: 63.5, y: 72.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 84835eef8888e3048a8934a61704b14a, type: 3}
+    Left: {x: 95.5, y: 71.5}
+    Right: {x: 59.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b61e1edf36910794d981ec88a10d1237, type: 3}
+    Left: {x: 97.5, y: 68.5}
+    Right: {x: 62.5, y: 68.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7c10b97ea38f3224a8b08273769d983a, type: 3}
+    Left: {x: 98.5, y: 68.5}
+    Right: {x: 63.5, y: 68.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 580c23b4e5598804f8dd550e352e534f, type: 3}
+    Left: {x: 96.5, y: 70.5}
+    Right: {x: 63.5, y: 72.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8073f2d84634f7044a9c4985e9470e5d, type: 3}
+    Left: {x: 94.5, y: 70.5}
+    Right: {x: 58.5, y: 75.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 407af25c8d566e34aa480aeecd93abd5, type: 3}
+    Left: {x: 72.5, y: 64.5}
+    Right: {x: 87.5, y: 95.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0176cdd3459b4344bbef91c08be3326c, type: 3}
+    Left: {x: 77.5, y: 63.5}
+    Right: {x: 77.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 4ab21254c1704314b925bf119802d477, type: 3}
+    Left: {x: 71.5, y: 71.5}
+    Right: {x: 71.5, y: 71.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 78dcd25aad9d7654fbea6d6689cf93d0, type: 3}
+    Left: {x: 92.5, y: 68.5}
+    Right: {x: 63.5, y: 71.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: f27db9f002afdac45ae5a3b5594d7e69, type: 3}
+    Left: {x: 88.5, y: 65.5}
+    Right: {x: 69.5, y: 71.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 3527753f8a81ad2469a92d8e37d83d59, type: 3}
+    Left: {x: 74.5, y: 64.5}
+    Right: {x: 74.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 2cd211a5c617d584393c3ddf28d2453b, type: 3}
+    Left: {x: 69.5, y: 71.5}
+    Right: {x: 84.5, y: 88.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d5e0b7e8a2da11a48b36906e9acc5122, type: 3}
+    Left: {x: 89.5, y: 69.5}
+    Right: {x: 64.5, y: 76.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 820b948f0534a8845b0868d22f4f0128, type: 3}
+    Left: {x: 101.5, y: 75.5}
+    Right: {x: 70.5, y: 68.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b2cda38b005ca8b459509af8cd1df870, type: 3}
+    Left: {x: 100.5, y: 77.5}
+    Right: {x: 77.5, y: 68.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 1b992700758c28841810f6101defd2b5, type: 3}
+    Left: {x: 84.5, y: 70.5}
+    Right: {x: 84.5, y: 70.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 9ce1b22223c7c4546952e30ad719bfd1, type: 3}
+    Left: {x: 74.5, y: 93.5}
+    Right: {x: 91.5, y: 76.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8958638241c81f94c99fe77b0b174eda, type: 3}
+    Left: {x: 85.5, y: 85.5}
+    Right: {x: 98.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8d58cd5f2eb768045805369c58bac907, type: 3}
+    Left: {x: 83.5, y: 83.5}
+    Right: {x: 95.5, y: 75.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: bc00b0291081635498e7caf58b787a25, type: 3}
+    Left: {x: 83.5, y: 85.5}
+    Right: {x: 93.5, y: 75.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ed1e4741d296ba94f8fbd5278cda0669, type: 3}
+    Left: {x: 80.5, y: 86.5}
+    Right: {x: 92.5, y: 78.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 3405734d857645f4a810a6f45c6fe8cc, type: 3}
+    Left: {x: 63.5, y: 63.5}
+    Right: {x: 95.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 4eb31947c6aad7a488a538e34fc125b1, type: 3}
+    Left: {x: 57.5, y: 67.5}
+    Right: {x: 104.5, y: 79.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c49b069d6a6dd2c4abe37273a4e084f9, type: 3}
+    Left: {x: 54.5, y: 88.5}
+    Right: {x: 106.5, y: 88.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: f8be012e53826944f8f9608b494cd9f9, type: 3}
+    Left: {x: 56.5, y: 71.5}
+    Right: {x: 72.5, y: 72.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6700649fa81b00e46b0b1e627062d702, type: 3}
+    Left: {x: 34.5, y: 95.5}
+    Right: {x: 113.5, y: 75.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 87256d940fbef694a8d25d3530f60248, type: 3}
+    Left: {x: 54.5, y: 76.5}
+    Right: {x: 103.5, y: 76.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: a1c2f0a1aef5b9340a27de512ee05891, type: 3}
+    Left: {x: 57.5, y: 68.5}
+    Right: {x: 102.5, y: 78.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7d83c7819c979c541b4705b5256bafcf, type: 3}
+    Left: {x: 63.5, y: 63.5}
+    Right: {x: 95.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 84937fc3e4d26d049bc0da02a26c56f9, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 96.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ed746c113563d6b43b473d2ef0223f5a, type: 3}
+    Left: {x: 56.5, y: 80.5}
+    Right: {x: 103.5, y: 71.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 88f1713298cd5894fa7182c752cfac53, type: 3}
+    Left: {x: 93.5, y: 86.5}
+    Right: {x: 106.5, y: 93.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c0656324f235d4e4197e4e2f37d2f896, type: 3}
+    Left: {x: 65.5, y: 82.5}
+    Right: {x: 118.5, y: 90.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8b8bdfb308fa41f438ee87a3e2860d6f, type: 3}
+    Left: {x: 54.5, y: 82.5}
+    Right: {x: 125.5, y: 102.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d1d01a62b4bc3444cbcc5d120963f453, type: 3}
+    Left: {x: 53.5, y: 76.5}
+    Right: {x: 106.5, y: 80.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c345d9b84ad8b4f4188c40968e74c7ec, type: 3}
+    Left: {x: 54.5, y: 82.5}
+    Right: {x: 105.5, y: 73.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 3895d25158684784194fc326e6637d9f, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 96.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 1cddd9d9c31395c43b9d2da61c033d17, type: 3}
+    Left: {x: 60.5, y: 63.5}
+    Right: {x: 99.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 4630b6fec43b21345ab73bd3d51e5b39, type: 3}
+    Left: {x: 54.5, y: 73.5}
+    Right: {x: 107.5, y: 69.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 9ed97f247d28aaa4bb11f30b2c7476e4, type: 3}
+    Left: {x: 48.5, y: 77.5}
+    Right: {x: 113.5, y: 97.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 87d6e885a7b1ecc49af8bc9eaf90f90c, type: 3}
+    Left: {x: 57.5, y: 76.5}
+    Right: {x: 117.5, y: 82.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d9285562bdb3d4745a16af57fa2001bc, type: 3}
+    Left: {x: 41.5, y: 82.5}
+    Right: {x: 116.5, y: 104.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0db23abfb4c78bd4ab1743664c537232, type: 3}
+    Left: {x: 54.5, y: 79.5}
+    Right: {x: 104.5, y: 76.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: db9ba5b4e659e7849a450e0ec99bdd43, type: 3}
+    Left: {x: 50.5, y: 75.5}
+    Right: {x: 101.5, y: 79.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: de954b11b3d0fa84eb528c6b45ea25e5, type: 3}
+    Left: {x: 60.5, y: 63.5}
+    Right: {x: 99.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 5853a50cca2ef20478586354bec67b1d, type: 3}
+    Left: {x: 93.5, y: 64.5}
+    Right: {x: 63.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d0621239a86e4c549b53b81e3c0fa62e, type: 3}
+    Left: {x: 93.5, y: 63.5}
+    Right: {x: 56.5, y: 73.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: a6756b756ca7c77489d42354264cebed, type: 3}
+    Left: {x: 94.5, y: 72.5}
+    Right: {x: 53.5, y: 90.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e0514c1f6d41ebc41b61254aa03bd53d, type: 3}
+    Left: {x: 97.5, y: 61.5}
+    Right: {x: 50.5, y: 87.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 19a9f785b58e0004599e9264d47150c4, type: 3}
+    Left: {x: 108.5, y: 66.5}
+    Right: {x: 46.5, y: 84.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 138a292f66897d04a8972a84069b1334, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 52.5, y: 78.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6c7c70def591f134e85931c595906810, type: 3}
+    Left: {x: 92.5, y: 65.5}
+    Right: {x: 56.5, y: 80.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 297fab568c8defd4f89f8208c9737e5f, type: 3}
+    Left: {x: 93.5, y: 64.5}
+    Right: {x: 63.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 5f94bb89f1f441c46b424354d35458e1, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 65.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d92ef7bc1939f0e4a9c776fa203cdefe, type: 3}
+    Left: {x: 103.5, y: 75.5}
+    Right: {x: 76.5, y: 65.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 47f083201f4e1644da2cc16d37ee8cc8, type: 3}
+    Left: {x: 105.5, y: 86.5}
+    Right: {x: 68.5, y: 79.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 79fe399bd375eee429e5b59cbebf4459, type: 3}
+    Left: {x: 116.5, y: 79.5}
+    Right: {x: 80.5, y: 75.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d1f6235390936ce489ca645c11fa8ca1, type: 3}
+    Left: {x: 118.5, y: 88.5}
+    Right: {x: 78.5, y: 82.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 3da8a7fa89a892a4098d22a9174d37bf, type: 3}
+    Left: {x: 101.5, y: 74.5}
+    Right: {x: 79.5, y: 76.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0a66ef60dabc10a4e939be5e6c096674, type: 3}
+    Left: {x: 103.5, y: 75.5}
+    Right: {x: 77.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6377bddbc81e5d64bb0442bad8d14935, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 65.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 5afe34dcd5bb1864ebfd71d415257a91, type: 3}
+    Left: {x: 98.5, y: 63.5}
+    Right: {x: 61.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7bc70b91be2bd7d4da7fa6ff6ffd7766, type: 3}
+    Left: {x: 106.5, y: 69.5}
+    Right: {x: 67.5, y: 66.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6141eb11d3248674c98dbdd8c8bf058b, type: 3}
+    Left: {x: 86.5, y: 81.5}
+    Right: {x: 54.5, y: 83.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 3e388527b6316a6489dcd8b2a861fe4c, type: 3}
+    Left: {x: 86.5, y: 63.5}
+    Right: {x: 56.5, y: 88.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 538680a90bdeb6340a898f7d5ced3816, type: 3}
+    Left: {x: 103.5, y: 64.5}
+    Right: {x: 59.5, y: 85.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 82c229e9310a3c64685bbcf8ff01e59d, type: 3}
+    Left: {x: 94.5, y: 65.5}
+    Right: {x: 56.5, y: 75.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 919a3a9d7e4bfd8408ca5df03082983f, type: 3}
+    Left: {x: 96.5, y: 63.5}
+    Right: {x: 58.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7ded8f25520342b4d82ecc0db7d0ec3b, type: 3}
+    Left: {x: 98.5, y: 63.5}
+    Right: {x: 61.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: aa9156266a1e6cc43976a1c868b01255, type: 3}
+    Left: {x: 81.5, y: 63.5}
+    Right: {x: 81.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 269e1f0f61217b649be40ed71b4b95b9, type: 3}
+    Left: {x: 64.5, y: 74.5}
+    Right: {x: 91.5, y: 68.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 82ba7092691ced049b1361d734be0190, type: 3}
+    Left: {x: 57.5, y: 86.5}
+    Right: {x: 95.5, y: 82.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 18a3070f293918148865875bacc6de30, type: 3}
+    Left: {x: 53.5, y: 85.5}
+    Right: {x: 97.5, y: 66.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 803d0826db033b246b11ac256a861046, type: 3}
+    Left: {x: 40.5, y: 89.5}
+    Right: {x: 103.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 54ce367ef398bb64ebaf8a80e46baaf3, type: 3}
+    Left: {x: 58.5, y: 76.5}
+    Right: {x: 92.5, y: 65.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: a4ea3d6920e719d45acf209a369bbd05, type: 3}
+    Left: {x: 63.5, y: 80.5}
+    Right: {x: 85.5, y: 68.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e44dfeb2a4540eb45950e2aa553bc175, type: 3}
+    Left: {x: 81.5, y: 63.5}
+    Right: {x: 81.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6ae10ee406ac3da46b9deddefe5569a0, type: 3}
+    Left: {x: 79.5, y: 64.5}
+    Right: {x: 79.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 627e34d77d5d598428e93810c2778e2e, type: 3}
+    Left: {x: 77.5, y: 75.5}
+    Right: {x: 95.5, y: 70.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8cbe5ed3d5fac1040bb84930a644f84e, type: 3}
+    Left: {x: 57.5, y: 89.5}
+    Right: {x: 102.5, y: 88.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 885fd23f10145b2499b7cdfdeeec696f, type: 3}
+    Left: {x: 65.5, y: 77.5}
+    Right: {x: 121.5, y: 84.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6a87142f4c30d0842b91353781414b3e, type: 3}
+    Left: {x: 96.5, y: 94.5}
+    Right: {x: 128.5, y: 89.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 223f3e42667f4fc4eba18a182897297f, type: 3}
+    Left: {x: 85.5, y: 85.5}
+    Right: {x: 101.5, y: 77.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 024a738cb9ff1824e84b6d7deb2bc697, type: 3}
+    Left: {x: 76.5, y: 75.5}
+    Right: {x: 95.5, y: 73.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: cf397e83da5e191459f1083cd3215864, type: 3}
+    Left: {x: 79.5, y: 64.5}
+    Right: {x: 79.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: deef2c49d9de4234495601b5ff414aab, type: 3}
+    Left: {x: 63.5, y: 63.5}
+    Right: {x: 95.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 4282674250546644490615add2df9b46, type: 3}
+    Left: {x: 68.5, y: 51.5}
+    Right: {x: 100.5, y: 68.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 3dc6759bfb1402a40bf1ae1a85110bb9, type: 3}
+    Left: {x: 62.5, y: 32.5}
+    Right: {x: 62.5, y: 32.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b82f9126ad218d34d9dd225e8e0100cf, type: 3}
+    Left: {x: 54.5, y: 33.5}
+    Right: {x: 99.5, y: 52.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 2add9b7946a02f64eb65085baaa1d355, type: 3}
+    Left: {x: 43.5, y: 25.5}
+    Right: {x: 43.5, y: 25.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 16cfff3ac302b1c4d9b47fe96e41832c, type: 3}
+    Left: {x: 45.5, y: 24.5}
+    Right: {x: 45.5, y: 24.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 71010c44d56a2b94ba34a86b66009860, type: 3}
+    Left: {x: 47.5, y: 25.5}
+    Right: {x: 87.5, y: 36.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e8792d04ca457e5448f449fb3e11f920, type: 3}
+    Left: {x: 47.5, y: 25.5}
+    Right: {x: 87.5, y: 36.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8b1ed6deff3645941817cbd2c0d519f2, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 96.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8c16bf7cf090de448a7262a5fa18c6a4, type: 3}
+    Left: {x: 60.5, y: 71.5}
+    Right: {x: 100.5, y: 53.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 5073c4d0b0c32fd4591e1b3eb5356309, type: 3}
+    Left: {x: 59.5, y: 41.5}
+    Right: {x: 102.5, y: 40.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: cec2bb8739810e44ab5742c611938a72, type: 3}
+    Left: {x: 50.5, y: 40.5}
+    Right: {x: 109.5, y: 42.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: cd04733b4dc982f478ea9ba0a1d5d357, type: 3}
+    Left: {x: 39.5, y: 30.5}
+    Right: {x: 114.5, y: 41.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 05266fb285f85a44aa0a3ac3d2259da4, type: 3}
+    Left: {x: 38.5, y: 28.5}
+    Right: {x: 88.5, y: 48.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 61622e9754cc7c945a6a1aa952c9fc75, type: 3}
+    Left: {x: 42.5, y: 24.5}
+    Right: {x: 84.5, y: 45.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 51467b3fc1b9f2a429bee80c409e2596, type: 3}
+    Left: {x: 42.5, y: 24.5}
+    Right: {x: 84.5, y: 45.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 59ff7627f128c764084525a96446603a, type: 3}
+    Left: {x: 60.5, y: 63.5}
+    Right: {x: 99.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ab13d85798c1ff54b820bfebf2f51138, type: 3}
+    Left: {x: 60.5, y: 54.5}
+    Right: {x: 101.5, y: 57.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e4173c1603752f944b42dc48ae1bba39, type: 3}
+    Left: {x: 60.5, y: 35.5}
+    Right: {x: 99.5, y: 59.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 90038d129bd5e41459fa28ab27b4d958, type: 3}
+    Left: {x: 50.5, y: 36.5}
+    Right: {x: 109.5, y: 50.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 00da7d1027e785241a8069e994033c3b, type: 3}
+    Left: {x: 40.5, y: 25.5}
+    Right: {x: 109.5, y: 42.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: bbe01987e51c5b34ebe2f8f1d150ae54, type: 3}
+    Left: {x: 40.5, y: 24.5}
+    Right: {x: 40.5, y: 24.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: dcfa688af49e2f543b864c496a762b0f, type: 3}
+    Left: {x: 48.5, y: 24.5}
+    Right: {x: 84.5, y: 48.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: cd76ad3555759554698f554b75b912c7, type: 3}
+    Left: {x: 48.5, y: 24.5}
+    Right: {x: 84.5, y: 48.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 650578a64aa6c0d408bc2060ef078aa2, type: 3}
+    Left: {x: 93.5, y: 64.5}
+    Right: {x: 63.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 66f56a14ddbed5243b8d935a783f21fb, type: 3}
+    Left: {x: 92.5, y: 52.5}
+    Right: {x: 62.5, y: 56.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: fc7ba07749ff99f43ae99a264008e369, type: 3}
+    Left: {x: 89.5, y: 37.5}
+    Right: {x: 58.5, y: 43.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 034773210ba56154990bb1e21ae3c676, type: 3}
+    Left: {x: 105.5, y: 45.5}
+    Right: {x: 48.5, y: 34.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 932545dcd688e69408aed8801ea0ff36, type: 3}
+    Left: {x: 42.5, y: 24.5}
+    Right: {x: 42.5, y: 24.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 402f3c34d097a8f438dc268271e8b355, type: 3}
+    Left: {x: 72.5, y: 23.5}
+    Right: {x: 72.5, y: 23.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 52f245ca23b5390458939f1748d60fd8, type: 3}
+    Left: {x: 80.5, y: 37.5}
+    Right: {x: 68.5, y: 23.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 4b6d0b969dbadf94fa41734835f04660, type: 3}
+    Left: {x: 80.5, y: 37.5}
+    Right: {x: 68.5, y: 23.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: f42f63bef7e5c794fa3a25f8480df314, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 65.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7614219217a3f4743971c48fe1eba0ed, type: 3}
+    Left: {x: 103.5, y: 53.5}
+    Right: {x: 63.5, y: 48.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 717c0c1c12f02c24d9ac538769d5006f, type: 3}
+    Left: {x: 104.5, y: 40.5}
+    Right: {x: 60.5, y: 37.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 313d8313ae6315749aa4d03badcdf3af, type: 3}
+    Left: {x: 113.5, y: 33.5}
+    Right: {x: 45.5, y: 43.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c90782d1a02a6b143b393c416e52e3f7, type: 3}
+    Left: {x: 122.5, y: 29.5}
+    Right: {x: 34.5, y: 32.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 4fd1a4301524508459207320e7d2d344, type: 3}
+    Left: {x: 81.5, y: 52.5}
+    Right: {x: 32.5, y: 31.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0a38661b49a1d0a419fec6d61c129cef, type: 3}
+    Left: {x: 120.5, y: 34.5}
+    Right: {x: 75.5, y: 23.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 3acadc2bda0bbac4798ca23a796ebaac, type: 3}
+    Left: {x: 120.5, y: 34.5}
+    Right: {x: 75.5, y: 23.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: eed4af83b4aac9344969ef2b56a22e85, type: 3}
+    Left: {x: 98.5, y: 63.5}
+    Right: {x: 61.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 55903507642147b438bf92fc20896d7d, type: 3}
+    Left: {x: 95.5, y: 52.5}
+    Right: {x: 60.5, y: 54.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c9bbeee872666f34cbf65c1ec7fca945, type: 3}
+    Left: {x: 99.5, y: 36.5}
+    Right: {x: 58.5, y: 40.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: bf02122839e029e4eb447bed3caba7a7, type: 3}
+    Left: {x: 103.5, y: 42.5}
+    Right: {x: 50.5, y: 32.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: bbc5b8b9d1218124085ea9b30bd807d3, type: 3}
+    Left: {x: 108.5, y: 41.5}
+    Right: {x: 42.5, y: 23.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8dd9891e82982c04a92986112664182e, type: 3}
+    Left: {x: 75.5, y: 24.5}
+    Right: {x: 75.5, y: 24.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: fc6073c318dd7c640af079c397d25dd7, type: 3}
+    Left: {x: 81.5, y: 43.5}
+    Right: {x: 72.5, y: 24.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 2e92ba940c507124abbf468dcf25a60d, type: 3}
+    Left: {x: 81.5, y: 43.5}
+    Right: {x: 72.5, y: 24.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b7075b89523ac4548bfdef5446179b69, type: 3}
+    Left: {x: 81.5, y: 63.5}
+    Right: {x: 81.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b5eb2fb09256fc34d82f3363ea389452, type: 3}
+    Left: {x: 86.5, y: 51.5}
+    Right: {x: 67.5, y: 59.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 3e7790e293fe21a49b00b361c31bb335, type: 3}
+    Left: {x: 82.5, y: 36.5}
+    Right: {x: 63.5, y: 44.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6e0b2127f879c1f4196806d525b619bd, type: 3}
+    Left: {x: 97.5, y: 44.5}
+    Right: {x: 54.5, y: 35.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: bb50b1d1dbc952f4b82294f8fcd204e4, type: 3}
+    Left: {x: 47.5, y: 24.5}
+    Right: {x: 94.5, y: 38.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e5100a17f64b23c4a974747e6fdfd26d, type: 3}
+    Left: {x: 64.5, y: 23.5}
+    Right: {x: 64.5, y: 23.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 091b81bc914f8614ab96603e7900e50d, type: 3}
+    Left: {x: 57.5, y: 24.5}
+    Right: {x: 62.5, y: 31.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 485cc350fb92f7a4d8334af0c8cc2633, type: 3}
+    Left: {x: 57.5, y: 24.5}
+    Right: {x: 62.5, y: 31.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 405c25e5cde299345b335f3462a1c630, type: 3}
+    Left: {x: 79.5, y: 64.5}
+    Right: {x: 79.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: db0d5a377c3f2d743bcb97bba1365122, type: 3}
+    Left: {x: 78.5, y: 69.5}
+    Right: {x: 92.5, y: 53.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 26bc0aeec5d047544a6616395a93ab03, type: 3}
+    Left: {x: 57.5, y: 55.5}
+    Right: {x: 92.5, y: 38.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6acdbda5c12ae9f4b9c6a7ad8a8ca9e9, type: 3}
+    Left: {x: 49.5, y: 40.5}
+    Right: {x: 103.5, y: 37.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 3e3c2e637b5d1df40accb648512951af, type: 3}
+    Left: {x: 44.5, y: 34.5}
+    Right: {x: 104.5, y: 37.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 02db90044dc82fd4a9939c1dd5a85e08, type: 3}
+    Left: {x: 82.5, y: 44.5}
+    Right: {x: 33.5, y: 32.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e1534aa1a85e00541b8b2f8ba626014c, type: 3}
+    Left: {x: 48.5, y: 25.5}
+    Right: {x: 62.5, y: 24.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d5bfe93960b99b34e96f9fc27dbc285f, type: 3}
+    Left: {x: 48.5, y: 25.5}
+    Right: {x: 62.5, y: 24.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 106327b76a7f7bf4fadf3a8bc4aa809c, type: 3}
+    Left: {x: 63.5, y: 63.5}
+    Right: {x: 95.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 34b964d4a18c31f498a4920833a1396d, type: 3}
+    Left: {x: 61.5, y: 64.5}
+    Right: {x: 86.5, y: 61.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 297a238f0c17e014faa9d8b65febf665, type: 3}
+    Left: {x: 74.5, y: 53.5}
+    Right: {x: 89.5, y: 53.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: a5c86aa8910d1dc43ac54ee279372338, type: 3}
+    Left: {x: 52.5, y: 50.5}
+    Right: {x: 109.5, y: 36.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: bbeb9809dc87e2b4c820d38a6d178f3d, type: 3}
+    Left: {x: 50.5, y: 45.5}
+    Right: {x: 86.5, y: 36.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 4d189515ffdf40e45af2441892cb3ad4, type: 3}
+    Left: {x: 65.5, y: 35.5}
+    Right: {x: 82.5, y: 33.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 26c0b941d6b0a2145a9e362bc5f12c0a, type: 3}
+    Left: {x: 68.5, y: 52.5}
+    Right: {x: 83.5, y: 65.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 71655dae276777d4f9949f833888ee60, type: 3}
+    Left: {x: 63.5, y: 63.5}
+    Right: {x: 95.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ecb9142c8a5a075478d788c094bdf3f0, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 96.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8f7c5bd7a3da70446be9cff7ccb9e9c2, type: 3}
+    Left: {x: 53.5, y: 61.5}
+    Right: {x: 107.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: eb6370c2aeae0554a84335c68ebb6f72, type: 3}
+    Left: {x: 51.5, y: 56.5}
+    Right: {x: 109.5, y: 59.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ace9b16dadc2a7941a045ff903f545f8, type: 3}
+    Left: {x: 48.5, y: 50.5}
+    Right: {x: 90.5, y: 45.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e47cde3ab9ca86143b2a8c4f97289313, type: 3}
+    Left: {x: 45.5, y: 45.5}
+    Right: {x: 114.5, y: 44.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 376cd365b3cbed54f95969fea318e71d, type: 3}
+    Left: {x: 48.5, y: 28.5}
+    Right: {x: 108.5, y: 41.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 42e3db50a9abbd44792fd40fbb39d1d6, type: 3}
+    Left: {x: 54.5, y: 49.5}
+    Right: {x: 102.5, y: 59.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 418c7224117670c4a90fa11c20e8ad2f, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 96.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8e02038e63e2fc845bd187cf7f56a90c, type: 3}
+    Left: {x: 60.5, y: 63.5}
+    Right: {x: 99.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e4b704ab770e8f842b12382af6affe68, type: 3}
+    Left: {x: 55.5, y: 62.5}
+    Right: {x: 104.5, y: 62.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: eca840a7722ed13488da722521438349, type: 3}
+    Left: {x: 53.5, y: 55.5}
+    Right: {x: 107.5, y: 56.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: f85e1927b2ae3fd4a829c4a469ff44e8, type: 3}
+    Left: {x: 48.5, y: 50.5}
+    Right: {x: 104.5, y: 52.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: dcbfce5db406c574ba4800e9afbd537c, type: 3}
+    Left: {x: 47.5, y: 42.5}
+    Right: {x: 109.5, y: 46.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: a2d1c5021c7c55246aed27e6b6374642, type: 3}
+    Left: {x: 54.5, y: 34.5}
+    Right: {x: 107.5, y: 44.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: fd06eef8d8d6b0148b8b0998605b9969, type: 3}
+    Left: {x: 57.5, y: 52.5}
+    Right: {x: 102.5, y: 62.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 539ce956039ac244b86649c1109d855a, type: 3}
+    Left: {x: 60.5, y: 63.5}
+    Right: {x: 99.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 532bcc630c613d8429d708f8eeb45560, type: 3}
+    Left: {x: 93.5, y: 64.5}
+    Right: {x: 63.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 3b51e8974431be04181f55cb758770e7, type: 3}
+    Left: {x: 101.5, y: 56.5}
+    Right: {x: 54.5, y: 62.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d24ab84abe60a124ea8d1109416895fe, type: 3}
+    Left: {x: 104.5, y: 59.5}
+    Right: {x: 51.5, y: 52.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: f94d09cef2a77e744906855e7cc4d4bc, type: 3}
+    Left: {x: 101.5, y: 49.5}
+    Right: {x: 44.5, y: 49.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e6818cb4b0cc5174693a71850f809cc3, type: 3}
+    Left: {x: 115.5, y: 46.5}
+    Right: {x: 44.5, y: 45.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 31105cc21ccdf034b874981fe13729d5, type: 3}
+    Left: {x: 107.5, y: 36.5}
+    Right: {x: 51.5, y: 36.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 72d663927de24564291ad220fc5ca0bb, type: 3}
+    Left: {x: 103.5, y: 55.5}
+    Right: {x: 54.5, y: 56.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c3590e6abdceeee4e8628b59aa32b8a9, type: 3}
+    Left: {x: 93.5, y: 64.5}
+    Right: {x: 63.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 14f615afa988707408aa8d6c2125b7be, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 65.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ce204ef55032d974b9ec45e7663e59f5, type: 3}
+    Left: {x: 107.5, y: 63.5}
+    Right: {x: 55.5, y: 59.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 1f03da34018655741b1240a3fbc6ba6b, type: 3}
+    Left: {x: 108.5, y: 58.5}
+    Right: {x: 51.5, y: 55.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ea1b9e8cd21bb40448ec86db9600795e, type: 3}
+    Left: {x: 82.5, y: 41.5}
+    Right: {x: 50.5, y: 43.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 37d41683110850b458b9c467992e4ba1, type: 3}
+    Left: {x: 113.5, y: 45.5}
+    Right: {x: 47.5, y: 45.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 4d9ddbc78bc6d1a4ab156942c6de8418, type: 3}
+    Left: {x: 108.5, y: 34.5}
+    Right: {x: 52.5, y: 34.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: bfed1e62a9ca2124e98201bdaf6222c7, type: 3}
+    Left: {x: 104.5, y: 60.5}
+    Right: {x: 56.5, y: 54.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7e5ff41148f7bb8408716bc3e066cc04, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 65.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 74e2e1c8a0475b24c9d2c657590ca942, type: 3}
+    Left: {x: 98.5, y: 63.5}
+    Right: {x: 61.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0d8bf86e868f4f448b39b7b9241f2013, type: 3}
+    Left: {x: 104.5, y: 56.5}
+    Right: {x: 53.5, y: 55.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b8f0512ab8dcc7346b483f835bbb5ca7, type: 3}
+    Left: {x: 106.5, y: 55.5}
+    Right: {x: 53.5, y: 50.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7ed4d460f190f264699756072e44189e, type: 3}
+    Left: {x: 105.5, y: 50.5}
+    Right: {x: 51.5, y: 45.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: f4f1795a4eff4d845bc7bddbf2912bf0, type: 3}
+    Left: {x: 112.5, y: 47.5}
+    Right: {x: 47.5, y: 43.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: a065790874010514fa58854c72192d9c, type: 3}
+    Left: {x: 107.5, y: 34.5}
+    Right: {x: 53.5, y: 38.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8a4c4f7d261b4894683b6740a1ea0dd5, type: 3}
+    Left: {x: 106.5, y: 53.5}
+    Right: {x: 52.5, y: 47.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 2e03bc1587726394fa5ee23765795448, type: 3}
+    Left: {x: 98.5, y: 63.5}
+    Right: {x: 61.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 76514dad303008e43816d869b7f58f26, type: 3}
+    Left: {x: 81.5, y: 63.5}
+    Right: {x: 81.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 698a542e15e490e4aa8bd8485c69bdac, type: 3}
+    Left: {x: 95.5, y: 59.5}
+    Right: {x: 59.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7757d46cbb755604b8c4211f1fb0573b, type: 3}
+    Left: {x: 58.5, y: 55.5}
+    Right: {x: 103.5, y: 57.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 790c86729c0a554448523260353b1a1e, type: 3}
+    Left: {x: 43.5, y: 51.5}
+    Right: {x: 78.5, y: 45.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: bdf6c3aaa2d8e3c42b1e988eea05feca, type: 3}
+    Left: {x: 109.5, y: 45.5}
+    Right: {x: 50.5, y: 46.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ce7a060e72a48dc44b0b2f2102d68bd4, type: 3}
+    Left: {x: 103.5, y: 34.5}
+    Right: {x: 58.5, y: 35.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6012e9c5aee42ff43a75f0bd1f7eecf7, type: 3}
+    Left: {x: 95.5, y: 54.5}
+    Right: {x: 65.5, y: 58.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8a2d321899e881149bf793a317a7d2c8, type: 3}
+    Left: {x: 81.5, y: 63.5}
+    Right: {x: 81.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ffcfc3538a4d2f04ab34190f57e80db5, type: 3}
+    Left: {x: 79.5, y: 64.5}
+    Right: {x: 79.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 1e7d5f9218bf7b946af6ec121ddc7b9d, type: 3}
+    Left: {x: 69.5, y: 24.5}
+    Right: {x: 88.5, y: 58.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 98a74f606d994564490c1faaf1eee3bf, type: 3}
+    Left: {x: 99.5, y: 55.5}
+    Right: {x: 64.5, y: 58.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8b8ee6e0d025d4a4ea415e4341277ba9, type: 3}
+    Left: {x: 109.5, y: 46.5}
+    Right: {x: 54.5, y: 49.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 637050402b2a45048999cfa5098592be, type: 3}
+    Left: {x: 107.5, y: 44.5}
+    Right: {x: 59.5, y: 43.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c3699867d91a2694f9b5d7d96c4d669a, type: 3}
+    Left: {x: 101.5, y: 38.5}
+    Right: {x: 58.5, y: 31.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 1db711b054d6023499281899e10862d8, type: 3}
+    Left: {x: 98.5, y: 58.5}
+    Right: {x: 65.5, y: 57.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6b37c510a1fa67f44a259f30206883b7, type: 3}
+    Left: {x: 79.5, y: 64.5}
+    Right: {x: 79.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 02a2e8df47f12ff42882698894b8bda8, type: 3}
+    Left: {x: 63.5, y: 63.5}
+    Right: {x: 95.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ddcfed33f39144e4ea64f2ac6824d661, type: 3}
+    Left: {x: 63.5, y: 67.5}
+    Right: {x: 97.5, y: 80.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 9912e047818452941b4e45fd5fb6aa2d, type: 3}
+    Left: {x: 66.5, y: 80.5}
+    Right: {x: 97.5, y: 81.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c2f793e1acb36004194ec402554eb6e2, type: 3}
+    Left: {x: 67.5, y: 84.5}
+    Right: {x: 101.5, y: 78.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 54cd28b9332b6144d9f7267b5041a19b, type: 3}
+    Left: {x: 66.5, y: 86.5}
+    Right: {x: 104.5, y: 82.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 5e25c3aea22165a4d81e0fac92191a68, type: 3}
+    Left: {x: 71.5, y: 73.5}
+    Right: {x: 103.5, y: 82.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: dc62ce5a7b92afb4e82c1312f2cd2058, type: 3}
+    Left: {x: 59.5, y: 62.5}
+    Right: {x: 83.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: a972057b3271a91408833b5181322129, type: 3}
+    Left: {x: 63.5, y: 63.5}
+    Right: {x: 95.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6b1bf0c1cd6f0364a9808cd6b1505938, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 96.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 35fe763277209fb43bf754135a921e46, type: 3}
+    Left: {x: 59.5, y: 78.5}
+    Right: {x: 103.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0274c6e7ca8bead4caa53fb51e7d6c70, type: 3}
+    Left: {x: 59.5, y: 80.5}
+    Right: {x: 106.5, y: 82.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 638bb46cce57831419f16682619b0651, type: 3}
+    Left: {x: 57.5, y: 81.5}
+    Right: {x: 100.5, y: 81.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 92927fa0636dc234b914addded0cfb36, type: 3}
+    Left: {x: 59.5, y: 85.5}
+    Right: {x: 108.5, y: 87.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6178a475c6e583b4491faecac4aca333, type: 3}
+    Left: {x: 54.5, y: 80.5}
+    Right: {x: 100.5, y: 78.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 9b8c5ef973452f542a83655580130d79, type: 3}
+    Left: {x: 57.5, y: 68.5}
+    Right: {x: 104.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 1b3929542e760b54da7f13a3c016d350, type: 3}
+    Left: {x: 64.5, y: 71.5}
+    Right: {x: 96.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 13aa47ad548c2dd4aa84bcaf8c4b2982, type: 3}
+    Left: {x: 60.5, y: 63.5}
+    Right: {x: 99.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ef8a38fc020ca4446bc5ccfa48f69d11, type: 3}
+    Left: {x: 58.5, y: 71.5}
+    Right: {x: 102.5, y: 71.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 66b323346f60f5d49a3195cb3a480132, type: 3}
+    Left: {x: 56.5, y: 81.5}
+    Right: {x: 102.5, y: 87.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: f6c5dd7af41c6574293905aacde59b8e, type: 3}
+    Left: {x: 65.5, y: 80.5}
+    Right: {x: 105.5, y: 82.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6c0497d88059ce34483cb3c21e451b7c, type: 3}
+    Left: {x: 58.5, y: 83.5}
+    Right: {x: 105.5, y: 85.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 17df1b5680f28324aaabaff1a8884156, type: 3}
+    Left: {x: 63.5, y: 75.5}
+    Right: {x: 104.5, y: 79.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 556d5dc6d95c9954d8f9c2a414cdeead, type: 3}
+    Left: {x: 56.5, y: 67.5}
+    Right: {x: 103.5, y: 78.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: ccd56a78c625cf647bb6414b88bfa05a, type: 3}
+    Left: {x: 60.5, y: 63.5}
+    Right: {x: 99.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b915c2169367b1044bb39b7f78e08917, type: 3}
+    Left: {x: 93.5, y: 64.5}
+    Right: {x: 63.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 7fe9e43b218eaf24f8933d90988f9777, type: 3}
+    Left: {x: 99.5, y: 74.5}
+    Right: {x: 58.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: aea047fb324b43e449776b3493e860f1, type: 3}
+    Left: {x: 87.5, y: 83.5}
+    Right: {x: 54.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c5f6aca847def9640980459440d208a5, type: 3}
+    Left: {x: 97.5, y: 81.5}
+    Right: {x: 55.5, y: 76.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 8a9ed38551898444eb1e094ae9c9e251, type: 3}
+    Left: {x: 95.5, y: 79.5}
+    Right: {x: 67.5, y: 88.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: dff5efa5cbe07d54c87cc27b22c50f89, type: 3}
+    Left: {x: 88.5, y: 73.5}
+    Right: {x: 64.5, y: 80.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b22cfd06a2e08ab418d60cf13d05cf28, type: 3}
+    Left: {x: 94.5, y: 59.5}
+    Right: {x: 59.5, y: 66.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: a6e5706043aea90409f97be75f79d07e, type: 3}
+    Left: {x: 93.5, y: 64.5}
+    Right: {x: 63.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c8c454582bf52cd46b7a00ed075b20cd, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 65.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 2f379d1f6dcc8714bae778290a01d17d, type: 3}
+    Left: {x: 101.5, y: 68.5}
+    Right: {x: 60.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: a3b7530fa2bf330459e67bffeb7fdb25, type: 3}
+    Left: {x: 101.5, y: 79.5}
+    Right: {x: 59.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 844d4124a2ed3ef4d9c661bbdf7b32bb, type: 3}
+    Left: {x: 100.5, y: 79.5}
+    Right: {x: 57.5, y: 78.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 19fb393ebb26f80458cad96730a77ff7, type: 3}
+    Left: {x: 106.5, y: 80.5}
+    Right: {x: 80.5, y: 65.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6a79f9e565d703540b3bb9e81e3dd060, type: 3}
+    Left: {x: 100.5, y: 74.5}
+    Right: {x: 59.5, y: 78.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d1a6e7f97467c6f4d93d39c61870793e, type: 3}
+    Left: {x: 104.5, y: 62.5}
+    Right: {x: 57.5, y: 65.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: be2bf87e60a881f4284dfc5b560e8e5f, type: 3}
+    Left: {x: 97.5, y: 67.5}
+    Right: {x: 65.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 907b37820f3d4344392ba077ccc43d92, type: 3}
+    Left: {x: 98.5, y: 63.5}
+    Right: {x: 61.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: f5a1a9eae8a6b82419abdf8fcbb30ac8, type: 3}
+    Left: {x: 99.5, y: 65.5}
+    Right: {x: 58.5, y: 58.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0f1269d2a297c7840aa4cd1b86b6303d, type: 3}
+    Left: {x: 102.5, y: 74.5}
+    Right: {x: 54.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 4e6fa1b23c492934baeb468f768c52f0, type: 3}
+    Left: {x: 105.5, y: 78.5}
+    Right: {x: 53.5, y: 74.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e0b04fd916052b447a415731490d650c, type: 3}
+    Left: {x: 101.5, y: 79.5}
+    Right: {x: 60.5, y: 84.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c5e3d98fba6c7d346b83d0d4a703d28e, type: 3}
+    Left: {x: 100.5, y: 76.5}
+    Right: {x: 58.5, y: 78.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 4d3dff5a0c44c814ba1484c50a124c96, type: 3}
+    Left: {x: 101.5, y: 59.5}
+    Right: {x: 55.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 4331c4a3a8d60fe478455fe1db0f3b4f, type: 3}
+    Left: {x: 98.5, y: 63.5}
+    Right: {x: 61.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: fa48dc05a1326054283c9b5a0bec0423, type: 3}
+    Left: {x: 81.5, y: 63.5}
+    Right: {x: 81.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 1f8c8521b1041d8438cd618d968fbcc3, type: 3}
+    Left: {x: 86.5, y: 78.5}
+    Right: {x: 61.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0b28f30176a7dfb4bab84d8b7d4a953f, type: 3}
+    Left: {x: 83.5, y: 81.5}
+    Right: {x: 58.5, y: 70.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6a414385892c9ba41b40de90baf0c32d, type: 3}
+    Left: {x: 84.5, y: 84.5}
+    Right: {x: 60.5, y: 79.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 2caa32fc2307a4548a241e1d24d91b58, type: 3}
+    Left: {x: 85.5, y: 82.5}
+    Right: {x: 97.5, y: 87.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 6f0b597d25c76b240921ae74c454e415, type: 3}
+    Left: {x: 83.5, y: 73.5}
+    Right: {x: 65.5, y: 82.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: b79ecbe456932b84d804e7bf122c3cf8, type: 3}
+    Left: {x: 80.5, y: 61.5}
+    Right: {x: 65.5, y: 67.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 1953e492aa0786643a040b5a43c4daf5, type: 3}
+    Left: {x: 81.5, y: 63.5}
+    Right: {x: 81.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 0fa058aa4fb62974c88e0ccfc1446d0a, type: 3}
+    Left: {x: 79.5, y: 64.5}
+    Right: {x: 79.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: c36ce19b5634e0842b953be83be067ba, type: 3}
+    Left: {x: 63.5, y: 83.5}
+    Right: {x: 98.5, y: 71.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 306dd692a55f2e142925bd200ac84c90, type: 3}
+    Left: {x: 77.5, y: 84.5}
+    Right: {x: 94.5, y: 83.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 280a65dd4349744468f3679a1f27568d, type: 3}
+    Left: {x: 76.5, y: 81.5}
+    Right: {x: 87.5, y: 83.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 710d7e62a6fd48849b076a34611e35c9, type: 3}
+    Left: {x: 56.5, y: 87.5}
+    Right: {x: 99.5, y: 87.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: 29463cb403d888a40be2908140329c08, type: 3}
+    Left: {x: 82.5, y: 61.5}
+    Right: {x: 95.5, y: 77.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: d876ba5440202e4479658c098fe22255, type: 3}
+    Left: {x: 81.5, y: 58.5}
+    Right: {x: 98.5, y: 63.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: cd28975048d07334d960c9de50056796, type: 3}
+    Left: {x: 79.5, y: 64.5}
+    Right: {x: 79.5, y: 64.5}
+    Embedded: 0
+  - Sprite: {fileID: 21300000, guid: e13deb2406ca448448f821c5d306bb09, type: 3}
+    Left: {x: 115.5, y: 75.5}
+    Right: {x: 146.5, y: 76.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 8859e08dfaf446d4cb4474d50cef3074, type: 3}
+    Left: {x: 104.5, y: 67.5}
+    Right: {x: 138.5, y: 56.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: b42276f5371828c479213bd3c4727169, type: 3}
+    Left: {x: 110.5, y: 66.5}
+    Right: {x: 110.5, y: 66.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: db05457dffacc9d469051ee2d624e33c, type: 3}
+    Left: {x: 125.5, y: 89.5}
+    Right: {x: 125.5, y: 89.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e520cb40104b3414faadbedfc9fbf85d, type: 3}
+    Left: {x: 101.5, y: 48.5}
+    Right: {x: 101.5, y: 48.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 4653cc03e3583564da246326c7acb969, type: 3}
+    Left: {x: 110.5, y: 65.5}
+    Right: {x: 110.5, y: 65.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 8281a649e913d8c4f8728bdb5375da95, type: 3}
+    Left: {x: 109.5, y: 48.5}
+    Right: {x: 109.5, y: 48.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c652263bb88a4594794f9cf57aa085e6, type: 3}
+    Left: {x: 123.5, y: 37.5}
+    Right: {x: 123.5, y: 37.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 940d3039dd22c014f9570c053e36e53f, type: 3}
+    Left: {x: 130.5, y: 75.5}
+    Right: {x: 135.5, y: 79.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 47bbdc1a5e2898141a30c3b882ac80dc, type: 3}
+    Left: {x: 118.5, y: 56.5}
+    Right: {x: 152.5, y: 67.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: caa4cbb2bb45a504ea8a60cb1355868a, type: 3}
+    Left: {x: 146.5, y: 66.5}
+    Right: {x: 146.5, y: 66.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: b31915bb07ab37a49ac009656962fcfa, type: 3}
+    Left: {x: 130.5, y: 89.5}
+    Right: {x: 130.5, y: 89.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 6ddfb98ce7836af469c7154cd5994847, type: 3}
+    Left: {x: 154.5, y: 49.5}
+    Right: {x: 154.5, y: 49.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f154ef07df83b9f418bf0379d6a8611f, type: 3}
+    Left: {x: 145.5, y: 65.5}
+    Right: {x: 145.5, y: 65.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 0bf7675e6e6e55246a3486ab2260f993, type: 3}
+    Left: {x: 147.5, y: 44.5}
+    Right: {x: 147.5, y: 44.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 49f44d1a404797b44b6629efc22c65da, type: 3}
+    Left: {x: 133.5, y: 37.5}
+    Right: {x: 133.5, y: 37.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 2ad5fef2159f82748b21e5d9f8f554fd, type: 3}
+    Left: {x: 113.5, y: 74.5}
+    Right: {x: 146.5, y: 75.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 2e1c15e5cbf7b4547a87aa20f1246cd8, type: 3}
+    Left: {x: 99.5, y: 70.5}
+    Right: {x: 141.5, y: 72.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 39a9a62628963d145b4106b62733225a, type: 3}
+    Left: {x: 113.5, y: 72.5}
+    Right: {x: 148.5, y: 74.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 4bb83cf75d2ffa64590910a99acef921, type: 3}
+    Left: {x: 153.5, y: 103.5}
+    Right: {x: 153.5, y: 103.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 6b6a7450fa8a75a4a81cb938e6ae8b8a, type: 3}
+    Left: {x: 104.5, y: 52.5}
+    Right: {x: 104.5, y: 52.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 6feeb3bbb44af06489159b13c1908aa3, type: 3}
+    Left: {x: 112.5, y: 69.5}
+    Right: {x: 148.5, y: 75.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d741b7d2d7ffc104d9c64cf494227bf0, type: 3}
+    Left: {x: 106.5, y: 58.5}
+    Right: {x: 133.5, y: 70.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: b2c70dc769e228b4c9c1607b72fbb807, type: 3}
+    Left: {x: 113.5, y: 44.5}
+    Right: {x: 113.5, y: 44.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: bab37a3abf0ebf24ea94c4c52cde84a6, type: 3}
+    Left: {x: 139.5, y: 74.5}
+    Right: {x: 107.5, y: 63.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: fc5414945c6daed4d9564931093819c6, type: 3}
+    Left: {x: 138.5, y: 75.5}
+    Right: {x: 119.5, y: 60.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 17551fb8261036849ab5455cc36b5130, type: 3}
+    Left: {x: 126.5, y: 68.5}
+    Right: {x: 105.5, y: 65.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: cdf4ccf8441618b4da67620f7e4a85f2, type: 3}
+    Left: {x: 127.5, y: 87.5}
+    Right: {x: 127.5, y: 87.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 7f0c68bfb4a23ee4e82a6fb515483346, type: 3}
+    Left: {x: 124.5, y: 46.5}
+    Right: {x: 124.5, y: 46.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: deb1737bc7e18f94396b12f0db97c87e, type: 3}
+    Left: {x: 134.5, y: 69.5}
+    Right: {x: 107.5, y: 58.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e2a98911477b6ab49b7b65b094c5e0bd, type: 3}
+    Left: {x: 120.5, y: 46.5}
+    Right: {x: 111.5, y: 60.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 0a08446f1ffc80e42b2321c50728e54d, type: 3}
+    Left: {x: 157.5, y: 36.5}
+    Right: {x: 157.5, y: 36.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: ee2471712b448474d93b12cabcb37003, type: 3}
+    Left: {x: 149.5, y: 63.5}
+    Right: {x: 117.5, y: 74.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 10ac706a00d6bbd4099785e579c4a6f4, type: 3}
+    Left: {x: 137.5, y: 60.5}
+    Right: {x: 137.5, y: 60.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 0a78947688b6f84459f9faf705cdc02a, type: 3}
+    Left: {x: 149.5, y: 65.5}
+    Right: {x: 130.5, y: 68.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e815eb06a0f534e499ded590ca3f624c, type: 3}
+    Left: {x: 130.5, y: 87.5}
+    Right: {x: 130.5, y: 87.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 6f9dce620b9f70d4890d21c884769c39, type: 3}
+    Left: {x: 132.5, y: 46.5}
+    Right: {x: 132.5, y: 46.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 401807029a77f2149a82b84ed998ace3, type: 3}
+    Left: {x: 150.5, y: 58.5}
+    Right: {x: 124.5, y: 69.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 03216eb7bf10cb14e88c790c5da43a2e, type: 3}
+    Left: {x: 135.5, y: 47.5}
+    Right: {x: 119.5, y: 74.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 24d1d86448305534c8eacbdee93ea340, type: 3}
+    Left: {x: 99.5, y: 37.5}
+    Right: {x: 99.5, y: 37.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f29f67ffed478fc4d9588818ef0e678c, type: 3}
+    Left: {x: 146.5, y: 71.5}
+    Right: {x: 112.5, y: 58.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 4ef23b75f2e4f5b42af634387465a14b, type: 3}
+    Left: {x: 134.5, y: 61.5}
+    Right: {x: 115.5, y: 69.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: fd5e884a4cbcdf2429bf1e50aa26930d, type: 3}
+    Left: {x: 140.5, y: 65.5}
+    Right: {x: 115.5, y: 62.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 2d4ee8482d947e44d83f2809fc731c39, type: 3}
+    Left: {x: 133.5, y: 84.5}
+    Right: {x: 133.5, y: 84.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 2ce247e29f1b2e446a8e4446665849fd, type: 3}
+    Left: {x: 150.5, y: 41.5}
+    Right: {x: 150.5, y: 41.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 57dfc053d20d3bf479d2976bce813c90, type: 3}
+    Left: {x: 145.5, y: 68.5}
+    Right: {x: 114.5, y: 56.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: b66f5f71ed071584c95e2d6ca992066b, type: 3}
+    Left: {x: 130.5, y: 45.5}
+    Right: {x: 118.5, y: 58.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 95ae0fddd71d1bd48bb6d53efaba7246, type: 3}
+    Left: {x: 139.5, y: 43.5}
+    Right: {x: 139.5, y: 43.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: b84eb1085e5f0fe48a51282512e79d21, type: 3}
+    Left: {x: 105.5, y: 68.5}
+    Right: {x: 128.5, y: 76.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 38ea79a657fef474a8009ee7414235ec, type: 3}
+    Left: {x: 93.5, y: 67.5}
+    Right: {x: 78.5, y: 74.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 4ea3b049f3319b74083c8fba5cbc3ea2, type: 3}
+    Left: {x: 120.5, y: 66.5}
+    Right: {x: 101.5, y: 62.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 5c77987bf2e382541a4888eae1f31eff, type: 3}
+    Left: {x: 123.5, y: 88.5}
+    Right: {x: 123.5, y: 88.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e09f120530a00ff4b9e71a94c0455333, type: 3}
+    Left: {x: 112.5, y: 44.5}
+    Right: {x: 125.5, y: 65.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c4bc5573ba0b5054386bbc2c36cc28a9, type: 3}
+    Left: {x: 104.5, y: 61.5}
+    Right: {x: 115.5, y: 68.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a679b99434ac9a14795036109a56e8f1, type: 3}
+    Left: {x: 113.5, y: 43.5}
+    Right: {x: 113.5, y: 43.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: ecf19845143040548b81f924fadd1912, type: 3}
+    Left: {x: 131.5, y: 38.5}
+    Right: {x: 139.5, y: 58.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 692903812a58dfe43a6a06db70e19d8d, type: 3}
+    Left: {x: 128.5, y: 76.5}
+    Right: {x: 151.5, y: 67.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 78f05b5cb0daaf54a9ec8d8a25a99e60, type: 3}
+    Left: {x: 176.5, y: 73.5}
+    Right: {x: 162.5, y: 66.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 5eab16c2eee477640a1b262bf150ff9f, type: 3}
+    Left: {x: 131.5, y: 65.5}
+    Right: {x: 153.5, y: 62.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c4315f0339e9fc240be2d73b7cfa691e, type: 3}
+    Left: {x: 131.5, y: 87.5}
+    Right: {x: 131.5, y: 87.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 18dc133c9ef6ec845955cf1811ee3946, type: 3}
+    Left: {x: 143.5, y: 44.5}
+    Right: {x: 143.5, y: 44.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: bfbf994d906239b459867e4b9f11f622, type: 3}
+    Left: {x: 131.5, y: 80.5}
+    Right: {x: 152.5, y: 60.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 2797d3c20e59a8c45a4f59164c8773b6, type: 3}
+    Left: {x: 142.5, y: 43.5}
+    Right: {x: 142.5, y: 43.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c509935bd2f66f946a0665f7ad6bc15b, type: 3}
+    Left: {x: 133.5, y: 45.5}
+    Right: {x: 125.5, y: 39.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 46abc144d223fdd4c99861954849deb8, type: 3}
+    Left: {x: 137.5, y: 57.5}
+    Right: {x: 95.5, y: 59.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d501cd7b56b414444b1d8dfc0780a87a, type: 3}
+    Left: {x: 144.5, y: 87.5}
+    Right: {x: 102.5, y: 90.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1aa55b4d1db049a45a784f8b8701e826, type: 3}
+    Left: {x: 145.5, y: 83.5}
+    Right: {x: 96.5, y: 66.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 46c2307b2f0a9d0468770729c2ae7a38, type: 3}
+    Left: {x: 136.5, y: 92.5}
+    Right: {x: 97.5, y: 92.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: db42489eae563bc4c89a6209e8ef82de, type: 3}
+    Left: {x: 134.5, y: 90.5}
+    Right: {x: 98.5, y: 92.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 153bb44424c55b14c8391335423b577f, type: 3}
+    Left: {x: 142.5, y: 82.5}
+    Right: {x: 94.5, y: 67.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 6db29e4a9b708a246a5452dae3b865f3, type: 3}
+    Left: {x: 143.5, y: 80.5}
+    Right: {x: 143.5, y: 80.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 40376c07f3804444f8a7f711d6bdbbbd, type: 3}
+    Left: {x: 143.5, y: 82.5}
+    Right: {x: 143.5, y: 82.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f57c93abac6ffb743a545a15504f0f22, type: 3}
+    Left: {x: 158.5, y: 59.5}
+    Right: {x: 118.5, y: 57.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 582375cd65e59584b8af843190bb4d7a, type: 3}
+    Left: {x: 156.5, y: 90.5}
+    Right: {x: 109.5, y: 87.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 9eff1e6fa813c1643a04db4d184bd1a3, type: 3}
+    Left: {x: 158.5, y: 66.5}
+    Right: {x: 109.5, y: 82.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: b1f415da596b8ef42b43843040ebc6db, type: 3}
+    Left: {x: 156.5, y: 92.5}
+    Right: {x: 118.5, y: 92.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 01806809fdd5c6745a61d42065dded2e, type: 3}
+    Left: {x: 156.5, y: 92.5}
+    Right: {x: 120.5, y: 90.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 096db306131398549a807a63bb094117, type: 3}
+    Left: {x: 160.5, y: 66.5}
+    Right: {x: 112.5, y: 82.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 24db0fcc5bc936d45be34b8cfc58b1b3, type: 3}
+    Left: {x: 109.5, y: 80.5}
+    Right: {x: 109.5, y: 80.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 30fd9a19ca71aad4eaadacad14df65b5, type: 3}
+    Left: {x: 111.5, y: 82.5}
+    Right: {x: 111.5, y: 82.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 664bc013d07372a49899fc135f80ee9d, type: 3}
+    Left: {x: 107.5, y: 57.5}
+    Right: {x: 159.5, y: 59.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 7a3bc80d138a0d94a92361c27833fb4c, type: 3}
+    Left: {x: 102.5, y: 89.5}
+    Right: {x: 157.5, y: 91.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 52f6fcb1f76628f49ac4f6790cd9882f, type: 3}
+    Left: {x: 104.5, y: 84.5}
+    Right: {x: 164.5, y: 64.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 5b07ff0a891a5614e96dc4d7f5fa1f27, type: 3}
+    Left: {x: 126.5, y: 69.5}
+    Right: {x: 140.5, y: 57.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: ea1c1684d102401428bb16c7d2317f2d, type: 3}
+    Left: {x: 125.5, y: 56.5}
+    Right: {x: 161.5, y: 92.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3dcbd9066d2bd194f931e91ca5b86948, type: 3}
+    Left: {x: 106.5, y: 80.5}
+    Right: {x: 161.5, y: 64.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1a4fba5d851145d4590c458fe4f5e399, type: 3}
+    Left: {x: 109.5, y: 82.5}
+    Right: {x: 132.5, y: 68.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f306006165d42494595904eabb582b73, type: 3}
+    Left: {x: 104.5, y: 84.5}
+    Right: {x: 140.5, y: 58.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 368e8e348cd94e64e806ca10e50d6f04, type: 3}
+    Left: {x: 100.5, y: 60.5}
+    Right: {x: 146.5, y: 60.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 63b12dd8f093237429321a1446501610, type: 3}
+    Left: {x: 105.5, y: 87.5}
+    Right: {x: 153.5, y: 90.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: fa0b6d37feb6a4448a4dd6bf4b9ee688, type: 3}
+    Left: {x: 98.5, y: 71.5}
+    Right: {x: 148.5, y: 85.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 5e86e3aee14612f448dd014bd6a7f71d, type: 3}
+    Left: {x: 103.5, y: 92.5}
+    Right: {x: 130.5, y: 90.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a29d41d7c71cb6d4d974b0fc6b34a88e, type: 3}
+    Left: {x: 103.5, y: 90.5}
+    Right: {x: 103.5, y: 90.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 970a133476616904baf2108e607cd118, type: 3}
+    Left: {x: 94.5, y: 74.5}
+    Right: {x: 151.5, y: 86.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d8abe25c5f105fc4780d79275b39af3d, type: 3}
+    Left: {x: 109.5, y: 24.5}
+    Right: {x: 155.5, y: 85.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 44984aa3fb638af448d16780a2816612, type: 3}
+    Left: {x: 106.5, y: 24.5}
+    Right: {x: 153.5, y: 86.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 87219bf08378153428ab6ba65ac5f16d, type: 3}
+    Left: {x: 108.5, y: 60.5}
+    Right: {x: 153.5, y: 59.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 6e42cfd79083bf8459b75371c7dd8b47, type: 3}
+    Left: {x: 102.5, y: 90.5}
+    Right: {x: 149.5, y: 87.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 978c41b7afb13414a9a5967d9582d5ac, type: 3}
+    Left: {x: 106.5, y: 85.5}
+    Right: {x: 156.5, y: 70.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: b39d4a165830de24dad9d4b70de189c5, type: 3}
+    Left: {x: 152.5, y: 93.5}
+    Right: {x: 152.5, y: 93.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 942d6c0c5f87b7147951c1a71d2a16f1, type: 3}
+    Left: {x: 124.5, y: 92.5}
+    Right: {x: 151.5, y: 90.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: bb40cf1040c36c9458719ff0d6c9ba34, type: 3}
+    Left: {x: 103.5, y: 86.5}
+    Right: {x: 160.5, y: 74.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 96c3f4850c9019b4bad5b13d2d6cee1f, type: 3}
+    Left: {x: 99.5, y: 85.5}
+    Right: {x: 145.5, y: 24.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3a883d01b623c7f40a636adf163d4717, type: 3}
+    Left: {x: 101.5, y: 86.5}
+    Right: {x: 149.5, y: 24.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 8598be0da3d16f34a972eb2e1bcec44e, type: 3}
+    Left: {x: 154.5, y: 58.5}
+    Right: {x: 107.5, y: 60.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 099cf9a00ebc04c4cb8a743e6657a63b, type: 3}
+    Left: {x: 152.5, y: 87.5}
+    Right: {x: 112.5, y: 91.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: aea8c76435d25fb46b9cece34eab2e8f, type: 3}
+    Left: {x: 159.5, y: 74.5}
+    Right: {x: 104.5, y: 86.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3b52cb7d63a144448a37cee6b3f89332, type: 3}
+    Left: {x: 154.5, y: 93.5}
+    Right: {x: 127.5, y: 92.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 18bfd3320fad2a9478c5ad4cff917e01, type: 3}
+    Left: {x: 125.5, y: 86.5}
+    Right: {x: 125.5, y: 86.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3336fbd181089fa45a03e13a14fb7ae2, type: 3}
+    Left: {x: 163.5, y: 75.5}
+    Right: {x: 104.5, y: 87.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 0308fea85a59ea54f9aa9895aad86467, type: 3}
+    Left: {x: 102.5, y: 83.5}
+    Right: {x: 102.5, y: 83.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: bbdc5acc973fc9445bef62a57827416d, type: 3}
+    Left: {x: 152.5, y: 24.5}
+    Right: {x: 99.5, y: 87.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f0f9c6eaa79f4d44d9f462946c63fda2, type: 3}
+    Left: {x: 104.5, y: 58.5}
+    Right: {x: 122.5, y: 68.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e88ceb5281062bb4e92728943e75cb74, type: 3}
+    Left: {x: 153.5, y: 90.5}
+    Right: {x: 101.5, y: 86.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 6ea4c996e6cee594780fa331f9768c6e, type: 3}
+    Left: {x: 146.5, y: 87.5}
+    Right: {x: 104.5, y: 64.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 72990dac8c78f7741bb3a807e67f345a, type: 3}
+    Left: {x: 106.5, y: 93.5}
+    Right: {x: 131.5, y: 62.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a67547ca7a1c50b4bb7c50179df7890c, type: 3}
+    Left: {x: 95.5, y: 92.5}
+    Right: {x: 135.5, y: 65.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 29aa0bdab043a2b4c9096c6dca6b1fb8, type: 3}
+    Left: {x: 99.5, y: 67.5}
+    Right: {x: 142.5, y: 90.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e9dcf8c6a8773f04ea892c4f5027a74d, type: 3}
+    Left: {x: 145.5, y: 84.5}
+    Right: {x: 145.5, y: 84.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: ac3a2fcf2148f6941ab38b86ccb21643, type: 3}
+    Left: {x: 150.5, y: 87.5}
+    Right: {x: 129.5, y: 92.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 409e770ce4d1c7942a48eb7f39e9d1e5, type: 3}
+    Left: {x: 160.5, y: 82.5}
+    Right: {x: 149.5, y: 59.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e81c7f3e59ae25c4384417dd5958ada7, type: 3}
+    Left: {x: 153.5, y: 85.5}
+    Right: {x: 99.5, y: 91.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3f4516104e260d44d85a50c2515d86eb, type: 3}
+    Left: {x: 150.5, y: 63.5}
+    Right: {x: 108.5, y: 86.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f2187729565f9d643ad266ed54b79d59, type: 3}
+    Left: {x: 128.5, y: 59.5}
+    Right: {x: 145.5, y: 92.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e701d73d68536644b825bf4aa2747bb5, type: 3}
+    Left: {x: 142.5, y: 89.5}
+    Right: {x: 142.5, y: 89.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 618a95ef0faee6e4ab9c56677f7c4007, type: 3}
+    Left: {x: 113.5, y: 87.5}
+    Right: {x: 154.5, y: 65.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 5b4b74ea80c5bce4ea05fa2276a8dd33, type: 3}
+    Left: {x: 128.5, y: 59.5}
+    Right: {x: 109.5, y: 83.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: ee556631689a29d448bbe77f7b6b709b, type: 3}
+    Left: {x: 119.5, y: 62.5}
+    Right: {x: 104.5, y: 86.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 32967a06e7c26ed4280f38899ea464c3, type: 3}
+    Left: {x: 120.5, y: 62.5}
+    Right: {x: 153.5, y: 79.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 57a01b4888db27e49882d2a7311a3136, type: 3}
+    Left: {x: 119.5, y: 60.5}
+    Right: {x: 152.5, y: 82.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c209f77edbb30df4ab1dface8af6f56b, type: 3}
+    Left: {x: 120.5, y: 89.5}
+    Right: {x: 126.5, y: 65.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 4c8baaad00412ea4aa84fe6357901a9b, type: 3}
+    Left: {x: 116.5, y: 74.5}
+    Right: {x: 153.5, y: 86.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d7981e04612244f44b35886dde6854c5, type: 3}
+    Left: {x: 107.5, y: 87.5}
+    Right: {x: 148.5, y: 81.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a2293a39da197d34a90c839ae3e4fbbe, type: 3}
+    Left: {x: 113.5, y: 61.5}
+    Right: {x: 152.5, y: 84.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1d132d2c6a1691c46870904e2f23a49a, type: 3}
+    Left: {x: 114.5, y: 72.5}
+    Right: {x: 114.5, y: 72.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 2cd4f10cba24cb240b54094692d39cbf, type: 3}
+    Left: {x: 120.5, y: 88.5}
+    Right: {x: 156.5, y: 84.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 8665deb0e3a02574ea011597762a9677, type: 3}
+    Left: {x: 103.5, y: 79.5}
+    Right: {x: 135.5, y: 62.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 4bebea23b32a12c4bb0054f12275c0d1, type: 3}
+    Left: {x: 104.5, y: 82.5}
+    Right: {x: 137.5, y: 60.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a6e104c82534f3e44b21a8a6e731ee3b, type: 3}
+    Left: {x: 129.5, y: 64.5}
+    Right: {x: 133.5, y: 89.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: ebbb7664f6e1baa42b5b5576d7a478be, type: 3}
+    Left: {x: 125.5, y: 87.5}
+    Right: {x: 140.5, y: 73.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 6a8ff8492cc72e94697e1741cf950398, type: 3}
+    Left: {x: 108.5, y: 80.5}
+    Right: {x: 147.5, y: 87.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 68b9edd9537dbcf48bedcce5da090580, type: 3}
+    Left: {x: 103.5, y: 83.5}
+    Right: {x: 142.5, y: 61.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 7696e869c7b0a6b41aaf94e288cffd46, type: 3}
+    Left: {x: 138.5, y: 74.5}
+    Right: {x: 138.5, y: 74.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 9a59ad724f12ef14783404a414969642, type: 3}
+    Left: {x: 99.5, y: 77.5}
+    Right: {x: 136.5, y: 88.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a3bdd9e8a293231498f452bfe409593f, type: 3}
+    Left: {x: 106.5, y: 60.5}
+    Right: {x: 150.5, y: 76.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 64ceeacd4ee44594d9f42b959871a775, type: 3}
+    Left: {x: 101.5, y: 68.5}
+    Right: {x: 151.5, y: 86.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: bac72eaed004d0f45bbcc8d422f2f0a8, type: 3}
+    Left: {x: 105.5, y: 65.5}
+    Right: {x: 154.5, y: 82.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: abad41fa72867db4a9b62082348f7ac3, type: 3}
+    Left: {x: 104.5, y: 80.5}
+    Right: {x: 144.5, y: 85.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 130914b32d0c83e4c9e5d92e4cccc224, type: 3}
+    Left: {x: 102.5, y: 78.5}
+    Right: {x: 158.5, y: 89.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 7f7d9970eb19ceb4a81a1bc19692ef21, type: 3}
+    Left: {x: 106.5, y: 66.5}
+    Right: {x: 154.5, y: 83.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 4e7394d194319d14abb291fe60bc4930, type: 3}
+    Left: {x: 103.5, y: 75.5}
+    Right: {x: 147.5, y: 87.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1840975a88b6989418d506eb81767e8d, type: 3}
+    Left: {x: 95.5, y: 85.5}
+    Right: {x: 156.5, y: 86.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a9cda4120fa26c643a9ecb211d5310bf, type: 3}
+    Left: {x: 146.5, y: 61.5}
+    Right: {x: 107.5, y: 63.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 90c641e1a086389429297713f8bb9d67, type: 3}
+    Left: {x: 145.5, y: 60.5}
+    Right: {x: 118.5, y: 87.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 12f3cfac04dda8f478f7499e6a7d9359, type: 3}
+    Left: {x: 140.5, y: 63.5}
+    Right: {x: 103.5, y: 86.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1aff78851a6c0b247884da54991c1197, type: 3}
+    Left: {x: 141.5, y: 63.5}
+    Right: {x: 100.5, y: 75.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 248064bc57683c0439c963e734a03138, type: 3}
+    Left: {x: 149.5, y: 60.5}
+    Right: {x: 99.5, y: 87.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 7c91fadd99c15b64c80f74c498c6faa3, type: 3}
+    Left: {x: 137.5, y: 62.5}
+    Right: {x: 100.5, y: 85.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 4c67a91f220c4a44cbebb6ff26b538fb, type: 3}
+    Left: {x: 152.5, y: 62.5}
+    Right: {x: 104.5, y: 78.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 04b1845c6a033e346aabcfd7b875d820, type: 3}
+    Left: {x: 159.5, y: 71.5}
+    Right: {x: 107.5, y: 85.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 5864410ccc0ac054b82448d65e6563d9, type: 3}
+    Left: {x: 149.5, y: 63.5}
+    Right: {x: 109.5, y: 60.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: fe00fbecd734aa542a0b5c427d84f0c2, type: 3}
+    Left: {x: 137.5, y: 88.5}
+    Right: {x: 111.5, y: 60.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d552cc41c1ebdd34883a4063d884035c, type: 3}
+    Left: {x: 153.5, y: 87.5}
+    Right: {x: 116.5, y: 63.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 73382f580b6f71a4aa81f7082e83b749, type: 3}
+    Left: {x: 154.5, y: 74.5}
+    Right: {x: 116.5, y: 63.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c61afb5757cc02f4a89d9764b2dfe9d4, type: 3}
+    Left: {x: 156.5, y: 87.5}
+    Right: {x: 106.5, y: 60.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3b8d192d6d17e0e4bb19f75063df5c1b, type: 3}
+    Left: {x: 156.5, y: 84.5}
+    Right: {x: 119.5, y: 62.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d0f00a55e0e062e408097cb356916b58, type: 3}
+    Left: {x: 151.5, y: 79.5}
+    Right: {x: 104.5, y: 61.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 28d0c7679442e3b45983d42a8e1675e3, type: 3}
+    Left: {x: 147.5, y: 84.5}
+    Right: {x: 96.5, y: 70.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d64023ac9c5fce04e93e69323c73d817, type: 3}
+    Left: {x: 151.5, y: 57.5}
+    Right: {x: 109.5, y: 60.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: bf26a9eeecc954648ab32b89fb66bb86, type: 3}
+    Left: {x: 158.5, y: 64.5}
+    Right: {x: 115.5, y: 84.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 894422f9cac87ae46957b59e63828175, type: 3}
+    Left: {x: 154.5, y: 64.5}
+    Right: {x: 106.5, y: 79.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: de39c8b2a2a388a48b7de35ed32fbf89, type: 3}
+    Left: {x: 156.5, y: 67.5}
+    Right: {x: 108.5, y: 77.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 36297c95ad28476498c58d48792b540e, type: 3}
+    Left: {x: 157.5, y: 64.5}
+    Right: {x: 112.5, y: 84.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 0dcba6bf669fa5f49b52bdd12ff24aaf, type: 3}
+    Left: {x: 157.5, y: 66.5}
+    Right: {x: 117.5, y: 78.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 5029a75222917bb409862afe0dd7e422, type: 3}
+    Left: {x: 158.5, y: 66.5}
+    Right: {x: 111.5, y: 76.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c7ca58600640a484db7e08cfe0512624, type: 3}
+    Left: {x: 158.5, y: 67.5}
+    Right: {x: 111.5, y: 86.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: fcbb419f355a53141af87f7b308c1370, type: 3}
+    Left: {x: 134.5, y: 63.5}
+    Right: {x: 112.5, y: 65.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3222c61d938df3a488b9867ba4ab95de, type: 3}
+    Left: {x: 136.5, y: 62.5}
+    Right: {x: 105.5, y: 87.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: b5cca235a75c83740bfa817b00396fc8, type: 3}
+    Left: {x: 127.5, y: 66.5}
+    Right: {x: 106.5, y: 87.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3f8541c9003b27442bc119ebb1c41234, type: 3}
+    Left: {x: 124.5, y: 67.5}
+    Right: {x: 109.5, y: 80.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: da1ecabe04bb47b418e8c75be89d07a8, type: 3}
+    Left: {x: 99.5, y: 86.5}
+    Right: {x: 137.5, y: 61.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c945657e2a6f66d4abfc575e7833a97b, type: 3}
+    Left: {x: 134.5, y: 66.5}
+    Right: {x: 106.5, y: 85.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: dd739a3ce0600054f80ca9ab1de26cc1, type: 3}
+    Left: {x: 131.5, y: 62.5}
+    Right: {x: 103.5, y: 81.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 50f16a4aec287794493d963b6e1fe68d, type: 3}
+    Left: {x: 97.5, y: 88.5}
+    Right: {x: 139.5, y: 71.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 8e981d474ec27d74880247b906dac924, type: 3}
+    Left: {x: 144.5, y: 65.5}
+    Right: {x: 122.5, y: 63.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e3b5daa4424c99b43ae4a3726900e337, type: 3}
+    Left: {x: 150.5, y: 88.5}
+    Right: {x: 119.5, y: 61.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 1eb2d3f4d14b2be48a163e92da34f14a, type: 3}
+    Left: {x: 150.5, y: 87.5}
+    Right: {x: 129.5, y: 66.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: ec34c3d25fc9c9f4e978ce3b10158192, type: 3}
+    Left: {x: 146.5, y: 79.5}
+    Right: {x: 131.5, y: 67.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f30edbef19d66814ab86b2716c403ab7, type: 3}
+    Left: {x: 149.5, y: 86.5}
+    Right: {x: 119.5, y: 60.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3d8a78917b8759e44b7ef825cbecbb0a, type: 3}
+    Left: {x: 150.5, y: 84.5}
+    Right: {x: 122.5, y: 65.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 03723aaf26475d64c97c7275f626ef2d, type: 3}
+    Left: {x: 152.5, y: 81.5}
+    Right: {x: 125.5, y: 62.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 66feddd694007c347a079d1c7da4266c, type: 3}
+    Left: {x: 151.5, y: 88.5}
+    Right: {x: 117.5, y: 71.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 72d12a4163c756549a81520c38d2d0b2, type: 3}
+    Left: {x: 105.5, y: 68.5}
+    Right: {x: 146.5, y: 79.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 7e76971ec9cea5540a063a5cb0dfa5a2, type: 3}
+    Left: {x: 112.5, y: 69.5}
+    Right: {x: 131.5, y: 69.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 0295062f2b42c3f449eabf4b0052ec8a, type: 3}
+    Left: {x: 102.5, y: 67.5}
+    Right: {x: 136.5, y: 73.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 2f0440606211fd044affe9af5bbe6d1e, type: 3}
+    Left: {x: 99.5, y: 83.5}
+    Right: {x: 99.5, y: 83.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 5f95adcc22ecd8d449c2e79b6f627067, type: 3}
+    Left: {x: 88.5, y: 80.5}
+    Right: {x: 88.5, y: 80.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: b20e75aca793d2848ab1d05d54ac891e, type: 3}
+    Left: {x: 91.5, y: 67.5}
+    Right: {x: 138.5, y: 37.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 55a7363fe85b9ff4eb35fa8d797933b2, type: 3}
+    Left: {x: 119.5, y: 69.5}
+    Right: {x: 119.5, y: 69.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 085375da99ee8034b8334025fba93017, type: 3}
+    Left: {x: 82.5, y: 79.5}
+    Right: {x: 133.5, y: 56.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: cf9c675ca727a814da587ab48ad32bb8, type: 3}
+    Left: {x: 110.5, y: 79.5}
+    Right: {x: 151.5, y: 68.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 2708ebc8a9f6f774f86b37b53202200d, type: 3}
+    Left: {x: 125.5, y: 75.5}
+    Right: {x: 144.5, y: 69.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 4a8565cb49c9eb743b4ad1c6d64c107a, type: 3}
+    Left: {x: 120.5, y: 73.5}
+    Right: {x: 154.5, y: 67.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f30a890705dc22740a86b8802b58d8ca, type: 3}
+    Left: {x: 157.5, y: 83.5}
+    Right: {x: 157.5, y: 83.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f9d8a73b73e4e4c42ad625b808799589, type: 3}
+    Left: {x: 168.5, y: 80.5}
+    Right: {x: 168.5, y: 80.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 7e27a72ea9b084d418f829e249d4b8c8, type: 3}
+    Left: {x: 122.5, y: 73.5}
+    Right: {x: 165.5, y: 67.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a6ecafe847010604eae239b45dae0605, type: 3}
+    Left: {x: 124.5, y: 80.5}
+    Right: {x: 140.5, y: 71.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: ac28b9fd76ce90343a1db5f551af3b70, type: 3}
+    Left: {x: 123.5, y: 56.5}
+    Right: {x: 174.5, y: 79.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: eb1afe2657e6e15479b5c5b635f4cd90, type: 3}
+    Left: {x: 105.5, y: 72.5}
+    Right: {x: 149.5, y: 81.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 0a4922b83c571d24fa9d0b5a26b493bc, type: 3}
+    Left: {x: 111.5, y: 68.5}
+    Right: {x: 145.5, y: 77.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 9a169a938ff12f54d8826467d5889f2c, type: 3}
+    Left: {x: 102.5, y: 68.5}
+    Right: {x: 142.5, y: 81.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 067468ed6359dca468ddf32b472895a8, type: 3}
+    Left: {x: 96.5, y: 79.5}
+    Right: {x: 137.5, y: 78.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a87b368f5cd125841be0035e34bdc13f, type: 3}
+    Left: {x: 96.5, y: 77.5}
+    Right: {x: 138.5, y: 77.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: bec6f2b69726be74fb4d80375a094de7, type: 3}
+    Left: {x: 102.5, y: 67.5}
+    Right: {x: 143.5, y: 71.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a3e2ba2baf337394eb4dd60b568cfdb1, type: 3}
+    Left: {x: 109.5, y: 73.5}
+    Right: {x: 148.5, y: 72.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 94d45f6c842cbd14ea968a8b8cc7739f, type: 3}
+    Left: {x: 105.5, y: 74.5}
+    Right: {x: 146.5, y: 73.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 8b4aee43c244adc46b3532bee341e1d8, type: 3}
+    Left: {x: 141.5, y: 56.5}
+    Right: {x: 95.5, y: 69.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 8a485e52e1eff584abe3a1892abb06c8, type: 3}
+    Left: {x: 142.5, y: 72.5}
+    Right: {x: 142.5, y: 72.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 233c47240f8a25447abe38ac92c76907, type: 3}
+    Left: {x: 124.5, y: 70.5}
+    Right: {x: 95.5, y: 69.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: a78944a80d8bc8848a1b9f469b2a2bd1, type: 3}
+    Left: {x: 119.5, y: 81.5}
+    Right: {x: 119.5, y: 81.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f4eef4b41b9265b4aaaaf9e7a36a2250, type: 3}
+    Left: {x: 107.5, y: 84.5}
+    Right: {x: 107.5, y: 84.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 71d0ef3315408a24ca853d4ff2db70c6, type: 3}
+    Left: {x: 130.5, y: 71.5}
+    Right: {x: 93.5, y: 65.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 3acd148115e40854abe0f7255de05ac6, type: 3}
+    Left: {x: 129.5, y: 68.5}
+    Right: {x: 108.5, y: 72.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 9c2bb3773f02e8e42a9de5dbbe641aea, type: 3}
+    Left: {x: 142.5, y: 59.5}
+    Right: {x: 90.5, y: 78.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 7def73c18749cec49a9bb439420e14cc, type: 3}
+    Left: {x: 160.5, y: 69.5}
+    Right: {x: 115.5, y: 56.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 21c3b94eac591d34c902b96f2267ead2, type: 3}
+    Left: {x: 158.5, y: 76.5}
+    Right: {x: 114.5, y: 72.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 388df95f365d30348a1f0fc65eb36fb0, type: 3}
+    Left: {x: 161.5, y: 69.5}
+    Right: {x: 132.5, y: 70.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 7054f4510ceb0164282f7b929b1f797e, type: 3}
+    Left: {x: 137.5, y: 81.5}
+    Right: {x: 137.5, y: 81.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 676a9f94ba3d93b48a0ddaa78cd9a84e, type: 3}
+    Left: {x: 154.5, y: 84.5}
+    Right: {x: 154.5, y: 84.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: cff23a5102f4e744d906f0f3c7efeb43, type: 3}
+    Left: {x: 163.5, y: 65.5}
+    Right: {x: 127.5, y: 71.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 38d2c7b2bda217747ad387a4c474b0c0, type: 3}
+    Left: {x: 128.5, y: 68.5}
+    Right: {x: 128.5, y: 68.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 20ca2de7ad64ff644899e3f58c7eaf6c, type: 3}
+    Left: {x: 171.5, y: 79.5}
+    Right: {x: 113.5, y: 59.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 43a86a97606948b42846bbcab4b337db, type: 3}
+    Left: {x: 147.5, y: 59.5}
+    Right: {x: 105.5, y: 67.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 715813a7710879f4ca95c2b020b2ec14, type: 3}
+    Left: {x: 145.5, y: 78.5}
+    Right: {x: 145.5, y: 78.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 23cb05fbe3e34184ab0600b24124fa58, type: 3}
+    Left: {x: 138.5, y: 70.5}
+    Right: {x: 104.5, y: 66.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d4f3b645d1cf75f43a604cd8aea4671c, type: 3}
+    Left: {x: 136.5, y: 83.5}
+    Right: {x: 136.5, y: 83.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: eb28986db23287446ad921c524048dd6, type: 3}
+    Left: {x: 135.5, y: 83.5}
+    Right: {x: 125.5, y: 96.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f067a149f9d2f9c4296d18a8988c5fc8, type: 3}
+    Left: {x: 140.5, y: 73.5}
+    Right: {x: 101.5, y: 67.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: edeaa69c817a6d0479bc864111b11171, type: 3}
+    Left: {x: 132.5, y: 69.5}
+    Right: {x: 132.5, y: 69.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 5499ff625cb74b943b95c45dc9f5c8a8, type: 3}
+    Left: {x: 150.5, y: 64.5}
+    Right: {x: 104.5, y: 80.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: d1b58a22f8eb4f947a5fcc87f62c1299, type: 3}
+    Left: {x: 133.5, y: 58.5}
+    Right: {x: 102.5, y: 72.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: e8f7f976fb32b7643a17880bfc8e22eb, type: 3}
+    Left: {x: 130.5, y: 70.5}
+    Right: {x: 99.5, y: 78.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 41cfb6a3dc3eade42b7995b894e7f3e4, type: 3}
+    Left: {x: 120.5, y: 71.5}
+    Right: {x: 96.5, y: 70.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: cccb258deb50e464a91d553131c4fdf4, type: 3}
+    Left: {x: 113.5, y: 56.5}
+    Right: {x: 113.5, y: 56.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 46c2e8bf6d9dd2e48b92e2d0844c674f, type: 3}
+    Left: {x: 99.5, y: 82.5}
+    Right: {x: 115.5, y: 96.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 2378e6212e320154e991047db35d177a, type: 3}
+    Left: {x: 126.5, y: 71.5}
+    Right: {x: 99.5, y: 65.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: c2435fa58e39ec447a9b3aa4ca755a35, type: 3}
+    Left: {x: 122.5, y: 70.5}
+    Right: {x: 122.5, y: 70.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 987ae5b3de0fbbd449f81cba54db3729, type: 3}
+    Left: {x: 93.5, y: 79.5}
+    Right: {x: 143.5, y: 55.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: ec1dc9f47413a7c4a9fe8b981ede5e69, type: 3}
+    Left: {x: 154.5, y: 72.5}
+    Right: {x: 123.5, y: 58.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: debd9fdba0bf47646810a54733855d8c, type: 3}
+    Left: {x: 126.5, y: 69.5}
+    Right: {x: 126.5, y: 69.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: da36ec9c68f91c844b0465092ae07798, type: 3}
+    Left: {x: 159.5, y: 70.5}
+    Right: {x: 135.5, y: 71.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 9c4fff47cbdf9c24fa7efc8fb4be72dc, type: 3}
+    Left: {x: 145.5, y: 95.5}
+    Right: {x: 152.5, y: 81.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: bbb2f5112619db14688b8ba52f09ed39, type: 3}
+    Left: {x: 141.5, y: 95.5}
+    Right: {x: 156.5, y: 82.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 918fb089d716df540a654b7144f65e49, type: 3}
+    Left: {x: 157.5, y: 65.5}
+    Right: {x: 129.5, y: 70.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: 45f8c2033fdda7d42b144e40ca272222, type: 3}
+    Left: {x: 128.5, y: 70.5}
+    Right: {x: 138.5, y: 71.5}
+    Embedded: 1
+  - Sprite: {fileID: 21300000, guid: f57126d3992872a42ae2bd9c1cf60315, type: 3}
+    Left: {x: 113.5, y: 54.5}
+    Right: {x: 162.5, y: 78.5}
+    Embedded: 1
+  Bindings:
+  - Kind: 0
+    Direction: 0
+    Grip: {x: 32, y: 52.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 0
+    Scale: 1
+  - Kind: 0
+    Direction: 1
+    Grip: {x: 31, y: 52.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 0
+    Scale: 1
+  - Kind: 0
+    Direction: 2
+    Grip: {x: 30, y: 52.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 1
+    Scale: 1
+  - Kind: 0
+    Direction: 3
+    Grip: {x: 31.5, y: 52.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 1
+    Scale: 1
+  - Kind: 0
+    Direction: 4
+    Grip: {x: 32, y: 52.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 1
+    Scale: 1
+  - Kind: 0
+    Direction: 5
+    Grip: {x: 32, y: 52.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 0
+    Scale: 1
+  - Kind: 0
+    Direction: 6
+    Grip: {x: 34.5, y: 52.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 0
+    Scale: 1
+  - Kind: 0
+    Direction: 7
+    Grip: {x: 32, y: 52.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 1
+    Scale: 1
+  - Kind: 1
+    Direction: 0
+    Grip: {x: 23.5, y: 45.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 0
+    Scale: 1
+  - Kind: 1
+    Direction: 1
+    Grip: {x: 25, y: 45.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 0
+    Scale: 1
+  - Kind: 1
+    Direction: 2
+    Grip: {x: 31.5, y: 45.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 1
+    Scale: 1
+  - Kind: 1
+    Direction: 3
+    Grip: {x: 36.5, y: 45.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 1
+    Scale: 1
+  - Kind: 1
+    Direction: 4
+    Grip: {x: 31.5, y: 45.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 1
+    Scale: 1
+  - Kind: 1
+    Direction: 5
+    Grip: {x: 27, y: 45.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 0
+    Scale: 1
+  - Kind: 1
+    Direction: 6
+    Grip: {x: 32.5, y: 45.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 0
+    Scale: 1
+  - Kind: 1
+    Direction: 7
+    Grip: {x: 40, y: 45.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 1
+    Scale: 1
+  - Kind: 2
+    Direction: 0
+    Grip: {x: 32, y: 29.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 0
+    Scale: 1
+  - Kind: 2
+    Direction: 1
+    Grip: {x: 32.5, y: 29.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 0
+    Scale: 1
+  - Kind: 2
+    Direction: 2
+    Grip: {x: 31, y: 29.5}
+    Angle: 90
+    Mirror: 0
+    LeftHand: 1
+    Scale: 1
+  - Kind: 2
+    Direction: 3
+    Grip: {x: 33.5, y: 29.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 1
+    Scale: 1
+  - Kind: 2
+    Direction: 4
+    Grip: {x: 32, y: 29.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 0
+    Scale: 1
+  - Kind: 2
+    Direction: 5
+    Grip: {x: 34, y: 29.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 0
+    Scale: 1
+  - Kind: 2
+    Direction: 6
+    Grip: {x: 32, y: 29.5}
+    Angle: -90
+    Mirror: 0
+    LeftHand: 0
+    Scale: 1
+  - Kind: 2
+    Direction: 7
+    Grip: {x: 30.5, y: 29.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 1
+    Scale: 1
+  - Kind: 3
+    Direction: 0
+    Grip: {x: 41, y: 64.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 1
+    Scale: 1
+  - Kind: 3
+    Direction: 1
+    Grip: {x: 39, y: 64.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 1
+    Scale: 1
+  - Kind: 3
+    Direction: 2
+    Grip: {x: 32, y: 64.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 1
+    Scale: 1
+  - Kind: 3
+    Direction: 3
+    Grip: {x: 25, y: 64.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 0
+    Scale: 1
+  - Kind: 3
+    Direction: 4
+    Grip: {x: 23, y: 64.5}
+    Angle: 0
+    Mirror: 0
+    LeftHand: 0
+    Scale: 1
+  - Kind: 3
+    Direction: 5
+    Grip: {x: 25.5, y: 64.5}
+    Angle: 0
+    Mirror: 1
+    LeftHand: 1
+    Scale: 1
+  - Kind: 3
+    Direction: 6
+    Grip: {x: 32, y: 64.5}
+    Angle: 0
+    Mirror: 1
+    LeftHand: 0
+    Scale: 1
+  - Kind: 3
+    Direction: 7
+    Grip: {x: 23, y: 64.5}
+    Angle: 0
+    Mirror: 1
+    LeftHand: 0
+    Scale: 1

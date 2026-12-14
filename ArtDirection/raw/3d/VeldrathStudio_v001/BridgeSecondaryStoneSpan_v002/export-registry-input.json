@@ -1,0 +1,39 @@
+{
+  "id": "phase9/tripo-studio/v001/bridgesecondarystonespan_v002/export",
+  "kind": "mesh",
+  "class": "hero-prop",
+  "status": "candidate",
+  "source": "generated",
+  "files": [
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan_v002/BridgeSecondaryStoneSpan_v002.fbx",
+      "role": "derived"
+    },
+    {
+      "path": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan_v002/export-result.json",
+      "role": "derived"
+    }
+  ],
+  "tool": {
+    "script": "Tools/TripoStudio/Production.py",
+    "version": "1"
+  },
+  "params": {
+    "model": "v3.1-20260211",
+    "prompt_file": "ArtDirection/raw/3d/VeldrathStudio_v001/BridgeSecondaryStoneSpan_v002/reference-intent.txt",
+    "prompt_sha256": "5c1db080057bb05905bc074cc4c65fd13c7d81a89a2851c9328ff28268c63968",
+    "server_label": "tripo-studio",
+    "target_triangles": 25000
+  },
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "spec:veldrath-studio-production-01",
+      "rev": 3
+    }
+  ],
+  "note": "Raw Studio candidate. No human artistic approval; no campaign replacement.",
+  "parent": [
+    "phase9/tripo-studio/v001/bridgesecondarystonespan_v002/generation"
+  ]
+}

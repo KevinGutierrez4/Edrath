@@ -1,0 +1,1847 @@
+{
+  "id": "assets/game/art/modularappearance-v001/hair/1-front",
+  "kind": "frames",
+  "source": "authored",
+  "parent": [
+    "artdirection/candidates/modularappearance-v001/hair-source",
+    "artdirection/candidates/modularappearance-v001/upper-source",
+    "artdirection/candidates/modularappearance-v001/lower-source",
+    "artdirection/candidates/modularappearance-v001/capes-source",
+    "artdirection/candidates/modularappearance-v001/boots-source",
+    "artdirection/candidates/modularappearance-v001/accessories-source",
+    "artdirection/candidates/modularappearance-v001/shoulders-source",
+    "artdirection/candidates/visualauditenhancement-v002/hair-source-02",
+    "artdirection/candidates/visualauditenhancement-v002/normalized-upper-01",
+    "visual-audit/action-palms-03",
+    "visual-audit/raised-palm-restoration-01",
+    "artdirection/candidates/visualauditenhancement-v002/normalized-lower-01",
+    "artdirection/candidates/visualauditenhancement-v002/normalized-boots-01",
+    "artdirection/candidates/visualauditenhancement-v002/normalized-capes-01"
+  ],
+  "tool": {
+    "skill": "art-asset-registry",
+    "script": "Tools/Art/BuildModularAppearance.cjs; SplitModularAccessories.cjs; CorrectModularSourceRegistration.cjs; RegisterModularBodyAnchors.cjs"
+  },
+  "inputs": [
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Hair_source.png",
+      "sha256": "3fb586c35037e4bcf99a268de2424a68dd4fe321bffcf67ad5cc624e3c027ff3"
+    },
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Upper_source.png",
+      "sha256": "d100bd395d6daa033bf55f38ab3fdcec4b6f1f2f8079f1ae819c3dd172d7c402"
+    },
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Lower_source.png",
+      "sha256": "fc6615cb4228e2d9d7b6022ae1cded4be3a93d7cb08bcc1945bb05ff1a7497a5"
+    },
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Capes_source.png",
+      "sha256": "53a1967dcc4089e12006ca2ff3c4ee49a99ecff1e772a00cd8e1c7f82da3b8b7"
+    },
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Boots_source.png",
+      "sha256": "74222af3629a9eff4997e9f6c38f67ca35f9370fe5450ce10c510161de81819f"
+    },
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Accessories_source.png",
+      "sha256": "ca818ab03084d8d4507a42bbd56b5d08d2c56ceff9dd5f424d12cb959370eefa"
+    },
+    {
+      "path": "ArtDirection/candidates/ModularAppearance_v001/Shoulders_source.png",
+      "sha256": "9a0afb3ee4ed241b6919488fef3f1f24d7c106b515de8ba251831cedb5a3234b"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_03/registration.json"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_hair_04/registration.json"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_upper_01/registration.json"
+    },
+    {
+      "path": "Docs/VisualAuditAndCamera/Evidence/embedded-body-region-candidate-01/registration.json"
+    },
+    {
+      "path": "Docs/VisualAuditAndCamera/Evidence/weapon-head-residue-candidate-01/registration.json"
+    },
+    {
+      "path": "Docs/VisualAuditAndCamera/Evidence/creator-action-palms-candidate-03/registration.json"
+    },
+    {
+      "path": "Docs/VisualAuditAndCamera/Evidence/creator-raised-palm-restoration-candidate-01/registration.json"
+    },
+    {
+      "path": "Docs/VisualAuditAndCamera/Evidence/profile-grounding-registration-02/registration.json"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_lower_01/registration.json"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_boots_01/registration.json"
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_capes_01/registration.json"
+    }
+  ],
+  "links": [
+    {
+      "rel": "made-under",
+      "to": "art:direction",
+      "rev": 2
+    }
+  ],
+  "gates": [
+    {
+      "name": "part-count",
+      "value": 288,
+      "limit": 288,
+      "pass": true
+    },
+    {
+      "name": "source-registrations",
+      "value": 704,
+      "limit": 704,
+      "pass": true
+    }
+  ],
+  "verdict": "green",
+  "note": "Reusable normalized parts. Candidate; integration authorized by user, no human artistic approval claimed. Node schema-compatible writer used because Python is unavailable. Final source registration and material-region body anchors included; metadata-only provenance revision. Source hash updated for the four-pixel Walk_Left_2 correction; modular artwork/anchors unchanged. Source hashes/head anchors synchronized for 144 upright action heads; wardrobe pieces unchanged. Source hashes/head anchors synchronized for 144 upright action heads; wardrobe pieces unchanged. Source hashes/head anchors synchronized for 144 upright action heads; wardrobe pieces unchanged. Source hashes/head anchors synchronized for 200 action heads; wardrobe pieces unchanged. Reviewed hair silhouettes 48/48 promoted with unchanged default identity and sprite registration; native art review pending. No human approval granted. Reviewed hair silhouettes 48/48 promoted with unchanged default identity and sprite registration; native art review pending. No human approval granted. Forty Upper pieces promoted for live before/after review; default source identity and sprite metadata unchanged. No human artistic approval. Embedded weapon torso/material regions constrained to the registered head-to-feet body axis. 256 source PNGs unchanged. SDK sync and live review required; no artistic approval. Source hash updates for 65 strictly registered head-residue repairs; body/head/hand anchor coordinates unchanged.48 raised action palm pairs corrected; PNGs, neutral/return poses, bindings and other656 sources unchanged. Runtime SDK sync and review required.Original51 raised-fist pixels restored in one frame; approved head, all other pixels, meta, clips, timing and other255 action PNGs preserved. Sixteen lateral walking frames registered on body-only bounds; approved head identity and other 176 locomotion frames preserved. Live review pending, no human approval. 32 Lower pieces promoted for live before/after review; default source identity and sprite metadata unchanged. No human artistic approval. 24 Boots pieces promoted for live before/after review; default source identity and sprite metadata unchanged. No human artistic approval. 24 Capes pieces promoted for live before/after review; default source identity and sprite metadata unchanged. No human artistic approval.",
+  "files": [
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_Front.png",
+      "role": "derived",
+      "sha256": "2e3121fcdbf2eb986647fc12e9f9f00dbe1eea09682cce305d9a03399c1b2f2e",
+      "bytes": 404
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_FrontLeft.png",
+      "role": "derived",
+      "sha256": "4e68d703cf7e6414781e131e54e60e56708a65eb3ab29fa5763fb64d3367c4be",
+      "bytes": 434
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_Left.png",
+      "role": "derived",
+      "sha256": "8406bbb6122a0b0309073fb21cfe7dc653d592f9f0bad0313f6d1dd41efd8d9d",
+      "bytes": 380
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_BackLeft.png",
+      "role": "derived",
+      "sha256": "adc7bc3e29488b22e7bf0703e6bb0c9b0bb40e5d7eecdf416ba1db9232960157",
+      "bytes": 419
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_Back.png",
+      "role": "derived",
+      "sha256": "4455268cd8a2519065de331d63244683ab37c6d4e61cfc34d1150a888103cdee",
+      "bytes": 401
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_BackRight.png",
+      "role": "derived",
+      "sha256": "524a2a9d09583396288a367991db32328dab5aab6110ab8b9aca098ce404728d",
+      "bytes": 394
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_Right.png",
+      "role": "derived",
+      "sha256": "502c41e2c249a1c1090bea2498a5ea082123a4ebc0f3a5072e5899db3832cdab",
+      "bytes": 386
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/1_FrontRight.png",
+      "role": "derived",
+      "sha256": "19f6eead69fef4e60e55f8db68d058db48e7ddfd0661aa31e6e93afb2a4e5a19",
+      "bytes": 406
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_Front.png",
+      "role": "derived",
+      "sha256": "82b04bb187927b8f66c8cfba6dd7b8a14fd16544b40cf3ad3b33cf1dc836a999",
+      "bytes": 405
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_FrontLeft.png",
+      "role": "derived",
+      "sha256": "40246ff4062817e156936c0e76d5c7bf8f86281341f1a819d727179cd83e0544",
+      "bytes": 411
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_Left.png",
+      "role": "derived",
+      "sha256": "074d128e7fdf97ce5636e064bde748c9d15b777ce57731527c8abbd1b8287ae9",
+      "bytes": 395
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_BackLeft.png",
+      "role": "derived",
+      "sha256": "d8d2cc989474c72f12f054aa5f052bd7b0979d23f558b890a4c90fac382dfbda",
+      "bytes": 394
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_Back.png",
+      "role": "derived",
+      "sha256": "10036202d7586758bc916a2721b2a8cfb3b886b1d4041d22ce3f76c5ba367005",
+      "bytes": 383
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_BackRight.png",
+      "role": "derived",
+      "sha256": "c01cd5d47eacd9f307a74464f09e218a174874832a65fa9c108599bbc6b7b34c",
+      "bytes": 392
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_Right.png",
+      "role": "derived",
+      "sha256": "374582f7cde9f1a5bea9d90d7649b96660e526e59ba4295ae326fe3a8b8d2047",
+      "bytes": 383
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/2_FrontRight.png",
+      "role": "derived",
+      "sha256": "49749dbb37cc449969dae00255fdd37ce535c3010ea353e9f78075ab8cc0b6a3",
+      "bytes": 396
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_Front.png",
+      "role": "derived",
+      "sha256": "78edc62bb8d4ec4c60a82ada5d9c9262c7eced8eae74ec6e669e3480930de5db",
+      "bytes": 496
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_FrontLeft.png",
+      "role": "derived",
+      "sha256": "c1b97b18eb56fdfdd56602bd1af8daef66dead9baf18e07293ad032284632841",
+      "bytes": 498
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_Left.png",
+      "role": "derived",
+      "sha256": "dde8a63cd6a2d314c738ca68772612a46caa49b8aee842e76e627414e7371e16",
+      "bytes": 439
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_BackLeft.png",
+      "role": "derived",
+      "sha256": "e787d8948cffe54e6d4343f970798847752a8d4a4d7bb84e767ce45f37720018",
+      "bytes": 467
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_Back.png",
+      "role": "derived",
+      "sha256": "02a1a55302387cb2da2f6e1c2e0bd5c84132a8c66eeae32201c029e62631ff0f",
+      "bytes": 461
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_BackRight.png",
+      "role": "derived",
+      "sha256": "f27cebe7d8cd3a6164c760342de45e0fa2ee8f64e21e5a3f03359218304478ea",
+      "bytes": 481
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_Right.png",
+      "role": "derived",
+      "sha256": "4fdc6a210467cfdff434851f92d2d87c48242ea4532a3664dd7827e75cc8af06",
+      "bytes": 431
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/3_FrontRight.png",
+      "role": "derived",
+      "sha256": "2b45ecdf7185f58b5e7fe71cced3c6983e5bad0d8594a4c7bd7312c698c1d22c",
+      "bytes": 485
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_Front.png",
+      "role": "derived",
+      "sha256": "55336aa705cfc7e1cd9153a7b3154d8752969ff79a2e76df1c81503140cccb2c",
+      "bytes": 522
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_FrontLeft.png",
+      "role": "derived",
+      "sha256": "8560708edabde358d3df93bdd5fe527112398921b23a87f1e5e7058d49d10552",
+      "bytes": 523
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_Left.png",
+      "role": "derived",
+      "sha256": "f09810b5220441263043c2a765359285de91edf7990dbe5bdd76eb2a89d8b076",
+      "bytes": 490
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_BackLeft.png",
+      "role": "derived",
+      "sha256": "8147d12c22c94b9502f737b65b01031d895bdeaed0d31bb41c4e0764cd27d73f",
+      "bytes": 527
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_Back.png",
+      "role": "derived",
+      "sha256": "9ff061e3ee0a252dd5fce07b63253feb4951c3db60aaedb35651d0b7a67f6763",
+      "bytes": 509
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_BackRight.png",
+      "role": "derived",
+      "sha256": "a344a288dd9379dd4d733476997c9be969ed79bf04a38d90d6247fd81503e5d6",
+      "bytes": 500
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_Right.png",
+      "role": "derived",
+      "sha256": "fbdd78f8b7ec0aa4ccca0d830f28a6dcfc36daedd2988d01bccebc3627330b9f",
+      "bytes": 466
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/4_FrontRight.png",
+      "role": "derived",
+      "sha256": "92d24a149f99855090f5c1c2168969615080aeb727a408aed00ea53611d279bb",
+      "bytes": 525
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_Front.png",
+      "role": "derived",
+      "sha256": "a790476d1e221595fc118362aeb47ce24d8e0d0888a8579bb09f45b043eaefed",
+      "bytes": 642
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_FrontLeft.png",
+      "role": "derived",
+      "sha256": "f5663568fe6d578b696fba6683bce5745d06d0686ae82abad42149c407d75619",
+      "bytes": 656
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_Left.png",
+      "role": "derived",
+      "sha256": "1235709b007980aa5cb15866c5bff5d07100614220ffe22c332d83369d746ca7",
+      "bytes": 586
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_BackLeft.png",
+      "role": "derived",
+      "sha256": "f0f7d89c8f81820f1c852113b1629d152f9cb8907356cd0cc3b51cd13e9ce9de",
+      "bytes": 619
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_Back.png",
+      "role": "derived",
+      "sha256": "c6213c02b688549228a6352b8f0e2ef111700188da39b4a096dcc35e56552db6",
+      "bytes": 672
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_BackRight.png",
+      "role": "derived",
+      "sha256": "c569bc195cb5ccae1a184e3b9a3409eec0affd3c0a498910d3248d592684d421",
+      "bytes": 609
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_Right.png",
+      "role": "derived",
+      "sha256": "983addb919adfdbc71669e228437a8f0b08fc1f2f0a0eba2841596b7f79be755",
+      "bytes": 541
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/5_FrontRight.png",
+      "role": "derived",
+      "sha256": "7af2844932038f10ae67bb313d6a30298cd0e0148bd6bfa74ceda3ac57ff110d",
+      "bytes": 651
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_Front.png",
+      "role": "derived",
+      "sha256": "e7e0cf71086f60b9be98fb34de28efd2908fbe3ff2205e39e37aff9dc4ff9dcb",
+      "bytes": 586
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_FrontLeft.png",
+      "role": "derived",
+      "sha256": "84e3eba0765faaf1592a7e069dd98fa492c35e21002cf70c60c45d91e50a5de6",
+      "bytes": 612
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_Left.png",
+      "role": "derived",
+      "sha256": "1d6ae0b3a42ec142f8d2989068be7f576454495f9eb6c91deabf11d58a60368e",
+      "bytes": 566
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_BackLeft.png",
+      "role": "derived",
+      "sha256": "69d69b57a805cf48c03e93d6b76d0a987f545601cb60e09232bfe6cf79f16bf2",
+      "bytes": 572
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_Back.png",
+      "role": "derived",
+      "sha256": "c6c772002ca7ececc9fac456757b3442b9060d9f166e3fc43733f145520d9209",
+      "bytes": 603
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_BackRight.png",
+      "role": "derived",
+      "sha256": "a5dfc7766874c7c709923497558073bf59f49485a92f8cef9d259b3baa17e749",
+      "bytes": 588
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_Right.png",
+      "role": "derived",
+      "sha256": "4f0265f35cba6363adbf9195d6c81321f84b0878475e25f65fb529f5af161f8d",
+      "bytes": 553
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Hair/6_FrontRight.png",
+      "role": "derived",
+      "sha256": "a37136e52f805d512dd483e8943f309b0e1389d77ea535956f66edbc8f903525",
+      "bytes": 591
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_Front.png",
+      "role": "derived",
+      "sha256": "a8f76aa87e70c9a4a4f71e3c56af6ca3638706e3010b028f3dd1346720696e5f",
+      "bytes": 1030
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_FrontLeft.png",
+      "role": "derived",
+      "sha256": "34236491594a2bd70334647a76ac6e859b28eedaa0edb16184800a9642314981",
+      "bytes": 1070
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_Left.png",
+      "role": "derived",
+      "sha256": "3d98b5bcfa31199ef40058a019871c52bbf4dd80dd84e6024b5356f572bca9c0",
+      "bytes": 768
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_BackLeft.png",
+      "role": "derived",
+      "sha256": "54d5877f3feb1821535f58acec63b0abf039e20dd82f9a31c0b239b32c297e9d",
+      "bytes": 867
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_Back.png",
+      "role": "derived",
+      "sha256": "af69dc6f1b9b41b2bedeccf24e72036a4ca81d80aef66701d0e9747aac6945a4",
+      "bytes": 883
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_BackRight.png",
+      "role": "derived",
+      "sha256": "2a7bfb672bd50fc801e300b78046a75c743fd248d6c0bd05e5ca3bbc0e8e13ea",
+      "bytes": 897
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_Right.png",
+      "role": "derived",
+      "sha256": "9ba782f4d5715eea4d933730cf5a068bf4b23de3660b920f261d6925229b4538",
+      "bytes": 757
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/1_FrontRight.png",
+      "role": "derived",
+      "sha256": "32a988e6a6c3ef0e779a3dc3fab5c3624e58c0092988eddea70b0344825ee198",
+      "bytes": 1066
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_Front.png",
+      "role": "derived",
+      "sha256": "207f18426efac53ab251d42179fa5513c09c8d0baf7129eac2067592cd145ab7",
+      "bytes": 1341
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_FrontLeft.png",
+      "role": "derived",
+      "sha256": "cac548fe4cd5522f474e6a8c05972983619d358ecbcff23cce513de749944e73",
+      "bytes": 1386
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_Left.png",
+      "role": "derived",
+      "sha256": "b96526374caac4f49c8fa5b273531e305637fb86b17f6f9248f8d7d6639cc20b",
+      "bytes": 1012
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_BackLeft.png",
+      "role": "derived",
+      "sha256": "00c2f033a2cfec3b10d410004a00dafc3aab66b4d67ae7de31c89bc87a0aa27e",
+      "bytes": 1229
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_Back.png",
+      "role": "derived",
+      "sha256": "24d91069b59ec4ac973fab4d0d7ad48a8430a00c746f0ea7eb4ee7e6f1254313",
+      "bytes": 1250
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_BackRight.png",
+      "role": "derived",
+      "sha256": "db4ac3948218f91180a666a213f5d3981b49b81de64d7cf98b411c4c33a4a8e7",
+      "bytes": 1243
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_Right.png",
+      "role": "derived",
+      "sha256": "44c416bac6613554e9ed332c174d62bf996be0d396449d32d3647e69638eed82",
+      "bytes": 1023
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/2_FrontRight.png",
+      "role": "derived",
+      "sha256": "da86d6a14f7814d5ada0df124fa4a53f102e834ad54fe81280b1ee66efafe60e",
+      "bytes": 1374
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_Front.png",
+      "role": "derived",
+      "sha256": "6ce6b375a67bb0bebf20417a8b0c8e6c9426a0b591fd8b6111f4ed8706ae570e",
+      "bytes": 1142
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_FrontLeft.png",
+      "role": "derived",
+      "sha256": "50876beace4df71f03f84c23fbf374b2ed1b41913c7e41144671c38414a8d7b3",
+      "bytes": 1161
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_Left.png",
+      "role": "derived",
+      "sha256": "3841f596bfcd12bbc265d7d8776924e186ed02fed5733b8337fc103914b06ac7",
+      "bytes": 866
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_BackLeft.png",
+      "role": "derived",
+      "sha256": "9cc5f0c0315eb3b2760132dc56e8723d3302e5d91558029b8f0b635c8d40cf97",
+      "bytes": 1033
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_Back.png",
+      "role": "derived",
+      "sha256": "acf71f9d7f84ff9d03311d0bcf49b167e38cc44313aa6904e9aaa348ad52d121",
+      "bytes": 1003
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_BackRight.png",
+      "role": "derived",
+      "sha256": "b32d9a0c32ecfd3edec111cfb4232750bf116fc770ee461d2fadd7c8f44477fd",
+      "bytes": 1046
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_Right.png",
+      "role": "derived",
+      "sha256": "088d5e293dc88ffa15f8c524e02a347900d75ebc5987a50628d5e04bb94e6235",
+      "bytes": 902
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/3_FrontRight.png",
+      "role": "derived",
+      "sha256": "71b1978805a8e2a00914b7e1106ce987146259e7b7305e3fb3c7c54cac35a047",
+      "bytes": 1118
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_Front.png",
+      "role": "derived",
+      "sha256": "9ae12f40d130c05e4874ed5ddae3f18d6c1c50a61fc9830c56d83fef4d450ba1",
+      "bytes": 1534
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_FrontLeft.png",
+      "role": "derived",
+      "sha256": "ebf50c58a89cc3b21b3ac7db8eaea200d6acf42f1fe777db31ebdabc1d829c20",
+      "bytes": 1554
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_Left.png",
+      "role": "derived",
+      "sha256": "27954b0018684c8f122b5464e07defcf0bcd1ec91092aab8372f5af8463522d4",
+      "bytes": 1105
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_BackLeft.png",
+      "role": "derived",
+      "sha256": "46332d984ef13146dd846c348202c5438660833bdbe358c7b07fa333f296241a",
+      "bytes": 1375
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_Back.png",
+      "role": "derived",
+      "sha256": "b2a6d3e083a7a6621f58b5f096621961b83466b73fb5a2aa2d584458cdcebb2c",
+      "bytes": 1377
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_BackRight.png",
+      "role": "derived",
+      "sha256": "8b672a731d3de2deb4e6bf337f940f6b3d888d2a088f7efeb0027dbf8db551a8",
+      "bytes": 1417
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_Right.png",
+      "role": "derived",
+      "sha256": "8d20b0a25cb9032b04de464ec1b7f0aaa56469e564970540cd32384ff7782144",
+      "bytes": 1075
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/4_FrontRight.png",
+      "role": "derived",
+      "sha256": "162aa72dbbb0dbe0e83541e17ddeff3cb158b0b4d9fb7197444becc43d041df8",
+      "bytes": 1528
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_Front.png",
+      "role": "derived",
+      "sha256": "42ffe938748248a78ca6239567dc41045cee76922e60493828529a3a4131136a",
+      "bytes": 1295
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_FrontLeft.png",
+      "role": "derived",
+      "sha256": "fa1e04a65fed803ac4d12c12dbb6223f1e1236cf2f8c0f44de0cd9f8e418c9ef",
+      "bytes": 1275
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_Left.png",
+      "role": "derived",
+      "sha256": "41023389a801ac577e55733423c7ffa61a47974f30748049d820fa145117e58a",
+      "bytes": 987
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_BackLeft.png",
+      "role": "derived",
+      "sha256": "86190a6690f8c677444b601ec7529e3bc6f9655c543795fdb67a32191a22fa4d",
+      "bytes": 1203
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_Back.png",
+      "role": "derived",
+      "sha256": "e5be7d8518d6a81b2622a7bcd53d6da87fc887587e5de2bad91c5f067ae4e13c",
+      "bytes": 1162
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_BackRight.png",
+      "role": "derived",
+      "sha256": "4ccbf8bf8e7c5947592f7e704a9ba2d9ab8d707a7f57bffc2ace7c9a0dcfa2a1",
+      "bytes": 1204
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_Right.png",
+      "role": "derived",
+      "sha256": "a441f952d8010498f9928fe68f76d3545f18712645fe7740311275f8444db994",
+      "bytes": 967
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Upper/5_FrontRight.png",
+      "role": "derived",
+      "sha256": "2cc25d7d343ba0eb04e7020d196678df55d2cf2455863bed76d7e0d7c75087c4",
+      "bytes": 1297
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_Front.png",
+      "role": "derived",
+      "sha256": "1adc4528591fe4489d5d774a5a2b44cf7d4cc08ddc6fac0f90153ec78f7f7072",
+      "bytes": 1010
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_FrontLeft.png",
+      "role": "derived",
+      "sha256": "48d0c154cafee72f1c2fafb6dd0ee572796d955314f0df96681c0b7ab6aa052a",
+      "bytes": 1051
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_Left.png",
+      "role": "derived",
+      "sha256": "166eb86e2387264c627397f09e793c1911a1a9d9acf7856d700bb1ff0bb87b08",
+      "bytes": 690
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_BackLeft.png",
+      "role": "derived",
+      "sha256": "48d8a80d65c9d89758ba92b85f2ff6122ffa9a3cd884f03c5163686508941e58",
+      "bytes": 935
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_Back.png",
+      "role": "derived",
+      "sha256": "63c6ca3b497212fd2345c547844e7bd5cc3f06a8990fe22b9d4cc5bea7490844",
+      "bytes": 912
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_BackRight.png",
+      "role": "derived",
+      "sha256": "1f216b3d5cb09cff93f034f6a302f4fb32f6004e438046be82bf5fcb9732707a",
+      "bytes": 916
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_Right.png",
+      "role": "derived",
+      "sha256": "7508adbc12dcb2b012bcb98a94f5f6f2123b71c9afe13be1438d583a1ecfa030",
+      "bytes": 744
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/1_FrontRight.png",
+      "role": "derived",
+      "sha256": "c5a953ec5434299f7c3bf39ee5f87fa859748aefd02ee91542c2d07ed1ea4860",
+      "bytes": 1026
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_Front.png",
+      "role": "derived",
+      "sha256": "e1cf588125d270de4b6edeb7f08a04b621282232bd5d3bd17b0248d0415c9d4e",
+      "bytes": 1054
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_FrontLeft.png",
+      "role": "derived",
+      "sha256": "3e9ae301074ae3518a30c2b20dc1cf22f7375b3792e9548967aff4298a0c697c",
+      "bytes": 1066
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_Left.png",
+      "role": "derived",
+      "sha256": "5da86dffcf787b00b0e678f97ff7966a4105204f3ace5534ef5b73397e02235f",
+      "bytes": 734
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_BackLeft.png",
+      "role": "derived",
+      "sha256": "70286251d774f09d7be77af669488bc4da41367264eb66f481be0886873489cf",
+      "bytes": 957
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_Back.png",
+      "role": "derived",
+      "sha256": "9ac462dff4b14cb263281e1c752b28966aa86ce8d6b52f4ebe68fb1aadf16467",
+      "bytes": 879
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_BackRight.png",
+      "role": "derived",
+      "sha256": "e2d5540e63133401fcc29e0b227400e5f0c67099b6ab0e2638d71fef7ce626b5",
+      "bytes": 933
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_Right.png",
+      "role": "derived",
+      "sha256": "d2caac560e1e259409189f019c882bb64e60af60523b223a91d8e58c4e5ce7c5",
+      "bytes": 731
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/2_FrontRight.png",
+      "role": "derived",
+      "sha256": "ab0f6fad80b5e8afba60400dde9e02d31cf046ef5755ffb9f7ff310fbd0a522c",
+      "bytes": 1069
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_Front.png",
+      "role": "derived",
+      "sha256": "950b70f5f104250682440801848b02b6bac7ceccda7d6381b560f6949f63978b",
+      "bytes": 1180
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_FrontLeft.png",
+      "role": "derived",
+      "sha256": "772e49abed1e2b5099ce25d95031c81ea00ca7db7c7165250c769d8f706542b7",
+      "bytes": 1179
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_Left.png",
+      "role": "derived",
+      "sha256": "2a3ceb6a1fa9386081a771eea59f32093e76913cb4def6dd7703564b8daedfbc",
+      "bytes": 836
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_BackLeft.png",
+      "role": "derived",
+      "sha256": "28f6570ef81f96bb2f9aa88a444a70a1f9ea0bbe42a68f953bb88715d8331738",
+      "bytes": 1083
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_Back.png",
+      "role": "derived",
+      "sha256": "b4a27b4961130feec4711b417b28f4f5e68727050b9b399e0a6e89f1ec09ddf3",
+      "bytes": 1150
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_BackRight.png",
+      "role": "derived",
+      "sha256": "6ad1b3bb036f41c94d4165deb124dd1cf63781f01c647f9ce9e908d33197ad16",
+      "bytes": 1104
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_Right.png",
+      "role": "derived",
+      "sha256": "15eae4b7f59b0226e1a446896fa3676209bd2f08a1f155c3e06f1cc5968db696",
+      "bytes": 840
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/3_FrontRight.png",
+      "role": "derived",
+      "sha256": "059c0245f6c99d600018013f7a6273fb6723dc44109071375d3058b03ace2e12",
+      "bytes": 1186
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_Front.png",
+      "role": "derived",
+      "sha256": "c81580750a491870f447123b4f72246e2301a434c79684f139a266ec1c5d4313",
+      "bytes": 1088
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_FrontLeft.png",
+      "role": "derived",
+      "sha256": "0671f298162bd6ee80c87de749b87002d828bf808cfc6f3362c0aa517321d6c0",
+      "bytes": 1059
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_Left.png",
+      "role": "derived",
+      "sha256": "fdb9b56e5a77ae00094f5c4b6dbb0520eb74e0804b6b86213201634233f6e842",
+      "bytes": 757
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_BackLeft.png",
+      "role": "derived",
+      "sha256": "f0158e08b23bf4928143e4eed150b4401b8477af39cc18e6d5e2d8804ef2277e",
+      "bytes": 1006
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_Back.png",
+      "role": "derived",
+      "sha256": "30b921628c7907005d559b17cbdccc3b34739424d5db5996158a1c0b8ce582a5",
+      "bytes": 956
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_BackRight.png",
+      "role": "derived",
+      "sha256": "14c0342ec14a35791d480446e49c11f01612ac792ae80b82155ecd6ea9dacc6b",
+      "bytes": 1014
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_Right.png",
+      "role": "derived",
+      "sha256": "0697f746582ed5447d36b8eb02a76be18fd2f46060fd5b2760e1655544c088d1",
+      "bytes": 759
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Lower/4_FrontRight.png",
+      "role": "derived",
+      "sha256": "ae351075a183c6a577be6e81ecff368afc8252e747f771c71717cdd49e68aec2",
+      "bytes": 1098
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_Front.png",
+      "role": "derived",
+      "sha256": "67fa839d913a2eeaf691e5e76c96b09ae2c3ae970988caedd239ae162c1fc35d",
+      "bytes": 510
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_FrontLeft.png",
+      "role": "derived",
+      "sha256": "de709d410a6c2ebdd26d7f4ca5bf5b5fdc26eb16c8aceca693b24cab635cf1e5",
+      "bytes": 526
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_Left.png",
+      "role": "derived",
+      "sha256": "9b0f202d4e8521d3e7a2533c9ebfca432a6078c31972bb302d10ff359dcf5319",
+      "bytes": 418
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_BackLeft.png",
+      "role": "derived",
+      "sha256": "d97673d67b35418eca9fe13126edca513376a92fb60aa3b80e2ce368487cd4c7",
+      "bytes": 464
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_Back.png",
+      "role": "derived",
+      "sha256": "abc8f33868fa23984ed8ebe07d125d051e47e1d038da0011e8c6d040e7a7e12a",
+      "bytes": 486
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_BackRight.png",
+      "role": "derived",
+      "sha256": "31ff08b5a6949cb12b8a09d1fe62bebe4f4c792f01c71eb51fa83192765dc142",
+      "bytes": 474
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_Right.png",
+      "role": "derived",
+      "sha256": "2d9807ff71053eb0d0c6f48f8fb8c40a6fb5cd5705eabe5b9f6b0b83bb616c78",
+      "bytes": 418
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/1_FrontRight.png",
+      "role": "derived",
+      "sha256": "47daa14a98bbebaf51a6398529008e8fbc7bb4ea545ddd0186c2fc19602a7993",
+      "bytes": 532
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_Front.png",
+      "role": "derived",
+      "sha256": "2668db6bd9f322bd6f933607c4d8d0b5d58f30330d7f96b4678302e9a1c05ee4",
+      "bytes": 1096
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_FrontLeft.png",
+      "role": "derived",
+      "sha256": "2ed8d13fedfc69744bb5f9fb4589b5cbd4163c9591ca77b8de6070c592b7e329",
+      "bytes": 1241
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_Left.png",
+      "role": "derived",
+      "sha256": "1766ee611acd3c905cae2d13ba1d39ce6bfe1bd3696a52f625085a4bf3aa8358",
+      "bytes": 887
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_BackLeft.png",
+      "role": "derived",
+      "sha256": "b4090ab0c12bb9f57b7cadb9218ea97b7d436c443cbafc279dec493e3ed7d24e",
+      "bytes": 1205
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_Back.png",
+      "role": "derived",
+      "sha256": "0017a59568f0937fb55b856ea1eb560a1d0c1336198f3b9a6b1361cf738e1a9d",
+      "bytes": 1262
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_BackRight.png",
+      "role": "derived",
+      "sha256": "5ea3a42e057056a628c4bab4aeb08a653dda378737392d83ae3366daf39965e6",
+      "bytes": 1245
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_Right.png",
+      "role": "derived",
+      "sha256": "70c47ed3e6438e2e6cfd63fabd7ab4992b979ebbd07b901113104eefba47b1f0",
+      "bytes": 938
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/2_FrontRight.png",
+      "role": "derived",
+      "sha256": "6440ec7b69599f55ce208220d8cd55b499bb8afbd471e57b18f1ac60a1be4d1f",
+      "bytes": 1209
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_Front.png",
+      "role": "derived",
+      "sha256": "7e8d0431021696323608757c56af698e3a9f06e899560f9885d9cf51bfe0d58f",
+      "bytes": 976
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_FrontLeft.png",
+      "role": "derived",
+      "sha256": "e5930d47e1e9e2abaa21fc270a7b32dad83fe32faedaf9dda5050049dfaeb505",
+      "bytes": 977
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_Left.png",
+      "role": "derived",
+      "sha256": "a96c7a558ec8cf0a5711bbf7d5a162a65902e56ffd5c374ed9b8025c6fccea7d",
+      "bytes": 698
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_BackLeft.png",
+      "role": "derived",
+      "sha256": "f69d99312619a62feb40289fcb45b9aaa6caa39df5bae4a2b4da541527c56d98",
+      "bytes": 841
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_Back.png",
+      "role": "derived",
+      "sha256": "a91bddd0360d54b55870a1b7eb24a2a48ef55da29bb89616051ece846d85b77a",
+      "bytes": 801
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_BackRight.png",
+      "role": "derived",
+      "sha256": "705e4283aeaca77dd4dd432be4123026a9195b2101ed6d433415f4b4e3a646cc",
+      "bytes": 864
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_Right.png",
+      "role": "derived",
+      "sha256": "34df4132415492e0be365acde7a29951fe2fc43f01d878fd20d794ba713c28c0",
+      "bytes": 720
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Capes/3_FrontRight.png",
+      "role": "derived",
+      "sha256": "3a577f816b0df42aa6dc9ddeeb382ca00543ebab5469911560b7aebd86bda70c",
+      "bytes": 1009
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_Front.png",
+      "role": "derived",
+      "sha256": "70271b6c7ffeb42250f4fdcbd9847f708f13d2ba962271e8ff59699b66873350",
+      "bytes": 761
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_FrontLeft.png",
+      "role": "derived",
+      "sha256": "cc56589e7cd81c32291d7ffd61edc9c9283a9ace3d9fa437d6cfab1026207530",
+      "bytes": 708
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_Left.png",
+      "role": "derived",
+      "sha256": "7b7229b45404b9be724be2f1272c99ac02981e014654825eaf0a26ff4c130388",
+      "bytes": 524
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_BackLeft.png",
+      "role": "derived",
+      "sha256": "3f0a87ca94dd293170d79a7aa9dd4af44d251a8b1b483cfd6ab34f447929ef76",
+      "bytes": 657
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_Back.png",
+      "role": "derived",
+      "sha256": "29c8dabae2c74746f0ebfe22108ffb8807ccf0b193a159fef8e3d9ea8c2e370c",
+      "bytes": 650
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_BackRight.png",
+      "role": "derived",
+      "sha256": "ed09f21f88f9d016c3ef546b46d88690cf3a5bb69dc38189e5125b4c7c2dce36",
+      "bytes": 675
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_Right.png",
+      "role": "derived",
+      "sha256": "54bb56d05abcd604bf6d0fc7f13c62540d803bef184da9b5f86e8d79d34a2be9",
+      "bytes": 522
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/1_FrontRight.png",
+      "role": "derived",
+      "sha256": "ce9a9b711d42a34ee2042f2e17b8406ad48d20c6c398fcc0d9991017c7e51507",
+      "bytes": 727
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_Front.png",
+      "role": "derived",
+      "sha256": "f6f32ea2c5e1f15e7c617f3804b134815199c1daa6a237a6d5ca18ed79a3c811",
+      "bytes": 781
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_FrontLeft.png",
+      "role": "derived",
+      "sha256": "ff70bafead5d81dbaed1fd27cc31102828e88f3ce1891ba8ff9a66fbbe8240d7",
+      "bytes": 699
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_Left.png",
+      "role": "derived",
+      "sha256": "06d670e80703a19d45f4a48d36b810e937138ed9050124994ca7e484c52ef41f",
+      "bytes": 492
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_BackLeft.png",
+      "role": "derived",
+      "sha256": "aaa8b1e1431be3e3756c69e429f2d6ffde54e8a97ae4090fd49657a27de6b101",
+      "bytes": 688
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_Back.png",
+      "role": "derived",
+      "sha256": "6f3d5b6c4c97e4d43baecf3676f73824e34ee82e0c1392afcef72313ab417e6d",
+      "bytes": 650
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_BackRight.png",
+      "role": "derived",
+      "sha256": "31c2e9e0a1e02bab56d60cc6b693f71ee4b8dade3e1f01f3076c97e578477b6e",
+      "bytes": 686
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_Right.png",
+      "role": "derived",
+      "sha256": "23a5c19826918c344299e2287408e1fc9e6a46f6d053c7e2b98ead7c3a62d191",
+      "bytes": 509
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/2_FrontRight.png",
+      "role": "derived",
+      "sha256": "9f7e3259e56674a4bb584587167dd0184b2376beb08bf7fa2c90849685ee6644",
+      "bytes": 716
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_Front.png",
+      "role": "derived",
+      "sha256": "2065401a2581ff43284efc4839ce0d50f16131bd86b682041876b5e1789c9a69",
+      "bytes": 719
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_FrontLeft.png",
+      "role": "derived",
+      "sha256": "3deb6ccf586295a1fd5259d7e79ba958f720ae4a52aee82d7846646042a28f6b",
+      "bytes": 702
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_Left.png",
+      "role": "derived",
+      "sha256": "4faad55b4bf1a7f899360a64b03ae4bb6b8b383f35a1e22fba5b603b33bc3997",
+      "bytes": 491
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_BackLeft.png",
+      "role": "derived",
+      "sha256": "458d072ada955d0b8a9c85d4b217f83acf7fbf631e3c795f45d26d58a4fa2226",
+      "bytes": 681
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_Back.png",
+      "role": "derived",
+      "sha256": "96b57c01fafd5dd974c0e425b21e03b2940136079928ec222613c3433ed26c08",
+      "bytes": 650
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_BackRight.png",
+      "role": "derived",
+      "sha256": "669109dfc0da3fb6d7a250c681a11e9741bc9eed19edadcb3fafd922f57d2259",
+      "bytes": 669
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_Right.png",
+      "role": "derived",
+      "sha256": "0b5a8b8d9c991b752837ba4e93fd8363f5eb5d5d880f717305d5a02fb5bd0a83",
+      "bytes": 490
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Boots/3_FrontRight.png",
+      "role": "derived",
+      "sha256": "4e43612c62539897595c9f79b6ec4560ad2d7fef4802667d8b0fe8cb35ceabbe",
+      "bytes": 707
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_Front.png",
+      "role": "derived",
+      "sha256": "a6c4910461470f2f4b218cf99589bd862c61bf815497fefb051a9c1df08c2304",
+      "bytes": 1058
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_FrontLeft.png",
+      "role": "derived",
+      "sha256": "e154f9915fcc0760b02c7bf534b61d9c65932981731b62305e4e948db6b07f8e",
+      "bytes": 1097
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_Left.png",
+      "role": "derived",
+      "sha256": "fe26361b5227be6967d8478edf6eb448af61e53c63de10421c355e5828bb3c72",
+      "bytes": 876
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_BackLeft.png",
+      "role": "derived",
+      "sha256": "6fa3a230f310e289833295681e72fe0a31b4f1182c25e181b5c722c42236f2b9",
+      "bytes": 928
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_Back.png",
+      "role": "derived",
+      "sha256": "3f04f82f7a2b3a928b03019260cc4838cb3c8488ab1f48678572060105462471",
+      "bytes": 914
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_BackRight.png",
+      "role": "derived",
+      "sha256": "a6513a8ec9ac855aa04daaece4adc07bb32aed27863cb7a122c72f9dc0b42c00",
+      "bytes": 955
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_Right.png",
+      "role": "derived",
+      "sha256": "13e1afc807fa169869471a02b874defb2aa75329c729c89f2a87c03a2a6b5738",
+      "bytes": 841
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/1_FrontRight.png",
+      "role": "derived",
+      "sha256": "c3d7628bc67991c5254a2582493dc14e74240ff511e593404d548ceb39a49a94",
+      "bytes": 1065
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_Front.png",
+      "role": "derived",
+      "sha256": "8aa04c6374624a81ff1195986d353c90d896250e3aad294faa52bf986e00ac1e",
+      "bytes": 1013
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_FrontLeft.png",
+      "role": "derived",
+      "sha256": "da002fac47ac2f243b887b00545b975fc0733814b7edd0234633615965123c27",
+      "bytes": 975
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_Left.png",
+      "role": "derived",
+      "sha256": "99562abd1c81fae7314efcdb033492f31df8529737f176c729bf864b2106a565",
+      "bytes": 682
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_BackLeft.png",
+      "role": "derived",
+      "sha256": "5c888f78904a4278d2d4f2e135f9ada7472e09d8fd68aedeb6837433f6bff63f",
+      "bytes": 836
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_Back.png",
+      "role": "derived",
+      "sha256": "72f4bd9e545d49d80a8d1f352537b082382cc7ba67012cf02f28c8e4881acbd5",
+      "bytes": 698
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_BackRight.png",
+      "role": "derived",
+      "sha256": "95e7603c5c5325c85c0486f475f7f09e639d248f6bb7b7c4f481c17cc9ee69ca",
+      "bytes": 846
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_Right.png",
+      "role": "derived",
+      "sha256": "97849f7501c2c1591d5ac521a27bfaec14bec32b2fa46466c78647e13a60b800",
+      "bytes": 672
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/2_FrontRight.png",
+      "role": "derived",
+      "sha256": "c4f9f0104cd4a197bb3059e8a1a3d907220bb2264ca0958f90b7e73e9e7c162c",
+      "bytes": 1006
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_Front.png",
+      "role": "derived",
+      "sha256": "46e733ea6f2742ffadcd636aaea75512650690e38a989233d4d38be3b4295dd7",
+      "bytes": 1369
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_FrontLeft.png",
+      "role": "derived",
+      "sha256": "b09c5387060763eff84d14664bcbeac9a50eb26e0623cd39fc04f13302c09dac",
+      "bytes": 1348
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_Left.png",
+      "role": "derived",
+      "sha256": "c87a6e499f7ca602806a33fd95bc76cecf8d03d78cf5eca5d3e492a592bb3041",
+      "bytes": 996
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_BackLeft.png",
+      "role": "derived",
+      "sha256": "dfa10468bf8d605aecc580bf214901fc6e06dbeaab1df45709d1bd7ce055af35",
+      "bytes": 1034
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_Back.png",
+      "role": "derived",
+      "sha256": "e389dc400f5f8763b280553884cfc919fa025e67eac761b741a9e6663a7b0b88",
+      "bytes": 1026
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_BackRight.png",
+      "role": "derived",
+      "sha256": "bb497822177ac2a30493f52bbfbaf568a065b539609ee0ddb871f0410969b5ef",
+      "bytes": 1039
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_Right.png",
+      "role": "derived",
+      "sha256": "5029d335abdb62b3d3d521573ba2a278a1d56febbe10cee23665ddb11325e8ec",
+      "bytes": 934
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Accessories/3_FrontRight.png",
+      "role": "derived",
+      "sha256": "440798783c0a3a989adb1df6900fb05423b506a3c3c6246c3f129d5e70b95780",
+      "bytes": 1332
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_Front.png",
+      "role": "derived",
+      "sha256": "609212689f076c3ea34d53e43e01832e71ac8f617ab5dfa4ca747c2f7edd4a0c",
+      "bytes": 574
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_Front.png",
+      "role": "derived",
+      "sha256": "55ad191c20cc32a14b66fa9717e644f8cf13fa3622797f1e7a11e247a368cb9c",
+      "bytes": 267
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_Front.png",
+      "role": "derived",
+      "sha256": "665852b470432b757991afae4506b14ad6f5ffe7ac4406fc377b1cade3871bc3",
+      "bytes": 384
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_FrontLeft.png",
+      "role": "derived",
+      "sha256": "13441f9cf36ea4ee0aa8dcac5d5e98121136efa23809026a39644db391518803",
+      "bytes": 595
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_FrontLeft.png",
+      "role": "derived",
+      "sha256": "5e107b8d7297149225d84187fde1d87464c363bfc78c330630237e710942bcf5",
+      "bytes": 284
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_FrontLeft.png",
+      "role": "derived",
+      "sha256": "cea08e8ff62add86605bb0edea66dae5b0ab9fd11409a90ba6b156cc1e32c21f",
+      "bytes": 411
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_Left.png",
+      "role": "derived",
+      "sha256": "25b540ea3298737eeba939285ebd3ca19b72d5a215490ca286fd75473251ad5d",
+      "bytes": 504
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_Left.png",
+      "role": "derived",
+      "sha256": "5d035c2ccdcf9c39a463019f6fc2cd4fa84aca60322faa2356a234e227d73294",
+      "bytes": 273
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_Left.png",
+      "role": "derived",
+      "sha256": "104392a33daa964bfbfaca101df7ee78b1e540edd501e3a124a17c75ea65ab8b",
+      "bytes": 341
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_BackLeft.png",
+      "role": "derived",
+      "sha256": "d4907baafee9cf142f840800c040e1e0061ae241e98e10595ff224debe4601d4",
+      "bytes": 541
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_BackLeft.png",
+      "role": "derived",
+      "sha256": "041469b5ce0de2e2c8fcb711f3ee157391b2e3765b4a562b2a0a255d78d3322a",
+      "bytes": 191
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_BackLeft.png",
+      "role": "derived",
+      "sha256": "a99979f825b828f559549340aef82ff98551c38147b3385494fbfcf713394beb",
+      "bytes": 386
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_Back.png",
+      "role": "derived",
+      "sha256": "791aaf07a3208c1f7991595ed7536c672da3831ee8dad0bfdc84ad4c354ea578",
+      "bytes": 492
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_Back.png",
+      "role": "derived",
+      "sha256": "c57d1d8973b2dc57a67c6c82ee4f941a4112ea6a6fdb8ee4b7a69112f0cd98f6",
+      "bytes": 196
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_Back.png",
+      "role": "derived",
+      "sha256": "8e16ddb2ef53699967df6e4e19a8423cf70821c64edcb9e4183c8a726658de4b",
+      "bytes": 379
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_BackRight.png",
+      "role": "derived",
+      "sha256": "e81963053a4d2b2597016f92c0740fdec9f965990fdb5464bd72b141e33bfd91",
+      "bytes": 571
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_BackRight.png",
+      "role": "derived",
+      "sha256": "869776cb4529f4b4f45751694da98812b9175c4380a1af63a091319ea86f123e",
+      "bytes": 197
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_BackRight.png",
+      "role": "derived",
+      "sha256": "c2cf99d70509d7bbc8a24c0520c16d83d3a375f22b6e73750b5d5622dac9e63c",
+      "bytes": 376
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_Right.png",
+      "role": "derived",
+      "sha256": "e4af98f81c9e1d0a50a09416578867100f66303c692dfe2eaca255fd589f428f",
+      "bytes": 477
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_Right.png",
+      "role": "derived",
+      "sha256": "26f221c81ab033e8dd1b4727497e727eed9e39406a3f93dee549e680a8ba8c3c",
+      "bytes": 254
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_Right.png",
+      "role": "derived",
+      "sha256": "9eff658fe6844aac641c38e71f8167fc7f07c98895935c9a65a42354a151625c",
+      "bytes": 347
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/1_FrontRight.png",
+      "role": "derived",
+      "sha256": "0a684c5dcd3bf9c030afa7e4a8a3f076f938299bd419e6cde3c098bfe863f3c6",
+      "bytes": 568
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/1_FrontRight.png",
+      "role": "derived",
+      "sha256": "223f5b9fa119d8b15829b4a74bfb51f14e8e77702a420c4c565d68ba8f7e6b97",
+      "bytes": 266
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/1_FrontRight.png",
+      "role": "derived",
+      "sha256": "fba0d879a2e4662368b0763a34d101587d5e93e21ec7c014ed798182cad99858",
+      "bytes": 387
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_Front.png",
+      "role": "derived",
+      "sha256": "4900d6c42fec110eba5d33f8ccfea17ffe94e19f90ea74e59082a349dd8a0bc6",
+      "bytes": 520
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_Front.png",
+      "role": "derived",
+      "sha256": "f9bbc215e8ca65ace419dd6e7c8f93b72f7d6df66dac47e65c0235d672712a89",
+      "bytes": 410
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_Front.png",
+      "role": "derived",
+      "sha256": "9f4cbeeea393c335af084b699db92caf2a667b431416d14ec42b533c2f81ed16",
+      "bytes": 407
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_FrontLeft.png",
+      "role": "derived",
+      "sha256": "d25314da6aee99943ec7602a4e49cfd9292c0b063266b014e3c5a293b3f4cdf7",
+      "bytes": 467
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_FrontLeft.png",
+      "role": "derived",
+      "sha256": "f007a59666d86f14a052fefc651810aaa0a152d343dab84f1fcafbd7cb686c55",
+      "bytes": 423
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_FrontLeft.png",
+      "role": "derived",
+      "sha256": "7bff425bc64c41f96b9e923a597a285671b79d5a68daf2b50c8cc512a2757f10",
+      "bytes": 410
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_Left.png",
+      "role": "derived",
+      "sha256": "08148a1282ed00ba789d2fd6a54a9bd99fb2294aeeb45efb38c25a9a9ea23a07",
+      "bytes": 305
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_Left.png",
+      "role": "derived",
+      "sha256": "a5717a9b09a6e70282def2485896663605a7bea97832515c39f2285e20ef9e4c",
+      "bytes": 342
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_Left.png",
+      "role": "derived",
+      "sha256": "1314051c7c4de2cded88ab99734ef000cc4821fb465c74d48722c186550c5ec4",
+      "bytes": 352
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_BackLeft.png",
+      "role": "derived",
+      "sha256": "6a994d0a2c7ad349121d0d46dbcb5356561a472ce7d2fc40067c1775fded46d0",
+      "bytes": 427
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_BackLeft.png",
+      "role": "derived",
+      "sha256": "ddce9a4c4ec662a30afc2fcc0c5372c198ea5b6f4e4428edfeca9570b28b0a43",
+      "bytes": 369
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_BackLeft.png",
+      "role": "derived",
+      "sha256": "48b7902ec5177ec09acacff1bc29349b077c95f2679f3859ccf901ceb7513172",
+      "bytes": 342
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_Back.png",
+      "role": "derived",
+      "sha256": "3b6f404d4da8417660d3857018b35f3ee9ebbbdced53f9ae01ab81157957f7ad",
+      "bytes": 287
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_Back.png",
+      "role": "derived",
+      "sha256": "50c29edeaddc6a187b85a7452bb2032c11133e5ed939334f3ef0c62edd81b30f",
+      "bytes": 352
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_Back.png",
+      "role": "derived",
+      "sha256": "6aa3121f0150c7cf52768e6881c7c71d0328fe3a9f3f317612a958318893db03",
+      "bytes": 379
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_BackRight.png",
+      "role": "derived",
+      "sha256": "27057579b06a90f694fe5906e23fcc6ae8cff881009b23b874302eef805e1fe7",
+      "bytes": 426
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_BackRight.png",
+      "role": "derived",
+      "sha256": "46958f3cd36bc2bff1525fb89a1968adb1edcc8867046ea57417235f488d0725",
+      "bytes": 348
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_BackRight.png",
+      "role": "derived",
+      "sha256": "579446f2dc78da9059ed93c4507da8aa63cf26d023ccb8adc030ac4d7f395e3d",
+      "bytes": 362
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_Right.png",
+      "role": "derived",
+      "sha256": "ebf54984752216c8ea7c24d80ad0aef5c70acf1cb1641f48cbde6bd58457fe02",
+      "bytes": 312
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_Right.png",
+      "role": "derived",
+      "sha256": "499fb44ebfe0c8fbad06192bea47289c41055f8e9285dddea33a1f6de3b28591",
+      "bytes": 323
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_Right.png",
+      "role": "derived",
+      "sha256": "9cdf5cfdc1a2adaf1d9e16daa5637aed03ff853f0f3ad3d69b3acb57a2713783",
+      "bytes": 366
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/2_FrontRight.png",
+      "role": "derived",
+      "sha256": "9ad7b1095d3556ffd3291c89587359d31ffca1eefc698a1621aa050348a7f3a9",
+      "bytes": 509
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/2_FrontRight.png",
+      "role": "derived",
+      "sha256": "b8c977e45ee9992e05d3002afdbbc19392353e40867a096c5300409d2912ccb6",
+      "bytes": 418
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/2_FrontRight.png",
+      "role": "derived",
+      "sha256": "e2171345a2a5363e0967002a7a935248dc9b06d0dfa73aaca253399469196c6e",
+      "bytes": 407
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_Front.png",
+      "role": "derived",
+      "sha256": "b8a232998b22928ab7243ef4fce3ebc2967a5b1332daca3da16775b45e0d07a3",
+      "bytes": 802
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_Front.png",
+      "role": "derived",
+      "sha256": "4ec38a673fba0ebc1756007ea970f0c2504c87b43062d75c9ddaeefcefc87d0b",
+      "bytes": 327
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_Front.png",
+      "role": "derived",
+      "sha256": "9605451719b71b6037e1c54a4c98222e5222a6e7f634bf2b62e3630173d7eb3f",
+      "bytes": 436
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_FrontLeft.png",
+      "role": "derived",
+      "sha256": "01f806ec1cfd76f76b8b46ac954216f0421a64232972fb1b2adf7d0cd4abee17",
+      "bytes": 813
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_FrontLeft.png",
+      "role": "derived",
+      "sha256": "a41e71341bea32922dae31e3cc5dc4b53d09a5031eaa8d2784e6575517ceaf55",
+      "bytes": 351
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_FrontLeft.png",
+      "role": "derived",
+      "sha256": "42931094940ee44346eeb2736ece87340354a5d609f0557e0441409b2c0462ba",
+      "bytes": 444
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_Left.png",
+      "role": "derived",
+      "sha256": "38aebf4665d89511349018a384be18ad80ec60669c3643bdb8f1a2c2da322c10",
+      "bytes": 595
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_Left.png",
+      "role": "derived",
+      "sha256": "078ccfb4e2c0a983bd62d1f024d138a9ad8f82b32b784b8c554221249944ebb1",
+      "bytes": 298
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_Left.png",
+      "role": "derived",
+      "sha256": "696536716546d41e977f104a3c16ff527706978c4964d2601dbce70a3b5f6de0",
+      "bytes": 401
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_BackLeft.png",
+      "role": "derived",
+      "sha256": "7233ec4fd85ac23e78566f1ad4597cca7abd18cde15e5f5502693498c6365ed9",
+      "bytes": 607
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_BackLeft.png",
+      "role": "derived",
+      "sha256": "8f7be8c2baff71a79df1020c7a3e5b52b89060c905495ae54f631fd24f80797e",
+      "bytes": 229
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_BackLeft.png",
+      "role": "derived",
+      "sha256": "2f3c0d2ab0be4c33dd16903314b12042c95f5fbcb593c09bc671f973e23ec384",
+      "bytes": 422
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_Back.png",
+      "role": "derived",
+      "sha256": "d12a18f2fc340438fc8f06d378497fa6672a621fdb5fa0d6e06a1649753045f0",
+      "bytes": 593
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_Back.png",
+      "role": "derived",
+      "sha256": "92b89152e29b5d822a15de9366c5257dfd2294793fc88365fb33b291d110ee21",
+      "bytes": 204
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_Back.png",
+      "role": "derived",
+      "sha256": "b856f6a3832b4cd89e3f475f1a748e41251656e7bbd8bedf445c0573297e023e",
+      "bytes": 408
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_BackRight.png",
+      "role": "derived",
+      "sha256": "57f47415893ae68c136c386fd294eae9fb9f863fd5e164414945927fb3d450e9",
+      "bytes": 632
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_BackRight.png",
+      "role": "derived",
+      "sha256": "b358000bdef6ee1720818d05cffa6aa6baf5325a790134cd85a2acadaceb573f",
+      "bytes": 224
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_BackRight.png",
+      "role": "derived",
+      "sha256": "304352f15bdec1c459be71b8531d0f2ca059551e13e131354ad55e128a4eca91",
+      "bytes": 429
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_Right.png",
+      "role": "derived",
+      "sha256": "2a878729c0126284e4ecd68a32c015ed50941310acb109b2049201b3763fcb5b",
+      "bytes": 553
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_Right.png",
+      "role": "derived",
+      "sha256": "2b60de75c45d2f2400af4c660c6f5af3920d4302ef4b775142964b9dfb563a07",
+      "bytes": 277
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_Right.png",
+      "role": "derived",
+      "sha256": "f7515949edc73d5bcc34d8d1960925130250fdc3a1909d623ba74837dbb27a24",
+      "bytes": 407
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Scarf/3_FrontRight.png",
+      "role": "derived",
+      "sha256": "0ec483463109cb56fd5fc6932f147e5b18a419850764e202594177499b4c7488",
+      "bytes": 797
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Belt/3_FrontRight.png",
+      "role": "derived",
+      "sha256": "d66e5361169b0d110ba42174e13cfd6be60676881967a84f44a05ac76ab18f5b",
+      "bytes": 319
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Gloves/3_FrontRight.png",
+      "role": "derived",
+      "sha256": "d6c97854ffeede4e63ae03f378487628b646280e7f3a192f77bb41c68f71121f",
+      "bytes": 450
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_Front.png",
+      "role": "derived",
+      "sha256": "5eec35d8d669b21467996dea7c6cf171db4ee99d6c967cefff774f13d1d330a8",
+      "bytes": 500
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_FrontLeft.png",
+      "role": "derived",
+      "sha256": "e9a3f9a206191e7f9a9a213134525141ff9e96d3d76bc4d53e49aa55a85ed849",
+      "bytes": 497
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_Left.png",
+      "role": "derived",
+      "sha256": "f4d2c2ebb252b3a3517b3a2ab83eb08c99df6308343f3fa27d2e82b592c757ee",
+      "bytes": 423
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_BackLeft.png",
+      "role": "derived",
+      "sha256": "820e8a4c4f4de817bba322d340bb78dd0af3fde482e55020a6b0d281cd9fa610",
+      "bytes": 494
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_Back.png",
+      "role": "derived",
+      "sha256": "c61d81209a024c10607511391583c8614242939db40a948f785738f11419b889",
+      "bytes": 529
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_BackRight.png",
+      "role": "derived",
+      "sha256": "f22e091bd38a463be8da5f13da72a2e36bde47d646ed2ff4a1826de6906d50f4",
+      "bytes": 504
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_Right.png",
+      "role": "derived",
+      "sha256": "998b4cde589e05cea0f74e1abc057dc184c0b29a2735eeefeb762abc07e82812",
+      "bytes": 422
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/1_FrontRight.png",
+      "role": "derived",
+      "sha256": "31c4876575b0a9953a0ea74f37e8f44b6b52627053f329d3ec999313b8133db9",
+      "bytes": 502
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_Front.png",
+      "role": "derived",
+      "sha256": "a009af904c9ece3dd7a5f09a31d065389d7c267f9c44be84f9b9f5df6694e69f",
+      "bytes": 442
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_FrontLeft.png",
+      "role": "derived",
+      "sha256": "f1817ee4d2c9a13e40b8074814ef80a50bdf8d289c6c9a81b87f01210b693d81",
+      "bytes": 420
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_Left.png",
+      "role": "derived",
+      "sha256": "765c094b548017b30683a7e8f1caf66cead36701880d1db54ae4853c2853b126",
+      "bytes": 382
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_BackLeft.png",
+      "role": "derived",
+      "sha256": "deabe3a581941541a225fd3d84311adff3cfdb7974c41d0b898465e9e861603a",
+      "bytes": 428
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_Back.png",
+      "role": "derived",
+      "sha256": "c2b6545f28baa7bfb0830f64887f2feafebffba5b747123492038e62267e9c1a",
+      "bytes": 444
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_BackRight.png",
+      "role": "derived",
+      "sha256": "c51f7e21790a7606565cd37f8875a35aa7bb4941d765b75f3ae727ddc39d70af",
+      "bytes": 431
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_Right.png",
+      "role": "derived",
+      "sha256": "0790023b58f4673a0225ba052e9c77f13c134939d12a30924cdd29acded2d0d0",
+      "bytes": 386
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/2_FrontRight.png",
+      "role": "derived",
+      "sha256": "8eadb4e6b68e9217a2a2636a88fdc66ff1d74fb936b5d1b0c583ae61595c6936",
+      "bytes": 451
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_Front.png",
+      "role": "derived",
+      "sha256": "b1788de4737a21349d0a4ac37711046aad07a672ffac5d68d288c147d0e3d3cb",
+      "bytes": 526
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_FrontLeft.png",
+      "role": "derived",
+      "sha256": "d47a45f74f1dd116c637a8685ae7348574199290b4abbe215c4eda3075ee4677",
+      "bytes": 491
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_Left.png",
+      "role": "derived",
+      "sha256": "8e4e3b31f94147eba9de9731439a6b33a12cfe2e57824904b46aec515e71da83",
+      "bytes": 419
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_BackLeft.png",
+      "role": "derived",
+      "sha256": "f87c189b71630694e56ddc38eab25285d68f7c99a6208ed40c46f2903e146821",
+      "bytes": 503
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_Back.png",
+      "role": "derived",
+      "sha256": "43729b4a5b01b3efdd85a94d168d7156120fad39102e4095c82bc40e5d7dcf08",
+      "bytes": 531
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_BackRight.png",
+      "role": "derived",
+      "sha256": "44a20e9f224fac117b5b76be186812b17ec74689a4308a326322b87952676e62",
+      "bytes": 483
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_Right.png",
+      "role": "derived",
+      "sha256": "beea64d4d73a46435be08db706f27ec9dafdfae8a4202bfc3ab99f7edb0a595c",
+      "bytes": 429
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/Shoulders/3_FrontRight.png",
+      "role": "derived",
+      "sha256": "8e3dd0452b0a3b76f4c3bc0f5a6fcc33df0c4c9eb9cea0254d1f38bc8b219faa",
+      "bytes": 514
+    },
+    {
+      "path": "Assets/Game/Art/ModularAppearance_v001/parts.json",
+      "role": "derived",
+      "sha256": "bb0b0638d415c633d20cc136c653c0b2030489e4a9cca95edd6dc01a6d47088f",
+      "bytes": 1916665
+    }
+  ]
+}

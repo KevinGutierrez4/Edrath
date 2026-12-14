@@ -1,0 +1,32 @@
+{
+  "utc": "2026-12-04T22:55:03.475Z",
+  "id": "10_VaultCorner",
+  "name": "Esquina abovedada",
+  "task_id": "01a24343-c045-7406-8f1a-788b083ab0d4",
+  "model_id": "01a24344-8742-788e-b65c-4851ffea11ae",
+  "model_version": "Nexus-v1.0-20260214",
+  "file": "ArtDirection/raw/3d/DungeonInteriors_20261204_v001/10_VaultCorner/10_VaultCorner.glb",
+  "bytes": 3385260,
+  "sha256": "6d0d50cde40459d0a62d4ce5da9ebe721c4174d42ffdb6b9f2a30b313ee1716b",
+  "stats": {
+    "triangles": 16658,
+    "primitives": 1,
+    "uv": true,
+    "materials": 1,
+    "images": 3,
+    "textures": 3,
+    "extensionsRequired": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ],
+    "extensionsUsed": [
+      "KHR_mesh_quantization",
+      "EXT_meshopt_compression"
+    ]
+  },
+  "requestedFaces": 18000,
+  "withinRequestedBudget": true,
+  "within30000": true,
+  "unityIntegrated": false,
+  "humanModelApproved": false
+}

@@ -1,0 +1,1 @@
+{"name":"Edrath.Veldrath.Editor","references":["Edrath.Veldrath","Edrath.Runtime","Edrath.Enemies","Edrath.InventoryDemo","Unity.AI.Navigation","Unity.Timeline"],"includePlatforms":["Editor"],"autoReferenced":true}

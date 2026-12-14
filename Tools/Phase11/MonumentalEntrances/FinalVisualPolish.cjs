@@ -1,0 +1,12 @@
+const fs=require('fs');const base='.phase-work/Phase11/ExteriorIdentity/MonumentalScale';
+const anchor='shrine.transform.localScale*=2.05f;Models++;';
+const dressing='Block("UpperSanctumBalconySlab",mouth+new Vector3(0,29.7f,55),new Vector3(40,1,22),masonry);for(int side=-1;side<=1;side+=2){for(int support=0;support<2;support++)Fit("Column",mouth+new Vector3(side*15,-.6f,48+support*14),30.3f,side*2);Vine(mouth+new Vector3(side*18,30,47),19,side+8);}';
+for(const p of ['Assets/Game/Scripts/Phase11/Runtime/XalkoraMonumentalBackdrops.cs','Tools/Phase11/MonumentalEntrances/XalkoraMonumentalBackdrops.cs.txt']){
+ const s=fs.readFileSync(p,'utf8');if(!s.includes('new Vector3(0,30.2f,62.5f)')||!s.includes(anchor))throw Error('Final visual source guard');if(p.startsWith('Assets/'))fs.writeFileSync(base+'/Before/TempleBeforeBalconyPolish.cs',s);
+ fs.writeFileSync(p,s.replace('new Vector3(0,30.2f,62.5f)','new Vector3(0,30.2f,48)').replace(anchor,anchor+dressing).replace('at-Vector3.up*1.8f,height','at-Vector3.up*(height*.18f),height').replace('foot-Vector3.up*.3f,5+clump%3*2','foot-Vector3.up*(2+clump%3),5+clump%3*2'));
+}
+fs.copyFileSync(base+'/BuildResult.json',base+'/BuildResult01.json');fs.copyFileSync(base+'/BuildSourceSnapshot.json',base+'/Before/BuildSourceSnapshot01.json');fs.copyFileSync(base+'/LandmarkFinalSourceRecord.json',base+'/Before/LandmarkSourceRecord02.json');
+fs.writeFileSync('Builds/Windows/edrath-f11-archipelago-cumulative-20261207-06/.xalkora-unpublished-review.json',JSON.stringify({status:'Unpublished visual assembly iteration',reason:'Expose carved upper shrine on supported balcony and embed background crags',priorEvidence:base+'/Native/archipelago-native-monumental-01'},null,2));
+const delivery='Tools/Phase11/MonumentalEntrances/Deliver.cjs';let s=fs.readFileSync(delivery,'utf8').replaceAll('archipelago-native-monumental-01','archipelago-native-monumental-02').replaceAll('f11-monumental-build-01','f11-monumental-build-02');fs.writeFileSync(delivery,s);
+fs.appendFileSync(base+'/VisualReview.md','\nPrimera compilación06:175 controles aprobados; la revisión reveló que la talla superior quedaba detrás del muro. Se adelanta sobre una plataforma apoyada en cuatro columnas, se semientierran crestas rocosas y apoyos de los hongos. Fuente/Fotos/recibos01 conservados; se recompila el mismo borrador06 antes de publicarlo y se verifica de nuevo como native02.\n');
+console.log('Upper carved shrine exposed on supported balcony; scenic rocks embedded.');

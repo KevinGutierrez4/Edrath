@@ -1,0 +1,11 @@
+using System;using System.Linq;using Edrath.Character;using Edrath.Weapons;using NUnit.Framework;using UnityEngine;
+namespace Edrath.Tests {
+public sealed class WardrobeSourceArtworkTests {
+ static uint Hex(Color32 c)=>(uint)(c.r<<16|c.g<<8|c.b);
+ static bool Skin(Color32 c)=>c.a>0&&(Hex(c)==0x704B43||Hex(c)==0xA8755F||Hex(c)==0xCEA184||Hex(c)==0xEDC8A0);
+ static bool Blue(Color32 c)=>c.a>0&&(Hex(c)==0x273743||Hex(c)==0x3C5362||Hex(c)==0x607A85||Hex(c)==0x93AAAC);
+ static AppearanceSource[] Sources()=>Resources.Load<ModularAppearanceLibrary>("ModularAppearanceLibrary").Sources.Concat(WeaponPresentationLibrary.Load().Sources).GroupBy(s=>s.Sprite.name).Select(g=>g.First()).ToArray();
+ static CharacterIdentity Armor(){var s=WardrobeState.FromLegacy(new CharacterIdentity());s.Put(new GarmentSelection{slot=GarmentSlot.Upper,id="upper.3"});return new CharacterIdentity{Wardrobe=new[]{s}};}
+ [Test]public void LightArmorPreservesOriginalSkinAndSilhouetteInEveryFrame(){using var cache=new CosmeticSpriteCache();cache.SetIdentity(Armor());int frames=0,skin=0;foreach(var s in Sources()){var a=s.Sprite.texture.GetPixels32();var rendered=cache.Resolve(s.Sprite,s.Direction);var b=rendered.texture.GetPixels32();Assert.AreEqual(s.Sprite.pivot,rendered.pivot);for(int i=0;i<a.Length;i++){Assert.AreEqual(a[i].a,b[i].a,s.Sprite.name+" changed the original silhouette at "+i);if(Skin(a[i])){Assert.AreEqual(a[i],b[i],s.Sprite.name+" recolored skin at "+i);skin++;}}frames++;}Assert.AreEqual(944,frames);Assert.Greater(skin,10000);}
+ [Test]public void LeatherReplacesTheBlueShirtTailsAcrossActualPoses(){using var cache=new CosmeticSpriteCache();cache.SetIdentity(Armor());int checkedPixels=0;foreach(var s in Sources().Where(s=>!s.EmbeddedWeapon)){var a=s.Sprite.texture.GetPixels32();var b=cache.Resolve(s.Sprite,s.Direction).texture.GetPixels32();int w=(int)s.Sprite.rect.width;var neck=s.HeadPose.Enabled?(Vector2)s.HeadPose.Pivot:new Vector2(s.Neck.x,s.Head.y-(s.Direction==4?26:25));var up=(neck-s.Waist).normalized;for(int i=0;i<a.Length;i++){if(!Blue(a[i]))continue;var p=new Vector2(i%w+.5f,i/w+.5f);if(Vector2.Dot(p-s.Waist,up)>=-1)continue;Assert.False(Blue(b[i]),s.Sprite.name+" retains original blue clothing below the new leather at "+p);checkedPixels++;}}Assert.Greater(checkedPixels,100);}
+}}

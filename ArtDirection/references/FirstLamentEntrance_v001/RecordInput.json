@@ -1,0 +1,29 @@
+{
+  "id": "phase9/first-lament/entrance-concept-v001",
+  "kind": "ref",
+  "source": "generated",
+  "status": "candidate",
+  "parent": [
+    "phase9/place/first-lament-v001"
+  ],
+  "files": [
+    {
+      "path": "ArtDirection/references/FirstLamentEntrance_v001/Concept.png",
+      "role": "ref"
+    },
+    {
+      "path": "ArtDirection/references/FirstLamentEntrance_v001/Prompt.txt",
+      "role": "source"
+    }
+  ],
+  "tool": {
+    "skill": "imagegen",
+    "script": "image_gen.imagegen",
+    "version": "built-in"
+  },
+  "params": {
+    "prompt_file": "ArtDirection/references/FirstLamentEntrance_v001/Prompt.txt",
+    "prompt_sha256": "0eaa2498fd6dbb35709a16fd9af6a0a00e75451800f16e00b17cda6cd41c8adf"
+  },
+  "note": "User requested an entrance reference to improve the current return arch. Text-only built-in generation; current exit screenshot inspected by Codex before prompting, not passed as image input. Concept visually inspected: broad stone jambs, layered lintel, roots outside usable passage, amber sconces and forest beyond. Candidate reference only; no Unity asset, scene or build change and no human artistic approval."
+}

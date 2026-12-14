@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-04T23:24:15.429Z",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "edrath-living-fbx-20261204-11_ventgrille",
+  "arguments": {
+    "source_model_id": "01a24345-9679-7ce3-9465-f87f2404b92e",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "pack_uv": false,
+    "name": "11_VentGrille",
+    "idempotency_key": "edrath-living-fbx-20261204-11_ventgrille"
+  },
+  "task": {
+    "create_time": "2026-12-04T23:24:14.479Z",
+    "export_id": "01a2435f-761e-7dff-b830-1a89f7c1bda8",
+    "finish_time": "2026-12-04T23:24:19.36Z",
+    "model_family": "smart_mesh",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a2435f-62ff-7b38-981d-e851027dd5e0",
+    "task_type": "export_model",
+    "update_time": "2026-12-04T23:24:19.36Z"
+  }
+}

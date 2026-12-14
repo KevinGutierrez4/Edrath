@@ -1,0 +1,8 @@
+const fs=require('fs'),cp=require('child_process');
+const folders=['Docs/Verification/ModularAppearance/game-review-20261105-02','Docs/Verification/ModularAppearance/combat-review-20261105-02','Docs/Verification/ModularAppearance/native-review-02'];
+const files=folders.flatMap(folder=>fs.readdirSync(folder).filter(n=>n.endsWith('.png')||n==='index.json').map(n=>({path:folder+'/'+n,role:'evidence'})));
+const player='Docs/Verification/WindowsBuilds/modular-appearance-win64-20261105-02-player/';
+for(const name of ['01-character-creator.png','62-creator-Run-direction6.png','wardrobe-22-Bow-charge.png','wardrobe-23-Rapier-strong.png','67-modular-continue-profile.png'])files.push({path:player+name,role:'evidence'});
+files.push({path:'Docs/Verification/WindowsBuilds/modular-appearance-win64-20261105-02-reopened/71-reopened-modular-world.png',role:'evidence'});
+const partial={kind:'qa-sheet',source:'authored',files,parent:['assets/game/art/modularappearance-v001/hair/1-front'],tool:{skill:'unity-debug',script:'Tools/Verification/ReviewModularCaptures.cjs; ReviewModularCombat.cjs; ReviewModularNative.cjs'},verdict:'green',note:'Final technical visual review: actual game 144 locomotion/144 combat screenshots, final Windows 96 locomotion captures, real creator/charge/continue and second-process persistence. Exact crops, no retouching; prototype candidates, no human artistic approval.'};
+const out='ArtDirection/candidates/ModularAppearance_v001/final-visual.record.json';if(fs.existsSync(out))throw Error('Already recorded');fs.writeFileSync(out,JSON.stringify(partial,null,2)+'\n');cp.execFileSync(process.execPath,['Tools/Art/RegisterModularArtwork.cjs',out],{stdio:'inherit'});

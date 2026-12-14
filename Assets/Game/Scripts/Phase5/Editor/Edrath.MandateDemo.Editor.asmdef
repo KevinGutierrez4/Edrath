@@ -1,0 +1,1 @@
+{"name":"Edrath.MandateDemo.Editor","references":["Edrath.Runtime","Edrath.Enemies","Edrath.MandateDemo"],"includePlatforms":["Editor"],"autoReferenced":true}

@@ -1,0 +1,10 @@
+using System;using System.IO;using System.Linq;using Edrath.Character;using Edrath.ArtTests;using Edrath.Weapons;using UnityEngine;using UnityEditor;
+namespace Edrath.Editor{
+public static class MotionFollowReview{
+ public static void Diagnose(){try{var folder=Environment.GetEnvironmentVariable("EDRATH_ATTACK_ART_ROOT");Directory.CreateDirectory(folder);var sources=Resources.Load<ModularAppearanceLibrary>("ModularAppearanceLibrary").Sources.Concat(WeaponPresentationLibrary.Load().Sources).GroupBy(s=>s.Sprite.name).Select(g=>g.First()).ToArray();string[] keys={"Idle_Front_0","Walk_Front_2","Run_Front_2","Axe_Front_3","Standing_FrontRight_08","Contact_FrontLeft_08"};
+  using var old=new CosmeticSpriteCache();var state=WardrobeState.FromLegacy(new CharacterIdentity());state.Put(new GarmentSelection{slot=GarmentSlot.Upper,id="upper.3"});old.SetIdentity(new CharacterIdentity{Wardrobe=new[]{state}});using var fresh=new CosmeticSpriteCache();fresh.SetIdentity(new CharacterIdentity{Upper=3});
+  int cw=200,ch=180,w=3*cw,h=keys.Length*ch;var p=new Color32[w*h];for(int y=0;y<h;y++)for(int x=0;x<w;x++)p[y*w+x]=new Color32(34,44,43,255);
+  for(int row=0;row<keys.Length;row++){var s=sources.Single(v=>v.Sprite.name==keys[row]);var images=new[]{s.Sprite,old.Resolve(s.Sprite,s.Direction),fresh.Resolve(s.Sprite,s.Direction)};for(int col=0;col<3;col++){var im=images[col];var a=im.texture.GetPixels32();int sw=(int)im.rect.width,sh=(int)im.rect.height,ox=col*cw+100-(int)im.pivot.x,oy=(keys.Length-1-row)*ch+20-(int)im.pivot.y;for(int yy=0;yy<sh;yy++)for(int xx=0;xx<sw;xx++){var c=a[yy*sw+xx];int x=ox+xx,y=oy+yy;if(c.a>0&&x>=0&&x<w&&y>=0&&y<h)p[y*w+x]=c;}}}
+  var t=new Texture2D(w,h,TextureFormat.RGBA32,false);t.SetPixels32(p);t.Apply();File.WriteAllBytes(folder+"/Comparison.png",t.EncodeToPNG());UnityEngine.Object.DestroyImmediate(t);File.WriteAllText(folder+"/Prepared.json","{\"success\":true,\"columns\":\"original,current compiled armor,fresh legacy compile\",\"rows\":\"Idle,Walk,Run,Axe,Standing,Contact\"}");EditorApplication.Exit(0);
+ }catch(Exception e){Debug.LogException(e);EditorApplication.Exit(2);}}
+}}

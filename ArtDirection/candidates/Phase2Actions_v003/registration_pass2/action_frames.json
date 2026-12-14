@@ -1,0 +1,5384 @@
+{
+  "version": 3,
+  "tool": "image_gen.imagegen built-in",
+  "status": "candidate",
+  "approval": "Generation authorized; no automatic human art approval claimed.",
+  "paletteSource": "ART_DIRECTION.md",
+  "paletteSha256": "7e37d2f7297fc97e7163837834dc13bfc538a851a47af5ad85774f3adaf4638c",
+  "anchor": "ArtDirection/anchors/Protagonist_v001_pixel_anchor.png",
+  "anchorSha256": "895636a57a09cf621d7ed603e3b8d71538673125caaf6558f069ced84b7e59db",
+  "width": 160,
+  "height": 160,
+  "pivot": [
+    80,
+    20
+  ],
+  "framesPerClip": 8,
+  "actions": [
+    "Attack",
+    "Dodge",
+    "Hurt",
+    "Death"
+  ],
+  "directions": [
+    "Front",
+    "FrontLeft",
+    "Left",
+    "BackLeft",
+    "Back",
+    "BackRight",
+    "Right",
+    "FrontRight"
+  ],
+  "sources": [
+    {
+      "action": "Attack",
+      "path": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "prompt": "ArtDirection/candidates/Phase2Actions_v003/Attack_prompt_actual.txt",
+      "sha256": "a1a134eeef953d224784e0a8d5a85a3daffa97176a7518640495b06646cc5dde",
+      "promptSha256": "8a0a429157aada66c849f544941801f05d7fb037012d9268d2f6767af1bc6ade",
+      "promptNormalization": "trim before invocation"
+    },
+    {
+      "action": "Dodge",
+      "path": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "prompt": "ArtDirection/candidates/Phase2Actions_v003/Dodge_prompt.txt",
+      "sha256": "1f9896051eadc81786dc101f52731f863d087b407fc8141defec20870a2afcbc",
+      "promptSha256": "2e4d37fc3afb548ae10a72f9f2a1161d866a5c8d4f6d3ff093502bf06a3a4d30",
+      "promptNormalization": "trim before invocation"
+    },
+    {
+      "action": "Hurt",
+      "path": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "prompt": "ArtDirection/candidates/Phase2Actions_v003/Hurt_prompt.txt",
+      "sha256": "25d33a0ad977032596ab6c1b4dac6633e7eef2f3de8203956370ebf9d0f79f71",
+      "promptSha256": "71559b86f89ccdbbf6951952332892e04e9e16793977f8485f2b978c04293c54",
+      "promptNormalization": "trim before invocation"
+    },
+    {
+      "action": "Death",
+      "path": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "prompt": "ArtDirection/candidates/Phase2Actions_v003/Death_prompt.txt",
+      "sha256": "1c30fc21ca6d8e7db986db7baf358d5d1a0b0f25ea79ce82d7f0e5ad76d7a8d8",
+      "promptSha256": "2aec500d90fd55fc04aac49674965ebc030fbd1e05754c2f26d913be121f49c3",
+      "promptNormalization": "trim before invocation"
+    }
+  ],
+  "method": "Adaptive complete silhouettes: eight largest components per column sorted by vertical position; no fixed row crop; hard alpha and approved palette, common row scale and baseline. Neutral copies v002; Death holds its full final pose.",
+  "clips": [
+    {
+      "action": "Attack",
+      "direction": 0,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_7.png"
+      ]
+    },
+    {
+      "action": "Attack",
+      "direction": 1,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_7.png"
+      ]
+    },
+    {
+      "action": "Attack",
+      "direction": 2,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_7.png"
+      ]
+    },
+    {
+      "action": "Attack",
+      "direction": 3,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_7.png"
+      ]
+    },
+    {
+      "action": "Attack",
+      "direction": 4,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_7.png"
+      ]
+    },
+    {
+      "action": "Attack",
+      "direction": 5,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_7.png"
+      ]
+    },
+    {
+      "action": "Attack",
+      "direction": 6,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_7.png"
+      ]
+    },
+    {
+      "action": "Attack",
+      "direction": 7,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_7.png"
+      ]
+    },
+    {
+      "action": "Dodge",
+      "direction": 0,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_7.png"
+      ]
+    },
+    {
+      "action": "Dodge",
+      "direction": 1,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_7.png"
+      ]
+    },
+    {
+      "action": "Dodge",
+      "direction": 2,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_7.png"
+      ]
+    },
+    {
+      "action": "Dodge",
+      "direction": 3,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_7.png"
+      ]
+    },
+    {
+      "action": "Dodge",
+      "direction": 4,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_7.png"
+      ]
+    },
+    {
+      "action": "Dodge",
+      "direction": 5,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_7.png"
+      ]
+    },
+    {
+      "action": "Dodge",
+      "direction": 6,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_7.png"
+      ]
+    },
+    {
+      "action": "Dodge",
+      "direction": 7,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_7.png"
+      ]
+    },
+    {
+      "action": "Hurt",
+      "direction": 0,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_7.png"
+      ]
+    },
+    {
+      "action": "Hurt",
+      "direction": 1,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_7.png"
+      ]
+    },
+    {
+      "action": "Hurt",
+      "direction": 2,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_7.png"
+      ]
+    },
+    {
+      "action": "Hurt",
+      "direction": 3,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_7.png"
+      ]
+    },
+    {
+      "action": "Hurt",
+      "direction": 4,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_7.png"
+      ]
+    },
+    {
+      "action": "Hurt",
+      "direction": 5,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_7.png"
+      ]
+    },
+    {
+      "action": "Hurt",
+      "direction": 6,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_7.png"
+      ]
+    },
+    {
+      "action": "Hurt",
+      "direction": 7,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_7.png"
+      ]
+    },
+    {
+      "action": "Death",
+      "direction": 0,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_7.png"
+      ]
+    },
+    {
+      "action": "Death",
+      "direction": 1,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_7.png"
+      ]
+    },
+    {
+      "action": "Death",
+      "direction": 2,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_7.png"
+      ]
+    },
+    {
+      "action": "Death",
+      "direction": 3,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_7.png"
+      ]
+    },
+    {
+      "action": "Death",
+      "direction": 4,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_7.png"
+      ]
+    },
+    {
+      "action": "Death",
+      "direction": 5,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_7.png"
+      ]
+    },
+    {
+      "action": "Death",
+      "direction": 6,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_7.png"
+      ]
+    },
+    {
+      "action": "Death",
+      "direction": 7,
+      "frames": [
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_0.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_1.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_2.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_3.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_4.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_5.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_6.png",
+        "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_7.png"
+      ]
+    }
+  ],
+  "frames": [
+    {
+      "action": "Attack",
+      "direction": 0,
+      "view": "Front",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_0.png",
+      "sha256": "1b65bc401b303fc6b0fd441aa16dd5aa1e70b51f9d7f35700e1b957be9535ac3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 77,
+        "minY": 1101,
+        "maxX": 137,
+        "maxY": 1239
+      },
+      "scale": 0.8345323741007195,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Attack",
+      "direction": 0,
+      "view": "Front",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_1.png",
+      "sha256": "00f0d8a8669f570ac4e9ae1a9ee7654062335b24d010a138d08641903e09335a",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 228,
+        "minY": 1102,
+        "maxX": 299,
+        "maxY": 1226
+      },
+      "scale": 0.8345323741007195,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 0,
+      "view": "Front",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_2.png",
+      "sha256": "ad193199f3f9901d7b4536befff27d290c990182315e09a214504f5eb82cb8ac",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 380,
+        "minY": 1101,
+        "maxX": 456,
+        "maxY": 1233
+      },
+      "scale": 0.8345323741007195,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 0,
+      "view": "Front",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_3.png",
+      "sha256": "4f07d4e967278cc2d2876300fdb984249cdf4cc2b34da6b8e643213e74b4be2e",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 539,
+        "minY": 1098,
+        "maxX": 610,
+        "maxY": 1219
+      },
+      "scale": 0.8345323741007195,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 0,
+      "view": "Front",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_4.png",
+      "sha256": "13f4bd06cc5d2261218d166bc1a8d5e5ee3cd736fe1cadccf4ffc038d3dc49d0",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 694,
+        "minY": 1099,
+        "maxX": 763,
+        "maxY": 1224
+      },
+      "scale": 0.8345323741007195,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 0,
+      "view": "Front",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_5.png",
+      "sha256": "a4e0b1c95035161abc088538028c76d6929e3202b170ab75dd5829c850c2a29a",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 850,
+        "minY": 1098,
+        "maxX": 920,
+        "maxY": 1229
+      },
+      "scale": 0.8345323741007195,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 0,
+      "view": "Front",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_6.png",
+      "sha256": "8a684c64bc097c10614557c9ba5fbff4f519c3ba867dc5be284357c05576ea95",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 1001,
+        "minY": 1101,
+        "maxX": 1069,
+        "maxY": 1233
+      },
+      "scale": 0.8345323741007195,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 0,
+      "view": "Front",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Front_7.png",
+      "sha256": "1b65bc401b303fc6b0fd441aa16dd5aa1e70b51f9d7f35700e1b957be9535ac3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1158,
+        "minY": 1101,
+        "maxX": 1219,
+        "maxY": 1239
+      },
+      "scale": 0.8345323741007195,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Attack",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_0.png",
+      "sha256": "32caf5211331002e2e72dbe7e208d13102fa86d7a07550794b4333f9ab1eb3a9",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 70,
+        "minY": 942,
+        "maxX": 135,
+        "maxY": 1081
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Attack",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_1.png",
+      "sha256": "903fc65569584091d6336ab73582b4ffae16bc5863407e2116f6e6222344cc7b",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 224,
+        "minY": 942,
+        "maxX": 290,
+        "maxY": 1068
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_2.png",
+      "sha256": "a320ca50e7fed61c44989bd9ddeed488cec267963b588f4afa850cd28472bd86",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 370,
+        "minY": 942,
+        "maxX": 445,
+        "maxY": 1072
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_3.png",
+      "sha256": "9ac24de1a6e3a9e75f25a8abbdb57c90acb4fab047444099688818719fd9149b",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 525,
+        "minY": 941,
+        "maxX": 607,
+        "maxY": 1060
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_4.png",
+      "sha256": "77deb340c80c52d672b5bb40b7e6cc374d2f1f111477c2d9f383b5be1699929c",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 666,
+        "minY": 941,
+        "maxX": 759,
+        "maxY": 1063
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_5.png",
+      "sha256": "c667dc68204eac5124f44305a9e2b42c7768727f70c52c4f8909104b15b3b3f0",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 836,
+        "minY": 940,
+        "maxX": 912,
+        "maxY": 1066
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_6.png",
+      "sha256": "2e42f75f3bf6c5137a2b3d526873df6da4d9a19d1c393d6826dacb26c09ca789",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 995,
+        "minY": 942,
+        "maxX": 1064,
+        "maxY": 1073
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontLeft_7.png",
+      "sha256": "32caf5211331002e2e72dbe7e208d13102fa86d7a07550794b4333f9ab1eb3a9",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1156,
+        "minY": 942,
+        "maxX": 1216,
+        "maxY": 1081
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Attack",
+      "direction": 2,
+      "view": "Left",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_0.png",
+      "sha256": "d54083f5d642df1e2939eb9eed638cea99a9e94fc11dbf6f5ce154994c6933ca",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 75,
+        "minY": 784,
+        "maxX": 124,
+        "maxY": 924
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Attack",
+      "direction": 2,
+      "view": "Left",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_1.png",
+      "sha256": "8875a2cde42916affec118af6cd0b6e187beecb70c8d08d57c279f1f45a9bc64",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 224,
+        "minY": 784,
+        "maxX": 281,
+        "maxY": 911
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 2,
+      "view": "Left",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_2.png",
+      "sha256": "1c9f8bb5b4f9eaaefd178166f10ec1345b18eb921cec012c5dfed69a44773440",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 369,
+        "minY": 784,
+        "maxX": 435,
+        "maxY": 914
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 2,
+      "view": "Left",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_3.png",
+      "sha256": "d0d5326af23a0e35517856f86eba4b8b92cf80b47f797fb7e31fc78c6795a150",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 518,
+        "minY": 785,
+        "maxX": 595,
+        "maxY": 904
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 2,
+      "view": "Left",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_4.png",
+      "sha256": "c6b8513babaae2e283f4b016de6c211a1f132be01a49ff74b7c5205429f7bd15",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 655,
+        "minY": 783,
+        "maxX": 762,
+        "maxY": 904
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 2,
+      "view": "Left",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_5.png",
+      "sha256": "ab6dd471ce29e269452b29c587781953fb885807f0f7e1efebba03fcbb20cf64",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 841,
+        "minY": 783,
+        "maxX": 902,
+        "maxY": 909
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 2,
+      "view": "Left",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_6.png",
+      "sha256": "6c48849df07a1e56a18703fbcc911eab378496a29a68ebb000fc831591609a4e",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 999,
+        "minY": 784,
+        "maxX": 1052,
+        "maxY": 913
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 2,
+      "view": "Left",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Left_7.png",
+      "sha256": "d54083f5d642df1e2939eb9eed638cea99a9e94fc11dbf6f5ce154994c6933ca",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1158,
+        "minY": 784,
+        "maxX": 1206,
+        "maxY": 924
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Attack",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_0.png",
+      "sha256": "270632a86742069428b093050c9a9b8960665b7c63190a3dd1fea9a982c5fb0d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 70,
+        "minY": 628,
+        "maxX": 128,
+        "maxY": 767
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Attack",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_1.png",
+      "sha256": "8bd3207520c27c34d35c7bc3f3e109dfe879c56330587ee7bdfd649ea648431d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 218,
+        "minY": 628,
+        "maxX": 284,
+        "maxY": 755
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_2.png",
+      "sha256": "a1ea967f1039453dca67c43a94ae9466914ccfb5c9a5881e46308b8dba25b0f6",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 370,
+        "minY": 628,
+        "maxX": 445,
+        "maxY": 758
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_3.png",
+      "sha256": "995477d0e5c65016977e4ffaa976a9e2e8d2b69d8ab4ea6a898a3553cbbc7ad5",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 515,
+        "minY": 631,
+        "maxX": 609,
+        "maxY": 748
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_4.png",
+      "sha256": "9fa570cd87bb5c4fb47ed15551c95003aa01a0d1760a582fd74946b850923fd2",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 655,
+        "minY": 627,
+        "maxX": 777,
+        "maxY": 751
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_5.png",
+      "sha256": "4840a8712890bc2169ed0b9c066994ae2bef0a1348bb57ca65dbec87c853062c",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 839,
+        "minY": 628,
+        "maxX": 913,
+        "maxY": 754
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_6.png",
+      "sha256": "5342cf45424e11e9b148387ffd336f91536f8cc11bb66efd1cfa03950d3bb825",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 999,
+        "minY": 628,
+        "maxX": 1067,
+        "maxY": 758
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackLeft_7.png",
+      "sha256": "270632a86742069428b093050c9a9b8960665b7c63190a3dd1fea9a982c5fb0d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1156,
+        "minY": 629,
+        "maxX": 1214,
+        "maxY": 766
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Attack",
+      "direction": 4,
+      "view": "Back",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_0.png",
+      "sha256": "4fab3fce997091cd92b52504a1229025802f0b06802890a37c9ca943a71ea9a4",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 68,
+        "minY": 473,
+        "maxX": 133,
+        "maxY": 609
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Attack",
+      "direction": 4,
+      "view": "Back",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_1.png",
+      "sha256": "29d84fe4ed08756bbaa6cd7058839b94a0d7c301218687d1aef7a3fc04f5eca4",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 221,
+        "minY": 473,
+        "maxX": 296,
+        "maxY": 599
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 4,
+      "view": "Back",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_2.png",
+      "sha256": "76348584cf3f4449508cfecb5b4ab7e6203632e65eaa7d4e01661a4cddae8cea",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 369,
+        "minY": 474,
+        "maxX": 455,
+        "maxY": 604
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 4,
+      "view": "Back",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_3.png",
+      "sha256": "5a8ddfa9d47c34a72b51f4dd7fa5d53783daad224d856f6129dad0a8fbf63856",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 508,
+        "minY": 473,
+        "maxX": 603,
+        "maxY": 592
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 4,
+      "view": "Back",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_4.png",
+      "sha256": "dee6576c462bae6a92dee0184f3734b132d8c14e9283fa76d5aa4372ee3b259d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 681,
+        "minY": 469,
+        "maxX": 779,
+        "maxY": 596
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 4,
+      "view": "Back",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_5.png",
+      "sha256": "a455b6f1c70183f10b5e25fab125347281926a285ac62a93ccb74b8abf2a382c",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 842,
+        "minY": 471,
+        "maxX": 911,
+        "maxY": 596
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 4,
+      "view": "Back",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_6.png",
+      "sha256": "939d6c8b7452ea71c106b640e30c204a28f7e4d0bed7efbfaf59884d40f45f14",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 991,
+        "minY": 472,
+        "maxX": 1069,
+        "maxY": 599
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 4,
+      "view": "Back",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Back_7.png",
+      "sha256": "4fab3fce997091cd92b52504a1229025802f0b06802890a37c9ca943a71ea9a4",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1153,
+        "minY": 471,
+        "maxX": 1218,
+        "maxY": 608
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Attack",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_0.png",
+      "sha256": "1303b4ce69b2058549db8ae3360db8569fcb333e9eff2624049e4771adeee1e3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 71,
+        "minY": 318,
+        "maxX": 131,
+        "maxY": 454
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Attack",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_1.png",
+      "sha256": "b0fb43090653dcc10ce537cb9e647105cfabeba142335065023652ca098cde54",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 224,
+        "minY": 316,
+        "maxX": 289,
+        "maxY": 444
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_2.png",
+      "sha256": "f05fa70bb11ba8988dae68287fd958fd8f29d7bf2aa88ec3bbeacf8195e512e1",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 377,
+        "minY": 314,
+        "maxX": 452,
+        "maxY": 449
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_3.png",
+      "sha256": "7da406537cbd8cc227ca6b8ca06ed78ffd62a14886d2ffe8303e7ee83e583191",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 506,
+        "minY": 314,
+        "maxX": 608,
+        "maxY": 435
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_4.png",
+      "sha256": "8dfd44689ef5e5179d2e97a2430725fa38001db1dfdd79a588fea41cc79b1374",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 665,
+        "minY": 314,
+        "maxX": 780,
+        "maxY": 439
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_5.png",
+      "sha256": "7733642414ca029921d64dbb10433a9b07479c0a1b321c4a5f88d3fcbfaa888e",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 840,
+        "minY": 318,
+        "maxX": 913,
+        "maxY": 441
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_6.png",
+      "sha256": "0a94fdd9856ab3ff7a70b1256804c4e45c57236f5c88a3f820e8d43d033dd716",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 999,
+        "minY": 316,
+        "maxX": 1068,
+        "maxY": 444
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_BackRight_7.png",
+      "sha256": "1303b4ce69b2058549db8ae3360db8569fcb333e9eff2624049e4771adeee1e3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1156,
+        "minY": 316,
+        "maxX": 1215,
+        "maxY": 451
+      },
+      "scale": 0.8467153284671532,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Attack",
+      "direction": 6,
+      "view": "Right",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_0.png",
+      "sha256": "831a06fe3e710a7f72b873bcd293d0263d8a2b5174742bc49f094f17eedac56a",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 79,
+        "minY": 160,
+        "maxX": 129,
+        "maxY": 299
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Attack",
+      "direction": 6,
+      "view": "Right",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_1.png",
+      "sha256": "78d12b1d5de3703e10f91fbaf8413311fdc5ce9c88092686cf874cb9899f102a",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 225,
+        "minY": 160,
+        "maxX": 287,
+        "maxY": 285
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 6,
+      "view": "Right",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_2.png",
+      "sha256": "56fbe31d8a5d176c60ddfe264903ee85701b0e540d53a3a2309ceb8aeeec99e4",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 378,
+        "minY": 159,
+        "maxX": 446,
+        "maxY": 289
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 6,
+      "view": "Right",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_3.png",
+      "sha256": "3185585e29035b9126669c49e97792054c30a9141825f5f4529c8b278e6f1177",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 503,
+        "minY": 159,
+        "maxX": 611,
+        "maxY": 277
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 6,
+      "view": "Right",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_4.png",
+      "sha256": "83cfcd406f8d00e3e5bf78dac96ebbdb84a08f2c4df7ad554018e7bd932bed14",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 653,
+        "minY": 161,
+        "maxX": 781,
+        "maxY": 280
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 6,
+      "view": "Right",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_5.png",
+      "sha256": "d03263a51df48ac48c3756b953b8541cea62cfb9cd29f99595f609b95f814166",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 847,
+        "minY": 157,
+        "maxX": 908,
+        "maxY": 284
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 6,
+      "view": "Right",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_6.png",
+      "sha256": "2db9c1cc27a6f1326731014c470d07da8dd3674ca7ceafd2e61c4a7a77875002",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 1003,
+        "minY": 158,
+        "maxX": 1056,
+        "maxY": 288
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 6,
+      "view": "Right",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_Right_7.png",
+      "sha256": "831a06fe3e710a7f72b873bcd293d0263d8a2b5174742bc49f094f17eedac56a",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1164,
+        "minY": 160,
+        "maxX": 1210,
+        "maxY": 296
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Attack",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_0.png",
+      "sha256": "e1b90ae1543a0d12132b67c30b9f0bc45c3e824f453d797037919fd8c823d1d8",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 66,
+        "minY": 3,
+        "maxX": 125,
+        "maxY": 142
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Attack",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_1.png",
+      "sha256": "e31be7f9c52d0f23e954cc735f910e6d00ec4e4c9ccaee4da6548f3205d13aa1",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 218,
+        "minY": 5,
+        "maxX": 283,
+        "maxY": 128
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_2.png",
+      "sha256": "b9a1c12226b5abdc7b96880b09688533a3cba625e3f33422151150a648b201ae",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 370,
+        "minY": 6,
+        "maxX": 440,
+        "maxY": 130
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_3.png",
+      "sha256": "967fb30a51db56f1d755f2df386fff4ff7bd7ee06a35bca13cb7e8ddee92abdb",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 504,
+        "minY": 5,
+        "maxX": 601,
+        "maxY": 118
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_4.png",
+      "sha256": "da9f0145833d5b6ac939bcc347eac6a1c2705d4a70645a100bb218c0e3528e7c",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 661,
+        "minY": 3,
+        "maxX": 768,
+        "maxY": 121
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_5.png",
+      "sha256": "a5e55f8c370e3e1ff568ceb84fa463c6364dcea4a4aabf41d6292a0bfb65aa17",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 835,
+        "minY": 3,
+        "maxX": 899,
+        "maxY": 126
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_6.png",
+      "sha256": "922d10e7e13bee12643d3d7741c80a894452876d4f83f5fb37e8326cb0d536f8",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 988,
+        "minY": 3,
+        "maxX": 1054,
+        "maxY": 130
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Attack",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Attack_FrontRight_7.png",
+      "sha256": "e1b90ae1543a0d12132b67c30b9f0bc45c3e824f453d797037919fd8c823d1d8",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Attack_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1147,
+        "minY": 3,
+        "maxX": 1207,
+        "maxY": 141
+      },
+      "scale": 0.8285714285714286,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 0,
+      "view": "Front",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_0.png",
+      "sha256": "1b65bc401b303fc6b0fd441aa16dd5aa1e70b51f9d7f35700e1b957be9535ac3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 71,
+        "minY": 1101,
+        "maxX": 135,
+        "maxY": 1245
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 0,
+      "view": "Front",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_1.png",
+      "sha256": "19c441d38af6be8de4d9b96bd266b4ccfe633017b53e66b374ce7db0574e927d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 224,
+        "minY": 1101,
+        "maxX": 302,
+        "maxY": 1229
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 0,
+      "view": "Front",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_2.png",
+      "sha256": "fa72303ad336ff5c9b2e7510ee2c197939a2b810381648f55c05bdd1bda68839",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 376,
+        "minY": 1101,
+        "maxX": 456,
+        "maxY": 1213
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 0,
+      "view": "Front",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_3.png",
+      "sha256": "8e940d76a24f8eed45d151c2aa1d65944346d97e96091dac7f515f934e2de34f",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 516,
+        "minY": 1101,
+        "maxX": 608,
+        "maxY": 1201
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 0,
+      "view": "Front",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_4.png",
+      "sha256": "bd1be45192da6ae75acd877106d124d567d1f3b3528da155f6b85ea49007ebe5",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 672,
+        "minY": 1101,
+        "maxX": 767,
+        "maxY": 1195
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 0,
+      "view": "Front",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_5.png",
+      "sha256": "b7cf6401399cedcea59de280fc73093e77c37ac1613f793f03e84e23ee4ec251",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 831,
+        "minY": 1101,
+        "maxX": 912,
+        "maxY": 1184
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 0,
+      "view": "Front",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_6.png",
+      "sha256": "8ae9293c39e404a440fe8d6120b6774cbb1a080e18b03bf5d93b20b4deb76178",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 974,
+        "minY": 1101,
+        "maxX": 1053,
+        "maxY": 1216
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 0,
+      "view": "Front",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Front_7.png",
+      "sha256": "1b65bc401b303fc6b0fd441aa16dd5aa1e70b51f9d7f35700e1b957be9535ac3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1123,
+        "minY": 1101,
+        "maxX": 1186,
+        "maxY": 1245
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_0.png",
+      "sha256": "32caf5211331002e2e72dbe7e208d13102fa86d7a07550794b4333f9ab1eb3a9",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 71,
+        "minY": 945,
+        "maxX": 137,
+        "maxY": 1089
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_1.png",
+      "sha256": "5ba073db19620caac2ffd75d764298391acf7670bb46edd924198697798c390e",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 223,
+        "minY": 945,
+        "maxX": 300,
+        "maxY": 1073
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_2.png",
+      "sha256": "fc75a7591d27bc55c548dc31d3f5a649a36853ba08aa2055f5dce07519e11ad2",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 371,
+        "minY": 945,
+        "maxX": 452,
+        "maxY": 1058
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_3.png",
+      "sha256": "96745b4f193e12e1ffd5f41c82800a3875f2f4e063162b2ce87de80170f53017",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 509,
+        "minY": 946,
+        "maxX": 611,
+        "maxY": 1043
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_4.png",
+      "sha256": "be2f1abecd6175334ddd2a9724f8d2202d772a3e05026e047172a7e1b89b2522",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 658,
+        "minY": 945,
+        "maxX": 759,
+        "maxY": 1036
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_5.png",
+      "sha256": "15204e3aaf5d9f0f19e3a6bcb2477695266a1f79ea0154bc5c68c7526004d619",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 824,
+        "minY": 945,
+        "maxX": 907,
+        "maxY": 1028
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_6.png",
+      "sha256": "a50219598c007f58e2e8766b379020e9ee9fb6ecc751053cb3c79648d790d371",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 972,
+        "minY": 945,
+        "maxX": 1049,
+        "maxY": 1063
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontLeft_7.png",
+      "sha256": "32caf5211331002e2e72dbe7e208d13102fa86d7a07550794b4333f9ab1eb3a9",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1123,
+        "minY": 945,
+        "maxX": 1187,
+        "maxY": 1089
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 2,
+      "view": "Left",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_0.png",
+      "sha256": "d54083f5d642df1e2939eb9eed638cea99a9e94fc11dbf6f5ce154994c6933ca",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 71,
+        "minY": 786,
+        "maxX": 126,
+        "maxY": 932
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 2,
+      "view": "Left",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_1.png",
+      "sha256": "b37173085fd2808c01bdd4f888c0c6fcdc7e4c90214ca002a817f74d6818c4a6",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 224,
+        "minY": 786,
+        "maxX": 290,
+        "maxY": 917
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 2,
+      "view": "Left",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_2.png",
+      "sha256": "46c6d40ad00603426506ee968d4249d0df7f185e4f4f118ac767fcec3c5f380d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 368,
+        "minY": 788,
+        "maxX": 442,
+        "maxY": 900
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 2,
+      "view": "Left",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_3.png",
+      "sha256": "696a530b85a17f857493cb0744b191003f579951fb68c3b3a10aefc6b0d599e0",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 508,
+        "minY": 787,
+        "maxX": 620,
+        "maxY": 884
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 2,
+      "view": "Left",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_4.png",
+      "sha256": "e085ba67f4890081531f0d5a32b7a5690b5b4a6ec323f8d94a74107bd00c23a7",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 665,
+        "minY": 788,
+        "maxX": 755,
+        "maxY": 878
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 2,
+      "view": "Left",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_5.png",
+      "sha256": "6243cf52bb65d9cc97af45d2382e97e6a6ed2278068176c7a4b81b6d7c9f8e2e",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 825,
+        "minY": 788,
+        "maxX": 903,
+        "maxY": 871
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 2,
+      "view": "Left",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_6.png",
+      "sha256": "bff93c354d043a6582d115028001c09398080ff65e79dc658bdf956c3e6a77f5",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 976,
+        "minY": 786,
+        "maxX": 1038,
+        "maxY": 905
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 2,
+      "view": "Left",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Left_7.png",
+      "sha256": "d54083f5d642df1e2939eb9eed638cea99a9e94fc11dbf6f5ce154994c6933ca",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1125,
+        "minY": 786,
+        "maxX": 1177,
+        "maxY": 931
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_0.png",
+      "sha256": "270632a86742069428b093050c9a9b8960665b7c63190a3dd1fea9a982c5fb0d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 71,
+        "minY": 631,
+        "maxX": 137,
+        "maxY": 775
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_1.png",
+      "sha256": "0744b01bd163619ccc6bfc12c2dc5b06b83198b3c3eced95ac327a36524268c9",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 220,
+        "minY": 630,
+        "maxX": 288,
+        "maxY": 758
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_2.png",
+      "sha256": "dfd64365636cb2b8ddf468effed81d9e99b188232a2bd5b9a24890c2e9172e0b",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 364,
+        "minY": 631,
+        "maxX": 441,
+        "maxY": 740
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_3.png",
+      "sha256": "5986e27bca151293a9ce0c6f32d488086663a15dd752e730eba6d2ae9cd5bbac",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 501,
+        "minY": 634,
+        "maxX": 622,
+        "maxY": 726
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_4.png",
+      "sha256": "c18f7f53e2ed802c0669103ac32f9a53ca38e1553784cee63cc5e5cb523ee3fd",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 655,
+        "minY": 634,
+        "maxX": 757,
+        "maxY": 719
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_5.png",
+      "sha256": "f4f7abce992b12dd16aa5e806109744123c33a837378c48b7a30b48e2723c9e7",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 815,
+        "minY": 633,
+        "maxX": 897,
+        "maxY": 715
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_6.png",
+      "sha256": "57deb68650f341e7f3a0908b1e9aa1680b05e1173ce8733352a6d1382866507b",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 966,
+        "minY": 631,
+        "maxX": 1033,
+        "maxY": 748
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackLeft_7.png",
+      "sha256": "270632a86742069428b093050c9a9b8960665b7c63190a3dd1fea9a982c5fb0d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1124,
+        "minY": 633,
+        "maxX": 1186,
+        "maxY": 774
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 4,
+      "view": "Back",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_0.png",
+      "sha256": "4fab3fce997091cd92b52504a1229025802f0b06802890a37c9ca943a71ea9a4",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 68,
+        "minY": 475,
+        "maxX": 138,
+        "maxY": 619
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 4,
+      "view": "Back",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_1.png",
+      "sha256": "391b9cf6a532c8ea98c318d29e88ce2a201d4d3f44dc2382640b1be45517d01d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 224,
+        "minY": 475,
+        "maxX": 297,
+        "maxY": 604
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 4,
+      "view": "Back",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_2.png",
+      "sha256": "2245c983fbac5abb25241df9442665604c12bc8301ef5d373670c12b59fa738e",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 369,
+        "minY": 477,
+        "maxX": 448,
+        "maxY": 587
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 4,
+      "view": "Back",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_3.png",
+      "sha256": "c5971af42cbf32140088d760e2d36543d92c1b803a8fd55f84b301aac22cd1ea",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 511,
+        "minY": 476,
+        "maxX": 600,
+        "maxY": 571
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 4,
+      "view": "Back",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_4.png",
+      "sha256": "cf56dbe5dbfb9c4c175f860ac88a5bc789d6864735f4efc4e1f6aa5ad1509eed",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 661,
+        "minY": 475,
+        "maxX": 756,
+        "maxY": 563
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 4,
+      "view": "Back",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_5.png",
+      "sha256": "b3a18a417f7fea74a334c4cc2f4406155ceb8acfca8264eb4b88348349e61fcd",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 825,
+        "minY": 474,
+        "maxX": 902,
+        "maxY": 560
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 4,
+      "view": "Back",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_6.png",
+      "sha256": "b7af8433e0b2e0ea09cca38af64756df627709b1d85150b66851142ee51a3ac5",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 974,
+        "minY": 476,
+        "maxX": 1044,
+        "maxY": 593
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 4,
+      "view": "Back",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Back_7.png",
+      "sha256": "4fab3fce997091cd92b52504a1229025802f0b06802890a37c9ca943a71ea9a4",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1118,
+        "minY": 476,
+        "maxX": 1189,
+        "maxY": 619
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_0.png",
+      "sha256": "1303b4ce69b2058549db8ae3360db8569fcb333e9eff2624049e4771adeee1e3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 71,
+        "minY": 320,
+        "maxX": 139,
+        "maxY": 463
+      },
+      "scale": 0.8055555555555556,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_1.png",
+      "sha256": "3ae0bb48850bca2c74dde3cc10d70c6d99871c5ac2fc4a5b058d54c695d6edcf",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 219,
+        "minY": 319,
+        "maxX": 297,
+        "maxY": 446
+      },
+      "scale": 0.8055555555555556,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_2.png",
+      "sha256": "c8742d73109413247c1bb094b7e62be3b470fb5356c62bafb8e96e395abe6e36",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 369,
+        "minY": 319,
+        "maxX": 452,
+        "maxY": 431
+      },
+      "scale": 0.8055555555555556,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_3.png",
+      "sha256": "50f6b19a4c957e5f4d9794edf9424a13852da5a19da18f277ba013aef076ec49",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 507,
+        "minY": 318,
+        "maxX": 604,
+        "maxY": 416
+      },
+      "scale": 0.8055555555555556,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_4.png",
+      "sha256": "055ca5dd49c57aaca2fd7f4f873c592fb42a3c81dc62e4ac1485f20026a76ede",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 664,
+        "minY": 319,
+        "maxX": 763,
+        "maxY": 407
+      },
+      "scale": 0.8055555555555556,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_5.png",
+      "sha256": "72b7727cff5521f561a0167ceca7b470ff740f90bbc95a7ee9e41a5b72ccf62a",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 822,
+        "minY": 319,
+        "maxX": 916,
+        "maxY": 401
+      },
+      "scale": 0.8055555555555556,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_6.png",
+      "sha256": "edf3b8611343d32f0cdf819724c32e8e8ee011b93f06d38561a16b393a29357f",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 974,
+        "minY": 320,
+        "maxX": 1049,
+        "maxY": 435
+      },
+      "scale": 0.8055555555555556,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_BackRight_7.png",
+      "sha256": "1303b4ce69b2058549db8ae3360db8569fcb333e9eff2624049e4771adeee1e3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1120,
+        "minY": 320,
+        "maxX": 1190,
+        "maxY": 463
+      },
+      "scale": 0.8055555555555556,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 6,
+      "view": "Right",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_0.png",
+      "sha256": "831a06fe3e710a7f72b873bcd293d0263d8a2b5174742bc49f094f17eedac56a",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 81,
+        "minY": 160,
+        "maxX": 128,
+        "maxY": 306
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 6,
+      "view": "Right",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_1.png",
+      "sha256": "a67d5b8d7031c6955aaf7e673ea1f2573b0321130a905f8a414971d54e6f5273",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 226,
+        "minY": 161,
+        "maxX": 281,
+        "maxY": 290
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 6,
+      "view": "Right",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_2.png",
+      "sha256": "ac83d3b83c8583e05c07663df2b7dd98fe096eb56ba2691eaf97c78a0cb5e02f",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 374,
+        "minY": 160,
+        "maxX": 434,
+        "maxY": 272
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 6,
+      "view": "Right",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_3.png",
+      "sha256": "447b8b999281f47292e0bef2c1a1e2b7009828865337db1a69d6a82a8acda549",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 505,
+        "minY": 162,
+        "maxX": 596,
+        "maxY": 256
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 6,
+      "view": "Right",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_4.png",
+      "sha256": "d7c32b4fd9d4af7e32f3c82c3cc3b562e418f1bfa52f3cfa9831c74581a3f1f2",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 661,
+        "minY": 162,
+        "maxX": 744,
+        "maxY": 250
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 6,
+      "view": "Right",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_5.png",
+      "sha256": "299d4ae4a38bb8b02d62be99705286cd9e7f5e2a78283ac52a0339f982d2454b",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 830,
+        "minY": 160,
+        "maxX": 900,
+        "maxY": 246
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 6,
+      "view": "Right",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_6.png",
+      "sha256": "e58b7cc75976b5011ffa61ebdd046983678d5c9b4f10769a83024e34b17c118c",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 982,
+        "minY": 160,
+        "maxX": 1040,
+        "maxY": 279
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 6,
+      "view": "Right",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_Right_7.png",
+      "sha256": "831a06fe3e710a7f72b873bcd293d0263d8a2b5174742bc49f094f17eedac56a",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1133,
+        "minY": 160,
+        "maxX": 1178,
+        "maxY": 306
+      },
+      "scale": 0.7891156462585034,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_0.png",
+      "sha256": "e1b90ae1543a0d12132b67c30b9f0bc45c3e824f453d797037919fd8c823d1d8",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 67,
+        "minY": 6,
+        "maxX": 133,
+        "maxY": 148
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Dodge",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_1.png",
+      "sha256": "b19e47224310e5386e616ea56fa8da034a4510eb0b599964ce5bac609caaf960",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 213,
+        "minY": 6,
+        "maxX": 290,
+        "maxY": 132
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_2.png",
+      "sha256": "f5c91521087e103f7965452ebc0ee8bab95d1340ae67b2dd9f2fcf66b87ccf91",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 360,
+        "minY": 6,
+        "maxX": 444,
+        "maxY": 117
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_3.png",
+      "sha256": "e965d61a324dacf2d89c70d535930069131551f40df27ee8dadd40cb577ffcb2",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 505,
+        "minY": 7,
+        "maxX": 597,
+        "maxY": 97
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_4.png",
+      "sha256": "7e0e7410942408cc9e88f96a7ad71909d782586b7d88cd872f0e15fd516de87a",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 660,
+        "minY": 6,
+        "maxX": 755,
+        "maxY": 94
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_5.png",
+      "sha256": "7082fd6c43facd086834b76c7cf8014b4ec77fe1ecdc7058de1a1affccc1f053",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 822,
+        "minY": 6,
+        "maxX": 903,
+        "maxY": 90
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_6.png",
+      "sha256": "0826a41c12b26d6f81a034afe750c98a1060d4be47041431763e8524ca826244",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 971,
+        "minY": 6,
+        "maxX": 1044,
+        "maxY": 123
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Dodge",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Dodge_FrontRight_7.png",
+      "sha256": "e1b90ae1543a0d12132b67c30b9f0bc45c3e824f453d797037919fd8c823d1d8",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Dodge_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1119,
+        "minY": 6,
+        "maxX": 1186,
+        "maxY": 148
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 0,
+      "view": "Front",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_0.png",
+      "sha256": "1b65bc401b303fc6b0fd441aa16dd5aa1e70b51f9d7f35700e1b957be9535ac3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 80,
+        "minY": 1101,
+        "maxX": 144,
+        "maxY": 1243
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 0,
+      "view": "Front",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_1.png",
+      "sha256": "1632be99c38406905a57691a2419bbf020b850509d0e85679d29f63a9fab7c48",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 235,
+        "minY": 1102,
+        "maxX": 299,
+        "maxY": 1243
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 0,
+      "view": "Front",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_2.png",
+      "sha256": "76dd9f6fdeecf3575f305bdbeffd5b6a7e12d6740105604c2dc70cdbc54e1586",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 377,
+        "minY": 1102,
+        "maxX": 453,
+        "maxY": 1241
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 0,
+      "view": "Front",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_3.png",
+      "sha256": "f2c4d876215cdd56862748a5b09d96d1dc7b6797e9d4ed30cddfff3934cd430e",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 523,
+        "minY": 1100,
+        "maxX": 605,
+        "maxY": 1241
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 0,
+      "view": "Front",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_4.png",
+      "sha256": "60d710d2f1a91b5fd492e7349c95f9ed22ed1bd785dd246039d280f2954b5e78",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 687,
+        "minY": 1101,
+        "maxX": 765,
+        "maxY": 1242
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 0,
+      "view": "Front",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_5.png",
+      "sha256": "27efcb3cb5858f52ac365694e69ada1dc6cb74a9e7e57a752cceef8322331e02",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 842,
+        "minY": 1100,
+        "maxX": 917,
+        "maxY": 1241
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 0,
+      "view": "Front",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_6.png",
+      "sha256": "054c1a6cdf70bdb40612bc22bac04def59f9ac49081bfd5bdf89e2cd81a9d9ff",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 992,
+        "minY": 1101,
+        "maxX": 1066,
+        "maxY": 1242
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 0,
+      "view": "Front",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Front_7.png",
+      "sha256": "1b65bc401b303fc6b0fd441aa16dd5aa1e70b51f9d7f35700e1b957be9535ac3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1152,
+        "minY": 1101,
+        "maxX": 1215,
+        "maxY": 1243
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_0.png",
+      "sha256": "32caf5211331002e2e72dbe7e208d13102fa86d7a07550794b4333f9ab1eb3a9",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 74,
+        "minY": 944,
+        "maxX": 136,
+        "maxY": 1086
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_1.png",
+      "sha256": "b39e4f40c242c43ea180d33f5731ad266d28baf38256d2776139ebddfb149bf4",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 230,
+        "minY": 944,
+        "maxX": 295,
+        "maxY": 1086
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_2.png",
+      "sha256": "d6a77941279e00b06aeecefb40b3eae955fb3f03202f8b116f9a665bb98c073f",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 375,
+        "minY": 944,
+        "maxX": 449,
+        "maxY": 1087
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_3.png",
+      "sha256": "2e295efc1822ee6b75406915e291afc96ad94d7eeb78a0e1dedc4409d4275849",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 524,
+        "minY": 944,
+        "maxX": 602,
+        "maxY": 1085
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_4.png",
+      "sha256": "631fa4c13da74580f23a20e53936a04cd6bf18ac3b135db11d683bb864e86dcf",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 680,
+        "minY": 945,
+        "maxX": 756,
+        "maxY": 1087
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_5.png",
+      "sha256": "d52144a40718c62a04b36cbdb5222a7f002fcb5c59f13075214fc10c4801d66d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 830,
+        "minY": 944,
+        "maxX": 904,
+        "maxY": 1085
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_6.png",
+      "sha256": "331c693c71e8e2873015a7bddedbfda09ad1ad0e77e4dbffccf0b937a2008d09",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 988,
+        "minY": 944,
+        "maxX": 1057,
+        "maxY": 1084
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontLeft_7.png",
+      "sha256": "32caf5211331002e2e72dbe7e208d13102fa86d7a07550794b4333f9ab1eb3a9",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1146,
+        "minY": 944,
+        "maxX": 1209,
+        "maxY": 1087
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 2,
+      "view": "Left",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_0.png",
+      "sha256": "d54083f5d642df1e2939eb9eed638cea99a9e94fc11dbf6f5ce154994c6933ca",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 81,
+        "minY": 787,
+        "maxX": 123,
+        "maxY": 931
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 2,
+      "view": "Left",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_1.png",
+      "sha256": "8417b5c0e93509e32f536be7e4a6ed7112a19f27fc016371e83fa22f98c903ca",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 231,
+        "minY": 787,
+        "maxX": 285,
+        "maxY": 930
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 2,
+      "view": "Left",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_2.png",
+      "sha256": "18f624b6eedd202e7822475fdabf5c8d071148431238b045b07bc981764ae14f",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 375,
+        "minY": 787,
+        "maxX": 444,
+        "maxY": 928
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 2,
+      "view": "Left",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_3.png",
+      "sha256": "2eff2c4e7fd025dcb08e5b3a5b878554d74c1671d339d15445674683791c486d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 526,
+        "minY": 787,
+        "maxX": 598,
+        "maxY": 928
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 2,
+      "view": "Left",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_4.png",
+      "sha256": "857e4b3f7b2df87af602b546e556a1f5d6f5056ef0a4c146a8b9d04ea4f1ad32",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 677,
+        "minY": 787,
+        "maxX": 752,
+        "maxY": 928
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 2,
+      "view": "Left",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_5.png",
+      "sha256": "6d96d29939dd135287a37ce119511b5c396ef9212b8bd27fe490292e1af8b56c",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 830,
+        "minY": 787,
+        "maxX": 898,
+        "maxY": 928
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 2,
+      "view": "Left",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_6.png",
+      "sha256": "37a1d1e10a60c8b3169ce5b4f4b37369d168bee1b43e1406b24c490f3d20f4b5",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 996,
+        "minY": 787,
+        "maxX": 1046,
+        "maxY": 929
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 2,
+      "view": "Left",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Left_7.png",
+      "sha256": "d54083f5d642df1e2939eb9eed638cea99a9e94fc11dbf6f5ce154994c6933ca",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1157,
+        "minY": 787,
+        "maxX": 1199,
+        "maxY": 930
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_0.png",
+      "sha256": "270632a86742069428b093050c9a9b8960665b7c63190a3dd1fea9a982c5fb0d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 78,
+        "minY": 631,
+        "maxX": 132,
+        "maxY": 772
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_1.png",
+      "sha256": "29ca8c4707536647abb3100466218197a09551c34ae2aa4a9e2c1268a362fe47",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 230,
+        "minY": 631,
+        "maxX": 283,
+        "maxY": 770
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_2.png",
+      "sha256": "79328b1cc630957726a6aba87ab63b7cb776301b31650200da1762b7a253f5ef",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 374,
+        "minY": 631,
+        "maxX": 434,
+        "maxY": 770
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_3.png",
+      "sha256": "e74ec86e6ec48e562dedfc8e1f33917b4033b22ed53df420d62073efa445cfed",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 516,
+        "minY": 631,
+        "maxX": 588,
+        "maxY": 769
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_4.png",
+      "sha256": "f08d620d61790d48587205bdd6bdabd86004cc62a87ce85f7d981512d0edf704",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 675,
+        "minY": 631,
+        "maxX": 751,
+        "maxY": 770
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_5.png",
+      "sha256": "67b9dde75ead4e46131f73b0a34eb2db58e9b19624fcaac6b4a1a7e30cf9d20e",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 827,
+        "minY": 631,
+        "maxX": 895,
+        "maxY": 768
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_6.png",
+      "sha256": "dadd65f80a7d7771634a34653b1cc782ddae9b195f70d093f3b4ca76c7722efc",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 990,
+        "minY": 631,
+        "maxX": 1055,
+        "maxY": 769
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackLeft_7.png",
+      "sha256": "270632a86742069428b093050c9a9b8960665b7c63190a3dd1fea9a982c5fb0d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1152,
+        "minY": 631,
+        "maxX": 1207,
+        "maxY": 770
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 4,
+      "view": "Back",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_0.png",
+      "sha256": "4fab3fce997091cd92b52504a1229025802f0b06802890a37c9ca943a71ea9a4",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 76,
+        "minY": 475,
+        "maxX": 136,
+        "maxY": 615
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 4,
+      "view": "Back",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_1.png",
+      "sha256": "89ff501bf23914607da4b9af4648fddf7284a560303381c7aebf3c927d12c9c4",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 229,
+        "minY": 476,
+        "maxX": 291,
+        "maxY": 615
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 4,
+      "view": "Back",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_2.png",
+      "sha256": "258aa4fa91f31c3f02fc03d236fee71afcabb79067f9e02dab534d1ec0a9e4b9",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 375,
+        "minY": 475,
+        "maxX": 444,
+        "maxY": 614
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 4,
+      "view": "Back",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_3.png",
+      "sha256": "c31f94e3664e045319f349c442d1f9ac1af57b2ef4e730b70c1429334b91801f",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 523,
+        "minY": 475,
+        "maxX": 597,
+        "maxY": 613
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 4,
+      "view": "Back",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_4.png",
+      "sha256": "fdef21f956a5a5769a934293c027537a3af4023cc2a2e65b9f0d180f10a0a3f0",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 674,
+        "minY": 475,
+        "maxX": 757,
+        "maxY": 615
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 4,
+      "view": "Back",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_5.png",
+      "sha256": "a0ab89a8b310f329fa1eecde95ed79f891b721fc6faca8e9352eceb6dc0343f8",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 832,
+        "minY": 475,
+        "maxX": 910,
+        "maxY": 612
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 4,
+      "view": "Back",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_6.png",
+      "sha256": "7dda8edcdcf0af92c9f08666c4acb19ce89dfde0d012f6d30c15dd85ec4f9b49",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 989,
+        "minY": 475,
+        "maxX": 1059,
+        "maxY": 613
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 4,
+      "view": "Back",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Back_7.png",
+      "sha256": "4fab3fce997091cd92b52504a1229025802f0b06802890a37c9ca943a71ea9a4",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1151,
+        "minY": 475,
+        "maxX": 1210,
+        "maxY": 614
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_0.png",
+      "sha256": "1303b4ce69b2058549db8ae3360db8569fcb333e9eff2624049e4771adeee1e3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 78,
+        "minY": 319,
+        "maxX": 137,
+        "maxY": 456
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_1.png",
+      "sha256": "2b06b88061829aefa546c3cc34e4c3a1a43dffa786a4d381292d85cb6b8a08ab",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 229,
+        "minY": 319,
+        "maxX": 296,
+        "maxY": 457
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_2.png",
+      "sha256": "d214dc8d66ee9e8c995242afafec2c8919cface8ba7fa3c0ccef0f3a62eb984b",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 375,
+        "minY": 319,
+        "maxX": 452,
+        "maxY": 457
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_3.png",
+      "sha256": "8813b74743e8846cd61d98e27c9c8c4bb440e2639e352d7a3bc5d4465e290702",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 525,
+        "minY": 319,
+        "maxX": 605,
+        "maxY": 455
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_4.png",
+      "sha256": "ab0dd356e3d4b04546d5a978a379faf8cebaffe5e387c6f0010c1fb34ba7fb70",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 668,
+        "minY": 321,
+        "maxX": 759,
+        "maxY": 456
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_5.png",
+      "sha256": "be3a855234abf7af877d00dae09f8648ca1da48380449ab3766a6ccfa1d8ce4e",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 835,
+        "minY": 318,
+        "maxX": 912,
+        "maxY": 453
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_6.png",
+      "sha256": "bef341dc9e889b4739a25b4b95a0a3b2badb6afa8c5d868fa04fe558f187ca2f",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 991,
+        "minY": 319,
+        "maxX": 1060,
+        "maxY": 456
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_BackRight_7.png",
+      "sha256": "1303b4ce69b2058549db8ae3360db8569fcb333e9eff2624049e4771adeee1e3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1151,
+        "minY": 319,
+        "maxX": 1211,
+        "maxY": 457
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 6,
+      "view": "Right",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_0.png",
+      "sha256": "831a06fe3e710a7f72b873bcd293d0263d8a2b5174742bc49f094f17eedac56a",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 85,
+        "minY": 161,
+        "maxX": 128,
+        "maxY": 301
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 6,
+      "view": "Right",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_1.png",
+      "sha256": "c9064c729c16976c4c654948d696b4292c2ac737bd0a19ab035d97f88b03a0ad",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 240,
+        "minY": 162,
+        "maxX": 291,
+        "maxY": 301
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 6,
+      "view": "Right",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_2.png",
+      "sha256": "cfaceeb82e047d924b2f5ac25ffa32a00d4b557386abeb201af484b6ea58f8c1",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 390,
+        "minY": 162,
+        "maxX": 446,
+        "maxY": 301
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 6,
+      "view": "Right",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_3.png",
+      "sha256": "1036eed7bc10b54f440048fa54d70d3d76385a9b112858806d3c3dff7f4e588f",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 538,
+        "minY": 162,
+        "maxX": 597,
+        "maxY": 299
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 6,
+      "view": "Right",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_4.png",
+      "sha256": "8eab012cd3931a5ce808da73de7485bc9f7324320c64008f9cd1f7d7b4b9b2af",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 680,
+        "minY": 162,
+        "maxX": 757,
+        "maxY": 300
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 6,
+      "view": "Right",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_5.png",
+      "sha256": "8b879fc2af288de6bd3e2a58c945bcd0d9c59c5c096706a038ff99e907833968",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 839,
+        "minY": 162,
+        "maxX": 908,
+        "maxY": 296
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 6,
+      "view": "Right",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_6.png",
+      "sha256": "57464146e4716da0ee3d610be2b09a26880323eefcbe76170032c283fced70b9",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 999,
+        "minY": 162,
+        "maxX": 1055,
+        "maxY": 297
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 6,
+      "view": "Right",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_Right_7.png",
+      "sha256": "831a06fe3e710a7f72b873bcd293d0263d8a2b5174742bc49f094f17eedac56a",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1157,
+        "minY": 161,
+        "maxX": 1199,
+        "maxY": 301
+      },
+      "scale": 0.8226950354609929,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_0.png",
+      "sha256": "e1b90ae1543a0d12132b67c30b9f0bc45c3e824f453d797037919fd8c823d1d8",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 77,
+        "minY": 4,
+        "maxX": 136,
+        "maxY": 146
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Hurt",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_1.png",
+      "sha256": "b310f4f0f44c6ea4aac594ad07474a1c871553bf8a80082d98ba069876cf2184",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 231,
+        "minY": 5,
+        "maxX": 295,
+        "maxY": 145
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_2.png",
+      "sha256": "57ef5a449495f7ab7812cd8e46a3198e1e050d9d6e7b05289d3102e72b634a6d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 379,
+        "minY": 5,
+        "maxX": 447,
+        "maxY": 144
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_3.png",
+      "sha256": "cae0aa9cf259d5201a8709929aad3a7eac187ac4a5a24ff02523d4775ba00878",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 528,
+        "minY": 5,
+        "maxX": 607,
+        "maxY": 143
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_4.png",
+      "sha256": "3777361d1206552470fa3b4f4704dc2e5b14ab575170bb945a82584f247e263c",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 672,
+        "minY": 6,
+        "maxX": 761,
+        "maxY": 145
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_5.png",
+      "sha256": "441d614d1878bf81f0088e0a4692130d543d4d6c8a570bea7f4aea01d105168a",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 832,
+        "minY": 5,
+        "maxX": 906,
+        "maxY": 143
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_6.png",
+      "sha256": "755f31e7d6366980e355dd8f983f2ec3f40c6d719c44a72c5d4556a390ea2113",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 988,
+        "minY": 5,
+        "maxX": 1059,
+        "maxY": 144
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Hurt",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Hurt_FrontRight_7.png",
+      "sha256": "e1b90ae1543a0d12132b67c30b9f0bc45c3e824f453d797037919fd8c823d1d8",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Hurt_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1149,
+        "minY": 4,
+        "maxX": 1210,
+        "maxY": 146
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Death",
+      "direction": 0,
+      "view": "Front",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_0.png",
+      "sha256": "1b65bc401b303fc6b0fd441aa16dd5aa1e70b51f9d7f35700e1b957be9535ac3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 64,
+        "minY": 1085,
+        "maxX": 125,
+        "maxY": 1233
+      },
+      "scale": 0.7785234899328859,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Death",
+      "direction": 0,
+      "view": "Front",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_1.png",
+      "sha256": "689afe428731658b54207b9b134ab2f6ad32ad7e6eaa3add4d504c396534f770",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 217,
+        "minY": 1085,
+        "maxX": 278,
+        "maxY": 1219
+      },
+      "scale": 0.7785234899328859,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 0,
+      "view": "Front",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_2.png",
+      "sha256": "813fe21d8666434080d187c6f9c401df3750b1ba99625c4f32e50b4fadaf77b6",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 367,
+        "minY": 1087,
+        "maxX": 436,
+        "maxY": 1201
+      },
+      "scale": 0.7785234899328859,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 0,
+      "view": "Front",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_3.png",
+      "sha256": "a2abb07cb272acbf4295b978b21203a0a39bb0d646712e82c6210197ee33f505",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 514,
+        "minY": 1088,
+        "maxX": 602,
+        "maxY": 1194
+      },
+      "scale": 0.7785234899328859,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 0,
+      "view": "Front",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_4.png",
+      "sha256": "28d1b5786332ffd053150b0bbc545549ccea1fb2b3bc3fafdac8f5ad1e2d72dd",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 649,
+        "minY": 1088,
+        "maxX": 766,
+        "maxY": 1173
+      },
+      "scale": 0.7785234899328859,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 0,
+      "view": "Front",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_5.png",
+      "sha256": "74106ee125d297f670f01cbdc8ee6c22f49f5accb2d20aad875e8ff0e7ce29d7",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 803,
+        "minY": 1089,
+        "maxX": 930,
+        "maxY": 1152
+      },
+      "scale": 0.7785234899328859,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 0,
+      "view": "Front",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_6.png",
+      "sha256": "c357eb7eee3300536d6aeee49b3ace657429eff61072caf1d142d0b78f3f90d5",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 957,
+        "minY": 1088,
+        "maxX": 1091,
+        "maxY": 1129
+      },
+      "scale": 0.7785234899328859,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 0,
+      "view": "Front",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Front_7.png",
+      "sha256": "c357eb7eee3300536d6aeee49b3ace657429eff61072caf1d142d0b78f3f90d5",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 0,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1115,
+        "minY": 1088,
+        "maxX": 1249,
+        "maxY": 1129
+      },
+      "scale": 0.7785234899328859,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_0.png",
+      "sha256": "32caf5211331002e2e72dbe7e208d13102fa86d7a07550794b4333f9ab1eb3a9",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 65,
+        "minY": 924,
+        "maxX": 121,
+        "maxY": 1068
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Death",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_1.png",
+      "sha256": "f08ec0bfa7f8770f9041a386eacc32227a190c424968096813f14a86700d1d97",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 215,
+        "minY": 924,
+        "maxX": 274,
+        "maxY": 1052
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_2.png",
+      "sha256": "6e9cb816e5f4b2ae8fca4c5fba24a9e0f2757aaeab37ebb2af9d12e09e654c88",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 358,
+        "minY": 925,
+        "maxX": 437,
+        "maxY": 1034
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_3.png",
+      "sha256": "6730af08ccccc2d687ab54c3413b2e67ef2db2c341c92a4d367e8a29c9e26999",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 499,
+        "minY": 927,
+        "maxX": 602,
+        "maxY": 1027
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_4.png",
+      "sha256": "687d51220c60e2dcfde3ebe0cdad718aa173ed61aac1044ab2b216d0550d3644",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 646,
+        "minY": 925,
+        "maxX": 766,
+        "maxY": 1009
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_5.png",
+      "sha256": "3e51b7bd7a1c7435d2dd023ca1ccf421d6e9b2355868fee616326a0ba6dbdaf8",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 799,
+        "minY": 926,
+        "maxX": 930,
+        "maxY": 987
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_6.png",
+      "sha256": "6be7c7751196ef6b7e2b72272065c4fa86d2ad219f4eb8f6ccee871164902e1e",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 956,
+        "minY": 926,
+        "maxX": 1089,
+        "maxY": 968
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 1,
+      "view": "FrontLeft",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontLeft_7.png",
+      "sha256": "6be7c7751196ef6b7e2b72272065c4fa86d2ad219f4eb8f6ccee871164902e1e",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 1,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1114,
+        "minY": 926,
+        "maxX": 1248,
+        "maxY": 968
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 2,
+      "view": "Left",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_0.png",
+      "sha256": "d54083f5d642df1e2939eb9eed638cea99a9e94fc11dbf6f5ce154994c6933ca",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 68,
+        "minY": 761,
+        "maxX": 108,
+        "maxY": 905
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Death",
+      "direction": 2,
+      "view": "Left",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_1.png",
+      "sha256": "57eab99feaed62f6a6d99cf339fb0942b9fb84f435d62fbcef31d76ead706758",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 211,
+        "minY": 761,
+        "maxX": 273,
+        "maxY": 890
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 2,
+      "view": "Left",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_2.png",
+      "sha256": "a94c4b1b6096c5633a1f87fb49d61160d10b83d08d3811562c38667ca3b84101",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 356,
+        "minY": 761,
+        "maxX": 435,
+        "maxY": 871
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 2,
+      "view": "Left",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_3.png",
+      "sha256": "cc8749ddc1c3b6d43b3b6f157aaff252f09f0a0d47428a3994ac5058f86bea2c",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 491,
+        "minY": 764,
+        "maxX": 600,
+        "maxY": 863
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 2,
+      "view": "Left",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_4.png",
+      "sha256": "b00a5eb4b95bc193f508e486fd44c5ad8568d349be345c957487be1bf70d6b16",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 638,
+        "minY": 764,
+        "maxX": 765,
+        "maxY": 846
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 2,
+      "view": "Left",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_5.png",
+      "sha256": "bc9b77c2c9e5fffa0da10a304dd7a97f62aefcdf967b7b64751fce2f110e045f",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 798,
+        "minY": 763,
+        "maxX": 932,
+        "maxY": 824
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 2,
+      "view": "Left",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_6.png",
+      "sha256": "1aa06fb03194260776bdd8ad92435653a15b4b5a3b2cf48a09b42df7d189428b",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 956,
+        "minY": 762,
+        "maxX": 1091,
+        "maxY": 807
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 2,
+      "view": "Left",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Left_7.png",
+      "sha256": "1aa06fb03194260776bdd8ad92435653a15b4b5a3b2cf48a09b42df7d189428b",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 2,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1114,
+        "minY": 762,
+        "maxX": 1249,
+        "maxY": 807
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_0.png",
+      "sha256": "270632a86742069428b093050c9a9b8960665b7c63190a3dd1fea9a982c5fb0d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 69,
+        "minY": 599,
+        "maxX": 120,
+        "maxY": 743
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Death",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_1.png",
+      "sha256": "e2f76f6400abd673ce78de06552aa26215fb5f691c8c20dda1270d0f20e72f3d",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 213,
+        "minY": 599,
+        "maxX": 273,
+        "maxY": 728
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_2.png",
+      "sha256": "c2c7a3b99add18644632490419706d872f9321408aa02760329d3995bf46b846",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 357,
+        "minY": 602,
+        "maxX": 433,
+        "maxY": 709
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_3.png",
+      "sha256": "a61b419159050f434744fafbc4619a422d1c4091e7cd3937cc25e4826e53079b",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 496,
+        "minY": 599,
+        "maxX": 600,
+        "maxY": 702
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_4.png",
+      "sha256": "222a7fe0e786c9cc9fa8063444ecc4050be4fd587534f5e58115d903ce254120",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 643,
+        "minY": 599,
+        "maxX": 768,
+        "maxY": 683
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_5.png",
+      "sha256": "001ce278f514c1f19546acff07eb68a196f134f117ca4243ce5957d401497de6",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 804,
+        "minY": 599,
+        "maxX": 929,
+        "maxY": 662
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_6.png",
+      "sha256": "12ff093a1523048d6e118a23af82e7a9b4e67fc9099933835bb12219eadc04d8",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 958,
+        "minY": 599,
+        "maxX": 1090,
+        "maxY": 644
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 3,
+      "view": "BackLeft",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackLeft_7.png",
+      "sha256": "12ff093a1523048d6e118a23af82e7a9b4e67fc9099933835bb12219eadc04d8",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 3,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1116,
+        "minY": 599,
+        "maxX": 1248,
+        "maxY": 644
+      },
+      "scale": 0.8,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 4,
+      "view": "Back",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_0.png",
+      "sha256": "4fab3fce997091cd92b52504a1229025802f0b06802890a37c9ca943a71ea9a4",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 63,
+        "minY": 440,
+        "maxX": 122,
+        "maxY": 582
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Death",
+      "direction": 4,
+      "view": "Back",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_1.png",
+      "sha256": "845b1e0096b49f107f6324dbeb5808f86d3c07efee1e1abd4d08b7ee8fd90346",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 213,
+        "minY": 441,
+        "maxX": 275,
+        "maxY": 567
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 4,
+      "view": "Back",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_2.png",
+      "sha256": "b0298c87969e1455de603a3d76d0423339a0d882793a86e79a5e790d8edf2332",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 365,
+        "minY": 443,
+        "maxX": 432,
+        "maxY": 548
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 4,
+      "view": "Back",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_3.png",
+      "sha256": "ed0495ad1b537bfef69343eea64a31b9fa95afd00591dbe2398d6de6b0e79b7f",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 505,
+        "minY": 442,
+        "maxX": 594,
+        "maxY": 539
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 4,
+      "view": "Back",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_4.png",
+      "sha256": "eb89a51f1fe4b3927b6c719720e65eebbbd79bc6ee3983d5d7ec8410b1b14b5f",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 648,
+        "minY": 441,
+        "maxX": 768,
+        "maxY": 522
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 4,
+      "view": "Back",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_5.png",
+      "sha256": "145e9b511027beb1d754de6e3f27887e9372e17b7e19a3f0dd3b2f0cbff016f2",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 801,
+        "minY": 442,
+        "maxX": 931,
+        "maxY": 503
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 4,
+      "view": "Back",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_6.png",
+      "sha256": "8b628b30f80509f48e741d19b9f9514bdf38683d619dd8bd29ca2cb5d59890c5",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 959,
+        "minY": 440,
+        "maxX": 1093,
+        "maxY": 486
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 4,
+      "view": "Back",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Back_7.png",
+      "sha256": "8b628b30f80509f48e741d19b9f9514bdf38683d619dd8bd29ca2cb5d59890c5",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 4,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1117,
+        "minY": 440,
+        "maxX": 1252,
+        "maxY": 485
+      },
+      "scale": 0.8111888111888111,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_0.png",
+      "sha256": "1303b4ce69b2058549db8ae3360db8569fcb333e9eff2624049e4771adeee1e3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 65,
+        "minY": 281,
+        "maxX": 118,
+        "maxY": 422
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Death",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_1.png",
+      "sha256": "ad55be382f27e6d3d385edf4f3d8f00ae50336ed0b39019b4f54d56906566e80",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 210,
+        "minY": 283,
+        "maxX": 270,
+        "maxY": 407
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_2.png",
+      "sha256": "120df00944c45c528e0856e78f7792f18997471c150c5bb4dc71375b3e93565f",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 362,
+        "minY": 283,
+        "maxX": 427,
+        "maxY": 389
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_3.png",
+      "sha256": "9d4a38424b57b005228c73763692cb7866ac023e211c73f4bce606b536a6fc8e",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 503,
+        "minY": 282,
+        "maxX": 589,
+        "maxY": 382
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_4.png",
+      "sha256": "d00387e46768be8abed832a08263f92fa2520caa294b40bff22d5f5c30df2ad6",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 645,
+        "minY": 281,
+        "maxX": 768,
+        "maxY": 364
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_5.png",
+      "sha256": "174d46c9b1573444f26378e29ba9a045ec5981cc777382c551b725e77ebaf557",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 799,
+        "minY": 282,
+        "maxX": 931,
+        "maxY": 345
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_6.png",
+      "sha256": "1ae43d63791b3210d765e305c103d80cb8be9957bdcf8c04b91c32ce400400a3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 960,
+        "minY": 282,
+        "maxX": 1092,
+        "maxY": 326
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 5,
+      "view": "BackRight",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_BackRight_7.png",
+      "sha256": "1ae43d63791b3210d765e305c103d80cb8be9957bdcf8c04b91c32ce400400a3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 5,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1118,
+        "minY": 282,
+        "maxX": 1250,
+        "maxY": 326
+      },
+      "scale": 0.8169014084507042,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 6,
+      "view": "Right",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_0.png",
+      "sha256": "831a06fe3e710a7f72b873bcd293d0263d8a2b5174742bc49f094f17eedac56a",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 71,
+        "minY": 130,
+        "maxX": 112,
+        "maxY": 267
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Death",
+      "direction": 6,
+      "view": "Right",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_1.png",
+      "sha256": "4192cb4f241a43996a8a3bbbb599d658224e46663b1d494f83c9cde1651738a0",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 212,
+        "minY": 130,
+        "maxX": 260,
+        "maxY": 252
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 6,
+      "view": "Right",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_2.png",
+      "sha256": "3d7b6f367c1dcbceb9bd21dd3ea1ae4ee9bafe26739d2f618ee16d7b8e022b03",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 355,
+        "minY": 131,
+        "maxX": 411,
+        "maxY": 233
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 6,
+      "view": "Right",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_3.png",
+      "sha256": "70dbe4d1b27decfc4283f688f0c8572ce9ebb41dc48b6072ea7c0206352ea717",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 497,
+        "minY": 132,
+        "maxX": 581,
+        "maxY": 225
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 6,
+      "view": "Right",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_4.png",
+      "sha256": "35703a9706a2ec32c39ba947106b3c01613f513edff2ed7658fb4d98e95f4973",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 644,
+        "minY": 128,
+        "maxX": 748,
+        "maxY": 210
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 6,
+      "view": "Right",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_5.png",
+      "sha256": "2560bcd6a2c802679f6557435b7a65331865e240f47e6c118008f4db77aa35cc",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 794,
+        "minY": 129,
+        "maxX": 925,
+        "maxY": 185
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 6,
+      "view": "Right",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_6.png",
+      "sha256": "03aa6dafb7b78ffd8ce60164e3bb994f89f70656b6263a2ad53c37ce59909172",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 959,
+        "minY": 129,
+        "maxX": 1091,
+        "maxY": 170
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 6,
+      "view": "Right",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_Right_7.png",
+      "sha256": "03aa6dafb7b78ffd8ce60164e3bb994f89f70656b6263a2ad53c37ce59909172",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 6,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1117,
+        "minY": 129,
+        "maxX": 1249,
+        "maxY": 170
+      },
+      "scale": 0.8405797101449275,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 0,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_0.png",
+      "sha256": "e1b90ae1543a0d12132b67c30b9f0bc45c3e824f453d797037919fd8c823d1d8",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 0,
+      "sourceBounds": {
+        "minX": 60,
+        "minY": 4,
+        "maxX": 111,
+        "maxY": 119
+      },
+      "scale": 1,
+      "neutralApprovedPixels": true
+    },
+    {
+      "action": "Death",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 1,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_1.png",
+      "sha256": "df04015732d2d5295c49502e9311c84daee96bfccf5d064a6408bad197bed39b",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 1,
+      "sourceBounds": {
+        "minX": 209,
+        "minY": 4,
+        "maxX": 265,
+        "maxY": 108
+      },
+      "scale": 1,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 2,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_2.png",
+      "sha256": "e494e27e77bdbfb38d6eca4c46a2662aea817e313fc5ed6d1d7f9872cf21d0e2",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 2,
+      "sourceBounds": {
+        "minX": 355,
+        "minY": 5,
+        "maxX": 414,
+        "maxY": 92
+      },
+      "scale": 1,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 3,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_3.png",
+      "sha256": "856f844e5c88c2dda7191269a3fc18f586bc3b001fc13c7c4bb893469e1ff8ef",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 3,
+      "sourceBounds": {
+        "minX": 497,
+        "minY": 6,
+        "maxX": 581,
+        "maxY": 87
+      },
+      "scale": 1,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 4,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_4.png",
+      "sha256": "45def792ce45b7fa8dea4d718467f9d755faca755888cc6c64b2ed37403a18b1",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 4,
+      "sourceBounds": {
+        "minX": 643,
+        "minY": 5,
+        "maxX": 749,
+        "maxY": 70
+      },
+      "scale": 1,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 5,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_5.png",
+      "sha256": "862ad5568e697b3c2c2e7e61c888e2cfdb606c35a933230759e3e6ab8870b691",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 5,
+      "sourceBounds": {
+        "minX": 793,
+        "minY": 5,
+        "maxX": 919,
+        "maxY": 54
+      },
+      "scale": 1,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 6,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_6.png",
+      "sha256": "e251353d6615ee894531d3a3470e844a282122f5e1d00b3710d6bb78f7fbdaa3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 6,
+      "sourceBounds": {
+        "minX": 959,
+        "minY": 5,
+        "maxX": 1089,
+        "maxY": 41
+      },
+      "scale": 1,
+      "neutralApprovedPixels": false
+    },
+    {
+      "action": "Death",
+      "direction": 7,
+      "view": "FrontRight",
+      "frame": 7,
+      "path": "ArtDirection/candidates/Phase2Actions_v003/registration_pass2/Frames/Death_FrontRight_7.png",
+      "sha256": "e251353d6615ee894531d3a3470e844a282122f5e1d00b3710d6bb78f7fbdaa3",
+      "source": "ArtDirection/candidates/Phase2Actions_v003/Death_source.png",
+      "sourceRow": 7,
+      "sourceColumn": 7,
+      "sourceBounds": {
+        "minX": 1116,
+        "minY": 5,
+        "maxX": 1248,
+        "maxY": 41
+      },
+      "scale": 1,
+      "neutralApprovedPixels": false
+    }
+  ]
+}

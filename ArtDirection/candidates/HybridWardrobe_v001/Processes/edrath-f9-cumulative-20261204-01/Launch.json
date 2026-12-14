@@ -1,0 +1,21 @@
+{
+  "action": "build",
+  "id": "edrath-f9-cumulative-20261204-01",
+  "args": [
+    "-batchmode",
+    "-projectPath",
+    "C:\\Users\\Kevin\\EDRARH",
+    "-nographics",
+    "-logFile",
+    "C:\\Users\\Kevin\\EDRARH\\ArtDirection\\candidates\\HybridWardrobe_v001\\Processes\\edrath-f9-cumulative-20261204-01\\Editor.log",
+    "-executeMethod",
+    "Edrath.StudioMap.Editor.HybridWardrobeBuild.Batch",
+    "-sector-action",
+    "build",
+    "-sector-id",
+    "edrath-f9-cumulative-20261204-01"
+  ],
+  "startedUtc": "2026-12-04T08:06:18.239Z",
+  "pid": 2584,
+  "background": true
+}

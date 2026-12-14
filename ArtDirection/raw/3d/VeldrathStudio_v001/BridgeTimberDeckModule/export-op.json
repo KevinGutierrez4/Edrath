@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T22:44:26.462681+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-BridgeTimberDeckModule-fbx-01",
+  "arguments": {
+    "source_model_id": "01a214e1-6679-74c0-a869-5b1e4bf4b056",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "BridgeTimberDeckModule",
+    "idempotency_key": "veldrath-studio-v001-BridgeTimberDeckModule-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T22:44:29.409Z",
+    "export_id": "01a214e1-efb9-758f-bcb6-b9149141c62a",
+    "finish_time": "2026-11-25T22:44:41.017Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a214e1-c253-7be8-aca2-92a7074c47fa",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T22:44:41.017Z"
+  },
+  "lastReadUtc": "2026-11-25T22:44:44.876977+00:00"
+}

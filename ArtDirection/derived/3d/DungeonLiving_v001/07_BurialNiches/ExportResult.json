@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-04T23:23:38.567Z",
+  "id": "07_BurialNiches",
+  "model_id": "01a24341-bb9a-7e43-b2ec-c350d1727b95",
+  "task_id": "01a2435e-a147-7db3-b02e-4f91ea56158e",
+  "export_id": "01a2435e-b53b-7c55-970b-d90b85f12e7c",
+  "file": "ArtDirection/derived/3d/DungeonLiving_v001/07_BurialNiches/07_BurialNiches.fbx",
+  "bytes": 3230732,
+  "sha256": "25f0bc1f642ee1e967498a1d0198fe4140a4154c2785a16a8b9996621a7762e6",
+  "scope": "Format conversion only; original GLB preserved, no new model generation"
+}

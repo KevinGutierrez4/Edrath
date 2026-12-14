@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T22:46:51.670953+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-WallStraight-fbx-01",
+  "arguments": {
+    "source_model_id": "01a214e3-ce42-745a-a757-f8d0d82ea626",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "WallStraight",
+    "idempotency_key": "veldrath-studio-v001-WallStraight-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T22:46:54.717Z",
+    "export_id": "01a214e4-1b0d-720c-9ad0-d72775a53fea",
+    "finish_time": "2026-11-25T22:47:03.18Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a214e3-f9f0-7932-adb0-2c6ed62de6a5",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T22:47:03.18Z"
+  },
+  "lastReadUtc": "2026-11-25T22:47:10.388738+00:00"
+}

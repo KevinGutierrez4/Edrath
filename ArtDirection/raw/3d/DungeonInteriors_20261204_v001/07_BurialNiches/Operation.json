@@ -1,0 +1,31 @@
+{
+  "utc": "2026-12-04T22:51:03.686Z",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "edrath-dungeon18-20261204-07_BurialNiches-v001",
+  "reference": "Docs/Phase9/DungeonAssetBatch_20261204/IndividualReferences/Pair-05-01.png",
+  "referenceSha256": "1cc516dfdee6517013df3ce358b87c0bbe3bcd0b9439a6b60448b53673a3c807",
+  "parameters": {
+    "family": "smart_mesh",
+    "model_version": "Nexus-v1.0-20260214",
+    "texture": true,
+    "pbr": true,
+    "texture_quality": "standard",
+    "delight": true,
+    "quad": false,
+    "face_limit": 12000
+  },
+  "task": {
+    "create_time": "2026-12-04T22:51:03.138Z",
+    "finish_time": "2026-12-04T22:51:51.067Z",
+    "model_family": "smart_mesh",
+    "model_ids": [
+      "01a24341-bb9a-7e43-b2ec-c350d1727b95"
+    ],
+    "model_version": "Nexus-v1.0-20260214",
+    "status": "success",
+    "task_id": "01a24341-0051-7ac3-811c-e6ec45d6112b",
+    "task_type": "image_to_model",
+    "update_time": "2026-12-04T22:51:51.067Z"
+  },
+  "updatedUtc": "2026-12-04T22:51:59.234Z"
+}

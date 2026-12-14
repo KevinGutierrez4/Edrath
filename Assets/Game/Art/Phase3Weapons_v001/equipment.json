@@ -1,0 +1,208 @@
+{
+  "version": 1,
+  "status": "candidate",
+  "source": "ArtDirection/candidates/Phase3Weapons_v001/Icons_source_v001.png",
+  "sourceSha256": "844b3775e6dbe933d095aed25d60f0e8807382e6953aaabec99ab82dfde976a7",
+  "prompt": "ArtDirection/candidates/Phase3Weapons_v001/Icons_prompt.txt",
+  "frames": [
+    {
+      "weapon": "Staff",
+      "direction": 0,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Staff_0.png",
+      "sha256": "810dafdadf19735ad81802b4dd01dfc47fd8d73786a9a67196bc3036ccf04cef"
+    },
+    {
+      "weapon": "Staff",
+      "direction": 1,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Staff_1.png",
+      "sha256": "3c30e912353a1e0cdf223ca858b177dab8ee4de5f735211acfb470161af404d1"
+    },
+    {
+      "weapon": "Staff",
+      "direction": 2,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Staff_2.png",
+      "sha256": "b88a52e49517ef9d8400642facfea8f26563442544cd1e142ae7d1c89a350320"
+    },
+    {
+      "weapon": "Staff",
+      "direction": 3,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Staff_3.png",
+      "sha256": "f7f4852e86aeec40770aa5b87dae1cde973a7e45c0778f60eb7192589c0cfefb"
+    },
+    {
+      "weapon": "Staff",
+      "direction": 4,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Staff_4.png",
+      "sha256": "0177562d0ab9cb5245d32fd98a1066e67e23213da1c159f0bc3aae3907c90798"
+    },
+    {
+      "weapon": "Staff",
+      "direction": 5,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Staff_5.png",
+      "sha256": "2c651c91f82ddc6ae230aefb75b52012f4d8ee0c82a4fbabf0717ae2b3572d92"
+    },
+    {
+      "weapon": "Staff",
+      "direction": 6,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Staff_6.png",
+      "sha256": "4d4342fedbf8ce6a9bec8fc7e8bcd64279465613ecb7b0ed3c95d0947cdca2e3"
+    },
+    {
+      "weapon": "Staff",
+      "direction": 7,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Staff_7.png",
+      "sha256": "b85864ad717c2fdf88fe9898592e950863a7f3d7246fe08e8c1bf638969a2ab4"
+    },
+    {
+      "weapon": "Axe",
+      "direction": 0,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Axe_0.png",
+      "sha256": "1173d0deb346616b48b83462411657fdc7617940ee2a6ff1ffa65cfd4af096ad"
+    },
+    {
+      "weapon": "Axe",
+      "direction": 1,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Axe_1.png",
+      "sha256": "551d143b32cc5f1c3fba355663d856271f85d3458c7e3788c4bb3edf47404eec"
+    },
+    {
+      "weapon": "Axe",
+      "direction": 2,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Axe_2.png",
+      "sha256": "a112695d129695a68daa727947c0a1a0f5de96390203681f44d573c08fe980d9"
+    },
+    {
+      "weapon": "Axe",
+      "direction": 3,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Axe_3.png",
+      "sha256": "ea0c2a8569de25b76289871fba7e54099873db2b8c2ae4e6257832d8642e951b"
+    },
+    {
+      "weapon": "Axe",
+      "direction": 4,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Axe_4.png",
+      "sha256": "5d0796705e657d9c54463c86a5219e45c895212f2b8aff6b247b55cca9b11441"
+    },
+    {
+      "weapon": "Axe",
+      "direction": 5,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Axe_5.png",
+      "sha256": "bb548df3e6a697d992cdf262a428ecd734e005c13673909b7867a49d285cbc08"
+    },
+    {
+      "weapon": "Axe",
+      "direction": 6,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Axe_6.png",
+      "sha256": "ad4c92bacc4dbb05c39469e6e2aab0c3b475106294671a764b11f0bd61a289e5"
+    },
+    {
+      "weapon": "Axe",
+      "direction": 7,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Axe_7.png",
+      "sha256": "3df40a5b1af9e7254fed3c40da9a8e33d5d65b74ea8d170cfb5a846ccf8ea5ec"
+    },
+    {
+      "weapon": "Rapier",
+      "direction": 0,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Rapier_0.png",
+      "sha256": "bb22b3766464b50ef517f0206cbb41d5f7b9df197af08be8d560b0d79f49b024"
+    },
+    {
+      "weapon": "Rapier",
+      "direction": 1,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Rapier_1.png",
+      "sha256": "e973edf5f5ea6e8d4ba0d71faee79d247cb627c722674ccdf7deea4a48923232"
+    },
+    {
+      "weapon": "Rapier",
+      "direction": 2,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Rapier_2.png",
+      "sha256": "281495ea1f0e2efff6b2ca845e66557ec2d1cac8c61ca7e6cb92bbcfbff5277a"
+    },
+    {
+      "weapon": "Rapier",
+      "direction": 3,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Rapier_3.png",
+      "sha256": "ede124275afff71e5b1ceb5904c14802873dbcecc6a6ca2ed94e3fcacb07279c"
+    },
+    {
+      "weapon": "Rapier",
+      "direction": 4,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Rapier_4.png",
+      "sha256": "de221219e6e7aec9ccedba8fa56a0b8494193ee392adaab4dca999031159485c"
+    },
+    {
+      "weapon": "Rapier",
+      "direction": 5,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Rapier_5.png",
+      "sha256": "7b1361b05a1419c672045f1d9a1f1182accb9ccb2b7356f1117e73294eb13543"
+    },
+    {
+      "weapon": "Rapier",
+      "direction": 6,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Rapier_6.png",
+      "sha256": "b94ea74fc5bd9c6d113eaa209f6b98496d7144148a43a1e00e268d5b91710444"
+    },
+    {
+      "weapon": "Rapier",
+      "direction": 7,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Rapier_7.png",
+      "sha256": "8394e5f6503007cc383121db62fa4d1b967626d70fe606d5ddb4657719c3bc34"
+    },
+    {
+      "weapon": "Bow",
+      "direction": 0,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Bow_0.png",
+      "sha256": "a1068bb383de4d382180e1cbd2206e644bcbd0e861b239783c8ae43d0738d56b"
+    },
+    {
+      "weapon": "Bow",
+      "direction": 1,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Bow_1.png",
+      "sha256": "08f1474e2a66ff1a2ff1a13bc568ef97cc2365eabbf5a4603a73570470ed9fef"
+    },
+    {
+      "weapon": "Bow",
+      "direction": 2,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Bow_2.png",
+      "sha256": "5104fc98f89991f936179b5e1b4f2d38fdd0a189970ea863874e3d87cec272c1"
+    },
+    {
+      "weapon": "Bow",
+      "direction": 3,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Bow_3.png",
+      "sha256": "fbf752ec9ceded78568c135f6c610b98b5840c49186d0f5632b8c1f7d3b7314a"
+    },
+    {
+      "weapon": "Bow",
+      "direction": 4,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Bow_4.png",
+      "sha256": "8737386270110b541633df4982299e097003d2c1bcf41179d427317798d5abe2"
+    },
+    {
+      "weapon": "Bow",
+      "direction": 5,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Bow_5.png",
+      "sha256": "a1122a0bf80f13291936eab1ff6da75bb01871155223c3391bfe62367be793e6"
+    },
+    {
+      "weapon": "Bow",
+      "direction": 6,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Bow_6.png",
+      "sha256": "95590251ea220d5b4f1907248510305ebbb34cec947d0dfc47aba760f674019b"
+    },
+    {
+      "weapon": "Bow",
+      "direction": 7,
+      "path": "Assets/Game/Art/Phase3Weapons_v001/Equipment/Bow_7.png",
+      "sha256": "bf495ab743ddb47524ba04602327527ff4ebb71e481366928cc4a3c91587ba14"
+    }
+  ],
+  "width": 64,
+  "height": 128,
+  "pivot": [
+    32,
+    64
+  ],
+  "pixelsPerUnit": 64
+}

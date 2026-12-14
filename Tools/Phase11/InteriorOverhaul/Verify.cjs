@@ -1,0 +1,3 @@
+const fs=require('fs'),{spawn}=require('child_process'),b='.phase-evidence/XalkoraInteriorOverhaul_20261208';
+async function main(){const p=b+'/Runs/f11-interiors-build-01/Result.json';while(!fs.existsSync(p))await new Promise(r=>setTimeout(r,5000));if(!JSON.parse(fs.readFileSync(p)).success)throw Error('Fresh build failed');const c=spawn(process.execPath,['Tools/Phase11/VerifyNativeArchipelago.cjs','archipelago-native-interiors-01','Builds/Windows/edrath-f11-archipelago-cumulative-20261208-01/Edrath.exe'],{env:{...process.env,EDRATH_F11_NATIVE_ROOT:b+'/Native'},stdio:'inherit',windowsHide:true});c.on('exit',code=>process.exitCode=code);}
+main().catch(e=>{console.error(e);process.exitCode=2;});

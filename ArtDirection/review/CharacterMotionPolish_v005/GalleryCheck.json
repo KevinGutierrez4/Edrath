@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-04T01:46:46.141Z",
+  "passed": true,
+  "states": 512,
+  "checkedImageReferences": 1024,
+  "contactSheets": 128,
+  "before": "before-20261203T234139436",
+  "after": "after-20261204T014548175",
+  "scope": "Page JS executed with DOM stubs; paths/PNG signatures/crop offsets checked. No browser presentation or human acceptance claim."
+}

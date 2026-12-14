@@ -1,0 +1,10 @@
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),hash=require('../EnvironmentPolish/Hash.cjs');
+const root=path.resolve(__dirname,'../..'),doc='Docs/Phase9/RouteContinuity_20261201_01',backup='.phase-backups/RouteContinuityBefore_20261201_01';
+assert(!fs.existsSync(path.join(root,backup)),'Preserve prior backup');
+const scripts=['Assets/Game/Scripts/Phase6/Runtime/InventoryWorldSource.cs','Assets/Game/Scripts/Phase6/Runtime/InventoryDemoHost.cs','Assets/Game/Scripts/Phase7/Runtime/VeldrathLandscapeFinish.cs','Assets/Game/Scripts/Phase7/Runtime/FirstLamentRouteAcceptance.cs','Assets/Game/Scripts/Phase7/Runtime/NaturalWayfindingAcceptance.cs','Assets/Game/Scripts/Phase7/Runtime/FirstLamentExteriorAcceptance.cs','Assets/Game/Scripts/Phase7/Tests/PlayMode/NaturalWayfindingJourney.cs'];
+const files=scripts.flatMap(p=>[p,p+'.meta']).concat(['Docs/DevelopmentRoadmap/CurrentTaskState.json','Docs/DevelopmentRoadmap/ToolsLibrary/UsageLog.md','ArtDirection/assets.jsonl']);
+fs.mkdirSync(path.join(root,doc),{recursive:true});
+const manifest=files.map(p=>{const target=path.join(root,backup,p);fs.mkdirSync(path.dirname(target),{recursive:true});fs.copyFileSync(path.join(root,p),target,fs.constants.COPYFILE_EXCL);const sha256=hash(target);assert.equal(sha256,hash(path.join(root,p)),p);return{path:p,sha256};});
+fs.writeFileSync(path.join(root,backup,'Manifest.json'),JSON.stringify({verified:true,utc:new Date().toISOString(),files:manifest},null,2),{flag:'wx'});
+fs.copyFileSync(path.join(root,'Docs/Phase9/NaturalWayfinding_20261201_01/BuildGate.json'),path.join(root,doc,'BaselineSources.json'),fs.constants.COPYFILE_EXCL);
+console.log(JSON.stringify({verified:true,files:manifest.length,backup,baseline:'Prior 61 EditMode / 9 PlayMode / 920 native are baseline only; not validation of this new task.'}));

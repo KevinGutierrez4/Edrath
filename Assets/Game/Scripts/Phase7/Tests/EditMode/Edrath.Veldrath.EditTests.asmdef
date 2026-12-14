@@ -1,0 +1,1 @@
+{"name":"Edrath.Veldrath.EditTests","references":["Edrath.Runtime","Edrath.Veldrath","Edrath.Veldrath.Editor","Edrath.Enemies","Edrath.InventoryDemo","Unity.AI.Navigation"],"includePlatforms":["Editor"],"optionalUnityReferences":["TestAssemblies"],"autoReferenced":false}

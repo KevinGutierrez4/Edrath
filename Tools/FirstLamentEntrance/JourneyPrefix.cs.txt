@@ -1,0 +1,52 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Collections;
+using Edrath.Character;
+using Edrath.Core;
+using Edrath.SceneFlow;
+using Edrath.InputSystem;
+using NUnit.Framework;
+using UnityEngine;
+using UnityEngine.SceneManagement;
+using UnityEngine.TestTools;
+
+namespace Edrath.Veldrath.Tests
+{
+    public sealed class FirstLamentEntranceJourney
+    {
+        const string Evidence="Docs/Phase9/FirstLamentEntrance_20261129_01";
+        string priorSave,priorAppearance,folder;
+        VeldrathWorldDirector world;
+        sealed class IdleDriver:IGameplayInputSource
+        {public GameplayInputFrame Frame=>new GameplayInputFrame(Vector2.zero,Vector3.forward,InputCommand.None);public InputCommand ConsumePressed()=>InputCommand.None;}
+        readonly IdleDriver driver=new IdleDriver();
+        IEnumerator Wait(Func<bool> ready,string label)
+        {float end=Time.realtimeSinceStartup+50;while(!ready()){Assert.Less(Time.realtimeSinceStartup,end,label);yield return null;}}
+        [UnitySetUp]public IEnumerator Setup()
+        {
+            folder=Evidence+"/Play/"+Guid.NewGuid().ToString("N");Directory.CreateDirectory(folder);
+            priorSave=Bootstrap.TestPersistenceRoot;priorAppearance=AppearanceProfileStore.TestRoot;
+            Bootstrap.TestPersistenceRoot=Path.GetFullPath(folder);AppearanceProfileStore.TestRoot=Path.GetFullPath(folder);Time.timeScale=1;
+            CanonicalVeldrathContent.UseHistoricalReferenceHarness=false;
+            yield return UnityEditor.SceneManagement.EditorSceneManager.LoadSceneAsyncInPlayMode(PhaseOneScenes.Boot,new LoadSceneParameters(LoadSceneMode.Single));
+            yield return Wait(()=>Bootstrap.Instance!=null&&!Bootstrap.Instance.Scenes.IsLoading&&Bootstrap.Instance.Scenes.CurrentContentPath==PhaseOneScenes.MainMenu,"Boot");
+            Assert.IsTrue(Bootstrap.Instance.BeginCampaign());
+            yield return Wait(()=>{var w=UnityEngine.Object.FindAnyObjectByType<VeldrathWorldDirector>();return w!=null&&w.Ready&&w.Canonical!=null&&w.gameObject.scene.path==PhaseSevenScenes.Reference&&!Bootstrap.Instance.Scenes.IsLoading;},"Exterior");
+            world=UnityEngine.Object.FindAnyObjectByType<VeldrathWorldDirector>();
+            var snapshot=world.Host.CaptureSnapshot();snapshot.canonicalVeldrath.EnableRegionalCampaign();snapshot.sceneId=PhaseSevenScenes.LocalDungeonId(0);snapshot.restPointId=PhaseSevenScenes.LocalRestId(0);
+            snapshot.referenceWorld=new Edrath.Persistence.ReferenceWorldState{sceneId=snapshot.sceneId,completedEncounters=0};
+            Assert.IsTrue(Bootstrap.Instance.TravelCampaign(snapshot));
+            yield return Wait(()=>Bootstrap.Instance.Scenes.CurrentContentPath==PhaseSevenScenes.FirstLament&&!Bootstrap.Instance.Scenes.IsLoading,"First dungeon");
+            yield return Wait(()=>{var w=UnityEngine.Object.FindAnyObjectByType<VeldrathWorldDirector>();return w!=null&&w.Ready&&w.Canonical!=null&&w.gameObject.scene.path==PhaseSevenScenes.FirstLament;},"Dungeon owner");
+            world=UnityEngine.Object.FindAnyObjectByType<VeldrathWorldDirector>();world.Canonical.AutomaticEncounters=false;
+            world.Host.Arena.Binding.OrbitControl.ApplyApplicationFocus(true);world.Host.Arena.Binding.OrbitControl.ResumeWorld();world.Host.Arena.Binding.OrbitControl.enabled=false;
+            world.Host.Arena.Player.BindInput(driver,null);
+            yield return Wait(()=>UnityEngine.Object.FindAnyObjectByType<FirstLamentFinish>()?.Ready==true,"Finish owner");
+        }
+        [UnityTearDown]public IEnumerator Cleanup()
+        {
+            Time.timeScale=1;AudioListener.pause=false;
+            if(Bootstrap.Instance!=null&&!Bootstrap.Instance.Scenes.IsLoading){Bootstrap.Instance.Scenes.TryLoadMenu();yield return Wait(()=>!Bootstrap.Instance.Scenes.IsLoading,"Return to menu");}
+            Bootstrap.TestPersistenceRoot=priorSave;AppearanceProfileStore.TestRoot=priorAppearance;
+        }

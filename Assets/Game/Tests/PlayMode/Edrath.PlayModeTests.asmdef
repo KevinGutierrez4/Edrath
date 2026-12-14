@@ -1,0 +1,7 @@
+{
+  "name": "Edrath.PlayModeTests",
+  "references": ["Edrath.Runtime", "Edrath.Enemies", "Unity.InputSystem", "UnityEngine.UI", "Unity.Cinemachine", "Unity.TextMeshPro"],
+  "includePlatforms": [],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

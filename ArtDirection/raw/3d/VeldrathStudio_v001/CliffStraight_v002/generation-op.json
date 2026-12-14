@@ -1,0 +1,32 @@
+{
+  "utc": "2026-11-25T23:01:03.746582+00:00",
+  "creation_tool": "tripo_image_to_model",
+  "idempotency_key": "veldrath-studio-v001-CliffStraight_v002-generation-01",
+  "arguments": {
+    "family": "hd",
+    "model_version": "v3.1-20260211",
+    "texture": true,
+    "texture_quality": "standard",
+    "pbr": true,
+    "quad": false,
+    "face_limit": 28000,
+    "idempotency_key": "veldrath-studio-v001-CliffStraight_v002-generation-01",
+    "image_key": "creation/up/img/2251799817877039/261125/01a214f0-e87e-7003-bb52-c4081444c3a8/in.webp",
+    "delight": true
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:01:04.674Z",
+    "finish_time": "2026-11-25T23:02:51.805Z",
+    "model_family": "hd",
+    "model_ids": [
+      "01a214f2-949c-7de3-81b5-54f0cb9c8ef2"
+    ],
+    "model_version": "v3.1-20260211",
+    "status": "success",
+    "task_id": "01a214f0-f211-79c5-8e83-66b0023e3261",
+    "task_type": "image_to_model",
+    "update_time": "2026-11-25T23:02:51.805Z"
+  },
+  "lastReadUtc": "2026-11-25T23:03:06.666148+00:00"
+}

@@ -1,0 +1,7 @@
+{
+  "name": "Edrath.EditModeTests",
+  "references": ["Edrath.Runtime", "Edrath.Editor", "Unity.InputSystem", "UnityEngine.UI", "Unity.Cinemachine", "Unity.TextMeshPro"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

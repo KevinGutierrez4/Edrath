@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:06:39.271711+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-WallGate-fbx-01",
+  "arguments": {
+    "source_model_id": "01a214f5-e8b7-7622-a1ad-4afbe6cded39",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "WallGate",
+    "idempotency_key": "veldrath-studio-v001-WallGate-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:06:42.739Z",
+    "export_id": "01a214f6-381b-7752-87e0-904ddb4fa950",
+    "finish_time": "2026-11-25T23:06:50.267Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a214f6-1aa5-7a05-8deb-8688eb147aa0",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:06:50.267Z"
+  },
+  "lastReadUtc": "2026-11-25T23:06:58.277970+00:00"
+}

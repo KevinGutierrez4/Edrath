@@ -1,0 +1,6 @@
+{
+  "name": "Edrath.Runtime",
+  "rootNamespace": "Edrath",
+  "references": ["Unity.InputSystem", "UnityEngine.UI", "Unity.Cinemachine", "Unity.TextMeshPro"],
+  "autoReferenced": true
+}

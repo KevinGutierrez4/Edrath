@@ -1,0 +1,27 @@
+{
+  "utc": "2026-12-04T23:23:25.835Z",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "edrath-living-fbx-20261204-07_burialniches",
+  "arguments": {
+    "source_model_id": "01a24341-bb9a-7e43-b2ec-c350d1727b95",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "pack_uv": false,
+    "name": "07_BurialNiches",
+    "idempotency_key": "edrath-living-fbx-20261204-07_burialniches"
+  },
+  "task": {
+    "create_time": "2026-12-04T23:23:24.892Z",
+    "export_id": "01a2435e-b53b-7c55-970b-d90b85f12e7c",
+    "finish_time": "2026-12-04T23:23:29.981Z",
+    "model_family": "smart_mesh",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a2435e-a147-7db3-b02e-4f91ea56158e",
+    "task_type": "export_model",
+    "update_time": "2026-12-04T23:23:29.981Z"
+  }
+}

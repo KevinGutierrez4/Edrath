@@ -1,0 +1,214 @@
+{
+  "utc": "2026-12-03T10:34:43.138Z",
+  "cycles": [
+    {
+      "gait": "Walk",
+      "direction": 0,
+      "unique": 8,
+      "headTopRange": [
+        132,
+        132
+      ],
+      "feetRange": [
+        20,
+        20
+      ]
+    },
+    {
+      "gait": "Run",
+      "direction": 0,
+      "unique": 8,
+      "headTopRange": [
+        130,
+        135
+      ],
+      "feetRange": [
+        20,
+        46
+      ]
+    },
+    {
+      "gait": "Walk",
+      "direction": 1,
+      "unique": 8,
+      "headTopRange": [
+        126,
+        132
+      ],
+      "feetRange": [
+        20,
+        20
+      ]
+    },
+    {
+      "gait": "Run",
+      "direction": 1,
+      "unique": 8,
+      "headTopRange": [
+        131,
+        137
+      ],
+      "feetRange": [
+        20,
+        56
+      ]
+    },
+    {
+      "gait": "Walk",
+      "direction": 2,
+      "unique": 8,
+      "headTopRange": [
+        130,
+        132
+      ],
+      "feetRange": [
+        20,
+        20
+      ]
+    },
+    {
+      "gait": "Run",
+      "direction": 2,
+      "unique": 8,
+      "headTopRange": [
+        129,
+        134
+      ],
+      "feetRange": [
+        20,
+        24
+      ]
+    },
+    {
+      "gait": "Walk",
+      "direction": 3,
+      "unique": 8,
+      "headTopRange": [
+        129,
+        132
+      ],
+      "feetRange": [
+        20,
+        20
+      ]
+    },
+    {
+      "gait": "Run",
+      "direction": 3,
+      "unique": 8,
+      "headTopRange": [
+        131,
+        133
+      ],
+      "feetRange": [
+        20,
+        33
+      ]
+    },
+    {
+      "gait": "Walk",
+      "direction": 4,
+      "unique": 8,
+      "headTopRange": [
+        130,
+        133
+      ],
+      "feetRange": [
+        20,
+        20
+      ]
+    },
+    {
+      "gait": "Run",
+      "direction": 4,
+      "unique": 8,
+      "headTopRange": [
+        131,
+        135
+      ],
+      "feetRange": [
+        20,
+        40
+      ]
+    },
+    {
+      "gait": "Walk",
+      "direction": 5,
+      "unique": 8,
+      "headTopRange": [
+        131,
+        132
+      ],
+      "feetRange": [
+        20,
+        20
+      ]
+    },
+    {
+      "gait": "Run",
+      "direction": 5,
+      "unique": 8,
+      "headTopRange": [
+        130,
+        132
+      ],
+      "feetRange": [
+        20,
+        28
+      ]
+    },
+    {
+      "gait": "Walk",
+      "direction": 6,
+      "unique": 8,
+      "headTopRange": [
+        129,
+        131
+      ],
+      "feetRange": [
+        20,
+        20
+      ]
+    },
+    {
+      "gait": "Run",
+      "direction": 6,
+      "unique": 8,
+      "headTopRange": [
+        128,
+        135
+      ],
+      "feetRange": [
+        20,
+        29
+      ]
+    },
+    {
+      "gait": "Walk",
+      "direction": 7,
+      "unique": 8,
+      "headTopRange": [
+        127,
+        132
+      ],
+      "feetRange": [
+        20,
+        20
+      ]
+    },
+    {
+      "gait": "Run",
+      "direction": 7,
+      "unique": 8,
+      "headTopRange": [
+        129,
+        136
+      ],
+      "feetRange": [
+        20,
+        48
+      ]
+    }
+  ],
+  "notes": "Airborne boot height is not head drift or floor movement. These metrics do not constitute human naturalness acceptance."
+}

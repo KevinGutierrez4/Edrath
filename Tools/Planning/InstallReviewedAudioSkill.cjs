@@ -1,0 +1,18 @@
+// Install only the reviewed, pinned Markdown guide and its license notices. Never replace a skill.
+const fs=require('fs'),path=require('path'),crypto=require('crypto');
+process.chdir(path.resolve(__dirname,'../..'));
+const evidence='Docs/DevelopmentRoadmap/ToolsLibrary/Evidence',repositories=JSON.parse(fs.readFileSync(evidence+'/Repositories-20261108-01/repositories.json')).repositories;
+const repository=repositories.find(r=>r.repo==='gamedev-skills/awesome-gamedev-agent-skills');
+if(!repository?.success||repository.license?.spdx_id!=='Apache-2.0')throw Error('Pinned source/license not verified.');
+const destination='C:/Users/Kevin/.agents/skills/audio-design';
+const selected=[['skills/disciplines/audio-design/SKILL.md','SKILL.md'],['skills/disciplines/audio-design/references/adaptive-music.md','references/adaptive-music.md'],['LICENSE','LICENSE'],['NOTICE','NOTICE']];
+const sha=bytes=>crypto.createHash('sha256').update(bytes).digest('hex');
+const files=selected.map(([source,target])=>{const record=repository.staged.find(s=>s.path===source);if(!record)throw Error('Reviewed file missing.');const bytes=fs.readFileSync(record.file);if(sha(bytes)!==record.sha256)throw Error('Staging bytes changed: '+source);return{source:record.file,target,sha256:record.sha256,bytes:bytes.length};});
+const guide=fs.readFileSync(files[0].source,'utf8');if(!/^name: audio-design$/m.test(guide)||!fs.readFileSync(files[1].source,'utf8').includes('Adaptive (dynamic) music'))throw Error('Unexpected package.');
+const plan={utc:new Date().toISOString(),grade:'B',name:'audio-design',source:repository.source,commit:repository.commit,license:'Apache-2.0',destination,files,reason:'Adds an adaptive-music and audio-state workflow; existing Unity skills cover importing, routing and optimization. Concepts only: engine examples must be adapted, combat timing remains unchanged.',security:'Four inert documentation/license files; no scripts, executable, Unity package, API, account or payment.',configurationChanges:[],overwrites:[],dependencyInstallations:[],manualInstallerReason:'Python installer helper is unavailable on PATH. Use a bounded verified copy rather than add an interpreter solely for installation.',authorization:'User tooling prompt permits compatible, trustworthy, nonredundant A/B skills without further approval.'};
+if(process.argv[2]==='plan'){const p=evidence+'/AudioDesignInstallationPlan.json';if(fs.existsSync(p))throw Error('Plan already exists.');fs.writeFileSync(p,JSON.stringify(plan,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify({planned:true,destination,files:files.length,commit:repository.commit}));process.exit();}
+if(process.argv[2]!=='install'||!fs.existsSync(evidence+'/AudioDesignInstallationPlan.json'))throw Error('Review a written plan before installation.');
+if(fs.existsSync(destination))throw Error('Destination exists; never replace an installed skill.');
+for(const f of files){const absolute=path.resolve(destination,f.target);if(!absolute.startsWith(path.resolve(destination)+path.sep))throw Error('Unsafe destination');fs.mkdirSync(path.dirname(absolute),{recursive:true});fs.copyFileSync(f.source,absolute,fs.constants.COPYFILE_EXCL);if(sha(fs.readFileSync(absolute))!==f.sha256)throw Error('Installed bytes differ.');f.installedPath=absolute;}
+const result={...plan,completedUtc:new Date().toISOString(),files,copyVerified:true,discoveryVerified:false,functionalVerification:'Pending independent Codex skills/list and isolated documentation/math smoke. No audio or game implementation created.'};
+fs.writeFileSync(evidence+'/AudioDesignInstallationResult.json',JSON.stringify(result,null,2)+'\n',{flag:'wx'});console.log(JSON.stringify({installed:true,overwritten:0,files:files.length,destination}));

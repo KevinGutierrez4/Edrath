@@ -1,0 +1,18 @@
+Use case: stylized-concept, production directional modular pixel-art garments for Edrath: El Último Mandato.
+
+STYLE PREAMBLE: Detailed, deliberately authored-looking 2D pixel art for a dark-fantasy action RPG, rendered as directional sprites in a three-dimensional world. Muted forest greens, cool slate greys and earthy browns; readable silhouettes and restrained contrast, with highlights reserved for expression and visual readability. Crisp square pixel clusters, selective dark outlines, compact material shading and no photorealism, no smooth painted gradients, no glossy 3D rendering. Characters remain expressive and distinct from the background.
+
+Generate one improved modular upper-clothing sheet. Reference 1 establishes the existing protagonist's material language, proportions and scale; do not redraw the character. Reference 2 establishes the exact grid and five existing garment categories; improve their silhouettes and clean intentional pixel clusters rather than copying the noisy edges. Deliver ONLY the detached upper garments, not people, heads, hands, legs, weapons, capes, backgrounds, labels or a comparison.
+
+Exactly FIVE equally spaced rows by EIGHT equally spaced columns, 40 separate complete items, with generous transparent margins and no overlap. Columns left-to-right: front, front-left three-quarter, left profile, back-left three-quarter, back, back-right three-quarter, right profile, front-right three-quarter. The same garment construction must stay consistent across all eight views. All neck openings are hollow/transparent; there is no black mannequin inside. Sleeves are cloth only, stopping at the cuff; no skin. Empty space around and inside the garments stays transparent.
+
+Rows top-to-bottom, retaining these existing options:
+1. Travel shirt: cool slate linen, short rolled sleeves, narrow lace-up neck, clearly drawn shoulder seams, sparse purposeful broad folds. Modest compact waist-length silhouette.
+2. Adventurer jacket: forest/slate outer fabric with earthy leather edging, open folded collar, narrow crossed leather strap, understated belt, distinct split short hem. No heavy armor.
+3. Light leather jerkin: fitted brown layered leather chest, restrained buckles and visible stitched panels, short cloth sleeves, compact shoulder padding; clearly different from the jacket.
+4. Mage tunic: long muted forest/slate fabric, unraised hood resting behind the neck, ample cuffs and a split below-waist hem, sparse earth-color embroidered geometric border. No gold, glow, symbols or magic effects.
+5. Dark doublet: structured cool charcoal/slate fitted torso, offset practical leather closures, narrow cuff bands, restrained high collar and a short split hem. Distinct readable tailoring.
+
+Use a very small set of crisp material colors drawn from the approved palette: outlines #11151D #1E242B; neutral shading #303940 #4B555B #66716F #8A958A; forest cloth #172A25 #284235 #3F5B42 #64805A; leather #2A2324 #45352D #674B38 #916C49; cool cloth #273743 #3C5362 #607A85 #93AAAC. No skin, new saturated colors, white edge glows, isolated pixels, dithering, fuzzy antialiased silhouettes, painted gradients or cast ground shadows. Build the details to remain readable when each upper garment is reduced to roughly 30–44 pixels wide and 39–54 pixels high. Do not increase the protagonist's apparent resolution or redesign his identity. Consistent diffuse neutral asset lighting across all views.
+
+Output a transparent PNG sheet only. This is candidate art for review, not an approved replacement of the default outfit.

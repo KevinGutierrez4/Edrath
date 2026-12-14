@@ -1,0 +1,28 @@
+{
+  "utc": "2026-11-25T23:19:54.075316+00:00",
+  "creation_tool": "tripo_export_model",
+  "idempotency_key": "veldrath-studio-v001-MonumentRuinedArch-fbx-01",
+  "arguments": {
+    "source_model_id": "01a21502-0166-713f-998c-91c2797c18e3",
+    "format": "fbx",
+    "fbx_preset": "blender",
+    "texture_packaging": "embedded",
+    "texture_size": 2048,
+    "name": "MonumentRuinedArch",
+    "idempotency_key": "veldrath-studio-v001-MonumentRuinedArch-fbx-01"
+  },
+  "submissionCount": 1,
+  "task": {
+    "create_time": "2026-11-25T23:19:57.923Z",
+    "export_id": "01a21502-600e-743d-aa51-28460cc66ed5",
+    "finish_time": "2026-11-25T23:20:06.926Z",
+    "model_family": "hd",
+    "model_ids": [],
+    "model_version": "default",
+    "status": "success",
+    "task_id": "01a21502-3cd3-7e44-bbf3-7a4e3d896465",
+    "task_type": "export_model",
+    "update_time": "2026-11-25T23:20:06.926Z"
+  },
+  "lastReadUtc": "2026-11-25T23:20:13.398242+00:00"
+}

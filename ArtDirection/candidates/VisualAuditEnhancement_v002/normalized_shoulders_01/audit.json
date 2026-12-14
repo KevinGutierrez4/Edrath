@@ -1,0 +1,272 @@
+{
+  "utc": "2026-11-07T06:05:16.411Z",
+  "pass": true,
+  "kind": "Shoulders",
+  "rows": [
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_Front.png",
+      "components": [
+        255,
+        252
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_FrontLeft.png",
+      "components": [
+        262,
+        214
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_Left.png",
+      "components": [
+        223,
+        96
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_BackLeft.png",
+      "components": [
+        253,
+        213
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_Back.png",
+      "components": [
+        292,
+        287
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_BackRight.png",
+      "components": [
+        267,
+        218
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_Right.png",
+      "components": [
+        227,
+        94
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/1_FrontRight.png",
+      "components": [
+        264,
+        217
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_Front.png",
+      "components": [
+        267,
+        240
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_FrontLeft.png",
+      "components": [
+        301,
+        174
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_Left.png",
+      "components": [
+        238,
+        92
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_BackLeft.png",
+      "components": [
+        312,
+        178
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_Back.png",
+      "components": [
+        272,
+        269
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_BackRight.png",
+      "components": [
+        302,
+        177
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_Right.png",
+      "components": [
+        237,
+        101
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/2_FrontRight.png",
+      "components": [
+        305,
+        193
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_Front.png",
+      "components": [
+        237,
+        220
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_FrontLeft.png",
+      "components": [
+        266,
+        152
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_Left.png",
+      "components": [
+        211,
+        71
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_BackLeft.png",
+      "components": [
+        265,
+        158
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_Back.png",
+      "components": [
+        239,
+        230
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_BackRight.png",
+      "components": [
+        261,
+        154
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_Right.png",
+      "components": [
+        215,
+        70
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    },
+    {
+      "path": "ArtDirection/candidates/VisualAuditEnhancement_v002/normalized_shoulders_01/3_FrontRight.png",
+      "components": [
+        261,
+        160
+      ],
+      "alphaErrors": 0,
+      "paletteErrors": 0,
+      "outsideBounds": 0,
+      "pass": true
+    }
+  ],
+  "note": "Candidate technical gates only; game assembly and visual judgement remain required."
+}

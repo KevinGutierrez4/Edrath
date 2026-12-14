@@ -1,0 +1,16 @@
+{
+    "skill":  "imagegen",
+    "promptFile":  "ArtDirection/candidates/Phase2_v001/GenerationPrompt.txt",
+    "tool":  "image_gen__imagegen",
+    "transparentBackgroundRequested":  true,
+    "imageModel":  "not exposed by tool result",
+    "originalGeneratorOutput":  "C:/Users/Kevin/.codex/generated_images/01a18afa-d047-7331-9975-f271f5065806/exec-5d4425b1-0872-49e6-baa9-607feb4118be.png",
+    "approved":  false,
+    "notes":  "Static directional study, not animation or canonical protagonist design.",
+    "promptFileSha256":  "0d726ccf54b0ae02ca91e553892468ca74969589f088b7e681d9cd837411e7f7",
+    "status":  "candidate",
+    "projectSource":  "ArtDirection/candidates/Phase2_v001/character_directions_source.png",
+    "sourceFileLastWriteUtc":  "2026-10-30T18:14:45.0464207Z",
+    "normalizationReport":  "Docs/Verification/Phase2PixelArt/Normalization.json",
+    "sourceSha256":  "0550888d53001d8220d7cd3c1afa5d7ef03be4e21ceedc7d07fe82b08e1563bd"
+}

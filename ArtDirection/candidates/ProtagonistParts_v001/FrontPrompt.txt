@@ -1,0 +1,19 @@
+Detailed, deliberately authored-looking 2D pixel art for a dark-fantasy action RPG, rendered as directional sprites in a three-dimensional world. Muted forest greens, cool slate greys and earthy browns; readable silhouettes and restrained contrast, with highlights reserved for expression and visual readability. Crisp square pixel clusters, selective dark outlines, compact material shading and no photorealism, no smooth painted gradients, no glossy 3D rendering. Characters remain expressive and distinct from the background. The current behind-the-character perspective camera is retained.
+
+Create a production modular 2D character PARTS SHEET, FRONT VIEW, using the attached protagonist as IDENTITY AND PALETTE REFERENCE, not an image to cut up. Draw every body part freshly and individually, with its complete shape and concealed joint cap; absolutely no automatic cutouts from the clothed full-body reference.
+
+LOCK 1 — FIXED SHEET STRUCTURE
+One image, exactly 4 columns x 4 rows =16 equal cells. Genuine transparent background inside cells and between cells. No labels, text, grid lines, numbers, checkerboard, scenery or cast shadows. EXACTLY ONE ISOLATED PART PER CELL. All 16 cells must be used.
+LOCK 2 — SUBJECT POSITION AND SCALE ARE LOCKED
+Center each separate part inside its cell. Each may fill about 65% of its own cell so small hands are clearly detailed. All left/right pairs must be coherent identical proportions. This is NOT 16 whole characters. No assembled full-body figure anywhere.
+LOCK 3 — NOTHING CROSSES A CELL
+Each part is fully isolated with at least 15% transparent margins. No attachments to other body parts.
+
+Cell order, left to right then top to bottom:
+Row1: (1) HEAD face ears and neck upper stump, without hair; (2) HAIR ONLY, detached brown tousled fringe and crown for that exact head; (3) TORSO ONLY, shoulder-to-waist sleeveless worn slate-blue dark-green traveler vest, brown leather front straps, collar and short neck, no head no arms no hands; (4) PELVIS ONLY, brown leather belt and top of brown trousers, no torso no thighs.
+Row2: (5) character LEFT UPPER ARM only, short muted beige rolled sleeve over upper arm, rounded shoulder cap and elbow stump, no forearm no hand; (6) character LEFT FOREARM only exposed warm skin with narrow dark leather wrist wrap, elbow joint cap, no hand; (7) character LEFT HAND only relaxed semi-closed fingers, no weapon no arm; (8) character RIGHT UPPER ARM only same sleeve, rounded shoulder cap and elbow stump.
+Row3: (9) character RIGHT FOREARM only same skin and wrist wrap; (10) character RIGHT HAND only relaxed semi-closed fingers; (11) character LEFT THIGH only dark brown trousers, rounded hip cap and knee stump; (12) character LEFT SHIN only dark brown trouser lower leg with knee cap, no foot.
+Row4: (13) character LEFT FOOT only worn brown leather traveler boot facing front, ankle joint cap; (14) character RIGHT THIGH only; (15) character RIGHT SHIN only; (16) character RIGHT FOOT only matching front-facing boot.
+
+Identity: the SAME lean young adult male traveler as reference, pale warm skin, youthful serious face, dark brown messy hair, no beard, no hat, muted slate vest, beige short rolled sleeves, dark brown trousers, leather boots. Adult proportions like reference, no chibi, no exaggerated head, no heroic plate armor. Readable at approximately 116 pixels assembled body height. Uniform small square pixel clusters, restrained highlights. Colors reference ink #11151D #1E242B #303940 #4B555B, brown #2A2324 #45352D #674B38 #916C49, skin #704B43 #A8755F #CEA184 #EDC8A0, cloth #273743 #3C5362 #607A85 #93AAAC and forest #172A25 #284235 #3F5B42 #64805A.
+The articulated segments must be complete, cleanly separated and usable as independent sprites. No ragged crop edges or fragments of another part. No weapons, particles, lighting halos or ground. Transparent RGBA.

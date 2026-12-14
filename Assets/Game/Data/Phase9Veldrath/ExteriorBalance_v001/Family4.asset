@@ -1,0 +1,131 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b52b6eaf640b8b44ab16c8658a25025c, type: 3}
+  m_Name: Family4
+  m_EditorClassIdentifier: Edrath.Enemies::Edrath.Enemies.EnemyDefinition
+  Id: veldrath:druida-marchito
+  DisplayName: Druida Marchito
+  Role: 5
+  PrototypeOnly: 0
+  CanonicalDesignReference: "GDD v3 \xA78.1; D2 silhouette base; existing F4 AI archetype,
+    configurable provisional P0; no final art/balance approval"
+  DirectionalArt: {fileID: 11400000, guid: 8ace0d4a5cc4de348b70c5c57cbfb52e, type: 2}
+  Vitals: {fileID: 11400000, guid: eee866f79bc975a418d1f5f66a67fa89, type: 2}
+  MaximumDefense: 0
+  ArmoredDamageMultiplier: 0.25
+  PhysicalMultiplier: 1
+  MagicMultiplier: 1
+  ControlDurationMultiplier: 1
+  MagicArmorMultiplier: 0.25
+  RecoveryArmorMultiplier: 0.25
+  PreciseRecoveryMultiplier: 1
+  Radius: 0.35
+  Height: 1.9
+  HoverHeight: 0
+  PatrolSpeed: 1.3
+  ChaseSpeed: 2.4
+  SightRange: 9
+  KeepSightRange: 12
+  SightAngle: 150
+  KeepSightAngle: 210
+  ReactionSeconds: 0.3
+  MemorySeconds: 2.5
+  LeashRadius: 15
+  DecisionInterval: 0.1
+  RepathInterval: 0.25
+  PatrolWait: 0.8
+  PreferredDistance: 7
+  PatrolOffsets:
+  - {x: -1.3, y: 0, z: 0}
+  - {x: 1.3, y: 0, z: 0}
+  PatrolWaits: []
+  Acceleration: 8
+  TurnSpeed: 360
+  ArrivalDistance: 0.2
+  SearchSeconds: 3
+  SearchAngle: 65
+  InvestigationTravelSeconds: 8
+  ReturnTravelSeconds: 12
+  ReacquireDelay: 1
+  StuckSeconds: 2
+  ProgressDistance: 0.08
+  NavigationRetrySeconds: 0.8
+  NavigationRetryCount: 2
+  PhaseTwoFraction: 0.5
+  PhaseChangeSeconds: 1
+  Coins: 14
+  BasicMaterials: 1
+  EliteMaterials: 0
+  BossMaterials: 0
+  Accent: {r: 0.3764706, g: 0.47843137, b: 0.52156866, a: 1}
+  Views:
+  - {fileID: -9218653311235080402, guid: 24ee8c6c96100af479d2ed52ece4802c, type: 2}
+  - {fileID: -7743191261944506264, guid: 24ee8c6c96100af479d2ed52ece4802c, type: 2}
+  - {fileID: -2813394192401017561, guid: 24ee8c6c96100af479d2ed52ece4802c, type: 2}
+  - {fileID: -8687035632954460189, guid: 24ee8c6c96100af479d2ed52ece4802c, type: 2}
+  - {fileID: -2484858179349335856, guid: 24ee8c6c96100af479d2ed52ece4802c, type: 2}
+  - {fileID: -4928855366473104094, guid: 24ee8c6c96100af479d2ed52ece4802c, type: 2}
+  - {fileID: -2629882585202112898, guid: 24ee8c6c96100af479d2ed52ece4802c, type: 2}
+  - {fileID: 629526202839558971, guid: 24ee8c6c96100af479d2ed52ece4802c, type: 2}
+  Attacks:
+  - Label: "Restauraci\xF3n marchita"
+    Delivery: 3
+    Damage: 7.2
+    DefenseDamage: 0
+    Range: 8
+    ArcDegrees: 80
+    Windup: 1.2
+    ActiveSeconds: 0.2
+    Recovery: 1.1
+    Cooldown: 4
+    ProjectileSpeed: 8
+    ProjectileRadius: 0.12
+    ProjectileRange: 14
+    BurstRadius: 3
+    RadialOriginHeight: 1
+    ProjectileCount: 1
+    MinimumPhase: 1
+    MinimumRange: 0
+    MaximumPhase: 2
+    Critical: 0
+    CriticalMultiplier: 1.5
+    Kind: 2
+    Affliction: 0
+    StatusDuration: 3
+    StatusDamage: 2
+    Telegraph: {r: 0.7490196, g: 0.47058824, b: 0.29411766, a: 1}
+  - Label: Descarga de ramas
+    Delivery: 1
+    Damage: 7.2
+    DefenseDamage: 0
+    Range: 12
+    ArcDegrees: 80
+    Windup: 1
+    ActiveSeconds: 0.2
+    Recovery: 1.1
+    Cooldown: 1
+    ProjectileSpeed: 7
+    ProjectileRadius: 0.15
+    ProjectileRange: 13
+    BurstRadius: 3
+    RadialOriginHeight: 1
+    ProjectileCount: 1
+    MinimumPhase: 1
+    MinimumRange: 0
+    MaximumPhase: 2
+    Critical: 0
+    CriticalMultiplier: 1.5
+    Kind: 34
+    Affliction: 0
+    StatusDuration: 3
+    StatusDamage: 2
+    Telegraph: {r: 0.7490196, g: 0.47058824, b: 0.29411766, a: 1}

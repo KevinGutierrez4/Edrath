@@ -1,0 +1,36 @@
+{
+    "source":  "generated",
+    "gates":  [
+                  {
+                      "pass":  true,
+                      "name":  "generation.complete",
+                      "limit":  1,
+                      "value":  1
+                  }
+              ],
+    "id":  "phase7/canonical/lobo-v001",
+    "kind":  "sheet",
+    "params":  {
+                   "prompt_file":  "ArtDirection/candidates/Phase7Canonical_v001/lobo.prompt.txt"
+               },
+    "tool":  {
+                 "skill":  "imagegen",
+                 "script":  "builtin"
+             },
+    "verdict":  "harness",
+    "files":  [
+                  {
+                      "path":  "ArtDirection/candidates/Phase7Canonical_v001/lobo-source.png",
+                      "role":  "source"
+                  }
+              ],
+    "links":  [
+                  {
+                      "to":  "art:direction",
+                      "rev":  2,
+                      "rel":  "made-under"
+                  }
+              ],
+    "status":  "candidate",
+    "notes":  "Raw source retained. Candidate: runtime alignment, animation and human review pending."
+}
