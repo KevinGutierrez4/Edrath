@@ -1,0 +1,63 @@
+# Locally acquired Asset Store library and its preserved import archives.
+/Assets/JMO Assets/
+/Assets/JMO Assets.meta
+/.phase-backups/CartoonFXGallery_Before_20261112_01/
+
+# Isolated verification project; includes local third-party copies and disposable Unity caches.
+/.phase-tests/
+
+# User-supplied chest source has no redistribution license on file; keep local copies local.
+/ArtDirection/raw/3d/UserChest/
+# Project-local portable authoring tools and their verified download archives.
+/.phase-tools/
+
+# User-provided F6 model sources: redistribution license not established.
+/ArtDirection/raw/3d/Phase6Models/
+
+# Free Asset Store packs acquired locally for the authorized urban revision.
+/Assets/EmaceArt/
+/Assets/EmaceArt.meta
+/Assets/ALP_Assets/
+/Assets/ALP_Assets.meta
+/Assets/IgniteCoders/
+/Assets/IgniteCoders.meta
+/.phase-backups/Phase9UrbanStoreArchives_20261122_01/
+# Derived graph retains publisher graph code; keep source local as well.
+/Assets/Game/Data/Phase9Veldrath/UrbanRevision_v002/StoreWaterNoDepth.shadergraph
+/Assets/Game/Data/Phase9Veldrath/UrbanRevision_v002/StoreWaterNoDepth.shadergraph.meta
+/.phase-backups/Phase9UrbanRefinement_20261122_01/StoreWaterNoDepth-before-height-fix.shadergraph
+
+# Local Unity output and private workspaces
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uilds/
+/[Bb]uild/
+/Logs/
+/UserSettings/
+/Evidence/
+/.phase-*/
+/.*-backups/
+/.vs/
+/Assets/_Recovery/
+/Assets/_Recovery.meta
+/Assets/CartoonFXGallery/WorkspaceSnapshot*
+/Tools/Storage/.transfer-state*
+*.csproj
+*.sln*
+.env*
+*.pfx
+*.keystore
+*.pem
+*.log
+*.pyc
+__pycache__/
+*upload-private.json
+/Assets/InitTestScene*
+/ArtDirection/**/Evidence/
+/ArtDirection/**/evidence/
+/ArtDirection/**/Logs/
+*.blend1
+*.bak
+*.tmp
+*.user
