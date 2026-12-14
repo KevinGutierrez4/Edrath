@@ -61,3 +61,8 @@ __pycache__/
 *.bak
 *.tmp
 *.user
+/ArtDirection/**/Players/
+/ArtDirection/audio/**/Sources/*.html
+/ArtDirection/audio/**/Sources/*.zip
+/Assets/CartoonFXGallery/Variants/
+/Assets/CartoonFXGallery/Variants.meta

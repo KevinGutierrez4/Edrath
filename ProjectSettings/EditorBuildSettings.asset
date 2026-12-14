@@ -1,0 +1,96 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Boot.unity
+    guid: 82a34660dc8df3a4bbf997f4a238085a
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 1b66e6da397469a499cfb15b373ae98c
+  - enabled: 0
+    path: Assets/Scenes/PrototypeRoom.unity
+    guid: db0ad815965e80240a7c15d997863e4a
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 0
+    path: Assets/Scenes/Phase4CombatDemo.unity
+    guid: c9ee10722c14ad3458a4afba327c786d
+  - enabled: 0
+    path: Assets/Scenes/Phase5MandateDemo.unity
+    guid: cc6236665f197bf41be28599bb7962f8
+  - enabled: 0
+    path: Assets/Scenes/Phase6InventoryDemo.unity
+    guid: b0ad4be2cc7580a4cba03e1f56e3e2a6
+  - enabled: 1
+    path: Assets/Scenes/VeldrathReference.unity
+    guid: 5a2f90e6c683a8b4b82be1407724b8d1
+  - enabled: 1
+    path: Assets/Scenes/VeldrathSanctuary.unity
+    guid: 3818cb19f7a103642a1e3415ed454651
+  - enabled: 1
+    path: Assets/Scenes/VeldrathFirstLament.unity
+    guid: 694151f8c9aaa624a99973910b339e33
+  - enabled: 1
+    path: Assets/Scenes/VeldrathWhisperGrove.unity
+    guid: 0925dbd9ebec31b47af0e8fa80adb2a9
+  - enabled: 1
+    path: Assets/Scenes/VeldrathBlackPollen.unity
+    guid: dd065e16461e6754ca17aef71dc0d0d8
+  - enabled: 1
+    path: Assets/Scenes/Prologue_OriginVillage.unity
+    guid: 6c7c3219f8c48b74c947154584c8b32d
+  - enabled: 1
+    path: Assets/Scenes/Prologue_ForbiddenRuins.unity
+    guid: 0c375d0a6389c104dab954cee7458752
+  - enabled: 1
+    path: Assets/Scenes/NivoriaFrontier.unity
+    guid: 5a6cb72134632b446ab8f3a7283192e3
+  - enabled: 1
+    path: Assets/Scenes/NivoriaGallery.unity
+    guid: 3de2175b09a244942a3612107bdf544c
+  - enabled: 1
+    path: Assets/Scenes/NivoriaObservatory.unity
+    guid: 69994dd9b1ea2f34b8aebbc87de80abd
+  - enabled: 1
+    path: Assets/Scenes/NivoriaPermafrost.unity
+    guid: bcc7d90ee5327d1489b7174b849ac369
+  - enabled: 1
+    path: Assets/Scenes/NivoriaCrypt.unity
+    guid: d8e1f17a9c16005448a581afd79413a9
+  - enabled: 1
+    path: Assets/Scenes/XalkoraFrontier.unity
+    guid: 8a818db3053efcb43a57402897a17b32
+  - enabled: 1
+    path: Assets/Scenes/XalkoraDungeon1.unity
+    guid: 6cc5e7df58cacd044999b7ee78b7c28a
+  - enabled: 1
+    path: Assets/Scenes/XalkoraDungeon2.unity
+    guid: d59234e30eb4cd645ac662c657b35879
+  - enabled: 1
+    path: Assets/Scenes/XalkoraDungeon3.unity
+    guid: 95e1a9809cb1c874ba642ba7312e78c7
+  - enabled: 1
+    path: Assets/Scenes/XalkoraDungeon4.unity
+    guid: e1e4de71fa64f99449257b4886ea3ff9
+  - enabled: 1
+    path: Assets/Scenes/IgnarothFrontier.unity
+    guid: 90f7102a98595df4d8f20f89bbde9e4e
+  - enabled: 1
+    path: Assets/Scenes/IgnarothDungeon1.unity
+    guid: a49b3faede8659941acb4b3c57e53da7
+  - enabled: 1
+    path: Assets/Scenes/IgnarothDungeon2.unity
+    guid: d846fe24603231844b53d0db89ac2208
+  - enabled: 1
+    path: Assets/Scenes/IgnarothDungeon3.unity
+    guid: 6cc3dee4b25a4c244a06d0fc5026245b
+  - enabled: 1
+    path: Assets/Scenes/IgnarothDungeon4.unity
+    guid: 839f1e30bd188354c8f3d123c32f890a
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
